@@ -1,0 +1,40 @@
+<script lang="ts">
+  import { etat } from './lib/etat.svelte';
+  import { route } from './lib/route.svelte';
+  import Lecture from './components/Lecture.svelte';
+  import Marques from './components/Marques.svelte';
+  import Reglages from './components/Reglages.svelte';
+  import Sources from './components/Sources.svelte';
+
+  $effect(() => { document.documentElement.dataset.theme = etat.theme === 'sombre' ? 'sombre' : ''; });
+  etat.charger();
+
+  const pageCourante = $derived(route.page ?? etat.reprise?.page ?? 1);
+</script>
+
+{#if etat.pret}
+  <div class="coque">
+    <main>
+      {#if route.chemin === '/marques'}<Marques />
+      {:else if route.chemin === '/reglages'}<Reglages />
+      {:else if route.chemin === '/sources'}<Sources />
+      {:else}<Lecture page={pageCourante} />{/if}
+    </main>
+    <nav aria-label="Navigation principale">
+      <a href="#/" class:actif={!['/marques','/reglages','/sources'].includes(route.chemin)}>Lecture</a>
+      <a href="#/marques" class:actif={route.chemin === '/marques'}>Marque-pages</a>
+      <a href="#/reglages" class:actif={route.chemin === '/reglages'}>Réglages</a>
+      <a href="#/sources" class:actif={route.chemin === '/sources'}>Sources</a>
+    </nav>
+  </div>
+{/if}
+
+<style>
+  .coque { display: flex; flex-direction: column; height: 100dvh; }
+  main { flex: 1; overflow-y: auto; }
+  nav { display: flex; border-top: 1px solid var(--bord); background: var(--carte);
+        padding-bottom: env(safe-area-inset-bottom); }
+  nav a { flex: 1; text-align: center; padding: .8rem .2rem; color: var(--discret);
+          text-decoration: none; font-size: .9rem; min-height: 44px; }
+  nav a.actif { color: var(--accent); font-weight: 600; }
+</style>
