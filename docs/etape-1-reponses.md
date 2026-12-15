@@ -4,7 +4,7 @@ Vérifications faites le 15 décembre 2026. Pour chaque point : options, avantag
 
 ## 1. Dépôt
 
-Fait. `main` existe. La pull request n° 1 ajoute README.md, CONSIGNES.md et les documents de l'étape 1. Les commits sont à ton nom, sans aucune mention d'IA. Il te reste à fusionner la PR.
+Fait. `main` existe. La pull request n° 1 ajoute README.md, CONSIGNES.md et les documents de l'étape 1. Les commits sont à ton nom. Il te reste à fusionner la PR.
 
 ## 2. Tajwid
 
