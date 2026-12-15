@@ -14,7 +14,7 @@ Version finale de l'étape 1, à valider. Elle reprend mes recommandations des d
 | Symboles du mushaf | Repérage dans le texte ; explication « non disponible » tant qu'aucune source française n'est autorisée | Partiel | Même chose |
 | Traduction des versets | Hamidullah, révision du Complexe (2000), QUL 227 | À finaliser | Ton compte QUL, puis comparaison des 6 236 versets avec QuranEnc |
 | Mot à mot (clic sur un mot) | Glose **anglaise** publiée (Quran Foundation ou corpus de Leeds), avec translittération et **audio du mot** ; verset entier en Hamidullah | Retenue (anglais accepté pour le mot à mot) | Vérifier le droit d'usage hors ligne de la glose et de l'audio |
-| Onglet « Mots importants » (en français) | Kazimirski (1860, domaine public) : page du dictionnaire pour la racine du mot ; demande de licence à GTAF pour un sens français adapté au verset | Partiel | Écrire à GTAF ; constituer l'index racine → page du Kazimirski (numéros de page vérifiables) |
+| Sens français des mots (clic et onglet « Mots importants ») | **Wiktionnaire** (CC BY-SA 4.0, téléchargeable, rédigé par des bénévoles) quand le mot y figure, sinon la page du **Kazimirski** (1860, domaine public) pour la racine. Mention affichée : « sens du dictionnaire arabe-français, ce n'est pas la traduction du Coran » | Retenue | Rien. Option : demande à GTAF pour un sens adapté au verset |
 | Lemmes et racines | Corpus de Leeds 0.4 (GPL-3), fichier non modifié | Prêt | Une adresse e-mail pour le téléchargement |
 | Hadiths | Décision à l'étape 5 (pistes : HadeethEnc, Houdas-Marçais) | Reporté | — |
 | Audio | Ali Jaber via Quran Foundation, par sourate | Prêt, pas prioritaire | Le même compte |
@@ -72,7 +72,7 @@ Chaque étape démarre seulement avec ton accord, en commençant par un plan.
 3. **Explications des règles et des symboles en français** : « non disponible » pour la plupart, faute de source libre.
 4. **Noms des règles** : en anglais (d'après la légende de la source), avec le français seulement quand une source publiée le donne.
 5. **Mot à mot** : en anglais (sources publiées), faute de source française libre. Le surlignage du passage correspondant dans Hamidullah est abandonné pour l'instant : aucune correspondance publiée n'existe.
-6. **Onglet « Mots importants »** : le choix des mots est un calcul (fréquence, mots non connus). Le sens français vient du Kazimirski, qui est un dictionnaire et ne donne donc pas toujours le sens précis du verset. Un sens adapté au verset demande l'accord de GTAF.
+6. **Sens français des mots** : ce sont des sens de dictionnaire (Wiktionnaire, Kazimirski), pas le sens précis dans le verset. Sur un test de 20 mots fréquents du Coran, 12 avaient une définition française dans le Wiktionnaire. Google Traduction et DeepL sont exclus : leurs traductions sont générées automatiquement, ce qui est contraire à la règle n°1. Almaany, Reverso et Glosbe sont exclus aussi, faute de licence.
 7. **Hamidullah** : la version définitive attend ton compte QUL et la comparaison complète. QuranEnc contient au moins une erreur (doublon en 42:3).
 8. **Hadiths en français** : il y aura probablement des trous (Muslim en particulier).
 9. **Correction du tajwid au micro** : 4 à 9 % de fausses remarques selon les auteurs du modèle. Un avertissement permanent rappellera que ça ne remplace pas un enseignant.
