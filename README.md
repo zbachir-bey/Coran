@@ -6,5 +6,6 @@ Application web gratuite pour lire et étudier le Coran (riwaya Hafs), installab
 - Étape 1, sources et plan technique : [docs/etape-1-sources-et-plan.md](docs/etape-1-sources-et-plan.md)
 - Étape 1, réponses aux points 1 à 12 : [docs/etape-1-reponses.md](docs/etape-1-reponses.md)
 - Étape 1, solutions aux blocages : [docs/etape-1-solutions.md](docs/etape-1-solutions.md)
+- **Étape 1, plan retenu : [docs/etape-1-plan.md](docs/etape-1-plan.md)**
 
 Le projet est en cours de cadrage : l'application n'est pas encore développée.
