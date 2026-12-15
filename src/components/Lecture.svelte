@@ -18,6 +18,23 @@
     const { v, i } = selection.mot;
     document.querySelector(`.mot[data-verset="${v}"][data-pos="${i}"]`)?.scrollIntoView({ block: 'start', behavior: 'smooth' });
   });
+  // Arrivée depuis un exemple de règle (#/page/N?mot=s:v:i) : on met le mot en évidence quelques secondes.
+  $effect(() => {
+    const cle = route.mot;
+    if (!cle) return;
+    const [s, v, i] = cle.split(':');
+    let essais = 0;
+    const t = setInterval(() => {
+      const el = document.querySelector(`.mot[data-verset="${s}:${v}"][data-pos="${i}"]`);
+      if (el) {
+        clearInterval(t);
+        el.scrollIntoView({ block: 'center' });
+        el.classList.add('exemple');
+        setTimeout(() => el.classList.remove('exemple'), 5000);
+      } else if (++essais > 40) clearInterval(t);
+    }, 150);
+    return () => clearInterval(t);
+  });
   const aller = (n: number) => { if (n >= 1 && n <= 604) route.aller(`/page/${n}`); };
 </script>
 
@@ -51,6 +68,7 @@
 </footer>
 
 <style>
+  :global(.mot.exemple) { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
   header { padding: .5rem; border-bottom: 1px solid var(--bord); display: grid; gap: .5rem; }
   .actions { display: flex; gap: .4rem; flex-wrap: wrap; }
   .corps { padding: .5rem; }

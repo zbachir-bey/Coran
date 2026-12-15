@@ -55,9 +55,10 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Symboles : nom officiel Unicode (anglais). Pour des explications françaises, il faudrait une source autorisée : Dar Al-Maarifah (légende du mushaf de tajwid), éditions Sana (Touhfat al-Atfal, Charh al-Jazariyah) ou le Complexe du Roi Fahd.
 - Risque d'accord Dar Al-Maarifah / Complexe : inchangé (retrait du mode Tajwid si un ayant droit le demande).
 
-## 6. Assouplissement de la règle n°1 pour les règles de tajwid (15/12/2026)
+## 6. Règles de tajwid : source Mawaqit (15/12/2026)
 
-- Décision de Patrick : aucune des couleurs du mode Tajwid ne doit afficher « non disponible ». Il autorise la traduction automatique en français d'un **texte publié en anglais**, à condition que le texte original reste consultable avec sa source. Rien d'autre n'est assoupli : les textes coraniques, les hadiths et la traduction des versets restent importés sans modification.
-- Application : les passages viennent de l'article « Tajwid » de Wikipédia en anglais (CC BY-SA 4.0, révision 1390817288, copiée avec empreinte SHA-256). Chaque passage est affiché en français avec la mention « traduction automatique, non vérifiée », et le texte anglais original se déplie dessous. Les noms de règles traduits portent la même mention.
-- Les passages sont rattachés à la règle d'après son nom, ce que Wikipédia ne confirme pas toujours (voir [etape-3.md](etape-3.md)).
-- Source plus complète à demander : le guide « Tajwid: A Guide to Quranic Recitation » d'IMAM-US (tous droits réservés, accord nécessaire), qui détaille les quatre madd et contient une clé des symboles du mushaf.
+- Première décision de Patrick (19h20) : traduction automatique d'un texte anglais publié, avec l'original consultable. Elle a donné la version à base de Wikipédia.
+- **Décision de Patrick (19h53), qui remplace la précédente** : Wikipédia est abandonné. Les règles reprennent le panneau « Règles du Tajwid » de l'application Mawaqit, d'après les captures qu'il a fournies. Il assume la question des droits (« l'explication du Coran n'appartient à personne ; on sera au maximum cinq utilisateurs »).
+- À savoir : l'auteur du texte de Mawaqit n'est pas identifié, le dépôt public de l'application n'a pas de licence et ne contient pas ces textes, et la fiabilité n'est pas vérifiée par une source indépendante. L'application l'affiche : « d'après l'application Mawaqit (captures d'écran, auteur non identifié) ».
+- Un contrôle règle par règle contre des sources publiées a été demandé à 19h54 : voir `docs/controle-regles-mawaqit.md`. Rien n'est supprimé ni corrigé sans la décision de Patrick.
+- Source plus complète possible : le guide « Tajwid: A Guide to Quranic Recitation » d'IMAM-US (accord nécessaire) ; l'outil « Tajweed words » de QUL (qul.tarteel.ai/tajweed_words) donne, mot par mot, 21 règles (hamzat al-wasl, laam shamsiyyah, madd normal/permis/nécessaire/obligatoire muttasil/munfasil, ghunnah, qalqalah, ikhfa', iqlab, izhar, idgham, tafkhim, tarqiq…), à examiner.

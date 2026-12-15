@@ -1,0 +1,508 @@
+{
+  "source": {
+    "nom": "Application Mawaqit, panneau « Règles du Tajwid » (captures d'écran fournies par patrick le 15/12/2026)",
+    "mention": "d'après l'application Mawaqit (captures d'écran, auteur non identifié)",
+    "captures": [
+      "IMG_7398",
+      "IMG_7399",
+      "IMG_7400",
+      "IMG_7401",
+      "IMG_7402",
+      "IMG_7403",
+      "IMG_7404",
+      "IMG_7405",
+      "IMG_7406"
+    ],
+    "note": "Textes recopiés tels qu'affichés, sans reformulation. « tronque » : le texte est coupé par « … » sur la capture (la suite n'est pas visible). Les exemples sont des références sourate:verset:mot cliquables dans l'application d'origine."
+  },
+  "regles": [
+    {
+      "id": "texte-normal",
+      "nom": "Texte normal",
+      "couleurs": [
+        "noir"
+      ],
+      "desc": "",
+      "exemples": []
+    },
+    {
+      "id": "hamzat-wasl",
+      "nom": "Hamzat Al-Wasl",
+      "couleurs": [
+        "gris"
+      ],
+      "desc": "Hamzat Al-Wasl est représentée par un petit (ص) au-dessus de l'Alif. Elle est lue au début, mais silencieuse",
+      "tronque": true,
+      "exemples": [
+        "1:1:2"
+      ]
+    },
+    {
+      "id": "idghaam",
+      "nom": "Idghaam (Assimilation)",
+      "couleurs": [
+        "gris"
+      ],
+      "desc": "Lettres non prononcées, comme le Laam silencieux dans \"ٱلشَّمْسِ\" (ash-shams).",
+      "exemples": [
+        "1:1:3"
+      ]
+    },
+    {
+      "id": "laam-shamsiyyah",
+      "nom": "Laam Ash-Shamsiyyah",
+      "couleurs": [
+        "gris"
+      ],
+      "desc": "Laam silencieux dans un mot lorsqu'il est suivi d'une lettre solaire.",
+      "exemples": [
+        "1:1:3"
+      ]
+    },
+    {
+      "id": "alif-tafreeq",
+      "nom": "Alif Al-Tafreeq (Al-Jama'a)",
+      "couleurs": [
+        "gris"
+      ],
+      "desc": "L'Alif silencieux, généralement à la fin du mot ou parfois au milieu.",
+      "exemples": [
+        "2:6:3"
+      ]
+    },
+    {
+      "id": "hamzat-wasl-mots",
+      "nom": "Hamzat Al-Wasl dans les mots",
+      "couleurs": [
+        "gris"
+      ],
+      "desc": "Silence de l'Alif avec un petit (ص) au-dessus, trouvé dans les mots.",
+      "exemples": [
+        "2:3:3"
+      ]
+    },
+    {
+      "id": "marsum-khilaf",
+      "nom": "Marsum Khilaf Al-Lafz",
+      "couleurs": [
+        "gris"
+      ],
+      "desc": "Mots écrits différemment de leur prononciation.",
+      "exemples": [
+        "2:3:5"
+      ]
+    },
+    {
+      "id": "idghaam-kaamil",
+      "nom": "Idghaam Kaamil (sans Ghunnah)",
+      "couleurs": [
+        "gris"
+      ],
+      "desc": "Assimilation complète sans nasalisation. Se produit avec Noun Sakinah ou Tanween avant Laam ou Raa.",
+      "exemples": [
+        "31:7:7",
+        "2:101:7",
+        "89:25:1",
+        "20:39:12"
+      ]
+    },
+    {
+      "id": "idghaam-mutajaanisayn",
+      "nom": "Idghaam Mutajaanisayn",
+      "couleurs": [
+        "gris"
+      ],
+      "desc": "Assimilation de deux lettres partageant le même point d'articulation mais différant par leurs caractéristiques.",
+      "exemples": [
+        "7:189:20",
+        "6:94:22"
+      ]
+    },
+    {
+      "id": "idghaam-mutaqaaribayn",
+      "nom": "Idghaam Mutaqaaribayn",
+      "couleurs": [
+        "gris"
+      ],
+      "desc": "Assimilation de deux lettres proches par leur point d'articulation ou leurs caractéristiques.",
+      "exemples": [
+        "21:56:2",
+        "77:20:2"
+      ]
+    },
+    {
+      "id": "madd",
+      "nom": "Madd (Prolongation)",
+      "couleurs": [
+        "rouge-fonce",
+        "rouge",
+        "orange"
+      ],
+      "desc": "Les lettres rouges indiquent un allongement obligatoire des voyelles. Il existe trois variations.",
+      "exemples": []
+    },
+    {
+      "id": "madd-laazim",
+      "nom": "Madd Laazim (6 temps)",
+      "couleurs": [
+        "rouge-fonce"
+      ],
+      "desc": "Prolongation obligatoire de six temps, environ une demi-seconde.",
+      "exemples": []
+    },
+    {
+      "id": "madd-laazim-kalimi",
+      "nom": "Madd Laazim Kalimi Muthaqqal",
+      "couleurs": [
+        "rouge-fonce"
+      ],
+      "desc": "Prolongation obligatoire (6 temps) lorsqu'elle est suivie d'une lettre avec Shaddah dans le même mot.",
+      "exemples": [
+        "16:61:10",
+        "16:71:11"
+      ]
+    },
+    {
+      "id": "madd-laazim-harfi",
+      "nom": "Madd Laazim Harfi",
+      "couleurs": [
+        "rouge-fonce"
+      ],
+      "desc": "Prolongation obligatoire (6 temps) dans les lettres d'ouverture de certaines sourates (ex: Alif Laam Meem).",
+      "exemples": [
+        "2:1:1",
+        "36:1:1"
+      ]
+    },
+    {
+      "id": "madd-farq",
+      "nom": "Madd Al-Farq",
+      "couleurs": [
+        "rouge-fonce"
+      ],
+      "desc": "Prolongation pour distinguer le Hamzah interrogatif de l'article défini.",
+      "exemples": [
+        "6:143:10",
+        "10:59:14"
+      ]
+    },
+    {
+      "id": "madd-waajib",
+      "nom": "Madd Waajib (4-5 temps)",
+      "couleurs": [
+        "rouge"
+      ],
+      "desc": "Prolongation obligatoire de quatre ou cinq temps.",
+      "exemples": []
+    },
+    {
+      "id": "madd-waajib-muttasil",
+      "nom": "Madd Waajib Muttasil",
+      "couleurs": [
+        "rouge"
+      ],
+      "desc": "Prolongation obligatoire (4-5 temps) quand une lettre de Madd est suivie de Hamzah dans le même mot.",
+      "exemples": [
+        "2:30:4",
+        "2:30:17",
+        "2:31:12"
+      ]
+    },
+    {
+      "id": "madd-jaaiz-munfasil",
+      "nom": "Madd Jaa'iz Munfasil",
+      "couleurs": [
+        "rouge"
+      ],
+      "desc": "Prolongation permise (4-5 temps) quand une lettre de Madd termine un mot et le suivant commence par",
+      "tronque": true,
+      "exemples": [
+        "2:29:10",
+        "2:30:10"
+      ]
+    },
+    {
+      "id": "madd-silah-kubra",
+      "nom": "Madd Silah Kubra",
+      "couleurs": [
+        "rouge"
+      ],
+      "desc": "Prolongation (4-5 temps) du Haa du pronom lorsqu'il est suivi de Hamzah.",
+      "exemples": [
+        "36:82:2",
+        "36:23:3"
+      ]
+    },
+    {
+      "id": "madd-aarid-1",
+      "nom": "Madd 'Aarid Lis-Sukoon",
+      "couleurs": [
+        "orange"
+      ],
+      "desc": "Prolongation permise (2, 4 ou 6 temps) lors de l'arrêt sur un mot.",
+      "exemples": []
+    },
+    {
+      "id": "madd-aarid-2",
+      "nom": "Madd 'Aarid Lis-Sukoon",
+      "couleurs": [
+        "orange"
+      ],
+      "desc": "Prolongation avant l'arrêt à la fin d'un verset ou à un signe Waqf. (2-4 ou 6 temps)",
+      "exemples": [
+        "36:23:15",
+        "36:24:5"
+      ]
+    },
+    {
+      "id": "madd-leen",
+      "nom": "Madd Al-Leen",
+      "couleurs": [
+        "orange"
+      ],
+      "desc": "Prolongation douce (2-4 ou 6 temps) du Waw ou Ya Sakinah précédé de Fathah lors de l'arrêt.",
+      "exemples": [
+        "106:1:2",
+        "106:2:4",
+        "106:4:7"
+      ]
+    },
+    {
+      "id": "madd-tabeei",
+      "nom": "Madd Tabee'i (2 temps)",
+      "couleurs": [
+        "or"
+      ],
+      "desc": "Prolongation naturelle de deux temps.",
+      "exemples": []
+    },
+    {
+      "id": "alif-khanjariyyah",
+      "nom": "Alif Khanjariyyah (Alif dague)",
+      "couleurs": [
+        "or"
+      ],
+      "desc": "Le petit Alif vertical (Alif dague) indiquant une prolongation naturelle (2 temps).",
+      "exemples": [
+        "2:2:1",
+        "107:2:1"
+      ]
+    },
+    {
+      "id": "madd-silah-sughra",
+      "nom": "Madd Silah Sughra",
+      "couleurs": [
+        "or"
+      ],
+      "desc": "Prolongation mineure (2 temps) du Haa du pronom entre deux lettres voyellées.",
+      "exemples": [
+        "2:27:7",
+        "2:17:9"
+      ]
+    },
+    {
+      "id": "ghunnah",
+      "nom": "Ghunnah (Nasalisation)",
+      "couleurs": [
+        "vert"
+      ],
+      "desc": "Nasalisation - un son nasal durant deux temps. Inclut Ikhfaa', Idghaam avec Ghunnah et Iqlaab.",
+      "exemples": []
+    },
+    {
+      "id": "ikhfaa",
+      "nom": "Ikhfaa' (Dissimulation)",
+      "couleurs": [
+        "vert"
+      ],
+      "desc": "Dissimulation du Noun Sakinah ou Tanween avec nasalisation avant 15 lettres.",
+      "exemples": [
+        "22:27:11",
+        "28:47:13",
+        "18:95:6",
+        "31:10:4"
+      ]
+    },
+    {
+      "id": "ikhfaa-shafawi",
+      "nom": "Ikhfaa' Shafawi",
+      "couleurs": [
+        "vert"
+      ],
+      "desc": "Dissimulation du Meem Sakinah avec nasalisation lorsqu'il est suivi de Baa.",
+      "exemples": [
+        "41:7:5"
+      ]
+    },
+    {
+      "id": "noun-mushaddadah",
+      "nom": "Noun Mushaddadah",
+      "couleurs": [
+        "vert"
+      ],
+      "desc": "Nasalisation sur le Noun avec Shaddah.",
+      "exemples": [
+        "28:56:1"
+      ]
+    },
+    {
+      "id": "meem-mushaddadah",
+      "nom": "Meem Mushaddadah",
+      "couleurs": [
+        "vert"
+      ],
+      "desc": "Nasalisation sur le Meem avec Shaddah.",
+      "exemples": [
+        "28:59:9"
+      ]
+    },
+    {
+      "id": "iqlaab",
+      "nom": "Iqlaab (Conversion)",
+      "couleurs": [
+        "vert",
+        "gris"
+      ],
+      "desc": "Conversion du Noun Sakinah ou Tanween en Meem avec nasalisation lorsqu'il est suivi de Baa.",
+      "exemples": [
+        "16:106:4",
+        "16:106:5",
+        "3:169:8",
+        "3:169:9",
+        "2:229:6",
+        "2:229:7",
+        "2:99:4",
+        "2:99:5"
+      ]
+    },
+    {
+      "id": "idghaam-ghunnah",
+      "nom": "Idghaam avec Ghunnah",
+      "couleurs": [
+        "vert",
+        "gris"
+      ],
+      "desc": "Assimilation avec nasalisation quand Noun Sakinah ou Tanween est suivi de Ya, Noun, Meem ou Waw.",
+      "exemples": [
+        "31:6:3",
+        "31:6:4",
+        "12:12:3",
+        "12:12:4",
+        "12:46:11",
+        "12:46:12",
+        "21:47:13",
+        "21:47:14"
+      ]
+    },
+    {
+      "id": "idghaam-mutamaathilayn",
+      "nom": "Idghaam Mutamaathilayn",
+      "couleurs": [
+        "noir",
+        "vert"
+      ],
+      "desc": "Assimilation de deux lettres identiques. Peut avoir ou non Ghunnah.",
+      "exemples": [
+        "30:33:6",
+        "30:33:7",
+        "72:12:4",
+        "72:12:5",
+        "21:6:7",
+        "21:6:8"
+      ]
+    },
+    {
+      "id": "tafkheem",
+      "nom": "Tafkheem (Épaississement)",
+      "couleurs": [
+        "bleu-fonce"
+      ],
+      "desc": "Prononciation emphatique. Les lettres bleu foncé nécessitent un son lourd et épais.",
+      "exemples": [
+        "1:1:3",
+        "1:1:4"
+      ]
+    },
+    {
+      "id": "qalqalah",
+      "nom": "Qalqalah (Écho)",
+      "couleurs": [
+        "bleu-clair"
+      ],
+      "desc": "Un son d'écho lors de la prononciation des lettres ق ط ب ج د lorsqu'elles sont Sakin.",
+      "exemples": [
+        "2:3:7",
+        "2:4:9"
+      ]
+    },
+    {
+      "id": "madd-iwad",
+      "nom": "Madd Al-'Iwad",
+      "couleurs": [
+        "noir"
+      ],
+      "desc": "Prolongation compensatoire (2 temps) lors de l'arrêt sur Tanween Fathah à la fin d'un mot.",
+      "exemples": [
+        "18:2:15",
+        "18:3:3"
+      ]
+    },
+    {
+      "id": "tarqeeq",
+      "nom": "Tarqeeq (Amincissement)",
+      "couleurs": [
+        "noir"
+      ],
+      "desc": "Prononciation légère et fine des lettres.",
+      "exemples": [
+        "98:7:9",
+        "50:5:9"
+      ]
+    },
+    {
+      "id": "izhaar",
+      "nom": "Izhaar (Clarté)",
+      "couleurs": [
+        "noir"
+      ],
+      "desc": "Prononciation claire du Noun Sakinah ou Tanween avant les lettres gutturales (ء ه ع ح غ خ).",
+      "exemples": [
+        "11:105:5",
+        "10:97:4",
+        "9:102:8",
+        "28:56:4"
+      ]
+    },
+    {
+      "id": "signes-waqf",
+      "nom": "Signes de Waqf",
+      "couleurs": [],
+      "icone": "waqf",
+      "desc": "Signes indiquant où s'arrêter et comment gérer les voyelles finales.",
+      "exemples": [
+        "2:2:5",
+        "2:13:12"
+      ]
+    },
+    {
+      "id": "fin-verset",
+      "nom": "Marqueur de fin de verset",
+      "couleurs": [],
+      "icone": "fin-verset",
+      "desc": "Indique la fin d'un verset.",
+      "exemples": [
+        "110:2:8"
+      ]
+    },
+    {
+      "id": "continuation",
+      "nom": "Marqueur de continuation",
+      "couleurs": [],
+      "icone": "continuation",
+      "desc": "Indique une continuation préférée sans arrêt, montrant la connexion avec le verset suivant.",
+      "exemples": [
+        "110:1:6"
+      ]
+    }
+  ]
+}

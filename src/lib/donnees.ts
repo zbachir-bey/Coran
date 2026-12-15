@@ -105,10 +105,14 @@ export function declarerPalettes(n: number) {
 }
 export const policePageV4 = (n: number) => chargerPolice(`t${n}`, `polices-v4/p${n}.woff2`).then((ok) => { if (ok) declarerPalettes(n); return ok; });
 
-/** Passages publiés sur les règles de tajwid (texte original anglais, traduction automatique, source et licence). */
+/** Règles du tajwid, d'après les captures de l'application Mawaqit (texte repris tel quel). */
+export type RegleTajwid = {
+  id: string; nom: string; couleurs: string[]; desc: string; tronque?: boolean; icone?: string;
+  exemples: { cle: string; page: number; accord: boolean | null }[];
+};
 export type ReglesTajwid = {
-  source: { nom: string; revision: number; url: string; licence: string; licenceUrl: string; auteurs: string };
-  traduction: { nature: string; date: string };
-  regles: Record<string, { nomFr: string; extraits: { section: string; en: string; fr: string }[] }>;
+  source: { nom: string; mention: string; note: string };
+  familles: Record<string, number[]>;
+  regles: RegleTajwid[];
 };
 export const chargerReglesTajwid = () => chargerJson<ReglesTajwid>('regles-tajwid.json');

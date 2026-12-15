@@ -48,25 +48,13 @@
 - Contrôles automatiques de `preparer-donnees` : mêmes glyphes que V2, même nombre de mots, glyphes présents dans la police, pages de police cohérentes.
 - Captures vérifiées en clair et en sombre, à 320 px et 420 px.
 
-## Explications des règles en français (mis à jour le 15/12/2026)
+## Explications des règles (mis à jour le 15/12/2026)
 
-Décision de Patrick (voir `decisions.md`, section 6) : texte publié en anglais, traduit automatiquement, avec l'original consultable.
+Les passages de Wikipédia sont abandonnés (décision de Patrick, `decisions.md` section 6). Les règles viennent des captures du panneau « Règles du Tajwid » de l'application Mawaqit, fournies par Patrick.
 
-- **Source** : article « Tajwid » de Wikipédia en anglais, révision 1390817288, licence CC BY-SA 4.0. Le texte source (wikitexte) est téléchargé avec empreinte SHA-256 (`sources/manifest.json`).
-- **Extraits** : `sources/locales/regles-tajwid-extraits.json` donne, pour chaque règle, le début et la fin des phrases à reprendre. `scripts/preparer-regles.mjs` les extrait du texte de l'article (balises retirées, rien de réécrit) et s'arrête si un début ou une fin est introuvable.
-- **Traduction** : `sources/locales/regles-tajwid-fr-auto.json`, rattachée à chaque extrait par l'empreinte de son texte anglais : si l'article change, la préparation s'arrête au lieu d'afficher une traduction qui ne correspond plus.
-- **Affichage** : nom français (traduction automatique), nom de la légende, texte français, texte anglais original dépliable, source et licence.
-
-Correspondance règle → passage (faite d'après le nom de la règle) :
-
-| Règle de la légende | Passage de Wikipédia | Qualité de la correspondance |
-|---|---|---|
-| Qalqala | section « Qalqalah » (définition) | Exacte |
-| Tafkhim | section « Thickness and thinness » (lettres lourdes) | Exacte |
-| Ghunna / ikhfa' | « Ikhfāʼ » (nūn) et « ikhfāʼ shafawī » (mīm), avec ghunnah | Bonne : la ghunnah n'est pas définie seule |
-| Madd normal (2) | début de « Prolongation » (deux moras) | Bonne |
-| Madd nécessaire (6) | « Prolongation » : six moras devant une shaddah | Bonne |
-| Madd séparé (2/4/6) et madd lié (4/5) | « Prolongation » entier | **Partielle** : Wikipédia ne distingue pas ces deux madd par leur nom, les deux fiches affichent le même passage général |
-| Lettre muette (Silent letter) | « Waṣl » (alif non prononcé) et article défini (lām assimilé) | **Partielle** : Wikipédia ne dit pas que la couleur grise correspond à ces cas |
-
-Ce qui reste « non disponible » : l'explication d'une nuance de gris non identique à la légende (décision sur les trois gris en attente), et les symboles. Pas de prononciation séparée : les passages décrivent déjà la prononciation, et Wikipédia ne propose pas d'enregistrement.
+- **Données** : `sources/locales/regles-tajwid-mawaqit.json` reprend le nom, la couleur, le texte et les exemples (sourate:verset:mot) de chaque entrée, sans reformulation. Un texte coupé par « … » sur la capture est marqué `tronque` : la suite n'est pas disponible.
+- **Préparation** : `scripts/preparer-regles.mjs` vérifie que chaque exemple existe dans les pages importées, retrouve sa page, et note si la couleur de la police du mot correspond à la couleur annoncée (81 exemples, 6 écarts, voir le rapport de contrôle).
+- **Au clic sur un mot coloré** : la couleur (gris, rouge foncé, rouge, orange, or, vert, bleu foncé, bleu clair), puis, si le mot est exactement l'un des exemples d'une règle, cette règle ; sinon la liste des règles possibles pour cette couleur, avec la mention que l'application ne sait pas laquelle s'applique. Rien n'est deviné.
+- **Page « Règles »** (onglet du bas) : les 41 entrées avec leurs exemples cliquables : le mushaf s'ouvre à la bonne page, en mode Tajwid, et le mot est entouré quelques secondes.
+- **Légende** : les noms anglais de Quran Foundation ne sont plus affichés, car leur intitulé « Separated madd (2/4/6) » ne correspond pas à ce que montrent la police (le madd séparé est en rouge) et Mawaqit (orange = madd permis 2/4/6 : arrêt et lin).
+- **Reste « non disponible »** : l'explication des symboles du mushaf autres que le signe de fin de verset, les signes d'arrêt, le marqueur de continuation (entrées présentes dans Mawaqit mais sans détail par signe) et les règles noires (non colorées dans la police).
