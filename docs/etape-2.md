@@ -27,7 +27,9 @@ Le script `scripts/preparer-donnees.mjs` ne change aucune valeur : il reclasse l
 
 ## Hamidullah : importé le 15/12/2026
 
-Fichier fourni par Patrick, copié sans modification dans `sources/locales/hamidullah-227.json` (6 236 versets, format `{"s:a": {"t": "texte"}}`, MD5 `468bc20912e13f928f080c4afe3d6370`). Contrôles passés : 6 236 versets, aucun vide, aucune balise, aucun texte doublé (42:3 est correct). Réserve : cet MD5 ne correspond à aucun des quatre fichiers listés sur la page QUL (taille de 1 Mo au lieu de 328 à 394 Ko). Son origine exacte reste à confirmer.
+Source confirmée : Patrick a téléchargé sur QUL (ressource 227) l'archive dont le MD5 est `54b9d893848e8a66aa9ace035cbb8c57`, identique à celui de la page QUL (vérifié par le coordinateur sur le zip). Elle contient un seul fichier, `quran-fr-hamidullah-simple.json` (1 039 935 octets, daté du 24/09/2026). Le fichier importé a le même nom et la même taille ; son SHA-256 est `fcb85b90a27bf7efde999d513620d224b61f8b4c578225859b80154d98db6dfc` (le zip lui-même n'est pas dans ce dépôt, la comparaison octet à octet avec le fichier extrait reste à faire par Patrick avec `sha256sum`).
+
+Le MD5 du fichier extrait (`468bc209…`) est donc différent de celui de l'archive, ce qui est normal. Il est copié sans modification dans `sources/locales/hamidullah-227.json` (6 236 versets, format `{"s:a": {"t": "texte"}}`). Contrôles passés : 6 236 versets, aucun vide, aucune balise, aucun texte doublé (42:3 est correct). **La licence reste « non confirmée » par QUL.**
 
 Premier import raté : le script n'acceptait que le format `{"s:a": "texte"}` ou les tableaux, pas `{"s:a": {"t": "texte"}}`. Corrigé.
 
