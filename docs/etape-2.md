@@ -25,7 +25,13 @@ Le script `scripts/preparer-donnees.mjs` ne change aucune valeur : il reclasse l
 - Texte Tanzil : reporté à l'étape 5 (la recherche). Son téléchargement demande de cocher « I agree with Terms of Use ».
 - Sens des mots au clic, tajwid, vocabulaire : étapes 3 et 4.
 
-## Importer Hamidullah (manipulation à faire par Patrick)
+## Hamidullah : importé le 15/12/2026
+
+Fichier fourni par Patrick, copié sans modification dans `sources/locales/hamidullah-227.json` (6 236 versets, format `{"s:a": {"t": "texte"}}`, MD5 `468bc20912e13f928f080c4afe3d6370`). Contrôles passés : 6 236 versets, aucun vide, aucune balise, aucun texte doublé (42:3 est correct). Réserve : cet MD5 ne correspond à aucun des quatre fichiers listés sur la page QUL (taille de 1 Mo au lieu de 328 à 394 Ko). Son origine exacte reste à confirmer.
+
+Premier import raté : le script n'acceptait que le format `{"s:a": "texte"}` ou les tableaux, pas `{"s:a": {"t": "texte"}}`. Corrigé.
+
+## Importer Hamidullah (procédure d'origine)
 
 1. Va sur https://qul.tarteel.ai/resources/translation/227 et connecte-toi (ou crée un compte gratuit : « Sign in »).
 2. Au bas de la page, ligne **simple.json** (328,2 Ko), clique **Download**. Note le MD5 affiché sur la page : `54b9d893848e8a66aa9ace035cbb8c57` (au 15/12/2026).

@@ -26,13 +26,17 @@ if (Array.isArray(brut)) {
   if (brut.length !== 114) echec(`${brut.length} sourates dans le fichier au lieu de 114`);
   brut.forEach((s, i) => s.forEach((t, j) => table.set(`${i + 1}:${j + 1}`, t)));
 } else {
-  for (const [k, t] of Object.entries(brut)) table.set(k, t);
+  // Valeur : texte simple, ou objet {"t": "texte"} (format « footnote tags » de QUL, sans note ici)
+  for (const [k, t] of Object.entries(brut)) {
+    if (t && typeof t === 'object' && typeof t.t === 'string' && Object.keys(t).every((c) => c === 't')) table.set(k, t.t);
+    else table.set(k, t);
+  }
 }
 const attendues = chapitres.flatMap((c) => Array.from({ length: c.verses_count }, (_, i) => `${c.id}:${i + 1}`));
 if (table.size !== 6236) echec(`${table.size} versets dans le fichier au lieu de 6236`);
 for (const k of attendues) {
   const t = table.get(k);
-  if (typeof t !== 'string') echec(`verset ${k} absent ou n'est pas un texte simple (essayer le fichier « simple.json »)`);
+  if (typeof t !== 'string') echec(`verset ${k} absent ou n'est pas un texte exploitable`);
   if (!t.trim()) echec(`verset ${k} vide`);
 }
 // Textes doublés : la moitié du texte est identique à l'autre

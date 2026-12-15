@@ -60,12 +60,16 @@ await ecrireJson('sourates.json', chapters.map((c) => ({
 })));
 await ecrireJson('juz.json', [...premierePageJuz.entries()].sort((a, b) => a[0] - b[0]).map(([id, page]) => ({ id, nom: `Juz ${id}`, page })));
 // Traduction Hamidullah (QUL 227) : fichier importé à la main (voir importer-traduction.mjs), absent tant que non fourni.
-let hamidullah = null;
-try { hamidullah = JSON.parse(await readFile(join(racine, 'sources', 'locales', 'hamidullah-227.json'), 'utf8')); } catch {}
+let hamidullah = null, md5Hamidullah = '';
+try {
+  const octets = await readFile(join(racine, 'sources', 'locales', 'hamidullah-227.json'));
+  hamidullah = JSON.parse(octets.toString('utf8'));
+  md5Hamidullah = createHash('md5').update(octets).digest('hex');
+} catch {}
 if (hamidullah) {
   const table = {};
   if (Array.isArray(hamidullah)) hamidullah.forEach((s, i) => s.forEach((t, j) => { table[`${i + 1}:${j + 1}`] = t; }));
-  else Object.assign(table, hamidullah);
+  else for (const [k, t] of Object.entries(hamidullah)) table[k] = typeof t === 'object' && t ? t.t : t;
   if (Object.keys(table).length !== 6236) echec('traduction : 6236 versets attendus');
   for (const k of cles) if (typeof table[k] !== 'string' || !table[k].trim()) echec(`traduction : verset ${k} absent ou vide`);
   await ecrireJson('traductions/hamidullah.json', table);
@@ -74,7 +78,7 @@ await ecrireJson('sources.json', {
   sources: [...manifeste.sources, ...(hamidullah ? [{
     id: 'hamidullah', nom: 'Traduction du sens des versets : Muhammad Hamidullah, révision du Complexe du Roi Fahd (2000)',
     usage: 'Traduction française, verset par verset', licence: 'Non encore confirmée par QUL (autorisation demandée)',
-    version: 'QUL, ressource 227', mention: 'Traduction du sens des versets. Fournie par Quranic Universal Library (qul.tarteel.ai).',
+    version: `fichier QUL 227 téléchargé le 15/12/2026 (MD5 ${md5Hamidullah})`, mention: 'Traduction du sens des versets. Fournie par Quranic Universal Library (qul.tarteel.ai). Fichier non modifié.',
   }] : [])],
   absentes: hamidullah ? [] : [{ id: 'hamidullah', nom: 'Traduction du sens des versets : Muhammad Hamidullah (révision du Complexe du Roi Fahd)', raison: 'non disponible : fichier QUL 227 pas encore importé' }],
 });
