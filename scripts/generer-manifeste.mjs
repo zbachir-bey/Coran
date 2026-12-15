@@ -57,6 +57,12 @@ const sources = [
     licence: 'Conditions d\'utilisation de Quran Foundation', version: 'API qdc, mushaf=19 (relevé du 15/12/2026)', mention: 'Données fournies par Quran Foundation.',
   },
   {
+    id: 'wikipedia-tajwid-en', nom: 'Wikipédia en anglais, article « Tajwid » (révision 1390817288, texte source)',
+    usage: 'Passages sur les règles de tajwid affichés au clic sur une couleur (texte original, puis traduction automatique non vérifiée)',
+    licence: 'Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)', version: 'révision 1390817288',
+    mention: 'Extraits de « Tajwid », Wikipédia (en anglais), contributeurs de Wikipédia, CC BY-SA 4.0. https://en.wikipedia.org/w/index.php?title=Tajwid&oldid=1390817288',
+  },
+  {
     id: 'unicode-ucd', nom: 'Unicode Character Database 16.0.0 (UnicodeData.txt)',
     usage: 'Nom officiel (anglais) des symboles coraniques inclus dans les mots',
     licence: 'Licence Unicode (https://www.unicode.org/license.txt)', version: '16.0.0', mention: 'Noms des caractères : Unicode Character Database, Unicode, Inc.',
@@ -76,6 +82,7 @@ for (let p = 1; p <= 604; p++) {
   ajouter('qf-polices-v4-ttf', `polices-v4-ttf/p${p}.ttf`, `${CDN4}/ttf/p${p}.ttf`);
   ajouter('qf-pages-v4', `pages-v4/${p}.json`, `${API}/verses/by_page/${p}?words=true&mushaf=19&word_fields=${champs4}&per_page=50`);
 }
+ajouter('wikipedia-tajwid-en', 'wikipedia/tajwid-en.wiki', 'https://en.wikipedia.org/w/index.php?title=Tajwid&oldid=1390817288&action=raw');
 ajouter('unicode-ucd', 'unicode/UnicodeData.txt', 'https://www.unicode.org/Public/16.0.0/ucd/UnicodeData.txt');
 await writeFile(chemin, JSON.stringify({
   version: 1,

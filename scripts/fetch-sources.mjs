@@ -29,7 +29,7 @@ async function traiter(fichier) {
   } else {
     let rep;
     for (let essai = 1; essai <= 4; essai++) {
-      try { rep = await fetch(fichier.url); if (rep.ok) break; } catch { rep = null; }
+      try { rep = await fetch(fichier.url, { headers: { 'User-Agent': 'coran-build/1.0' } }); if (rep.ok) break; } catch { rep = null; }
       await new Promise((r) => setTimeout(r, 500 * essai));
     }
     if (!rep || !rep.ok) { console.error(`ÉCHEC    ${fichier.chemin} (${rep ? rep.status : 'réseau'})`); erreurs++; return; }
