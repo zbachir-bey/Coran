@@ -31,13 +31,10 @@ Recommandations du plan, retenues sauf avis contraire : police V2 en modes Lectu
 
 Sans aucune démarche, on peut déjà utiliser : Tanzil, le corpus de Leeds (GPL-3), le Wiktionnaire (CC BY-SA 4.0), le Kazimirski (domaine public) et les modèles de reconnaissance (Apache-2.0).
 
-## 3. Points encore ouverts avant l'étape 2
+## 3. Points tranchés le 15/12/2026
 
-1. **Fusionner la PR 1**, ce qui valide l'étape 1.
-2. **Comptes** à ouvrir au début de l'étape 2 : QUL et Quran Foundation. Je fournirai les explications pas à pas.
-3. **Mise en ligne publique** : le dépôt et un site GitHub Pages sont visibles par tout le monde. À choisir :
-   - (a) développer en local et ne publier le site qu'une fois les autorisations obtenues ;
-   - (b) publier tout de suite en assumant le risque, puisque l'usage est familial et gratuit.
+1. Étape 1 validée : PR 1 fusionnée.
+2. Mise en ligne : tout peut être publié, **sauf le mode Tajwid**, qui attend les accords du Complexe et de Dar Al-Maarifah.
+3. Courriers d'autorisation rédigés (Dar Al-Maarifah, Complexe du Roi Fahd, GTAF, Sana, QUL, Quran Foundation). Patrick les envoie lui-même.
 
-   Recommandation : (a) pour le mode Tajwid. Le reste peut être publié sans attendre.
-4. **Courriers d'autorisation** : je peux rédiger ceux à Dar Al-Maarifah, au Complexe, à GTAF et à Sana, que tu enverras toi-même.
+Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
