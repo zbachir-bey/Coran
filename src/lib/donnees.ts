@@ -18,9 +18,17 @@ function empreintes() {
 export async function chargerVerifie(chemin: string): Promise<ArrayBuffer | null> {
   try {
     const [rep, attendues] = await Promise.all([fetch(base + chemin), empreintes()]);
-    if (!rep.ok || !attendues || !attendues[chemin]) return null;
-    const buf = await rep.arrayBuffer();
-    return (await sha256Hex(buf)) === attendues[chemin] ? buf : null;
+    if (!attendues || !attendues[chemin]) return null;
+    if (rep.ok) {
+      const buf = await rep.arrayBuffer();
+      if ((await sha256Hex(buf)) === attendues[chemin]) return buf;
+    }
+    // Écart : la copie gardée par l'appareil est peut-être celle d'une ancienne version. Un seul nouvel essai, depuis le réseau.
+    // L'empreinte est revérifiée de la même façon : le contrôle n'est jamais contourné.
+    const rep2 = await fetch(base + chemin, { cache: 'reload' });
+    if (!rep2.ok) return null;
+    const buf2 = await rep2.arrayBuffer();
+    return (await sha256Hex(buf2)) === attendues[chemin] ? buf2 : null;
   } catch { return null; }
 }
 
