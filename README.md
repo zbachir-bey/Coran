@@ -1,0 +1,8 @@
+# Coran
+
+Application web gratuite pour lire et étudier le Coran (riwaya Hafs), installable sur téléphone et sur PC, hébergée sur GitHub Pages.
+
+- Cahier des charges : [CONSIGNES.md](CONSIGNES.md)
+- Étape 1, sources et plan technique : [docs/etape-1-sources-et-plan.md](docs/etape-1-sources-et-plan.md)
+
+Le projet est en cours de cadrage : l'application n'est pas encore développée.
