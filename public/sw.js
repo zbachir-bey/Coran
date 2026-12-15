@@ -14,6 +14,14 @@ self.addEventListener('fetch', (e) => {
     );
     return;
   }
+  // Le fichier des empreintes doit toujours être celui du site en ligne : réseau d'abord, copie en cache hors ligne.
+  // Une demande « reload » (nouvel essai après un écart d'empreinte) ignore aussi la copie en cache.
+  if (/\/data\/integrite\.json$/.test(e.request.url) || e.request.cache === 'reload') {
+    e.respondWith(
+      caches.open(CACHE).then((c) => fetch(e.request).then((r) => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => c.match(e.request)))
+    );
+    return;
+  }
   e.respondWith(
     caches.open(CACHE).then(async (c) => {
       const reseau = fetch(e.request).then((r) => { if (r.ok) c.put(e.request, r.clone()); return r; });
