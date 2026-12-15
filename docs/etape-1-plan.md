@@ -13,7 +13,8 @@ Version finale de l'étape 1, à valider. Elle reprend mes recommandations des d
 | Explication de la règle, prononciation | Termes de terminologyenc.com quand ils existent, sinon « non disponible » | Partiel | Une autorisation de Sana ou de Dar Al-Maarifah pour faire mieux |
 | Symboles du mushaf | Repérage dans le texte ; explication « non disponible » tant qu'aucune source française n'est autorisée | Partiel | Même chose |
 | Traduction des versets | Hamidullah, révision du Complexe (2000), QUL 227 | À finaliser | Ton compte QUL, puis comparaison des 6 236 versets avec QuranEnc |
-| Mot à mot | « Non disponible » ; option : page du Kazimirski pour la racine | Bloqué | Demande à GTAF si tu le souhaites |
+| Mot à mot (clic sur un mot) | Glose **anglaise** publiée (Quran Foundation ou corpus de Leeds), avec translittération et **audio du mot** ; verset entier en Hamidullah | Retenue (anglais accepté pour le mot à mot) | Vérifier le droit d'usage hors ligne de la glose et de l'audio |
+| Onglet « Mots importants » (en français) | Kazimirski (1860, domaine public) : page du dictionnaire pour la racine du mot ; demande de licence à GTAF pour un sens français adapté au verset | Partiel | Écrire à GTAF ; constituer l'index racine → page du Kazimirski (numéros de page vérifiables) |
 | Lemmes et racines | Corpus de Leeds 0.4 (GPL-3), fichier non modifié | Prêt | Une adresse e-mail pour le téléchargement |
 | Hadiths | Décision à l'étape 5 (pistes : HadeethEnc, Houdas-Marçais) | Reporté | — |
 | Audio | Ali Jaber via Quran Foundation, par sourate | Prêt, pas prioritaire | Le même compte |
@@ -57,7 +58,7 @@ Version finale de l'étape 1, à valider. Elle reprend mes recommandations des d
 |---|---|---|
 | 2 | Mushaf V2, navigation, marque-pages, Hamidullah verset par verset | Ouvrir tes comptes QUL et Quran Foundation, valider sur téléphone |
 | 3 | Mode Tajwid V4, clic par couleur, symboles | Valider l'affichage |
-| 4 | Vocabulaire, lemmes, révisions, quiz | Valider |
+| 4 | Vocabulaire, lemmes, onglet « Mots importants », mot à mot anglais et audio des mots, révisions, quiz | Valider |
 | 5 | Recherche Coran, décision sur les hadiths | Choisir les sources de hadiths |
 | 6 | Micro et mémorisation | Mesurer sur ton téléphone |
 | 7 | Remarques de tajwid (tajweed-v2) | Valider, avec un avertissement permanent |
@@ -70,8 +71,9 @@ Chaque étape démarre seulement avec ton accord, en commençant par un plan.
 2. **Autorisation** : la police indique que l'impression et la publication demandent l'accord du Complexe et de Dar Al-Maarifah. Même pour un usage familial, un site GitHub Pages est **public** : tout le monde peut l'ouvrir s'il a le lien. Une protection par mot de passe n'est pas possible avec GitHub Pages seul.
 3. **Explications des règles et des symboles en français** : « non disponible » pour la plupart, faute de source libre.
 4. **Noms des règles** : en anglais (d'après la légende de la source), avec le français seulement quand une source publiée le donne.
-5. **Mot à mot français** : « non disponible ». Aucune source fiable et libre n'existe.
-6. **Hamidullah** : la version définitive attend ton compte QUL et la comparaison complète. QuranEnc contient au moins une erreur (doublon en 42:3).
-7. **Hadiths en français** : il y aura probablement des trous (Muslim en particulier).
-8. **Correction du tajwid au micro** : 4 à 9 % de fausses remarques selon les auteurs du modèle. Un avertissement permanent rappellera que ça ne remplace pas un enseignant.
-9. **Teintes** : non modifiables, comme demandé.
+5. **Mot à mot** : en anglais (sources publiées), faute de source française libre. Le surlignage du passage correspondant dans Hamidullah est abandonné pour l'instant : aucune correspondance publiée n'existe.
+6. **Onglet « Mots importants »** : le choix des mots est un calcul (fréquence, mots non connus). Le sens français vient du Kazimirski, qui est un dictionnaire et ne donne donc pas toujours le sens précis du verset. Un sens adapté au verset demande l'accord de GTAF.
+7. **Hamidullah** : la version définitive attend ton compte QUL et la comparaison complète. QuranEnc contient au moins une erreur (doublon en 42:3).
+8. **Hadiths en français** : il y aura probablement des trous (Muslim en particulier).
+9. **Correction du tajwid au micro** : 4 à 9 % de fausses remarques selon les auteurs du modèle. Un avertissement permanent rappellera que ça ne remplace pas un enseignant.
+10. **Teintes** : non modifiables, comme demandé.
