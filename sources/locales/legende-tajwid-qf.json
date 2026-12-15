@@ -1,0 +1,16 @@
+{
+  "source": "Quran Foundation, documentation « Font rendering », section « Tajweed V4 » > « Color Key »",
+  "url": "https://api-docs.quran.foundation/docs/tutorials/fonts/font-rendering/",
+  "releve": "2026-12-15",
+  "remarque": "Tableau recopié tel que publié (noms en anglais). « To explain the colors to readers, you can show the key Quran.com uses with the QCF V4 Tajweed Mushaf. It groups the colors into eight rules, with one color per theme ».",
+  "regles": [
+    { "nom": "Silent letter", "clair": "#A5A5A5", "sombre": "#999999", "sepia": "#ABABAB" },
+    { "nom": "Normal madd (2)", "clair": "#CE9E00", "sombre": "#FFC1E0", "sepia": "#C09725" },
+    { "nom": "Separated madd (2/4/6)", "clair": "#FF7B00", "sombre": "#FF8E3B", "sepia": "#E67B00" },
+    { "nom": "Connected madd (4/5)", "clair": "#F40000", "sombre": "#FF5E8E", "sepia": "#FF0000" },
+    { "nom": "Necessary madd (6)", "clair": "#B50000", "sombre": "#E30000", "sepia": "#B7001C" },
+    { "nom": "Ghunna/ikhfa'", "clair": "#09B000", "sombre": "#26B55D", "sepia": "#09B000" },
+    { "nom": "Qalqala (echo)", "clair": "#2FADFF", "sombre": "#00DEFF", "sepia": "#00B4E0" },
+    { "nom": "Tafkhim (heavy letters)", "clair": "#3F48E6", "sombre": "#3C84D5", "sepia": "#134FE1" }
+  ]
+}

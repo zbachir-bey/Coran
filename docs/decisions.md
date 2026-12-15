@@ -46,3 +46,11 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Texte Tanzil non importé : le téléchargement impose d'accepter les conditions d'utilisation, à faire par Patrick à l'étape 5.
 - Hamidullah : en attente du fichier QUL 227 (compte QUL). La version de Quran Foundation (id 31) est écartée : même doublon en 42:3.
 - Licence QUL 227 « non encore confirmée » : courrier à envoyer avant publication.
+
+## 5. Étape 3 (15/12/2026)
+
+- Mode Tajwid en ligne : polices V4 Tajweed, nom des règles d'après la légende de Quran Foundation, explications « non disponible » (aucune source française publiée et autorisée trouvée). Détails : [etape-3.md](etape-3.md).
+- **À trancher** : les trois gris proches de « Silent letter » (couleurs 1, 2 et 15 de la police). Mode strict actuel ; recommandation : les considérer tous comme « Silent letter » (preuve : 9 pages de la police où ils sont exactement la couleur de la légende).
+- Mise en page : en mode Tajwid, les coupures de lignes de 377 pages suivent l'édition V4 (différentes de V2).
+- Symboles : nom officiel Unicode (anglais). Pour des explications françaises, il faudrait une source autorisée : Dar Al-Maarifah (légende du mushaf de tajwid), éditions Sana (Touhfat al-Atfal, Charh al-Jazariyah) ou le Complexe du Roi Fahd.
+- Risque d'accord Dar Al-Maarifah / Complexe : inchangé (retrait du mode Tajwid si un ayant droit le demande).

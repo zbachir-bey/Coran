@@ -32,10 +32,10 @@ export async function chargerJson<T>(chemin: string): Promise<T | null> {
 
 // Polices du mushaf : une par page (p1 à p604), chargées à la demande après vérification.
 const polices = new Map<string, Promise<boolean>>();
-export function chargerPolice(nom: string, fichier: string): Promise<boolean> {
+export function chargerPolice(nom: string, chemin: string): Promise<boolean> {
   let p = polices.get(nom);
   if (!p) {
-    p = chargerVerifie(`polices/${fichier}`).then(async (buf) => {
+    p = chargerVerifie(chemin).then(async (buf) => {
       if (!buf) return false;
       try {
         const f = new FontFace(nom, buf);
@@ -48,8 +48,8 @@ export function chargerPolice(nom: string, fichier: string): Promise<boolean> {
   }
   return p;
 }
-export const policePage = (n: number) => chargerPolice(`p${n}`, `p${n}.woff2`);
-export const policeNomsSourates = () => chargerPolice('noms-sourates', 'sura_names.woff2');
+export const policePage = (n: number) => chargerPolice(`p${n}`, `polices/p${n}.woff2`);
+export const policeNomsSourates = () => chargerPolice('noms-sourates', 'polices/sura_names.woff2');
 
 // Types des données (voir scripts/preparer-donnees.mjs)
 export type Mot = { c: string; f: number; v: string; i: number; t: 'm' | 'e'; u: string };
@@ -67,3 +67,32 @@ export function chargerPage(n: number): Promise<Page | null> {
 export function chargerHamidullah(): Promise<Record<string, string> | null> {
   return chargerJson<Record<string, string>>('traductions/hamidullah.json');
 }
+
+// ---- Mode Tajwid (étape 3) ----
+export type Theme = 'clair' | 'sombre';
+/** Glyphes d'une page V4 : clé = code(s) du mot ; a = largeur ; l = parties colorées [numéro de couleur, x0, y0, x1, y1] (unités de la police) */
+export type PageV4 = Page & { pv: number; asc: number; desc: number; g: Record<string, { a: number; l: number[][] }> };
+export type Variante = { palettes: string[][]; regles: Record<Theme | 'sepia', Record<string, string>>; grisProche: Record<Theme | 'sepia', number[]> };
+export type Tajwid = { unitesParEm: number; variantes: Variante[] };
+
+const pagesV4 = new Map<number, Promise<PageV4 | null>>();
+export function chargerPageV4(n: number): Promise<PageV4 | null> {
+  let p = pagesV4.get(n);
+  if (!p) { p = chargerJson<PageV4>(`pages-v4/${n}.json`); pagesV4.set(n, p); }
+  return p;
+}
+export const chargerTajwid = () => chargerJson<Tajwid>('tajwid.json');
+export const chargerSymboles = () => chargerJson<Record<string, { u: string; nom: string }>>('symboles.json');
+export const chargerSajda = () => chargerJson<Record<string, number>>('sajda.json');
+
+// Palettes de couleurs de la police : une règle CSS par page et par thème (0 = clair, 1 = sombre dans la police).
+let feuille: CSSStyleSheet | null = null;
+const palettesDeclarees = new Set<number>();
+export function declarerPalettes(n: number) {
+  if (palettesDeclarees.has(n)) return;
+  palettesDeclarees.add(n);
+  if (!feuille) { const s = document.createElement('style'); document.head.append(s); feuille = s.sheet as CSSStyleSheet; }
+  feuille.insertRule(`@font-palette-values --t${n}-clair { font-family: t${n}; base-palette: 0; }`, feuille.cssRules.length);
+  feuille.insertRule(`@font-palette-values --t${n}-sombre { font-family: t${n}; base-palette: 1; }`, feuille.cssRules.length);
+}
+export const policePageV4 = (n: number) => chargerPolice(`t${n}`, `polices-v4/p${n}.woff2`).then((ok) => { if (ok) declarerPalettes(n); return ok; });
