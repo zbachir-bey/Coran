@@ -1,11 +1,19 @@
 // Service worker minimal : met en cache l'application et les données déjà consultées.
-const CACHE = 'coran-v2';
+const CACHE = 'coran-v3';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())
 ));
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  // La page d'accueil est demandée d'abord au réseau : une nouvelle version s'affiche dès le rechargement.
+  // Hors ligne, la copie en cache est utilisée.
+  if (e.request.mode === 'navigate') {
+    e.respondWith(
+      caches.open(CACHE).then((c) => fetch(e.request).then((r) => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => c.match(e.request)))
+    );
+    return;
+  }
   e.respondWith(
     caches.open(CACHE).then(async (c) => {
       const reseau = fetch(e.request).then((r) => { if (r.ok) c.put(e.request, r.clone()); return r; });
