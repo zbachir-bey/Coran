@@ -34,7 +34,8 @@ Sans aucune démarche, on peut déjà utiliser : Tanzil, le corpus de Leeds (GPL
 ## 3. Points tranchés le 15/12/2026
 
 1. Étape 1 validée : PR 1 fusionnée.
-2. Mise en ligne : tout peut être publié, **sauf le mode Tajwid**, qui attend les accords du Complexe et de Dar Al-Maarifah.
+2. Mise en ligne : tout est publié, **mode Tajwid compris**, dès sa réalisation (choix de Patrick pour une application gratuite et familiale). Le risque est connu : la police demande un accord préalable pour la publication. Les courriers sont envoyés en parallèle, et le mode Tajwid sera retiré si le Complexe ou Dar Al-Maarifah le demandent.
+   Le mot à mot français de GTAF **ne peut pas être intégré** pour l'instant : aucun fichier n'est téléchargeable et aucune licence n'est publiée. Il sera ajouté s'ils donnent leur accord. En attendant, le sens des mots vient du Wiktionnaire et du Kazimirski.
 3. Courriers d'autorisation rédigés (Dar Al-Maarifah, Complexe du Roi Fahd, GTAF, Sana, QUL, Quran Foundation). Patrick les envoie lui-même.
 
 Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
