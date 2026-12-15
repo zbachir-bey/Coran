@@ -39,3 +39,10 @@ Sans aucune démarche, on peut déjà utiliser : Tanzil, le corpus de Leeds (GPL
 3. Courriers d'autorisation rédigés (Dar Al-Maarifah, Complexe du Roi Fahd, GTAF, Sana, QUL, Quran Foundation). Patrick les envoie lui-même.
 
 Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
+
+## 4. Étape 2 (15/12/2026)
+
+- Sources importées : API de Quran Foundation (604 pages), polices QCF V2, noms de sourates. Empreintes dans `sources/manifest.json`.
+- Texte Tanzil non importé : le téléchargement impose d'accepter les conditions d'utilisation, à faire par Patrick à l'étape 5.
+- Hamidullah : en attente du fichier QUL 227 (compte QUL). La version de Quran Foundation (id 31) est écartée : même doublon en 42:3.
+- Licence QUL 227 « non encore confirmée » : courrier à envoyer avant publication.
