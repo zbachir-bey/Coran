@@ -1,8 +1,10 @@
 <script lang="ts">
   import { chargerJson } from '../lib/donnees';
   type Source = { id: string; nom: string; usage: string; licence: string; mention: string; version?: string };
+  type Absente = { id: string; nom: string; raison: string };
   let sources = $state<Source[] | null | undefined>(undefined);
-  $effect(() => { chargerJson<{ sources: Source[] }>('sources.json').then((d) => (sources = d?.sources ?? null)); });
+  let absentes = $state<Absente[]>([]);
+  $effect(() => { chargerJson<{ sources: Source[]; absentes: Absente[] }>('sources.json').then((d) => { sources = d?.sources ?? null; absentes = d?.absentes ?? []; }); });
 </script>
 
 <section>
@@ -16,6 +18,7 @@
         <li><strong>{s.nom}</strong> — {s.usage}<br /><small>Licence : {s.licence}{s.version ? ` · version ${s.version}` : ''}<br />{s.mention}</small></li>
       {/each}
     </ul>
+    {#each absentes as a}<p class="indispo">{a.nom} : {a.raison}</p>{/each}
   {/if}
   <p><small>Application sous licence GPL-3.0.</small></p>
 </section>

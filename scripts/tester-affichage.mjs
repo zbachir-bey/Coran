@@ -1,0 +1,34 @@
+#!/usr/bin/env node
+// Test automatique de l'affichage : ouvre les 604 pages du mushaf dans Chromium, vérifie que la page
+// s'affiche (polices vérifiées), qu'aucune ligne ne déborde, et compte les bandeaux de sourate (114 attendus).
+// Prérequis : npm run build && npx vite preview --port 4173, et le paquet playwright installé.
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('playwright');
+const url = process.argv[2] ?? 'http://localhost:4173/';
+const largeurs = [320, 420];
+const navigateur = await chromium.launch();
+let erreurs = 0;
+for (const largeur of largeurs) {
+  const p = await navigateur.newPage({ viewport: { width: largeur, height: 800 } });
+  const bandeaux = new Set();
+  await p.goto(url);
+  for (let n = 1; n <= 604; n++) {
+    await p.evaluate((n) => { location.hash = `#/page/${n}`; }, n);
+    try { await p.waitForFunction((n) => document.querySelector(`.page[data-page="${n}"]`), n, { timeout: 15000 }); }
+    catch { console.error(`page ${n} : non affichée`); erreurs++; continue; }
+    await p.evaluate(() => document.fonts.ready);
+    const r = await p.evaluate(() => {
+      const debord = [...document.querySelectorAll('.ligne')].filter((l) => l.scrollWidth > l.clientWidth + 1).length;
+      const titres = [...document.querySelectorAll('.titre .nom')].map((e) => e.textContent);
+      const vides = [...document.querySelectorAll('.mot')].filter((m) => !m.textContent.trim()).length;
+      return { debord, titres, vides, lignes: document.querySelectorAll('.ligne').length };
+    });
+    r.titres.forEach((t) => bandeaux.add(t));
+    if (r.debord || r.vides) { console.error(`page ${n} (${largeur}px) : ${r.debord} ligne(s) débordent, ${r.vides} mot(s) vide(s)`); erreurs++; }
+  }
+  if (bandeaux.size !== 114) { console.error(`${bandeaux.size} bandeaux de sourate au lieu de 114`); erreurs++; }
+  await p.close();
+}
+await navigateur.close();
+console.log(erreurs ? `${erreurs} problème(s)` : '604 pages OK à 320 px et 420 px, 114 bandeaux de sourate');
+process.exit(erreurs ? 1 : 0);

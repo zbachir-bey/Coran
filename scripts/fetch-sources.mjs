@@ -20,25 +20,33 @@ const existe = (p) => access(p).then(() => true, () => false);
 const manifeste = JSON.parse(await readFile(cheminManifeste, 'utf8'));
 let erreurs = 0;
 
-for (const fichier of manifeste.fichiers) {
+async function traiter(fichier) {
   const local = join(dossierBrut, fichier.chemin);
   let donnees;
   if (mode === 'verify') {
-    if (!(await existe(local))) { console.error(`ABSENT   ${fichier.chemin}`); erreurs++; continue; }
+    if (!(await existe(local))) { console.error(`ABSENT   ${fichier.chemin}`); erreurs++; return; }
     donnees = await readFile(local);
   } else {
-    const rep = await fetch(fichier.url);
-    if (!rep.ok) { console.error(`ÉCHEC    ${fichier.chemin} (${rep.status})`); erreurs++; continue; }
+    let rep;
+    for (let essai = 1; essai <= 4; essai++) {
+      try { rep = await fetch(fichier.url); if (rep.ok) break; } catch { rep = null; }
+      await new Promise((r) => setTimeout(r, 500 * essai));
+    }
+    if (!rep || !rep.ok) { console.error(`ÉCHEC    ${fichier.chemin} (${rep ? rep.status : 'réseau'})`); erreurs++; return; }
     donnees = Buffer.from(await rep.arrayBuffer());
     await mkdir(dirname(local), { recursive: true });
     await writeFile(local, donnees);
   }
   const empreinte = sha256(donnees);
-  if (mode === 'init') { fichier.sha256 = empreinte; console.log(`ENREGISTRÉ ${fichier.chemin} ${empreinte}`); continue; }
-  if (!fichier.sha256) { console.error(`SANS EMPREINTE ${fichier.chemin} (${empreinte})`); erreurs++; continue; }
-  if (fichier.sha256 !== empreinte) { console.error(`DIFFÉRENT ${fichier.chemin}\n  attendu ${fichier.sha256}\n  obtenu  ${empreinte}`); erreurs++; continue; }
-  console.log(`OK       ${fichier.chemin}`);
+  if (mode === 'init') { fichier.sha256 = empreinte; return; }
+  if (!fichier.sha256) { console.error(`SANS EMPREINTE ${fichier.chemin} (${empreinte})`); erreurs++; return; }
+  if (fichier.sha256 !== empreinte) { console.error(`DIFFÉRENT ${fichier.chemin}\n  attendu ${fichier.sha256}\n  obtenu  ${empreinte}`); erreurs++; return; }
 }
+
+// 8 téléchargements en parallèle
+const file = [...manifeste.fichiers];
+await Promise.all(Array.from({ length: 8 }, async () => { for (let f; (f = file.shift());) await traiter(f); }));
+console.log(`${manifeste.fichiers.length} fichiers traités, ${erreurs} erreur(s).`);
 
 if (mode === 'init') await writeFile(cheminManifeste, JSON.stringify(manifeste, null, 2) + '\n');
 if (erreurs) { console.error(`${erreurs} erreur(s) : le déploiement doit être refusé.`); process.exit(1); }

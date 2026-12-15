@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "sources:verifier": "node scripts/fetch-sources.mjs --verify",
-    "sources:telecharger": "node scripts/fetch-sources.mjs"
+    "sources:telecharger": "node scripts/fetch-sources.mjs",
+    "donnees": "node scripts/preparer-donnees.mjs",
+    "test:affichage": "node scripts/tester-affichage.mjs"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^5.0.0",
