@@ -25,7 +25,8 @@
 - **Mise en page V4 ≠ V2** : sur 377 pages, les coupures de lignes de l'édition V4 diffèrent de celles de V2 (les mots, eux, sont identiques). Le mode Tajwid utilise les lignes de V4, publiées avec cette édition par Quran Foundation. Le changement Lecture ↔ Tajwid peut donc déplacer quelques mots d'une ligne à l'autre. Les pages contiennent les mêmes versets.
 - **Couleurs 10 à 13** : ornement du chiffre de fin de verset, non traitées comme des règles. **Couleur 14** : couleur du texte (noir en clair, blanc en sombre) sur les signes d'arrêt, non traitée comme une partie colorée.
 - **Couleurs du mushaf Dar Al-Maarifah** : les couleurs de la police ont été ajoutées par des bénévoles. Rien ne prouve qu'elles reprennent exactement les nuances imprimées.
-- **Explications de règles et de symboles en français** : aucune source libre trouvée. Terminologyenc.com n'a que 11 termes de tajwid, dont presque aucun correspondant aux couleurs. Les noms Unicode des symboles sont en anglais. Pistes si Patrick veut aller plus loin : textes de Dar Al-Maarifah ou des éditions Sana (voir `decisions.md`).
+- **Explications des règles (mis à jour)** : voir la section « Explications des règles en français » plus bas. **Symboles** : aucune source libre trouvée pour les expliquer.
+- (ancien constat) Explications en français :  aucune source libre trouvée. Terminologyenc.com n'a que 11 termes de tajwid, dont presque aucun correspondant aux couleurs. Les noms Unicode des symboles sont en anglais. Pistes si Patrick veut aller plus loin : textes de Dar Al-Maarifah ou des éditions Sana (voir `decisions.md`).
 - Les symboles ne sont pas détectés par la partie touchée mais par le texte du mot : toucher un mot qui contient un signe d'arrêt affiche le signe. Pas d'explication du rôle du signe (c'est justement ce qui manque de source).
 - Le mode « Arabe + français » reste affiché sans couleurs de tajwid.
 - Le mode Vocabulaire arrive à l'étape 4.
@@ -46,3 +47,26 @@
 - `npm run build`, `npx vite preview --port 4173`, puis `npm run test:affichage` (Lecture) et `npm run test:affichage -- --tajwid` (Tajwid) : 604 pages à 320 px et 420 px, aucune ligne ne déborde, 114 bandeaux.
 - Contrôles automatiques de `preparer-donnees` : mêmes glyphes que V2, même nombre de mots, glyphes présents dans la police, pages de police cohérentes.
 - Captures vérifiées en clair et en sombre, à 320 px et 420 px.
+
+## Explications des règles en français (mis à jour le 15/12/2026)
+
+Décision de Patrick (voir `decisions.md`, section 6) : texte publié en anglais, traduit automatiquement, avec l'original consultable.
+
+- **Source** : article « Tajwid » de Wikipédia en anglais, révision 1390817288, licence CC BY-SA 4.0. Le texte source (wikitexte) est téléchargé avec empreinte SHA-256 (`sources/manifest.json`).
+- **Extraits** : `sources/locales/regles-tajwid-extraits.json` donne, pour chaque règle, le début et la fin des phrases à reprendre. `scripts/preparer-regles.mjs` les extrait du texte de l'article (balises retirées, rien de réécrit) et s'arrête si un début ou une fin est introuvable.
+- **Traduction** : `sources/locales/regles-tajwid-fr-auto.json`, rattachée à chaque extrait par l'empreinte de son texte anglais : si l'article change, la préparation s'arrête au lieu d'afficher une traduction qui ne correspond plus.
+- **Affichage** : nom français (traduction automatique), nom de la légende, texte français, texte anglais original dépliable, source et licence.
+
+Correspondance règle → passage (faite d'après le nom de la règle) :
+
+| Règle de la légende | Passage de Wikipédia | Qualité de la correspondance |
+|---|---|---|
+| Qalqala | section « Qalqalah » (définition) | Exacte |
+| Tafkhim | section « Thickness and thinness » (lettres lourdes) | Exacte |
+| Ghunna / ikhfa' | « Ikhfāʼ » (nūn) et « ikhfāʼ shafawī » (mīm), avec ghunnah | Bonne : la ghunnah n'est pas définie seule |
+| Madd normal (2) | début de « Prolongation » (deux moras) | Bonne |
+| Madd nécessaire (6) | « Prolongation » : six moras devant une shaddah | Bonne |
+| Madd séparé (2/4/6) et madd lié (4/5) | « Prolongation » entier | **Partielle** : Wikipédia ne distingue pas ces deux madd par leur nom, les deux fiches affichent le même passage général |
+| Lettre muette (Silent letter) | « Waṣl » (alif non prononcé) et article défini (lām assimilé) | **Partielle** : Wikipédia ne dit pas que la couleur grise correspond à ces cas |
+
+Ce qui reste « non disponible » : l'explication d'une nuance de gris non identique à la légende (décision sur les trois gris en attente), et les symboles. Pas de prononciation séparée : les passages décrivent déjà la prononciation, et Wikipédia ne propose pas d'enregistrement.

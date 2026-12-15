@@ -104,3 +104,11 @@ export function declarerPalettes(n: number) {
   feuille.insertRule(`@font-palette-values --t${n}-sombre { font-family: t${n}; base-palette: 1; }`, feuille.cssRules.length);
 }
 export const policePageV4 = (n: number) => chargerPolice(`t${n}`, `polices-v4/p${n}.woff2`).then((ok) => { if (ok) declarerPalettes(n); return ok; });
+
+/** Passages publiés sur les règles de tajwid (texte original anglais, traduction automatique, source et licence). */
+export type ReglesTajwid = {
+  source: { nom: string; revision: number; url: string; licence: string; licenceUrl: string; auteurs: string };
+  traduction: { nature: string; date: string };
+  regles: Record<string, { nomFr: string; extraits: { section: string; en: string; fr: string }[] }>;
+};
+export const chargerReglesTajwid = () => chargerJson<ReglesTajwid>('regles-tajwid.json');

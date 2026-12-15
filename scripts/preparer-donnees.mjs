@@ -6,6 +6,7 @@
 import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, relative } from 'node:path';
+import { preparerRegles } from './preparer-regles.mjs';
 import { preparerTajwid } from './preparer-tajwid.mjs';
 import { fileURLToPath } from 'node:url';
 
@@ -61,6 +62,7 @@ await ecrireJson('sourates.json', chapters.map((c) => ({
 })));
 await ecrireJson('juz.json', [...premierePageJuz.entries()].sort((a, b) => a[0] - b[0]).map(([id, page]) => ({ id, nom: `Juz ${id}`, page })));
 await preparerTajwid({ racine, brut, sortie, lireJson, ecrireJson, echec });
+await preparerRegles({ racine, brut, ecrireJson, echec, manifeste });
 // Traduction Hamidullah (QUL 227) : fichier importé à la main (voir importer-traduction.mjs), absent tant que non fourni.
 let hamidullah = null, md5Hamidullah = '';
 try {
@@ -88,7 +90,6 @@ await ecrireJson('sources.json', {
     version: `QUL, ressource 227, archive vérifiée (MD5 54b9d893848e8a66aa9ace035cbb8c57), fichier extrait MD5 ${md5Hamidullah}`, mention: 'Traduction du sens des versets. Fournie par Quranic Universal Library (qul.tarteel.ai). Fichier non modifié.',
   }] : [])],
   absentes: [
-    { id: 'explications-tajwid', nom: 'Explications et prononciation des règles de tajwid en français', raison: 'non disponible : aucune source française publiée et autorisée trouvée pour l\'instant' },
     { id: 'explications-symboles', nom: 'Explications des symboles du mushaf (arrêts, prosternation, etc.) en français', raison: 'non disponible : aucune source française publiée et autorisée trouvée pour l\'instant (seul le nom officiel Unicode des symboles est affiché)' },
     ...(hamidullah ? [] : [{ id: 'hamidullah', nom: 'Traduction du sens des versets : Muhammad Hamidullah (révision du Complexe du Roi Fahd)', raison: 'non disponible : fichier QUL 227 pas encore importé' }]),
   ],

@@ -59,6 +59,14 @@
       "mention": "Données fournies par Quran Foundation."
     },
     {
+      "id": "wikipedia-tajwid-en",
+      "nom": "Wikipédia en anglais, article « Tajwid » (révision 1390817288, texte source)",
+      "usage": "Passages sur les règles de tajwid affichés au clic sur une couleur (texte original, puis traduction automatique non vérifiée)",
+      "licence": "Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+      "version": "révision 1390817288",
+      "mention": "Extraits de « Tajwid », Wikipédia (en anglais), contributeurs de Wikipédia, CC BY-SA 4.0. https://en.wikipedia.org/w/index.php?title=Tajwid&oldid=1390817288"
+    },
+    {
       "id": "unicode-ucd",
       "nom": "Unicode Character Database 16.0.0 (UnicodeData.txt)",
       "usage": "Nom officiel (anglais) des symboles coraniques inclus dans les mots",
@@ -18199,6 +18207,12 @@
       "chemin": "pages-v4/604.json",
       "url": "https://api.qurancdn.com/api/qdc/verses/by_page/604?words=true&mushaf=19&word_fields=v2_page,line_number&per_page=50",
       "sha256": "e1797bc92b4aa7d63641c8c2fa5cab888841f28d7965644ffb6d8171b7550a8a"
+    },
+    {
+      "source": "wikipedia-tajwid-en",
+      "chemin": "wikipedia/tajwid-en.wiki",
+      "url": "https://en.wikipedia.org/w/index.php?title=Tajwid&oldid=1390817288&action=raw",
+      "sha256": "a05e7f4be2de5f4cc547a22efc467b64c4dcf18aa34d933f4e3186a17a959d3b"
     },
     {
       "source": "unicode-ucd",

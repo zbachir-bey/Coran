@@ -54,3 +54,10 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Mise en page : en mode Tajwid, les coupures de lignes de 377 pages suivent l'édition V4 (différentes de V2).
 - Symboles : nom officiel Unicode (anglais). Pour des explications françaises, il faudrait une source autorisée : Dar Al-Maarifah (légende du mushaf de tajwid), éditions Sana (Touhfat al-Atfal, Charh al-Jazariyah) ou le Complexe du Roi Fahd.
 - Risque d'accord Dar Al-Maarifah / Complexe : inchangé (retrait du mode Tajwid si un ayant droit le demande).
+
+## 6. Assouplissement de la règle n°1 pour les règles de tajwid (15/12/2026)
+
+- Décision de Patrick : aucune des couleurs du mode Tajwid ne doit afficher « non disponible ». Il autorise la traduction automatique en français d'un **texte publié en anglais**, à condition que le texte original reste consultable avec sa source. Rien d'autre n'est assoupli : les textes coraniques, les hadiths et la traduction des versets restent importés sans modification.
+- Application : les passages viennent de l'article « Tajwid » de Wikipédia en anglais (CC BY-SA 4.0, révision 1390817288, copiée avec empreinte SHA-256). Chaque passage est affiché en français avec la mention « traduction automatique, non vérifiée », et le texte anglais original se déplie dessous. Les noms de règles traduits portent la même mention.
+- Les passages sont rattachés à la règle d'après son nom, ce que Wikipédia ne confirme pas toujours (voir [etape-3.md](etape-3.md)).
+- Source plus complète à demander : le guide « Tajwid: A Guide to Quranic Recitation » d'IMAM-US (tous droits réservés, accord nécessaire), qui détaille les quatre madd et contient une clé des symboles du mushaf.

@@ -1,16 +1,18 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
-  import { chargerTajwid, chargerSymboles, chargerSajda, chargerJson, type Tajwid } from '../lib/donnees';
+  import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, chargerSymboles, chargerSajda, chargerJson, type Tajwid } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
 
   let { selection, onfermer }: { selection: Selection; onfermer: () => void } = $props();
 
   let tajwid = $state<Tajwid | null>(null);
+  let reglesTajwid = $state<ReglesTajwid | null>(null);
   let symboles = $state<Record<string, { u: string; nom: string }> | null>(null);
   let sajda = $state<Record<string, number> | null>(null);
   let sourates = $state<{ id: number; nom: string; arabe: string }[] | null>(null);
   $effect(() => {
     chargerTajwid().then((d) => (tajwid = d));
+    chargerReglesTajwid().then((d) => (reglesTajwid = d));
     chargerSymboles().then((d) => (symboles = d));
     chargerSajda().then((d) => (sajda = d));
     chargerJson<{ id: number; nom: string; arabe: string }[]>('sourates.json').then((d) => (sourates = d));
@@ -47,9 +49,18 @@
     <span class="pastille" style:background={f.couleur} aria-hidden="true"></span>
     <div>
       {#if f.etat === 'regle'}
-        <p><strong>{f.nom}</strong> <small>(nom de la légende de Quran Foundation, en anglais)</small></p>
-        <p>Explication : <span class="indispo">{NON_DISPO}</span></p>
-        <p>Prononciation : <span class="indispo">{NON_DISPO}</span></p>
+        {@const r = reglesTajwid?.regles[f.nom!]}
+        <p><strong>{r?.nomFr ?? f.nom}</strong>{#if r}&nbsp;<small>(traduction automatique, non vérifiée)</small>{/if}</p>
+        <p><small>Légende de Quran Foundation : {f.nom}</small></p>
+        {#if r}
+          {#each r.extraits as e}
+            <p class="extrait">{e.fr}</p>
+            <details class="original"><summary>Texte original (anglais)</summary><p lang="en">{e.en}</p></details>
+          {/each}
+          <p><small>Source : <a href={reglesTajwid!.source.url} target="_blank" rel="noopener">{reglesTajwid!.source.nom}</a>, {reglesTajwid!.source.auteurs}, <a href={reglesTajwid!.source.licenceUrl} target="_blank" rel="noopener">{reglesTajwid!.source.licence}</a>. Traduction automatique, non vérifiée.</small></p>
+        {:else}
+          <p>Explication : <span class="indispo">{NON_DISPO}</span></p>
+        {/if}
       {:else if f.etat === 'gris'}
         <p><strong>Lettre grise</strong> : nuance proche de « Silent letter » dans la légende, mais pas identique. Règle : <span class="indispo">{NON_DISPO}</span> (correspondance non confirmée).</p>
       {:else}
@@ -118,6 +129,9 @@
   .regle, .symbole { display: flex; gap: .7rem; align-items: flex-start; margin: .4rem 0; }
   .pastille { flex: none; width: 1.4rem; height: 1.4rem; border-radius: 50%; border: 1px solid var(--bord); margin-top: .2rem; }
   .glyphe { flex: none; font-size: 1.8rem; width: 2rem; text-align: center; line-height: 1.3; }
+  .extrait { margin: .4rem 0 .2rem; }
+  .original { margin: 0 0 .3rem; font-size: .85rem; color: var(--discret); }
+  .original p { direction: ltr; }
   .limite { margin-top: .8rem; }
   small { color: var(--discret); }
 </style>
