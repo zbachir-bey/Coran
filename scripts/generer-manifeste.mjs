@@ -57,6 +57,18 @@ const sources = [
     licence: 'Conditions d\'utilisation de Quran Foundation', version: 'API qdc, mushaf=19 (relevé du 15/12/2026)', mention: 'Données fournies par Quran Foundation.',
   },
   {
+    id: 'quranenc-french-mokhtasar', nom: 'QuranEnc : « Résumé de l\'Exégèse du noble Coran » (Al-Mukhtasar), en français, clé french_mokhtasar',
+    usage: 'Tafsir (explication) de chaque verset, bouton « Tafsir » de la vue verset par verset',
+    licence: 'Conditions de réutilisation de QuranEnc : texte non modifié, crédit à QuranEnc.com, numéro de version indiqué', version: 'V1.0.0 du 03/10/2019 (relevé du 16/12/2026)',
+    mention: 'Résumé de l\'Exégèse du noble Coran, publié par le Centre d\'Exégèse pour les Études Coraniques (Riyad), diffusé par QuranEnc.com. Texte non modifié.',
+  },
+  {
+    id: 'quranenc-french-montada', nom: 'QuranEnc : traduction française du Centre international Nûr (Noor International), avec notes, clé french_montada',
+    usage: 'Seconde traduction avec notes numérotées cliquables, vue verset par verset',
+    licence: 'Conditions de réutilisation de QuranEnc : texte non modifié, crédit à QuranEnc.com, numéro de version indiqué', version: 'V1.0.0 du 24/06/2025 (relevé du 16/12/2026)',
+    mention: 'Traduction française du Centre international Nûr (Dr Nabîl Ridwân), diffusée par QuranEnc.com. Texte et notes non modifiés.',
+  },
+  {
     id: 'unicode-ucd', nom: 'Unicode Character Database 16.0.0 (UnicodeData.txt)',
     usage: 'Nom officiel (anglais) des symboles coraniques inclus dans les mots',
     licence: 'Licence Unicode (https://www.unicode.org/license.txt)', version: '16.0.0', mention: 'Noms des caractères : Unicode Character Database, Unicode, Inc.',
@@ -75,6 +87,10 @@ for (let p = 1; p <= 604; p++) {
   ajouter('qf-polices-v4', `polices-v4/p${p}.woff2`, `${CDN4}/woff2/p${p}.woff2`);
   ajouter('qf-polices-v4-ttf', `polices-v4-ttf/p${p}.ttf`, `${CDN4}/ttf/p${p}.ttf`);
   ajouter('qf-pages-v4', `pages-v4/${p}.json`, `${API}/verses/by_page/${p}?words=true&mushaf=19&word_fields=${champs4}&per_page=50`);
+}
+for (let c = 1; c <= 114; c++) {
+  ajouter('quranenc-french-mokhtasar', `quranenc/mokhtasar/${c}.json`, `https://quranenc.com/api/v1/translation/sura/french_mokhtasar/${c}`);
+  ajouter('quranenc-french-montada', `quranenc/montada/${c}.json`, `https://quranenc.com/api/v1/translation/sura/french_montada/${c}`);
 }
 ajouter('unicode-ucd', 'unicode/UnicodeData.txt', 'https://www.unicode.org/Public/16.0.0/ucd/UnicodeData.txt');
 await writeFile(chemin, JSON.stringify({

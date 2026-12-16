@@ -62,3 +62,10 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - À savoir : l'auteur du texte de Mawaqit n'est pas identifié, le dépôt public de l'application n'a pas de licence et ne contient pas ces textes, et la fiabilité n'est pas vérifiée par une source indépendante. L'application l'affiche : « d'après l'application Mawaqit (captures d'écran, auteur non identifié) ».
 - Un contrôle règle par règle contre des sources publiées a été demandé à 19h54 : voir `docs/controle-regles-mawaqit.md`. Rien n'est supprimé ni corrigé sans la décision de Patrick.
 - Source plus complète possible : le guide « Tajwid: A Guide to Quranic Recitation » d'IMAM-US (accord nécessaire) ; l'outil « Tajweed words » de QUL (qul.tarteel.ai/tajweed_words) donne, mot par mot, 21 règles (hamzat al-wasl, laam shamsiyyah, madd normal/permis/nécessaire/obligatoire muttasil/munfasil, ghunnah, qalqalah, ikhfa', iqlab, izhar, idgham, tafkhim, tarqiq…), à examiner.
+
+## 7. Livre Tawbah, tafsir Mokhtasar et notes Noor (16/12/2026)
+
+- **Décision de Patrick (16/12, 9h49 et 9h56)** : le livre Tawbah doit absolument être dans l'application, sous forme de livre (page française face à la page arabe) pour l'instant ; Noor et Mokhtasar en notes et tafsir cliquables verset par verset ; le verset par verset avec le texte de Tawbah plus tard.
+- **Droits** : le livre est « Tous droits réservés » (Éditions Tawbah, 4e éd. 2022). Patrick assume le risque et sait que l'éditeur peut demander le retrait. Courrier de demande d'autorisation : `docs/courrier-tawbah.md`, à envoyer par Patrick.
+- **Aucun texte du PDF n'est copié** (OCR fautif, règle n°1) : seules des images des pages sont publiées.
+- Noor et Mokhtasar : QuranEnc, textes inchangés, version et source affichées. Voir `docs/etape-3-livre-tafsir.md`.

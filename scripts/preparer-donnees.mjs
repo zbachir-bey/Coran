@@ -7,6 +7,7 @@ import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, relative } from 'node:path';
 import { preparerRegles } from './preparer-regles.mjs';
+import { preparerTafsir } from './preparer-tafsir.mjs';
 import { preparerTajwid } from './preparer-tajwid.mjs';
 import { fileURLToPath } from 'node:url';
 
@@ -63,6 +64,15 @@ await ecrireJson('sourates.json', chapters.map((c) => ({
 await ecrireJson('juz.json', [...premierePageJuz.entries()].sort((a, b) => a[0] - b[0]).map(([id, page]) => ({ id, nom: `Juz ${id}`, page })));
 await preparerTajwid({ racine, brut, sortie, lireJson, ecrireJson, echec });
 await preparerRegles({ racine, sortie, ecrireJson, echec });
+// Pages françaises du livre Tawbah : images déjà rendues par importer-tawbah.mjs, copiées sans modification.
+{
+  const dossier = join(racine, 'sources', 'locales', 'tawbah');
+  await mkdir(join(sortie, 'tawbah'), { recursive: true });
+  for (let n = 1; n <= 604; n++) {
+    try { await copyFile(join(dossier, `p${n}.webp`), join(sortie, 'tawbah', `p${n}.webp`)); } catch { echec(`image du livre Tawbah manquante : p${n}.webp`); }
+  }
+}
+await preparerTafsir({ brut, chapitres: chapters, ecrireJson, echec });
 // Traduction Hamidullah (QUL 227) : fichier importé à la main (voir importer-traduction.mjs), absent tant que non fourni.
 let hamidullah = null, md5Hamidullah = '';
 try {
@@ -78,6 +88,7 @@ if (hamidullah) {
   for (const k of cles) if (typeof table[k] !== 'string' || !table[k].trim()) echec(`traduction : verset ${k} absent ou vide`);
   await ecrireJson('traductions/hamidullah.json', table);
 }
+const tawbah = JSON.parse(await readFile(join(racine, 'sources', 'locales', 'tawbah', 'source.json'), 'utf8'));
 await ecrireJson('sources.json', {
   sources: [...manifeste.sources, {
     id: 'legende-tajwid-qf', nom: 'Légende des couleurs du tajwid (Quran Foundation, « Color Key » de la police QCF V4 Tajweed)',
@@ -89,6 +100,12 @@ await ecrireJson('sources.json', {
     usage: 'Nom, explication et exemples des règles, au clic sur une couleur du mode Tajwid',
     licence: 'Non vérifiée : auteur du texte non identifié ; transcription faite à partir de captures fournies par patrick', version: 'captures du 15/12/2026 (sources/locales/regles-tajwid-mawaqit.json)',
     mention: 'D\'après l\'application Mawaqit (captures d\'écran, auteur non identifié). Fiabilité non vérifiée ; voir docs/decisions.md.',
+  }, {
+    id: 'tawbah', nom: 'Le Coran et la traduction du sens de ses versets (Éditions Tawbah, 4e éd. 2022, ISBN 978-2-916457-38-3) : pages françaises',
+    usage: 'Mode livre : page française (traduction, exégèse et annotations) face à la page arabe correspondante du mushaf',
+    licence: 'Tous droits réservés (Éditions Tawbah) : diffusé sous la responsabilité de Patrick ; retrait immédiat si l\'éditeur le demande',
+    version: `traduction de Nabil Aliouane, révision de Rachid Ouzzi, relecture d'Idriss Nlate ; PDF fourni par Patrick (SHA-256 ${tawbah.pdf.sha256})`,
+    mention: 'Pages du livre reproduites en images, sans modification du contenu (aucun texte recopié ni corrigé). Rendu : gris, 130 dpi, WebP.',
   }, ...(hamidullah ? [{
     id: 'hamidullah', nom: 'Traduction du sens des versets : Muhammad Hamidullah, révision du Complexe du Roi Fahd (2000)',
     usage: 'Traduction française, verset par verset', licence: 'Non encore confirmée par QUL (autorisation demandée)',
