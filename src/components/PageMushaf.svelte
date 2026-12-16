@@ -1,6 +1,7 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
   import { chargerPage, chargerPageV4, policePage, policePageV4, policeNomsSourates, chargerTajwid, type Page, type PageV4, type Mot, type Tajwid } from '../lib/donnees';
+  import { chargerLemmes, chargerVocabPage, type Lemme, type MotVocab } from '../lib/vocabulaire';
   import type { Selection } from '../lib/selection';
 
   type Rang =
@@ -13,6 +14,22 @@
   let tajwid = $state<Tajwid | null>(null);
   let basmala = $state<Mot[] | null>(null);
   let policesOk = $state(false);
+  const modeVocab = $derived(etat.mode === 'vocabulaire');
+  let lemmes = $state<Lemme[] | null>(null);
+  let vocab = $state<Record<string, MotVocab> | null>(null);
+  $effect(() => {
+    if (!modeVocab) return;
+    const courante = page;
+    chargerLemmes().then((d) => (lemmes = d));
+    vocab = null;
+    chargerVocabPage(courante).then((d) => { if (courante === page) vocab = d; });
+  });
+  /** Couleur d'un mot : seulement s'il fait partie d'un lemme appris (les autres mots restent normaux). */
+  function couleurMot(m: Mot): string | null {
+    if (!modeVocab || !lemmes || !vocab) return null;
+    const v = vocab[`${m.v}:${m.i}`];
+    return v && v[0] >= 0 && lemmes[v[0]] && etat.connait(lemmes[v[0]].k) ? etat.couleurAppris : null;
+  }
   const modeTajwid = $derived(etat.mode === 'tajwid');
   const prefixe = $derived(modeTajwid ? 't' : 'p');
 
@@ -97,7 +114,7 @@
         <div class="ligne">
           {#each r.mots as m (m.v + ':' + m.i)}
             <span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`}
-                  style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null}
+                  style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null} style:color={couleurMot(m)}
                   data-verset={m.v} data-pos={m.i}
                   onclick={(e) => toucher(e, m)} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>
           {/each}

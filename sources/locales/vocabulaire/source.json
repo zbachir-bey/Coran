@@ -1,0 +1,8 @@
+{
+  "remarque": "Fichiers copiés sans aucune modification. Leur empreinte SHA-256 est revérifiée à chaque préparation des données.",
+  "fichiers": {
+    "leeds-morphologie-0.4.txt": { "sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46", "origine": "Quranic Arabic Corpus, morphologie version 0.4 (Kais Dukes, université de Leeds), téléchargé par Patrick le 16/12/2026 sur https://corpus.quran.com/download/", "licence": "GNU General Public License ; fichier non modifiable ; source à citer avec un lien vers http://corpus.quran.com" },
+    "wiktionnaire-arabe.jsonl": { "sha256": "b7cfc28242e17bc4d0d6af1474fef1dd6f001f0228bf63f0c7b5bea8994f5c48", "origine": "Extraction des entrées en arabe du Wiktionnaire français par kaikki.org (wiktextract), https://kaikki.org/frwiktionary/Arabe/kaikki.org-dictionary-Arabe.jsonl, téléchargé le 16/12/2026", "licence": "Wiktionnaire, CC BY-SA 4.0 (rédacteurs bénévoles ; historique des pages sur fr.wiktionary.org)" }
+  },
+  "validations": []
+}

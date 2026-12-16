@@ -25,10 +25,11 @@ TRADUCTION
 - Clic sur un mot : sa traduction française. La traduction mot par mot n'est pas couverte par Hamidullah : trouver une source française fiable distincte, sinon me le dire, sans traduction générée par IA.
 - Appui long : sélectionner une phrase ou un verset pour le traduire (traduction publiée uniquement ; pour une partie de verset, afficher le verset entier).
 
-VOCABULAIRE (comme Qisas an-Nabiyyin, édition La Madrassah)
-- Tous les mots sont d'abord en couleur. Case « Je connais ce mot » : il perd sa couleur partout (mots de même lemme). Décochable.
-- Moins de couleurs au fil de l'apprentissage ; progression affichée.
-- Onglet « Mots appris » : liste, révisions espacées, quiz.
+VOCABULAIRE (comme Iqal ; logique modifiée par patrick le 16/12/2026)
+- Les mots s'affichent normalement. Les mots appris prennent une couleur (choisie dans les réglages) : on voit de plus en plus de couleur au fil de l'apprentissage. Case « Je connais ce mot » : tous les mots de même lemme se colorent partout. Décochable.
+- Progression affichée (part du Coran, part de la page).
+- Onglet « Mots » : « Mots appris » (liste), « Mots importants » (en français), « Réviser » (révisions espacées et quiz).
+- Sens français d'un mot : dictionnaires seulement (Wiktionnaire, correspondance sûre), « non disponible » sinon. Rien de généré.
 
 RECHERCHE
 - Onglet avec barre de recherche, en arabe (avec ou sans voyelles) ou en français : versets et hadiths contenant le mot, surligné, avec référence.
@@ -41,7 +42,7 @@ RÉCITATION
 - Fautes de tajwid signalées. Étudier les modèles existants (tarteel-ai/whisper-base-ar-quran, HisnLabs/tajweed-v2), tester leur fiabilité, afficher clairement les limites : cela ne remplace pas un enseignant.
 
 PARAMÈTRES ET DESIGN
-- Modes Lecture / Tajwid / Vocabulaire (pour éviter le conflit de couleurs), thème clair ou sombre, couleur des mots inconnus au choix. Les couleurs du tajwid ne sont pas modifiables.
+- Modes Lecture / Tajwid / Vocabulaire (pour éviter le conflit de couleurs), thème clair ou sombre, couleur des mots appris au choix. Les couleurs du tajwid ne sont pas modifiables.
 - Pensé d'abord pour téléphone, fonctionne sur PC. Interface en français, sobre.
 
 TECHNIQUE

@@ -38,6 +38,14 @@
     <button class:actif={etat.theme === 'clair'} onclick={() => etat.changerTheme('clair')}>Clair</button>
     <button class:actif={etat.theme === 'sombre'} onclick={() => etat.changerTheme('sombre')}>Sombre</button>
   </div>
+  <h2>Couleur des mots appris</h2>
+  <p>Dans le mode Vocabulaire, les mots normaux restent noirs : seuls les mots que tu connais prennent cette couleur.</p>
+  <div class="ligne">
+    {#each ['#1b7f3b', '#2f6fb0', '#b5541c', '#8a3fa0', '#c0392b'] as c}
+      <button class:actif={etat.couleurAppris === c} style:border-color={c} style:color={c} onclick={() => etat.changerCouleurAppris(c)} aria-label={`Couleur ${c}`}>●</button>
+    {/each}
+    <label class="bouton">Autre<input type="color" value={etat.couleurAppris} onchange={(e) => etat.changerCouleurAppris(e.currentTarget.value)} /></label>
+  </div>
   <h2>Livre Tawbah hors connexion</h2>
   <p>Télécharge toutes les pages du livre (environ 57 Mo) pour les lire sans réseau. Sur iPhone, installe d'abord l'application sur l'écran d'accueil.</p>
   <div class="ligne"><button onclick={telechargerLivre}>Télécharger le livre</button></div>

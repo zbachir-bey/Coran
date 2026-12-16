@@ -7,6 +7,7 @@
   import PageLivre from './PageLivre.svelte';
   import InfoMot from './InfoMot.svelte';
   import Legende from './Legende.svelte';
+  import Progression from './Progression.svelte';
   import type { Selection } from '../lib/selection';
 
   let { page }: { page: number } = $props();
@@ -45,6 +46,7 @@
     <span class="groupe" role="group" aria-label="Mode">
       <button class:actif={etat.mode === 'lecture'} onclick={() => etat.changerMode('lecture')}>Lecture</button>
       <button class:actif={etat.mode === 'tajwid'} onclick={() => etat.changerMode('tajwid')}>Tajwid</button>
+      <button class:actif={etat.mode === 'vocabulaire'} onclick={() => etat.changerMode('vocabulaire')}>Vocabulaire</button>
     </span>
     <button class:actif={etat.affichage === 'mushaf'} onclick={() => etat.changerAffichage('mushaf')}>Mushaf</button>
     <button class:actif={etat.affichage === 'verset'} onclick={() => etat.changerAffichage('verset')}>Arabe + français</button>
@@ -55,12 +57,13 @@
   </div>
 </header>
 {#if etat.mode === 'tajwid' && etat.affichage !== 'verset'}<Legende />{/if}
+{#if etat.mode === 'vocabulaire'}<Progression {page} />{/if}
 
 <section class="corps" class:avec-feuille={selection}>
   {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} />{/if}
 </section>
 
-{#if selection}<InfoMot {selection} onfermer={() => (selection = null)} />{/if}
+{#if selection}<InfoMot {selection} {page} onfermer={() => (selection = null)} />{/if}
 
 <footer>
   <!-- Le mushaf se lit de droite à gauche : « suivante » est à gauche -->

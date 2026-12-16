@@ -2,35 +2,62 @@ import { lire, ecrire } from './db';
 
 export type Theme = 'clair' | 'sombre';
 export type Affichage = 'mushaf' | 'verset' | 'livre';
-export type Mode = 'lecture' | 'tajwid';
+export type Mode = 'lecture' | 'tajwid' | 'vocabulaire';
+/** Un lemme appris : boîte de révision (0 à 4), date d'apprentissage et prochaine révision (ms). */
+export type Appris = { date: number; boite: number; prochaine: number; bon: number; faux: number };
 export type Marque = { page: number; verset?: string; date: number };
 
 class Etat {
   theme = $state<Theme>('clair');
   affichage = $state<Affichage>('mushaf');
-  mode = $state<Mode>('lecture'); // « Vocabulaire » arrive à l'étape 4
-  couleurInconnu = $state('#2f6fb0'); // utilisé à l'étape 4 (vocabulaire)
+  mode = $state<Mode>('lecture');
+  couleurAppris = $state('#1b7f3b'); // couleur des mots appris (mode Vocabulaire)
+  appris = $state<Record<string, Appris>>({}); // clé = lemme du corpus de Leeds
   marques = $state<Marque[]>([]);
   reprise = $state<{ page: number } | null>(null);
   pret = $state(false);
 
   async charger() {
-    const reglages = await lire<{ theme?: Theme; affichage?: Affichage; mode?: Mode; couleurInconnu?: string }>('reglages', {});
+    const reglages = await lire<{ theme?: Theme; affichage?: Affichage; mode?: Mode; couleurInconnu?: string; couleurAppris?: string }>('reglages', {});
     if (reglages.theme) this.theme = reglages.theme;
     else if (matchMedia('(prefers-color-scheme: dark)').matches) this.theme = 'sombre';
     if (reglages.affichage === 'mushaf' || reglages.affichage === 'verset' || reglages.affichage === 'livre') this.affichage = reglages.affichage;
-    if (reglages.mode === 'tajwid') this.mode = 'tajwid';
-    if (reglages.couleurInconnu) this.couleurInconnu = reglages.couleurInconnu;
+    if (reglages.mode === 'tajwid' || reglages.mode === 'vocabulaire') this.mode = reglages.mode;
+    if (reglages.couleurAppris) this.couleurAppris = reglages.couleurAppris;
+    this.appris = await lire<Record<string, Appris>>('vocabulaire', {});
     this.marques = await lire<Marque[]>('marques', []);
     this.reprise = await lire('reprise', null);
     this.pret = true;
   }
   sauverReglages() {
-    ecrire('reglages', { theme: this.theme, affichage: this.affichage, mode: this.mode, couleurInconnu: this.couleurInconnu });
+    ecrire('reglages', { theme: this.theme, affichage: this.affichage, mode: this.mode, couleurAppris: this.couleurAppris });
   }
   changerTheme(t: Theme) { this.theme = t; this.sauverReglages(); }
   changerAffichage(a: Affichage) { this.affichage = a; this.sauverReglages(); }
   changerMode(m: Mode) { this.mode = m; this.sauverReglages(); }
+  changerCouleurAppris(c: string) { this.couleurAppris = c; this.sauverReglages(); }
+  connait(cle: string) { return cle in this.appris; }
+  /** « Je connais ce mot » : tous les mots du même lemme prennent la couleur. */
+  apprendre(cle: string) {
+    if (this.connait(cle)) return;
+    const maintenant = Date.now();
+    this.appris = { ...this.appris, [cle]: { date: maintenant, boite: 0, prochaine: maintenant + 86400000, bon: 0, faux: 0 } };
+    this.sauverVocabulaire();
+  }
+  oublier(cle: string) {
+    const { [cle]: _, ...reste } = this.appris;
+    this.appris = reste;
+    this.sauverVocabulaire();
+  }
+  /** Résultat d'une révision : bonne réponse = boîte suivante, erreur = retour à la première boîte. */
+  noterReponse(cle: string, juste: boolean, intervallesJours: number[]) {
+    const a = this.appris[cle];
+    if (!a) return;
+    const boite = juste ? Math.min(a.boite + 1, intervallesJours.length - 1) : 0;
+    this.appris = { ...this.appris, [cle]: { ...a, boite, prochaine: Date.now() + intervallesJours[boite] * 86400000, bon: a.bon + (juste ? 1 : 0), faux: a.faux + (juste ? 0 : 1) } };
+    this.sauverVocabulaire();
+  }
+  sauverVocabulaire() { ecrire('vocabulaire', $state.snapshot(this.appris)); }
   noterPage(page: number) { this.reprise = { page }; ecrire('reprise', { page }); }
   estMarquee(page: number) { return this.marques.some((m) => m.page === page); }
   basculerMarque(page: number) {
