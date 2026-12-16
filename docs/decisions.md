@@ -69,3 +69,13 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - **Droits** : le livre est « Tous droits réservés » (Éditions Tawbah, 4e éd. 2022). Patrick assume le risque et sait que l'éditeur peut demander le retrait. Courrier de demande d'autorisation : `docs/courrier-tawbah.md`, à envoyer par Patrick.
 - **Aucun texte du PDF n'est copié** (OCR fautif, règle n°1) : seules des images des pages sont publiées.
 - Mokhtasar : QuranEnc, texte inchangé, version et source affichées. **Noor retiré (16/12, 10h32)** : Patrick garde Hamidullah seul, sans sélecteur pour l'instant ; aucune autre traduction n'est affichée. Voir `docs/etape-3-livre-tafsir.md`.
+
+## 8. Étape 4 : mots et vocabulaire (16/12/2026)
+
+- **Décision de Patrick (16/12)** : logique des couleurs inversée, comme Iqal. Mots normaux, mots appris en couleur. CONSIGNES.md est mis à jour. L'onglet « Mots appris » est conservé (liste, révisions espacées, quiz).
+- **Décision de Patrick (16/12, 10h58)** : on avance sans le dictionnaire d'Abdel Nour (œuvre protégée, pas de version numérique légale) ; il verra plus tard s'il l'ajoute. Uniquement des sources fiables.
+- Sources ajoutées : corpus de Leeds 0.4 (lemmes et racines, GPL, fichier non modifié, SHA-256 dans `sources/locales/vocabulaire/source.json`), Wiktionnaire (extraction kaikki.org, CC BY-SA 4.0), glose anglaise, translittération et son de chaque mot (Quran Foundation, déjà importés).
+- Sens français : seulement quand le lemme correspond **exactement** à une entrée du Wiktionnaire (voyelles comprises). Les correspondances incertaines ne sont **pas** affichées (« non disponible ») et sont listées dans `docs/controle-vocabulaire.md` pour ta relecture. Pour en valider une, ajouter le code du lemme dans `validations` de `source.json`.
+- Mesures (16/12) : 77 430 mots, 74 118 rattachés à un lemme (5 écarts de rattachement, 3 307 mots sans lemme dans le corpus : particules et autres) ; 4 837 lemmes ; sens du Wiktionnaire affiché pour 824 lemmes, soit 49,9 % des occurrences.
+- **À trancher** : afficher aussi les correspondances « titre non voyellé » (exemple : يوم, « Jour ») avec la mention « à confirmer » ? Elles ajouteraient environ 5 points de couverture (4,9 % des occurrences), au prix d'un risque de mauvais sens pour un mot de même écriture.
+- **À trancher** : Abdel Nour (courrier à l'éditeur Dar El Ilm Lil Malayin, ou fichier fourni par Patrick) et GTAF pour les mots sans sens.

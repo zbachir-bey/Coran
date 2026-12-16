@@ -4,7 +4,25 @@
   import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, type RegleTajwid, chargerSymboles, chargerSajda, chargerJson, type Tajwid } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
 
-  let { selection, onfermer }: { selection: Selection; onfermer: () => void } = $props();
+  import { chargerLemmes, chargerSens, chargerVocabPage, categorie, urlAudio, type Lemme, type Sens, type MotVocab } from '../lib/vocabulaire';
+
+  let { selection, page, onfermer }: { selection: Selection; page: number; onfermer: () => void } = $props();
+
+  // Vocabulaire : glose anglaise, translittération, son (Quran Foundation), lemme et racine (corpus de Leeds), sens (Wiktionnaire)
+  let lemmes = $state<Lemme[] | null>(null);
+  let sensTous = $state<Record<string, Sens[]> | null>(null);
+  let vocab = $state<Record<string, MotVocab> | null>(null);
+  $effect(() => {
+    chargerLemmes().then((d) => (lemmes = d));
+    chargerSens().then((d) => (sensTous = d));
+    const p = page;
+    chargerVocabPage(p).then((d) => { if (p === page) vocab = d; });
+  });
+  const entreeVocab = $derived(selection.type === 'mot' && vocab ? vocab[`${selection.mot.v}:${selection.mot.i}`] ?? null : null);
+  const lemme = $derived(entreeVocab && lemmes && entreeVocab[0] >= 0 ? lemmes[entreeVocab[0]] : null);
+  const sensLemme = $derived(entreeVocab && sensTous && entreeVocab[0] >= 0 ? sensTous[entreeVocab[0]] ?? null : null);
+  let audio: HTMLAudioElement | null = null;
+  function ecouter(a: string) { audio?.pause(); audio = new Audio(urlAudio(a)); audio.play().catch(() => {}); }
 
   let tajwid = $state<Tajwid | null>(null);
   let reglesTajwid = $state<ReglesTajwid | null>(null);
@@ -97,6 +115,31 @@
       {#if sajda && sajda[m.v]}<p>Quran Foundation signale ce verset comme verset de prosternation (n° {sajda[m.v]}). Explication : <span class="indispo">{NON_DISPO}</span>.</p>{/if}
     {/if}
 
+    {#if m.t !== 'e'}
+      <div class="vocab">
+        <h3>Mot</h3>
+        {#if !vocab || !lemmes}<p><small>Chargement…</small></p>
+        {:else if !entreeVocab}<p>Glose, lemme et sens : <span class="indispo">{NON_DISPO}</span>.</p>
+        {:else}
+          <p>Sens publié (anglais) : {#if entreeVocab[1]}<strong>{entreeVocab[1]}</strong>{:else}<span class="indispo">{NON_DISPO}</span>{/if}
+            {#if entreeVocab[2]}<small> · {entreeVocab[2]}</small>{/if}
+            {#if entreeVocab[3]}<button class="son" onclick={() => ecouter(entreeVocab![3]!)} aria-label="Écouter le mot">🔊</button>{/if}</p>
+          {#if lemme}
+            <p>Lemme : <span class="arabe">{sensLemme ? sensLemme[0].titre : lemme.m}</span> <small>({categorie(lemme.p)}{lemme.r ? ` · racine ${[...lemme.r].join(' ')}` : ''} · {lemme.n} fois dans le Coran)</small></p>
+            {#if sensLemme}
+              <ul class="sens">
+                {#each sensLemme as b}{#each b.defs.slice(0, 3) as d}<li>{d} <small>({b.cat})</small></li>{/each}{/each}
+              </ul>
+              <p><small>Sens du dictionnaire (Wiktionnaire, CC BY-SA 4.0), ce n'est pas la traduction du Coran. <a href={`https://fr.wiktionary.org/wiki/${encodeURIComponent(sensLemme[0].titre)}`} target="_blank" rel="noopener">Voir la page</a></small></p>
+            {:else}<p>Sens du dictionnaire : <span class="indispo">{NON_DISPO}</span></p>{/if}
+            <label class="connais"><input type="checkbox" checked={etat.connait(lemme.k)} onchange={(e) => (e.currentTarget.checked ? etat.apprendre(lemme.k) : etat.oublier(lemme.k))} /> Je connais ce mot <small>(tous les mots de ce lemme prennent la couleur du mode Vocabulaire)</small></label>
+          {:else}
+            <p>Lemme et sens du dictionnaire : <span class="indispo">{NON_DISPO}</span> <small>(le corpus de Leeds ne donne pas de lemme pour ce mot)</small></p>
+          {/if}
+        {/if}
+      </div>
+    {/if}
+
     {#if etat.mode === 'tajwid'}
       {#if !variante}<p class="indispo">Couleurs : {NON_DISPO}.</p>
       {:else if fiches.touchee || fiches.autres.length}
@@ -141,5 +184,10 @@
   .ex { min-height: 36px; padding: .1rem .5rem; margin-right: .3rem; color: var(--accent); text-decoration: underline; background: none; border: 0; font: inherit; }
   summary { cursor: pointer; min-height: 36px; }
   .limite { margin-top: .8rem; }
+  .vocab { border-bottom: 1px solid var(--bord); padding-bottom: .5rem; }
+  .son { min-height: 36px; padding: 0 .5rem; margin-inline-start: .3rem; }
+  .sens { margin: .2rem 0; padding-inline-start: 1.2rem; }
+  .connais { display: flex; gap: .5rem; align-items: center; min-height: 44px; }
+  .connais input { width: 1.4rem; height: 1.4rem; flex: none; }
   small { color: var(--discret); }
 </style>

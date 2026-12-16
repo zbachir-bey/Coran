@@ -9,6 +9,7 @@ import { dirname, join, relative } from 'node:path';
 import { preparerRegles } from './preparer-regles.mjs';
 import { preparerTafsir } from './preparer-tafsir.mjs';
 import { preparerTajwid } from './preparer-tajwid.mjs';
+import { preparerVocabulaire } from './preparer-vocabulaire.mjs';
 import { fileURLToPath } from 'node:url';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -64,6 +65,7 @@ await ecrireJson('sourates.json', chapters.map((c) => ({
 await ecrireJson('juz.json', [...premierePageJuz.entries()].sort((a, b) => a[0] - b[0]).map(([id, page]) => ({ id, nom: `Juz ${id}`, page })));
 await preparerTajwid({ racine, brut, sortie, lireJson, ecrireJson, echec });
 await preparerRegles({ racine, sortie, ecrireJson, echec });
+await preparerVocabulaire({ racine, brut, sortie, lireJson, ecrireJson, echec, rapport: process.argv.includes('--rapport') });
 // Pages françaises du livre Tawbah : images déjà rendues par importer-tawbah.mjs, copiées sans modification.
 {
   const dossier = join(racine, 'sources', 'locales', 'tawbah');
@@ -88,6 +90,7 @@ if (hamidullah) {
   for (const k of cles) if (typeof table[k] !== 'string' || !table[k].trim()) echec(`traduction : verset ${k} absent ou vide`);
   await ecrireJson('traductions/hamidullah.json', table);
 }
+const vocabSource = JSON.parse(await readFile(join(racine, 'sources', 'locales', 'vocabulaire', 'source.json'), 'utf8'));
 const tawbah = JSON.parse(await readFile(join(racine, 'sources', 'locales', 'tawbah', 'source.json'), 'utf8'));
 await ecrireJson('sources.json', {
   sources: [...manifeste.sources, {
@@ -106,12 +109,27 @@ await ecrireJson('sources.json', {
     licence: 'Tous droits réservés (Éditions Tawbah) : diffusé sous la responsabilité de Patrick ; retrait immédiat si l\'éditeur le demande',
     version: `traduction de Nabil Aliouane, révision de Rachid Ouzzi, relecture d'Idriss Nlate ; PDF fourni par Patrick (SHA-256 ${tawbah.pdf.sha256})`,
     mention: 'Pages du livre reproduites en images, sans modification du contenu (aucun texte recopié ni corrigé). Rendu : gris, 130 dpi, WebP.',
+  }, {
+    id: 'qf-mots', nom: 'Quran Foundation : glose anglaise, translittération et son de chaque mot (mêmes fichiers de pages que le mushaf)',
+    usage: 'Clic sur un mot : sens publié en anglais, translittération, son du mot (diffusé par verses.quran.foundation, non copié dans l\'application)',
+    licence: 'Conditions d\'utilisation de Quran Foundation', version: 'API qdc (relevé du 15/12/2026)', mention: 'Données fournies par Quran Foundation. Glose anglaise : mot à mot publié, non traduit par l\'application.',
+  }, {
+    id: 'leeds', nom: 'Quranic Arabic Corpus, morphologie 0.4 (Kais Dukes, université de Leeds)',
+    usage: 'Lemme et racine de chaque mot (case « Je connais ce mot », mots importants)',
+    licence: 'GNU General Public License ; fichier non modifié', version: `0.4, SHA-256 ${vocabSource.fichiers['leeds-morphologie-0.4.txt'].sha256}`,
+    mention: 'Source : Quranic Arabic Corpus, http://corpus.quran.com (Kais Dukes, University of Leeds). Le corpus s\'appuie sur le texte vérifié du projet Tanzil.',
+  }, {
+    id: 'wiktionnaire', nom: 'Wiktionnaire (édition française), entrées en arabe, extraction kaikki.org',
+    usage: 'Sens français d\'un lemme, seulement quand la correspondance avec le lemme est sûre (sinon « non disponible »)',
+    licence: 'CC BY-SA 4.0 (rédacteurs du Wiktionnaire)', version: `relevé du 16/12/2026, SHA-256 ${vocabSource.fichiers['wiktionnaire-arabe.jsonl'].sha256}`,
+    mention: 'Sens du dictionnaire, ce n\'est pas la traduction du Coran. Texte du Wiktionnaire non modifié ; chaque page est consultable sur fr.wiktionary.org.',
   }, ...(hamidullah ? [{
     id: 'hamidullah', nom: 'Traduction du sens des versets : Muhammad Hamidullah, révision du Complexe du Roi Fahd (2000)',
     usage: 'Traduction française, verset par verset', licence: 'Non encore confirmée par QUL (autorisation demandée)',
     version: `QUL, ressource 227, archive vérifiée (MD5 54b9d893848e8a66aa9ace035cbb8c57), fichier extrait MD5 ${md5Hamidullah}`, mention: 'Traduction du sens des versets. Fournie par Quranic Universal Library (qul.tarteel.ai). Fichier non modifié.',
   }] : [])],
   absentes: [
+    { id: 'sens-mots-rares', nom: 'Sens français des mots dont le lemme n\'a pas de page sûre dans le Wiktionnaire', raison: 'non disponible : seule la glose anglaise publiée est affichée (Abdel Nour et GTAF non intégrés)' },
     { id: 'explications-symboles', nom: 'Explications des symboles du mushaf (arrêts, prosternation, etc.) en français', raison: 'non disponible : aucune source française publiée et autorisée trouvée pour l\'instant (seul le nom officiel Unicode des symboles est affiché)' },
     ...(hamidullah ? [] : [{ id: 'hamidullah', nom: 'Traduction du sens des versets : Muhammad Hamidullah (révision du Complexe du Roi Fahd)', raison: 'non disponible : fichier QUL 227 pas encore importé' }]),
   ],
