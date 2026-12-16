@@ -5,7 +5,6 @@
 | Élément | Où | Source |
 |---|---|---|
 | **Livre (Tawbah)** | Lecture, bouton « Livre (Tawbah) » : page française du livre face à la page arabe du mushaf (téléphone : onglets Français / Arabe ; écran large : côte à côte, arabe à droite). | Éditions Tawbah, 4e éd. 2022, pages françaises en images |
-| **Notes (Noor)** | Lecture, « Arabe + français », bouton « Notes (Noor) » sous chaque verset : seconde traduction avec notes numérotées cliquables. | QuranEnc, `french_montada`, V1.0.0 |
 | **Tafsir** | Même vue, bouton « Tafsir » : explication du verset. | QuranEnc, `french_mokhtasar`, V1.0.0 |
 | **Hors connexion** | Réglages, « Télécharger le livre » (environ 57 Mo). | |
 
@@ -18,13 +17,14 @@
 - Introduction (85 pages) et annexes (34 pages, dont l'explication des Noms d'Allah) : **non incluses pour l'instant**.
 - **Droits** : le livre porte « Tous droits réservés ». Patrick assume la diffusion ; l'éditeur peut demander le retrait (supprimer `sources/locales/tawbah/` et l'entrée `tawbah` de `scripts/preparer-donnees.mjs`). Courrier à envoyer : `docs/courrier-tawbah.md`.
 
-## Noor et Mokhtasar
+## Mokhtasar (tafsir)
 
 - Fichiers de l'API de QuranEnc (114 sourates chacun), listés dans `sources/manifest.json` avec empreintes SHA-256 : un écart arrête le déploiement.
-- `scripts/preparer-tafsir.mjs` réécrit les fichiers sous la forme `{"sourate:verset": texte}` **sans toucher au texte**. Il s'arrête si un verset manque ou est vide, ou si les marqueurs `[n]` de Noor ne correspondent pas à ses notes (6 236 versets dont 570 avec notes, aucun écart).
+- `scripts/preparer-tafsir.mjs` réécrit les fichiers sous la forme `{"sourate:verset": texte}` **sans toucher au texte**. Il s'arrête si un verset manque ou est vide (6 236 versets).
 - Conditions de QuranEnc : texte non modifié, crédit à QuranEnc.com, numéro de version affiché. Le texte complet des conditions n'a pas pu être lu (leur lien est un espace réservé).
 
 ## Limites connues
 
 - Verset par verset **avec le texte de Tawbah** : non fait. L'OCR du PDF est fautif (numéros de verset lus « s », « e », « JO » ; chiffres de notes collés aux numéros). Possible avec le fichier numérique de l'éditeur, ou avec un repérage des extraits dans l'image (un essai naïf retrouve 81 % des versets).
-- Noor est une traduction avec des notes surtout linguistiques ; ce n'est pas un tafsir. Le Mokhtasar est un résumé.
+- Le Mokhtasar est un résumé de tafsir.
+- **Noor retiré le 16/12** : seuls 570 versets sur 6 236 avaient une note, et il fallait afficher une seconde traduction pour les voir (décision de Patrick : une seule traduction, Hamidullah).

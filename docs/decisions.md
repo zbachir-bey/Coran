@@ -68,4 +68,4 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - **Décision de Patrick (16/12, 9h49 et 9h56)** : le livre Tawbah doit absolument être dans l'application, sous forme de livre (page française face à la page arabe) pour l'instant ; Noor et Mokhtasar en notes et tafsir cliquables verset par verset ; le verset par verset avec le texte de Tawbah plus tard.
 - **Droits** : le livre est « Tous droits réservés » (Éditions Tawbah, 4e éd. 2022). Patrick assume le risque et sait que l'éditeur peut demander le retrait. Courrier de demande d'autorisation : `docs/courrier-tawbah.md`, à envoyer par Patrick.
 - **Aucun texte du PDF n'est copié** (OCR fautif, règle n°1) : seules des images des pages sont publiées.
-- Noor et Mokhtasar : QuranEnc, textes inchangés, version et source affichées. Voir `docs/etape-3-livre-tafsir.md`.
+- Mokhtasar : QuranEnc, texte inchangé, version et source affichées. **Noor retiré (16/12, 10h32)** : Patrick garde Hamidullah seul, sans sélecteur pour l'instant ; aucune autre traduction n'est affichée. Voir `docs/etape-3-livre-tafsir.md`.
