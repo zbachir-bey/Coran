@@ -1,6 +1,7 @@
 <script lang="ts">
+  import { route } from '../lib/route.svelte';
   import { etat } from '../lib/etat.svelte';
-  import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, chargerSymboles, chargerSajda, chargerJson, type Tajwid } from '../lib/donnees';
+  import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, type RegleTajwid, chargerSymboles, chargerSajda, chargerJson, type Tajwid } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
 
   let { selection, onfermer }: { selection: Selection; onfermer: () => void } = $props();
@@ -21,14 +22,11 @@
   const variante = $derived(selection.type === 'mot' && selection.variante !== null && tajwid ? tajwid.variantes[selection.variante] : null);
   const idxTheme = $derived(etat.theme === 'sombre' ? 1 : 0);
 
-  type Fiche = { n: number; couleur: string; etat: 'regle' | 'gris' | 'inconnue'; nom?: string };
+  const NOMS: Record<string, string> = { gris: 'Gris', 'rouge-fonce': 'Rouge foncé', rouge: 'Rouge', orange: 'Orange', or: 'Or', vert: 'Vert', 'bleu-fonce': 'Bleu foncé', 'bleu-clair': 'Bleu clair' };
+  type Fiche = { n: number; couleur: string; famille: string | null };
   function fiche(n: number): Fiche {
-    const v = variante!;
-    const couleur = v.palettes[idxTheme][n];
-    const nom = v.regles[etat.theme][n];
-    if (nom) return { n, couleur, etat: 'regle', nom };
-    if (v.grisProche[etat.theme].includes(n)) return { n, couleur, etat: 'gris' };
-    return { n, couleur, etat: 'inconnue' };
+    const famille = reglesTajwid ? (Object.entries(reglesTajwid.familles).find(([, idx]) => idx.includes(n))?.[0] ?? null) : null;
+    return { n, couleur: variante!.palettes[idxTheme][n], famille };
   }
   const fiches = $derived.by(() => {
     if (selection.type !== 'mot' || !variante) return { touchee: null as Fiche | null, autres: [] as Fiche[] };
@@ -38,6 +36,7 @@
   const symbolesDuMot = $derived(
     selection.type === 'mot' && symboles ? [...new Set([...selection.mot.u])].filter((c) => symboles![c]).map((c) => ({ c, ...symboles![c] })) : [],
   );
+  const voir = (cle: string, page: number) => { route.aller(`/page/${page}?mot=${cle}`); onfermer(); };
   const sourate = $derived(selection.type === 'sourate' && sourates ? sourates.find((s) => s.id === selection.sourate) : null);
   // Un signe combinant est affiché sur un petit cercle pour rester visible seul.
   const affiche = (c: string) => (/\p{Mn}/u.test(c) ? '\u25cc' + c : c);
@@ -48,25 +47,34 @@
   <div class="regle">
     <span class="pastille" style:background={f.couleur} aria-hidden="true"></span>
     <div>
-      {#if f.etat === 'regle'}
-        {@const r = reglesTajwid?.regles[f.nom!]}
-        <p><strong>{r?.nomFr ?? f.nom}</strong>{#if r}&nbsp;<small>(traduction automatique, non vérifiée)</small>{/if}</p>
-        <p><small>Légende de Quran Foundation : {f.nom}</small></p>
-        {#if r}
-          {#each r.extraits as e}
-            <p class="extrait">{e.fr}</p>
-            <details class="original"><summary>Texte original (anglais)</summary><p lang="en">{e.en}</p></details>
-          {/each}
-          <p><small>Source : <a href={reglesTajwid!.source.url} target="_blank" rel="noopener">{reglesTajwid!.source.nom}</a>, {reglesTajwid!.source.auteurs}, <a href={reglesTajwid!.source.licenceUrl} target="_blank" rel="noopener">{reglesTajwid!.source.licence}</a>. Traduction automatique, non vérifiée.</small></p>
-        {:else}
-          <p>Explication : <span class="indispo">{NON_DISPO}</span></p>
-        {/if}
-      {:else if f.etat === 'gris'}
-        <p><strong>Lettre grise</strong> : nuance proche de « Silent letter » dans la légende, mais pas identique. Règle : <span class="indispo">{NON_DISPO}</span> (correspondance non confirmée).</p>
+      {#if !reglesTajwid}
+        <p>Règles : <span class="indispo">{NON_DISPO}</span>.</p>
+      {:else if !f.famille}
+        <p>Couleur absente des règles publiées. Règle : <span class="indispo">{NON_DISPO}</span>.</p>
       {:else}
-        <p>Couleur absente de la légende publiée. Règle : <span class="indispo">{NON_DISPO}</span>.</p>
+        {@const cle = selection.type === 'mot' ? `${selection.mot.v}:${selection.mot.i}` : ''}
+        {@const possibles = reglesTajwid.regles.filter((r) => r.couleurs.includes(f.famille!) && r.desc)}
+        {@const citees = possibles.filter((r) => r.exemples.some((e) => e.cle === cle))}
+        <p><strong>{NOMS[f.famille]}</strong></p>
+        {#if citees.length}
+          <p><small>Ce mot est cité en exemple pour :</small></p>
+          {#each citees as r (r.id)}{@render detail(r)}{/each}
+        {/if}
+        <details>
+          <summary>{citees.length ? 'Autres règles' : 'Règles'} possibles pour cette couleur ({possibles.length - citees.length})</summary>
+          {#if !citees.length}<p><small>Une même couleur peut correspondre à plusieurs règles : l'application ne sait pas laquelle s'applique à ce mot précis. Vérifie avec un enseignant.</small></p>{/if}
+          {#each possibles.filter((r) => !citees.includes(r)) as r (r.id)}{@render detail(r)}{/each}
+        </details>
       {/if}
     </div>
+  </div>
+{/snippet}
+
+{#snippet detail(r: RegleTajwid)}
+  <div class="extrait">
+    <p><strong>{r.nom}</strong></p>
+    <p>{r.desc}{r.tronque ? '… ' : ''}{#if r.tronque}<small>(texte coupé dans la source)</small>{/if}</p>
+    {#if r.exemples.length}<p><small>Exemples :</small> {#each r.exemples as e}<button class="ex" onclick={() => voir(e.cle, e.page)}>{e.cle}</button>{/each}</p>{/if}
   </div>
 {/snippet}
 
@@ -112,7 +120,7 @@
       {/each}
     {/if}
     {#if etat.mode === 'tajwid' && variante}
-      <p class="limite"><small>Le nom d'une règle n'est donné que si la couleur de la police est exactement celle de la légende de Quran Foundation. Cela ne remplace pas un enseignant.</small></p>
+      <p class="limite"><small>Règles : {reglesTajwid?.source.mention ?? NON_DISPO}. Fiabilité non vérifiée. Cela ne remplace pas un enseignant.</small></p>
     {/if}
   {/if}
 </div>
@@ -130,8 +138,8 @@
   .pastille { flex: none; width: 1.4rem; height: 1.4rem; border-radius: 50%; border: 1px solid var(--bord); margin-top: .2rem; }
   .glyphe { flex: none; font-size: 1.8rem; width: 2rem; text-align: center; line-height: 1.3; }
   .extrait { margin: .4rem 0 .2rem; }
-  .original { margin: 0 0 .3rem; font-size: .85rem; color: var(--discret); }
-  .original p { direction: ltr; }
+  .ex { min-height: 36px; padding: .1rem .5rem; margin-right: .3rem; color: var(--accent); text-decoration: underline; background: none; border: 0; font: inherit; }
+  summary { cursor: pointer; min-height: 36px; }
   .limite { margin-top: .8rem; }
   small { color: var(--discret); }
 </style>

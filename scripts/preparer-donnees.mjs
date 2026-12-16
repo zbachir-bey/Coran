@@ -62,7 +62,7 @@ await ecrireJson('sourates.json', chapters.map((c) => ({
 })));
 await ecrireJson('juz.json', [...premierePageJuz.entries()].sort((a, b) => a[0] - b[0]).map(([id, page]) => ({ id, nom: `Juz ${id}`, page })));
 await preparerTajwid({ racine, brut, sortie, lireJson, ecrireJson, echec });
-await preparerRegles({ racine, brut, ecrireJson, echec, manifeste });
+await preparerRegles({ racine, sortie, ecrireJson, echec });
 // Traduction Hamidullah (QUL 227) : fichier importé à la main (voir importer-traduction.mjs), absent tant que non fourni.
 let hamidullah = null, md5Hamidullah = '';
 try {
@@ -84,6 +84,11 @@ await ecrireJson('sources.json', {
     usage: 'Nom de la règle affiché au clic sur une partie colorée (mode Tajwid), en anglais comme dans la source',
     licence: 'Documentation de Quran Foundation', version: 'relevé du 15/12/2026 (sources/locales/legende-tajwid-qf.json)',
     mention: 'Légende publiée sur api-docs.quran.foundation (page « Font rendering »). Tableau recopié sans modification.',
+  }, {
+    id: 'regles-tajwid-mawaqit', nom: 'Règles du tajwid : texte du panneau « Règles du Tajwid » de l\'application Mawaqit (captures d\'écran)',
+    usage: 'Nom, explication et exemples des règles, au clic sur une couleur du mode Tajwid',
+    licence: 'Non vérifiée : auteur du texte non identifié ; transcription faite à partir de captures fournies par patrick', version: 'captures du 15/12/2026 (sources/locales/regles-tajwid-mawaqit.json)',
+    mention: 'D\'après l\'application Mawaqit (captures d\'écran, auteur non identifié). Fiabilité non vérifiée ; voir docs/decisions.md.',
   }, ...(hamidullah ? [{
     id: 'hamidullah', nom: 'Traduction du sens des versets : Muhammad Hamidullah, révision du Complexe du Roi Fahd (2000)',
     usage: 'Traduction française, verset par verset', licence: 'Non encore confirmée par QUL (autorisation demandée)',

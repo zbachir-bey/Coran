@@ -5,6 +5,7 @@
   import Marques from './components/Marques.svelte';
   import Reglages from './components/Reglages.svelte';
   import Sources from './components/Sources.svelte';
+  import Regles from './components/Regles.svelte';
 
   $effect(() => { document.documentElement.dataset.theme = etat.theme === 'sombre' ? 'sombre' : ''; });
   etat.charger();
@@ -18,12 +19,14 @@
       {#if route.chemin === '/marques'}<Marques />
       {:else if route.chemin === '/reglages'}<Reglages />
       {:else if route.chemin === '/sources'}<Sources />
+      {:else if route.chemin === '/regles'}<Regles />
       {:else}<Lecture page={pageCourante} />{/if}
     </main>
     <nav aria-label="Navigation principale">
-      <a href="#/" class:actif={!['/marques','/reglages','/sources'].includes(route.chemin)}>Lecture</a>
+      <a href="#/" class:actif={!['/marques','/reglages','/sources','/regles'].includes(route.chemin)}>Lecture</a>
       <a href="#/marques" class:actif={route.chemin === '/marques'}>Marque-pages</a>
       <a href="#/reglages" class:actif={route.chemin === '/reglages'}>Réglages</a>
+      <a href="#/regles" class:actif={route.chemin === '/regles'}>Règles</a>
       <a href="#/sources" class:actif={route.chemin === '/sources'}>Sources</a>
     </nav>
   </div>
