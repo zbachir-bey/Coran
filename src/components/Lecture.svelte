@@ -4,6 +4,7 @@
   import Navigation from './Navigation.svelte';
   import PageMushaf from './PageMushaf.svelte';
   import PageVersets from './PageVersets.svelte';
+  import PageLivre from './PageLivre.svelte';
   import InfoMot from './InfoMot.svelte';
   import Legende from './Legende.svelte';
   import type { Selection } from '../lib/selection';
@@ -47,15 +48,16 @@
     </span>
     <button class:actif={etat.affichage === 'mushaf'} onclick={() => etat.changerAffichage('mushaf')}>Mushaf</button>
     <button class:actif={etat.affichage === 'verset'} onclick={() => etat.changerAffichage('verset')}>Arabe + français</button>
+    <button class:actif={etat.affichage === 'livre'} onclick={() => etat.changerAffichage('livre')}>Livre (Tawbah)</button>
     <button aria-pressed={etat.estMarquee(page)} onclick={() => etat.basculerMarque(page)}>
       {etat.estMarquee(page) ? '★ Marquée' : '☆ Marquer'}
     </button>
   </div>
 </header>
-{#if etat.mode === 'tajwid' && etat.affichage === 'mushaf'}<Legende />{/if}
+{#if etat.mode === 'tajwid' && etat.affichage !== 'verset'}<Legende />{/if}
 
 <section class="corps" class:avec-feuille={selection}>
-  {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} />{/if}
+  {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} />{/if}
 </section>
 
 {#if selection}<InfoMot {selection} onfermer={() => (selection = null)} />{/if}

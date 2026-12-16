@@ -1,0 +1,19 @@
+{
+  "titre": "Le Coran et la traduction du sens de ses versets",
+  "editeur": "Éditions Tawbah",
+  "edition": "4e édition, 2022",
+  "isbn": "978-2-916457-38-3",
+  "traduction": "Nabil Aliouane",
+  "revision": "Rachid Ouzzi",
+  "relecture": "Idriss Nlate",
+  "pdf": {
+    "sha256": "a4d9d80a7a10a4d40e07634d4e44ab9e29e9685aa15be9bdb8108b6edd024bf6",
+    "pages": 1326
+  },
+  "rendu": {
+    "dpi": 130,
+    "format": "WebP gris, qualité 40",
+    "page_pdf": "84 + 2n"
+  },
+  "date": "2026-12-16"
+}

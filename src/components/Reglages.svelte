@@ -1,8 +1,20 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
   import { toutExporter, toutImporter } from '../lib/db';
+  import { chargerVerifie } from '../lib/donnees';
 
   let message = $state('');
+  let livre = $state('');
+  // Garde toutes les pages du livre sur l'appareil (le service worker conserve chaque image après son contrôle d'empreinte).
+  async function telechargerLivre() {
+    let fait = 0, echecs = 0;
+    const file = Array.from({ length: 604 }, (_, i) => i + 1);
+    livre = 'Téléchargement : 0 / 604';
+    await Promise.all(Array.from({ length: 4 }, async () => {
+      for (let n; (n = file.shift());) { if (!(await chargerVerifie(`tawbah/p${n}.webp`))) echecs++; fait++; if (fait % 10 === 0 || fait === 604) livre = `Téléchargement : ${fait} / 604`; }
+    }));
+    livre = echecs ? `Terminé, mais ${echecs} page(s) n'ont pas pu être vérifiées ou téléchargées. Réessaie.` : 'Les 604 pages du livre sont disponibles hors connexion.';
+  }
   async function exporter() {
     const blob = new Blob([await toutExporter()], { type: 'application/json' });
     const a = document.createElement('a');
@@ -26,6 +38,10 @@
     <button class:actif={etat.theme === 'clair'} onclick={() => etat.changerTheme('clair')}>Clair</button>
     <button class:actif={etat.theme === 'sombre'} onclick={() => etat.changerTheme('sombre')}>Sombre</button>
   </div>
+  <h2>Livre Tawbah hors connexion</h2>
+  <p>Télécharge toutes les pages du livre (environ 57 Mo) pour les lire sans réseau. Sur iPhone, installe d'abord l'application sur l'écran d'accueil.</p>
+  <div class="ligne"><button onclick={telechargerLivre}>Télécharger le livre</button></div>
+  {#if livre}<p role="status">{livre}</p>{/if}
   <h2>Mes données</h2>
   <p>Tout reste sur cet appareil. Exporte un fichier pour sauvegarder ou changer d'appareil.</p>
   <div class="ligne">

@@ -116,3 +116,20 @@ export type ReglesTajwid = {
   regles: RegleTajwid[];
 };
 export const chargerReglesTajwid = () => chargerJson<ReglesTajwid>('regles-tajwid.json');
+
+/** Tafsir (Résumé de l'Exégèse du noble Coran, QuranEnc) : texte de chaque verset, tel quel. */
+export const chargerTafsirMokhtasar = () => chargerJson<Record<string, string>>('tafsir/mokhtasar.json');
+/** Traduction Noor International (QuranEnc) : texte avec marqueurs [n] et notes numérotées, tels quels. */
+export type VersetNoor = { t: string; n?: { k: string; t: string }[] };
+export const chargerNoor = () => chargerJson<Record<string, VersetNoor>>('tafsir/noor.json');
+
+/** Page française du livre Tawbah (image), vérifiée par son empreinte puis servie sous forme d'adresse locale. */
+const imagesLivre = new Map<number, Promise<string | null>>();
+export function imageLivre(n: number): Promise<string | null> {
+  let p = imagesLivre.get(n);
+  if (!p) {
+    p = chargerVerifie(`tawbah/p${n}.webp`).then((buf) => (buf ? URL.createObjectURL(new Blob([buf], { type: 'image/webp' })) : null));
+    imagesLivre.set(n, p);
+  }
+  return p;
+}

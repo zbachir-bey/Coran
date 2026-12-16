@@ -1,7 +1,7 @@
 import { lire, ecrire } from './db';
 
 export type Theme = 'clair' | 'sombre';
-export type Affichage = 'mushaf' | 'verset';
+export type Affichage = 'mushaf' | 'verset' | 'livre';
 export type Mode = 'lecture' | 'tajwid';
 export type Marque = { page: number; verset?: string; date: number };
 
@@ -18,7 +18,7 @@ class Etat {
     const reglages = await lire<{ theme?: Theme; affichage?: Affichage; mode?: Mode; couleurInconnu?: string }>('reglages', {});
     if (reglages.theme) this.theme = reglages.theme;
     else if (matchMedia('(prefers-color-scheme: dark)').matches) this.theme = 'sombre';
-    if (reglages.affichage) this.affichage = reglages.affichage;
+    if (reglages.affichage === 'mushaf' || reglages.affichage === 'verset' || reglages.affichage === 'livre') this.affichage = reglages.affichage;
     if (reglages.mode === 'tajwid') this.mode = 'tajwid';
     if (reglages.couleurInconnu) this.couleurInconnu = reglages.couleurInconnu;
     this.marques = await lire<Marque[]>('marques', []);
