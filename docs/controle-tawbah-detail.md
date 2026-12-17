@@ -1,3989 +1,4604 @@
 # Passages douteux du texte Tawbah (à relire sur l'image de la page)
 
-Format : verset ou note, page du livre (= page du mushaf), raison.
+Format : verset ou note, page du livre (= page du mushaf), raison. La liste illustrée (texte lu à côté de l'image) est dans `relecture-tawbah/`.
 
 ## Versets
 
-- 1:1 (p. 1) : texte vide
-- 1:3 (p. 1) : mots inconnus : 2Au
-- 1:5 (p. 1) : numéro de verset non lu ; mots inconnus : s
-- 1:6 (p. 1) : numéro de verset non lu ; texte vide
-- 1:7 (p. 1) : numéro de verset non lu ; texte vide
-- 2:1 (p. 2) : mots inconnus : Lâm, Mîm
-- 2:6 (p. 3) : mots inconnus : s, c, e
-- 2:13 (p. 3) : mots inconnus : d'esprit?»Ce
-- 2:24 (p. 4) : mots inconnus : redoutez!'Enfer
-- 2:26 (p. 5) : numéro de verset non lu
-- 2:27 (p. 5) : numéro de verset non lu ; texte vide
-- 2:28 (p. 5) : numéro de verset non lu ; texte vide
-- 2:29 (p. 5) : numéro de verset non lu ; texte vide
-- 2:30 (p. 6) : mots inconnus : J, e
-- 2:31 (p. 6) : mots inconnus : Âdam
-- 2:33 (p. 6) : mots inconnus : dissimulez?s
-- 2:34 (p. 6) : mots inconnus : d
-- 2:37 (p. 6) : mots inconnus : paroles'0
-- 2:43 (p. 7) : mots inconnus : zakat
-- 2:44 (p. 7) : mots inconnus : Êtesvous
-- 2:51 (p. 8) : mots inconnus : Moïse(Mûsâ
-- 2:54 (p. 8) : mots inconnus : entretuant
-- 2:67 (p. 10) : mots inconnus : d
-- 2:68 (p. 10) : mots inconnus : c
-- 2:69 (p. 10) : mots inconnus : c
-- 2:70 (p. 11) : mots inconnus : n
-- 2:72 (p. 11) : mots inconnus : d'Allahs
-- 2:73 (p. 11) : numéro de verset non lu
-- 2:74 (p. 11) : numéro de verset non lu ; texte vide
-- 2:75 (p. 11) : numéro de verset non lu ; texte vide
-- 2:76 (p. 11) : numéro de verset non lu ; texte vide
-- 2:81 (p. 12) : mots inconnus : de!'Enfer
-- 2:83 (p. 12) : mots inconnus : zakat
-- 2:84 (p. 13) : mots inconnus : d, e, n, entretuer
-- 2:85 (p. 13) : mots inconnus : entretuez, n
-- 2:96 (p. 15) : mots inconnus : connait
-- 2:102 (p. 16) : mots inconnus : c, e, d, u, l, Hârût
-- 2:103 (p. 16) : mots inconnus : d
-- 2:104 (p. 16) : numéro de verset non lu ; mots inconnus : Regardenous, 1os, n
-- 2:105 (p. 16) : numéro de verset non lu ; texte vide
-- 2:106 (p. 17) : mots inconnus : u, n
-- 2:111 (p. 17) : mots inconnus : zakat, connait, agissements.'0, Ill
-- 2:113 (p. 18) : mots inconnus : e, t
-- 2:116 (p. 18) : mots inconnus : réservé.s
-- 2:117 (p. 18) : mots inconnus : m, I, ll
-- 2:118 (p. 18) : mots inconnus : parle-t-Il, adresse-t-Il
-- 2:119 (p. 18) : mots inconnus : contre!'Enfer, Fournaise.'3
-- 2:124 (p. 19) : mots inconnus : lorsqu'Abraham(lbrâhîm
-- 2:125 (p. 19) : mots inconnus : 12s, kacbah, circumambulations
-- 2:127 (p. 20) : numéro de verset non lu ; mots inconnus : l'Audient, 12a, 11s
-- 2:128 (p. 20) : numéro de verset non lu ; texte vide
-- 2:129 (p. 20) : numéro de verset non lu ; texte vide
-- 2:132 (p. 20) : mots inconnus : Yac, qûb
-- 2:133 (p. 20) : mots inconnus : Qu'adorerezvous
-- 2:137 (p. 21) : mots inconnus : l'Audient
-- 2:140 (p. 21) : numéro de verset non lu ; mots inconnus : Abû, Âliyah, al-asbât, 1ibghah, J:i.:i, badal
-- 2:141 (p. 21) : numéro de verset non lu ; texte vide
-- 2:142 (p. 22) : mots inconnus : d, e, l, Répondsleur
-- 2:152 (p. 23) : numéro de verset non lu
-- 2:153 (p. 23) : numéro de verset non lu ; texte vide
-- 2:158 (p. 24) : mots inconnus : âafâ, Marwah, umrah, oeuvre
-- 2:164 (p. 25) : mots inconnus : L, d, e
-- 2:175 (p. 26) : mots inconnus : de]!'Enfer
-- 2:177 (p. 27) : mots inconnus : L, e, l, o, u, quelqu'amour
-- 2:178 (p. 27) : mots inconnus : s
-- 2:186 (p. 28) : mots inconnus : sincèrementl
-- 2:187 (p. 29) : mots inconnus : I, l
-- 2:188 (p. 29) : numéro de verset non lu
-- 2:189 (p. 29) : numéro de verset non lu ; texte vide
-- 2:191 (p. 30) : mots inconnus : o, ù
-- 2:196 (p. 30) : mots inconnus : umra
-- 2:197 (p. 31) : mots inconnus : l
-- 2:199 (p. 31) : mots inconnus : d
-- 2:200 (p. 31) : mots inconnus : d, l
-- 2:203 (p. 32) : mots inconnus : d, e, s, c
-- 2:206 (p. 32) : numéro de verset non lu ; mots inconnus : l, d, c
-- 2:207 (p. 32) : numéro de verset non lu ; texte vide
-- 2:208 (p. 32) : numéro de verset non lu ; texte vide
-- 2:209 (p. 32) : numéro de verset non lu ; texte vide
-- 2:210 (p. 32) : numéro de verset non lu ; texte vide
-- 2:213 (p. 33) : mots inconnus : contre!'Enfer
-- 2:216 (p. 34) : mots inconnus : 21s
-- 2:218 (p. 34) : numéro de verset non lu
-- 2:219 (p. 34) : numéro de verset non lu ; texte vide
-- 2:220 (p. 35) : mots inconnus : Répondsleur
-- 2:225 (p. 36) : numéro de verset non lu ; mots inconnus : l, I, 22s, pardonneuret, 11a
-- 2:226 (p. 36) : numéro de verset non lu ; texte vide
-- 2:227 (p. 36) : numéro de verset non lu ; texte vide
-- 2:228 (p. 36) : numéro de verset non lu ; texte vide
-- 2:229 (p. 36) : numéro de verset non lu ; texte vide
-- 2:230 (p. 36) : numéro de verset non lu ; texte vide
-- 2:235 (p. 38) : mots inconnus : 1'expiration
-- 2:244 (p. 39) : mots inconnus : d
-- 2:245 (p. 39) : mots inconnus : Al-Barr, Alî, t, Lorsqu'lbn, i, l
-- 2:246 (p. 40) : mots inconnus : N, d
-- 2:247 (p. 40) : mots inconnus : âlût, d
-- 2:248 (p. 40) : mots inconnus : Hârûn
-- 2:249 (p. 41) : mots inconnus : Jâlût
-- 2:251 (p. 41) : numéro de verset non lu
-- 2:252 (p. 41) : numéro de verset non lu ; texte vide
-- 2:253 (p. 42) : mots inconnus : entretués
-- 2:257 (p. 43) : mots inconnus : l, I, à!'Enfer
-- 2:259 (p. 43) : mots inconnus : fera-t-elle
-- 2:265 (p. 45) : mots inconnus : connait
-- 2:275 (p. 47) : mots inconnus : s, e, u, d, à!'Enfer
-- 2:277 (p. 47) : mots inconnus : zakat
-- 2:283 (p. 49) : mots inconnus : d, e, connait
-- 3:1 (p. 50) : mots inconnus : d, Lâm, Mîm
-- 3:2 (p. 50) : mots inconnus : n, d
-- 3:3 (p. 50) : mots inconnus : l
-- 3:5 (p. 50) : mots inconnus : d
-- 3:6 (p. 50) : mots inconnus : s, d
-- 3:7 (p. 50) : numéro de verset non lu ; mots inconnus : l, d
-- 3:8 (p. 50) : numéro de verset non lu ; texte vide
-- 3:9 (p. 50) : numéro de verset non lu ; texte vide
-- 3:15 (p. 51) : mots inconnus : jahannam, de!'Enfer, juhmah, al-mihâd, qurayshites, qintâr)l
-- 3:16 (p. 52) : mots inconnus : protègenous
-- 3:20 (p. 52) : mots inconnus : concernant!'Unicité, t
-- 3:23 (p. 53) : mots inconnus : FAM, I, LL, E, DîMRAN
-- 3:25 (p. 53) : mots inconnus : sera-t-il
-- 3:26 (p. 53) : numéro de verset non lu
-- 3:27 (p. 53) : numéro de verset non lu ; texte vide
-- 3:28 (p. 53) : numéro de verset non lu ; texte vide
-- 3:29 (p. 53) : numéro de verset non lu ; texte vide
-- 3:33 (p. 54) : mots inconnus : d'Imran
-- 3:35 (p. 54) : mots inconnus : d'Imran
-- 3:36 (p. 54) : numéro de verset non lu ; mots inconnus : Zakariyyâ
-- 3:37 (p. 54) : numéro de verset non lu ; texte vide
-- 3:39 (p. 55) : mots inconnus : confirmateur, d
-- 3:43 (p. 55) : mots inconnus : t
-- 3:48 (p. 56) : mots inconnus : et!'Évangiles
-- 3:56 (p. 57) : mots inconnus : secours.s
-- 3:79 (p. 60) : mots inconnus : n
-- 3:83 (p. 60) : mots inconnus : c, 0kG:i, rabbâniyyûn, sousentendu, fâsiq
-- 3:96 (p. 62) : mots inconnus : Bakkah
-- 3:97 (p. 62) : mots inconnus : C, l
-- 3:99 (p. 62) : mots inconnus : n
-- 3:103 (p. 63) : mots inconnus : coeurs, de!'Enfer
-- 3:107 (p. 63) : numéro de verset non lu ; mots inconnus : 10e
-- 3:108 (p. 63) : numéro de verset non lu ; texte vide
-- 3:110 (p. 64) : mots inconnus : m
-- 3:113 (p. 64) : numéro de verset non lu ; mots inconnus : m
-- 3:114 (p. 64) : numéro de verset non lu ; texte vide
-- 3:115 (p. 64) : numéro de verset non lu ; texte vide
-- 3:116 (p. 65) : mots inconnus : à!'Enfer
-- 3:122 (p. 66) : mots inconnus : c
-- 3:126 (p. 66) : mots inconnus : s
-- 3:127 (p. 66) : mots inconnus : d
-- 3:149 (p. 69) : mots inconnus : mécréancel
-- 3:151 (p. 69) : mots inconnus : sera!'Enfer
-- 3:152 (p. 69) : mots inconnus : d, l
-- 3:153 (p. 69) : mots inconnus : connait, rchers, m, i, rent, Ar-Rahmân
-- 3:154 (p. 70) : mots inconnus : d'euxmêmes, Répondsleur, euxmêmes, étaitdécrétée
-- 3:176 (p. 73) : mots inconnus : m
-- 3:178 (p. 73) : numéro de verset non lu ; mots inconnus : l
-- 3:179 (p. 73) : numéro de verset non lu ; texte vide
-- 3:180 (p. 73) : mots inconnus : connait
-- 3:183 (p. 74) : mots inconnus : Répondsleur
-- 3:185 (p. 74) : mots inconnus : de!'Enfer, ia
-- 3:187 (p. 75) : mots inconnus : Exposezle
-- 3:191 (p. 75) : mots inconnus : de!'Enfer
-- 3:194 (p. 75) : mots inconnus : publ, iquement, q, u, i, d
-- 4:1 (p. 77) : mots inconnus : m, iséricorde
-- 4:2 (p. 77) : mots inconnus : del
-- 4:6 (p. 77) : mots inconnus : an-nisâ, e, l, ssi, n, breuses
-- 4:7 (p. 78) : numéro de verset non lu ; mots inconnus : s, s'inquièteraient
-- 4:8 (p. 78) : numéro de verset non lu ; texte vide
-- 4:9 (p. 78) : numéro de verset non lu ; texte vide
-- 4:11 (p. 78) : mots inconnus : aqrabûn, l9Î, aqârib, d, it, lah
-- 4:15 (p. 80) : mots inconnus : 1s
-- 4:19 (p. 80) : mots inconnus : i, l, s, e, d
-- 4:20 (p. 81) : mots inconnus : c
-- 4:21 (p. 81) : mots inconnus : l
-- 4:22 (p. 81) : mots inconnus : N, c
-- 4:23 (p. 81) : mots inconnus : n
-- 4:32 (p. 83) : mots inconnus : d, I
-- 4:34 (p. 84) : mots inconnus : s
-- 4:36 (p. 84) : mots inconnus : compagnon'0
-- 4:41 (p. 85) : mots inconnus : sera-t-il
-- 4:56 (p. 87) : mots inconnus : de]!'Enfer
-- 4:62 (p. 88) : mots inconnus : sera-t-il
-- 4:63 (p. 88) : mots inconnus : d
-- 4:64 (p. 88) : mots inconnus : d
-- 4:66 (p. 89) : mots inconnus : s'entretuer
-- 4:77 (p. 90) : mots inconnus : zakat
-- 4:78 (p. 90) : mots inconnus : imprenables.s
-- 4:83 (p. 91) : mots inconnus : diffuséel
-- 4:94 (p. 93) : mots inconnus : connait
-- 4:101 (p. 94) : mots inconnus : lective, léga, l, i, m, d
-- 4:106 (p. 96) : mots inconnus : 10s
-- 4:107 (p. 96) : numéro de verset non lu
-- 4:108 (p. 96) : numéro de verset non lu ; texte vide
-- 4:109 (p. 96) : numéro de verset non lu ; texte vide
-- 4:110 (p. 96) : mots inconnus : m
-- 4:112 (p. 96) : numéro de verset non lu
-- 4:113 (p. 96) : numéro de verset non lu ; texte vide
-- 4:114 (p. 97) : mots inconnus : m
-- 4:118 (p. 97) : mots inconnus : altèreront, d'Allah.7»Quiconque
-- 4:119 (p. 97) : numéro de verset non lu
-- 4:120 (p. 97) : numéro de verset non lu ; texte vide
-- 4:121 (p. 97) : numéro de verset non lu ; texte vide
-- 4:122 (p. 98) : mots inconnus : m
-- 4:125 (p. 98) : numéro de verset non lu ; mots inconnus : 11s
-- 4:126 (p. 98) : numéro de verset non lu ; texte vide
-- 4:127 (p. 98) : numéro de verset non lu ; texte vide
-- 4:128 (p. 99) : numéro de verset non lu ; mots inconnus : 12a
-- 4:129 (p. 99) : numéro de verset non lu ; texte vide
-- 4:133 (p. 99) : mots inconnus : S'Ii
-- 4:135 (p. 100) : mots inconnus : d, témoigners
-- 4:145 (p. 101) : mots inconnus : de!'Enfer
-- 4:149 (p. 102) : mots inconnus : omnipotent.i
-- 4:162 (p. 103) : mots inconnus : zakat
-- 4:165 (p. 104) : mots inconnus : contre!'Enfer
-- 4:169 (p. 104) : mots inconnus : vers!'Enfer
-- 4:173 (p. 105) : mots inconnus : surcroit
+- 1:1 (p. 1) : « 2Au » : chiffre collé à des lettres
+- 1:5 (p. 1) : « nousimploronsl’aide. » : mot absent du dictionnaire
+- 1:6 (p. 1) : « Guide-noussur » : mot absent du dictionnaire
+- 2:1 (p. 2) : « Läm. » : mot absent du dictionnaire ; « Mim. » : mot absent du dictionnaire
+- 2:2 (p. 2) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; délimitation : numéro de verset non lu
+- 2:3 (p. 2) : texte vide ; délimitation : numéro de verset non lu
+- 2:4 (p. 2) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 2:6 (p. 3) : « mécréancel], » : mot absent du dictionnaire ; autre lecture : « mécréance), »
+- 2:9 (p. 3) : « àtromper » : mot absent du dictionnaire ; autre lecture : « atromper » ; « netrompent » : mot absent du dictionnaire
+- 2:15 (p. 3) : « Allahquisemoqued’eux » : mot absent du dictionnaire ; « leurtrans-gression » : mot absent du dictionnaire
+- 2:17 (p. 4) : « 1711s » : chiffre collé à des lettres ; « ne » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:18 (p. 4) : « Sourds,muets, » : mot absent du dictionnaire
+- 2:22 (p. 4) : « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:25 (p. 5) : « cetteressemblance » : mot absent du dictionnaire
+- 2:26 (p. 5) : « mécréantsé, » : mot absent du dictionnaire ; autre lecture : « mécréantssf, »
+- 2:29 (p. 5) : « occupé'° » : mot absent du dictionnaire
+- 2:30 (p. 6) : « s0[Mentionne, » : chiffre collé à des lettres
+- 2:31 (p. 6) : « Ilapprit » : mot absent du dictionnaire ; « (Âdam) » : mot absent du dictionnaire
+- 2:34 (p. 6) : « prostemèrent » : mot absent du dictionnaire ; autre lecture : « prosternèrent » ; « d’Iblîs » : mot absent du dictionnaire
+- 2:36 (p. 6) : « Satanlesfitfauter » : mot absent du dictionnaire
+- 2:40 (p. 7) : « miené, » : mot absent du dictionnaire
+- 2:43 (p. 7) : « quis’inclinent. » : mot absent du dictionnaire
+- 2:47 (p. 7) : « aicomblés', » : mot absent du dictionnaire ; « peuples[de » : mot absent du dictionnaire
+- 2:51 (p. 8) : « Nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « (Mûsà) » : mot absent du dictionnaire
+- 2:54 (p. 8) : « entretuant, » : mot absent du dictionnaire ; autre lecture : « entretuants, »
+- 2:56 (p. 8) : « Nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « que » : mots collés séparés (trois mots ou plus) : à vérifier ; « vous » : deux lectures différentes : « vous » / « quevoussoyezreconnaissants. » ; « soyez » : deux lectures différentes : « soyez » / « quevoussoyezreconnaissants. » ; « reconnaissants. » : deux lectures différentes : « reconnaissants. » / « quevoussoyezreconnaissants. »
+- 2:58 (p. 9) : « 58[Rappelez-vous], » : chiffre collé à des lettres ; « cité’, » : deux lectures différentes : « cité’, » / « cité, »
+- 2:59 (p. 9) : « d’autres: » : deux lectures différentes : « d’autres: » / « d’autresi, » ; « fimes » : mot absent du dictionnaire
+- 2:60 (p. 9) : « enjaillirent, » : mot absent du dictionnaire
+- 2:61 (p. 9) : « quand » : deux lectures différentes : « quand » / « quanc » ; « vous » : deux lectures différentes : « vous » / « vou » ; « avoirreniéles » : mot absent du dictionnaire
+- 2:63 (p. 10) : « élevé » : deux lectures différentes : « élevé » / « elevé » ; « a » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:66 (p. 10) : « fimes » : mot absent du dictionnaire
+- 2:67 (p. 10) : « impudents!'°» » : mot absent du dictionnaire
+- 2:68 (p. 10) : « jeune‘, » : mot absent du dictionnaire
+- 2:73 (p. 11) : « victime » : mots collés séparés (trois mots ou plus) : à vérifier ; « »AinsiAllah » : mot absent du dictionnaire ; « vousraisonniez. » : mot absent du dictionnaire
+- 2:74 (p. 11) : « encore, » : deux lectures différentes : « encore, » / « encorei, » ; « Allah » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 2:76 (p. 11) : « seretrouvententreeux, » : mot absent du dictionnaire
+- 2:77 (p. 12) : « n » : lettre isolée
+- 2:79 (p. 12) : « d’eux-mêmeslelivre » : mot absent du dictionnaire ; « présententcomme » : mot absent du dictionnaire
+- 2:83 (p. 12) : « etlesnécessiteux, » : mot absent du dictionnaire
+- 2:84 (p. 13) : « 84[Rappelez-vous], » : chiffre collé à des lettres
+- 2:85 (p. 13) : « entretuez, » : mot absent du dictionnaire
+- 2:87 (p. 13) : « (‘Îsâ » : mot absent du dictionnaire ; autre lecture : « (cIsä »
+- 2:96 (p. 15) : « connait » : mot absent du dictionnaire
+- 2:101 (p. 15) : « Et » : mots collés séparés (trois mots ou plus) : à vérifier ; « |! » : lettre isolée
+- 2:102 (p. 16) : « (Sulaymän) » : mot absent du dictionnaire ; « Härût » : mot absent du dictionnaire ; autre lecture : « Harût » ; « Mârût. » : mot absent du dictionnaire ; autre lecture : « Marût. » ; « dansl’au-delà. » : mot absent du dictionnaire ; autre lecture : « dans/l’au-delà » ; « Allah], » : deux lectures différentes : « Allah], » / « Allah}, »
+- 2:106 (p. 17) : « par » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:108 (p. 17) : «  Vousvoulez » : mot absent du dictionnaire
+- 2:109 (p. 17) : « Passezoutreet » : mot absent du dictionnaire ; « cas,jusqu’àce » : mot absent du dictionnaire ; autre lecture : « cas,jusqu’ace » ; « Allah » : deux lectures différentes : « Allah » / « Allahestomnipotent. » ; « omnipotent. » : deux lectures différentes : « omnipotent. » / « Allahestomnipotent. »
+- 2:110 (p. 17) : « Observez » : mots collés séparés (trois mots ou plus) : à vérifier ; « lazakat » : mot absent du dictionnaire ; « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « connait » : mot absent du dictionnaire
+- 2:113 (p. 18) : « alorsquelesunset » : mot absent du dictionnaire ; « autreslisent » : mot absent du dictionnaire
+- 2:115 (p. 18) : « d’Allahest » : mot absent du dictionnaire
+- 2:117 (p. 18) : «  Créateur'° » : mot absent du dictionnaire
+- 2:119 (p. 18) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:121 (p. 19) : « réellement, » : deux lectures différentes : « réellement, » / « réellement3, »
+- 2:123 (p. 19) : «  Craïignez » : mot absent du dictionnaire ; autre lecture : « Craignez » ; « niintercession, » : mot absent du dictionnaire
+- 2:124 (p. 19) : « Muhammadi,] » : mot absent du dictionnaire ; autre lecture : « Muhammad,] » ; « (Ibrâhîm) » : mot absent du dictionnaire ; autre lecture : « (fbrähim) »
+- 2:125 (p. 19) : « (Ismâ‘il) » : mot absent du dictionnaire ; autre lecture : « (Isma‘il) » ; « circumambulations, » : mot absent du dictionnaire
+- 2:129 (p. 20) : « Sagesseï, » : mot absent du dictionnaire
+- 2:131 (p. 20) : «  [Rappelle-leur] » : mot absent du dictionnaire
+- 2:132 (p. 20) : « (Ya‘qûb) » : mot absent du dictionnaire
+- 2:134 (p. 20) : « acquisi, » : mot absent du dictionnaire ; autre lecture : « acquisf, »
+- 2:136 (p. 21) : « sommes » : deux lectures différentes : « sommes » / « SOMMES »
+- 2:137 (p. 21) : « vôtre,c’est » : mot absent du dictionnaire ; « s’ilss’endétournent, » : mot absent du dictionnaire
+- 2:140 (p. 21) : « d’Allahé, » : mot absent du dictionnaire
+- 2:141 (p. 21) : « Abû-I-Âliyah » : mot absent du dictionnaire ; autre lecture : « Abü-I-<Âliyah » ; « (LL:VI, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-asbât) » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire ; « (àzis, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « sibghah) » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] » ; « (J3, » : chiffre collé à des lettres ; « Al-Hasan » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « Al-Basrî » : mot absent du dictionnaire
+- 2:142 (p. 22) : « (Qibla) » : mot absent du dictionnaire
+- 2:143 (p. 22) : « tut’orientais » : mot absent du dictionnaire
+- 2:145 (p. 22) : « quelquepreuve » : mot absent du dictionnaire
+- 2:151 (p. 23) : « Sagesse‘, » : mot absent du dictionnaire ; autre lecture : « sagesse, » ; « vousignoriez. » : mot absent du dictionnaire
+- 2:155 (p. 24) : « faisbonneannonce » : mot absent du dictionnaire
+- 2:156 (p. 24) : « lorsqu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:158 (p. 24) : « Safà » : mot absent du dictionnaire ; « Marwah » : mot absent du dictionnaire ; « ‘umrah » : mot absent du dictionnaire
+- 2:159 (p. 24) : « quimaudissent. » : mot absent du dictionnaire
+- 2:164 (p. 25) : « lesnuagesassujettis » : mot absent du dictionnaire ; « cieletlaterre;ilest » : mot absent du dictionnaire
+- 2:167 (p. 25) : «  Lessuiveursdiront » : mot absent du dictionnaire ; « AinsiAllahleurmontreraleurs » : mot absent du dictionnaire
+- 2:168 (p. 25) : « Satan, » : deux lectures différentes : « Satan, » / « Satan’, »
+- 2:170 (p. 26) : « »[Disent-ils]ceci » : mot absent du dictionnaire
+- 2:171 (p. 26) : « neraisonnent » : mot absent du dictionnaire
+- 2:173 (p. 26) : « nitransgressers, » : mot absent du dictionnaire
+- 2:176 (p. 26) : « rétribution|, » : mot absent du dictionnaire ; « vérité’, » : deux lectures différentes : « vérité’, » / « vérité!o, »
+- 2:177 (p. 27) : « Levant » : mots collés séparés (trois mots ou plus) : à vérifier ; « quel » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:180 (p. 27) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « prochesparents.C’est » : mot absent du dictionnaire
+- 2:185 (p. 28) : « dedistinguer[le » : mot absent du dictionnaire ; « manqués], » : deux lectures différentes : « manqués], » / « manqués]|, » ; « adoration|, » : mot absent du dictionnaire
+- 2:187 (p. 29) : « retraite » : deux lectures différentes : « retraite » / « uneretraite » ; « Tellessont » : mot absent du dictionnaire
+- 2:189 (p. 29) : « les » : mots collés séparés (trois mots ou plus) : à vérifier ; « rentrerchez » : mot absent du dictionnaire ; « l'arrière » : deux lectures différentes : « l'arrière » / « l'arriere »
+- 2:190 (p. 29) : « d’Allah;,' » : deux lectures différentes : « d’Allah;,' » / « d'Allah »
+- 2:191 (p. 30) : « o » : lettre isolée
+- 2:194 (p. 30) : « votre » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:196 (p. 30) : « la‘umra. » : mot absent du dictionnaire ; « [selibèrede » : mot absent du dictionnaire ; « ‘umra, » : mot absent du dictionnaire ; « S’ » : lettre isolée
+- 2:198 (p. 31) : «  Vousnecommettez » : mot absent du dictionnaire ; « “Arafât, » : mot absent du dictionnaire ; autre lecture : « CArafàt, »
+- 2:199 (p. 31) : « déferlents, » : mot absent du dictionnaire
+- 2:200 (p. 31) : « mentionnezAllahcomme » : mot absent du dictionnaire
+- 2:201 (p. 31) : « Et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:205 (p. 32) : « tournele » : mot absent du dictionnaire ; « etbétails, » : mot absent du dictionnaire
+- 2:206 (p. 32) : « Lorsqu’onlui » : mot absent du dictionnaire ; « «CrainsAllah! » : mot absent du dictionnaire
+- 2:208 (p. 32) : « car » : mots collés séparés (trois mots ou plus) : à vérifier ; « ennemi » : deux lectures différentes : « ennemi » / « unennemi »
+- 2:212 (p. 33) : «  Onaenjolivé » : mot absent du dictionnaire
+- 2:214 (p. 33) : « Vous » : deux lectures différentes : « Vous » / « vous » ; « pensezplutôtentrer » : mot absent du dictionnaire
+- 2:216 (p. 34) : « vousaimiezune » : mot absent du dictionnaire ; « savez » : deux lectures différentes : « savez » / « Savez »
+- 2:217 (p. 34) : « l’au-delàÿ, » : mot absent du dictionnaire ; autre lecture : « l'au-delà, »
+- 2:219 (p. 34) : « Is » : mot absent du dictionnaire
+- 2:220 (p. 35) : « [parfaite-ment]celuiquicherche » : mot absent du dictionnaire ; « corrompre[lesbiens » : mot absent du dictionnaire ; autre lecture : « corrompre{lesbiens » ; « orphelins]deceluiquichercheà » : mot absent du dictionnaire
+- 2:221 (p. 35) : « l'Enfer, » : deux lectures différentes : « l'Enfer, » / « l’Enfers, »
+- 2:222 (p. 35) : « (pendantcette » : mot absent du dictionnaire ; « commeAllah » : mot absent du dictionnaire
+- 2:223 (p. 35) : « [toutbien]aux » : mot absent du dictionnaire
+- 2:225 (p. 36) : « àlalégère,' » : mot absent du dictionnaire ; « maisIlvous » : mot absent du dictionnaire
+- 2:227 (p. 36) : «  Ets’ilsserésolvent » : mot absent du dictionnaire
+- 2:228 (p. 36) : « périodes!t, » : mot absent du dictionnaire ; autre lecture : « périodes, » ; « si » : mots collés séparés (trois mots ou plus) : à vérifier ; « bienséancef, » : mot absent du dictionnaire
+- 2:229 (p. 36) : « lalibère » : mot absent du dictionnaire ; « vous » : deux lectures différentes : « vous » / « Vous » ; « craignez » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:231 (p. 37) : « d'Allah’, » : deux lectures différentes : « d'Allah’, » / « d'Allah", »
+- 2:234 (p. 38) : « àleslaisserdisposer » : mot absent du dictionnaire ; autre lecture : « aleslaisserdisposer »
+- 2:235 (p. 38) : « ni » : mots collés séparés (trois mots ou plus) : à vérifier ; « d’ » : lettre isolée ; « secrètesé, » : mot absent du dictionnaire ; autre lecture : « secrètes#, »
+- 2:237 (p. 38) : « duquelrepose » : mot absent du dictionnaire
+- 2:238 (p. 39) : « devantAllahavecrecueillement. » : mot absent du dictionnaire
+- 2:239 (p. 39) : « si » : mots collés séparés (trois mots ou plus) : à vérifier ; « vous » : deux lectures différentes : « vous » / « sivouscraignez » ; « craignez » : deux lectures différentes : « craignez » / « sivouscraignez » ; « vousnesaviezpas. » : mot absent du dictionnaire
+- 2:240 (p. 39) : « an,sansles » : mot absent du dictionnaire ; « Etsiellespartent » : mot absent du dictionnaire ; « d’elles-mêmesst, » : mot absent du dictionnaire ; autre lecture : « d’elles-mêmest, »
+- 2:244 (p. 39) : « saittout'° » : mot absent du dictionnaire
+- 2:246 (p. 40) : « afinque » : mot absent du dictionnaire
+- 2:247 (p. 40) : « (Tàlût) » : mot absent du dictionnaire ; autre lecture : « (Tälût) »
+- 2:248 (p. 40) : « Reliquaïire, » : mot absent du dictionnaire ; « (Häârûn), » : mot absent du dictionnaire
+- 2:249 (p. 41) : « maïin » : mot absent du dictionnaire ; « (Jâlût) » : mot absent du dictionnaire ; « | » : lettre isolée
+- 2:250 (p. 41) : « mécréant!l» » : mot absent du dictionnaire ; autre lecture : « mécréant|» »
+- 2:251 (p. 41) : « sagesse’, » : deux lectures différentes : « sagesse’, » / « sagesse*, » ; « luienseignace » : mot absent du dictionnaire ; « qu’Ilvoulut.Si » : mot absent du dictionnaire ; « nerepoussait » : mot absent du dictionnaire ; « maisAllah » : mot absent du dictionnaire ; « enversles » : mot absent du dictionnaire
+- 2:253 (p. 42) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « parlé’, » : deux lectures différentes : « parlé’, » / « parlé!, »
+- 2:256 (p. 42) : « Nullecontrainteen » : mot absent du dictionnaire ; « La » : mots collés séparés (trois mots ou plus) : à vérifier ; « s’ » : lettre isolée ; « Législation]'"° » : mot absent du dictionnaire
+- 2:258 (p. 43) : « del’Orient, » : mot absent du dictionnaire
+- 2:259 (p. 43) : « Ou[n’as-tu » : mot absent du dictionnaire ; « vu]celuiqui, » : mot absent du dictionnaire ; « ruinesf, » : mot absent du dictionnaire ; « ressuscitons]ton » : mot absent du dictionnaire ; « | » : lettre isolée ; « omnipotent.»"° » : mot absent du dictionnaire ; autre lecture : « omnipotent.»'° »
+- 2:260 (p. 44) : « jy » : mot absent du dictionnaire
+- 2:262 (p. 44) : « ni » : mots collés séparés (trois mots ou plus) : à vérifier ; « d’ » : lettre isolée
+- 2:263 (p. 44) : « etIl » : mot absent du dictionnaire
+- 2:265 (p. 45) : « connait » : mot absent du dictionnaire
+- 2:266 (p. 45) : « alorsqu’ilestrattrapé » : mot absent du dictionnaire ; « | » : lettre isolée
+- 2:269 (p. 45) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « quillveut.Celuiquis’est » : mot absent du dictionnaire ; « a » : mots collés séparés (trois mots ou plus) : à vérifier ; « reçu » : deux lectures différentes : « reçu » / « areçuun » ; « raison‘ » : mot absent du dictionnaire ; autre lecture : « raison'° »
+- 2:272 (p. 46) : « soientbien-guidés, » : mot absent du dictionnaire
+- 2:273 (p. 46) : « aïillent] » : mot absent du dictionnaire ; « lesentierd’Allah,nepeuvent » : mot absent du dictionnaire ; « quiignore[leur » : mot absent du dictionnaire ; autre lecture : « quiignore{leur »
+- 2:274 (p. 46) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier ; « cequ’ilsaurontlaissé » : mot absent du dictionnaire
+- 2:275 (p. 47) : « selèveront » : mot absent du dictionnaire ; « demeurerontéternellement. » : mot absent du dictionnaire
+- 2:276 (p. 47) : « aumôûnes. » : mot absent du dictionnaire
+- 2:280 (p. 47) : « mais » : mots collés séparés (trois mots ou plus) : à vérifier
+- 2:282 (p. 48) : « ouimportante, » : mot absent du dictionnaire ; « d’enpréciserl’échéance. » : mot absent du dictionnaire ; « enseignera.'° » : mot absent du dictionnaire
+- 2:283 (p. 49) : « connait » : mot absent du dictionnaire
+- 2:286 (p. 49) : « mal]commis » : mot absent du dictionnaire
+- 3:1 (p. 50) : « Läm. » : mot absent du dictionnaire ; « Miîm. » : mot absent du dictionnaire
+- 3:2 (p. 50) : « il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 3:3 (p. 50) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 3:7 (p. 50) : « cesexhortations]. » : mot absent du dictionnaire
+- 3:9 (p. 50) : « âl‘imrân » : mot absent du dictionnaire ; autre lecture : « alimrân » ; « 2/255. » : chiffre collé à des lettres ; « al-hayy) » : mot absent du dictionnaire ; « al-qayyüm) » : mot absent du dictionnaire ; « al-hayy » : mot absent du dictionnaire ; « al-qayyüm » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; « (J;, » : lettre isolée ; « nazzala) » : mot absent du dictionnaire ; « (Ji, » : mot absent du dictionnaire ; « anzala) » : mot absent du dictionnaire ; « (55:41, » : chiffre collé à des lettres ; « al-furqân) » : mot absent du dictionnaire ; « lshäâq » : mot absent du dictionnaire ; autre lecture : « Ishàäq » ; « Yasär » : mot absent du dictionnaire ; autre lecture : « Yasar » ; « (Kb, » : mot absent du dictionnaire ; autre lecture : « (LL, » ; « al-muhkam) » : mot absent du dictionnaire ; « (&Li2li, » : chiffre collé à des lettres ; « al-mutashäbih), » : mot absent du dictionnaire ; « ta’wfl) » : mot absent du dictionnaire
+- 3:10 (p. 51) : « lecombustible » : mot absent du dictionnaire ; « del’Enfer. » : mot absent du dictionnaire
+- 3:13 (p. 51) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 3:14 (p. 51) : « d’ici-basf, » : mot absent du dictionnaire ; autre lecture : « d’ici-bassé, »
+- 3:18 (p. 52) : « science’, » : deux lectures différentes : « science’, » / « science, »
+- 3:20 (p. 52) : « illettrés'°: » : mot absent du dictionnaire ; « font]Ses » : mot absent du dictionnaire
+- 3:27 (p. 53) : « fais » : mots collés séparés (trois mots ou plus) : à vérifier
+- 3:28 (p. 53) : « alliés'° » : mot absent du dictionnaire
+- 3:30 (p. 54) : « souhaiteraqu’ily » : mot absent du dictionnaire
+- 3:31 (p. 54) : « aimeraet » : mot absent du dictionnaire
+- 3:33 (p. 54) : « d’Abrahameet » : mot absent du dictionnaire ; autre lecture : « d’Abrahamet »
+- 3:37 (p. 54) : « SonSeigneurl’agréa[confor-mément » : mot absent du dictionnaire ; autre lecture : « SonSeigneurl’agréa{confor- » ; « (Zakariyyà). » : mot absent du dictionnaire ; « oratoiref, » : mot absent du dictionnaire
+- 3:39 (p. 55) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « (Yahvyà), » : mot absent du dictionnaire ; « confirmateur » : mot absent du dictionnaire
+- 3:41 (p. 55) : « »[Allah]dit » : mot absent du dictionnaire ; « pendant » : mots collés séparés (trois mots ou plus) : à vérifier
+- 3:45 (p. 55) : « seraillustreici-bas » : mot absent du dictionnaire ; « l’au-delà"°, » : mot absent du dictionnaire ; autre lecture : « l’au-delà'°, »
+- 3:47 (p. 56) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « «Sois!»etelleest. » : mot absent du dictionnaire ; autre lecture : « Illuidit:«Sois!»etelleest. »
+- 3:48 (p. 56) : « Illuienseignera » : mot absent du dictionnaire ; autre lecture : « I]luienseignera »
+- 3:49 (p. 56) : « oiseauf, » : mot absent du dictionnaire ; « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 3:55 (p. 57) : «  Lorsqu’Allah » : mot absent du dictionnaire ; autre lecture : « Lorsqu’'Allah »
+- 3:59 (p. 57) : « «Sois!»etil » : mot absent du dictionnaire
+- 3:60 (p. 57) : «  Ceciest » : mot absent du dictionnaire ; « doutent.'° » : mot absent du dictionnaire
+- 3:62 (p. 58) : « 82Ce » : chiffre collé à des lettres
+- 3:66 (p. 58) : « pourquoipolémiquez-vous » : mot absent du dictionnaire
+- 3:67 (p. 58) : « Allah], » : deux lectures différentes : « Allah], » / « Allah}, »
+- 3:75 (p. 59) : « ne » : mots collés séparés (trois mots ou plus) : à vérifier ; « rend » : deux lectures différentes : « rend » / « netelerend » ; « quesitues » : mot absent du dictionnaire
+- 3:79 (p. 60) : « direensuite » : mot absent du dictionnaire ; « d’Allah!»,mais » : mot absent du dictionnaire ; « enétudiez!l» » : mot absent du dictionnaire ; autre lecture : « enétudiez!» »
+- 3:81 (p. 60) : « accordecomme » : mot absent du dictionnaire ; « Sagessef, » : mot absent du dictionnaire ; « témoinss, » : mot absent du dictionnaire
+- 3:82 (p. 60) : délimitation : numéro de verset non lu
+- 3:83 (p. 60) : texte vide ; délimitation : numéro de verset non lu
+- 3:84 (p. 61) : « Allah » : mots collés séparés (trois mots ou plus) : à vérifier
+- 3:90 (p. 61) : « acceptéi, » : mot absent du dictionnaire ; autre lecture : « acceptés, »
+- 3:93 (p. 62) : « Touslesalimentsétaient » : mot absent du dictionnaire
+- 3:96 (p. 62) : « Bakkah » : mot absent du dictionnaire
+- 3:97 (p. 62) : « manifestes”, » : deux lectures différentes : « manifestes”, » / « manifestes, » ; « pèlerinage.’ » : deux lectures différentes : « pèlerinage.’ » / « pèlerinage. »
+- 3:99 (p. 62) : « pasinattentif » : mot absent du dictionnaire
+- 3:103 (p. 63) : « vousdivisez » : mot absent du dictionnaire ; « Sonbienfait, » : mot absent du dictionnaire
+- 3:104 (p. 63) : « etinterdise » : mot absent du dictionnaire ; « ce » : mots collés séparés (trois mots ou plus) : à vérifier ; « cesonteuxquiréussissent. » : mot absent du dictionnaire
+- 3:110 (p. 64) : « commandezle » : mot absent du dictionnaire
+- 3:112 (p. 64) : « avoirrenié » : mot absent du dictionnaire ; « signesd’Allahet » : mot absent du dictionnaire
+- 3:114 (p. 64) : « œuvres.Ceux-là » : mot absent du dictionnaire
+- 3:115 (p. 64) : « Quelquebien » : mot absent du dictionnaire ; « déniéf, » : mot absent du dictionnaire
+- 3:116 (p. 65) : « Voilà » : mots collés séparés (trois mots ou plus) : à vérifier
+- 3:117 (p. 65) : « àeux-mêmes, » : mot absent du dictionnaire
+- 3:120 (p. 65) : «  Siun » : mot absent du dictionnaire ; « ilss’enréjouissent. » : mot absent du dictionnaire ; « Mais » : mots collés séparés (trois mots ou plus) : à vérifier ; « leurrusenevousnuira » : mot absent du dictionnaire
+- 3:123 (p. 66) : « doncAllahafinde » : mot absent du dictionnaire
+- 3:125 (p. 66) : «  Ouifcela » : mot absent du dictionnaire ; autre lecture : « Oui[cela »
+- 3:127 (p. 66) : « vous » : mots collés séparés (trois mots ou plus) : à vérifier
+- 3:128 (p. 66) : «  —tu » : mot absent du dictionnaire ; autre lecture : « —[u »
+- 3:133 (p. 67) : « vers » : deux lectures différentes : « vers » / « VEIS » ; « quivousfera » : mot absent du dictionnaire
+- 3:134 (p. 67) : « quicontiennent » : mot absent du dictionnaire
+- 3:138 (p. 67) : «  Ceci[le » : mot absent du dictionnaire
+- 3:140 (p. 67) : « transgresseurs'° » : mot absent du dictionnaire
+- 3:143 (p. 68) : « souhaiïitiez » : mot absent du dictionnaire ; autre lecture : « souhaitiez » ; « martyrs]avant » : mot absent du dictionnaire
+- 3:144 (p. 68) : « s’ » : lettre isolée ; « arrière » : deux lectures différentes : « arrière » / « arriere »
+- 3:145 (p. 68) : « à » : mots collés séparés (trois mots ou plus) : à vérifier
+- 3:148 (p. 68) : « l’au-delàë, » : mot absent du dictionnaire
+- 3:149 (p. 69) : « vousreviendrez » : mot absent du dictionnaire
+- 3:150 (p. 69) : «  [Neleurobéissez » : mot absent du dictionnaire
+- 3:151 (p. 69) : « | » : lettre isolée
+- 3:152 (p. 69) : « qu’Ilvouseut » : mot absent du dictionnaire ; « vous » : deux lectures différentes : « vous » / « Vous » ; « l'au-delà. » : deux lectures différentes : « l'au-delà. » / « l’au-dela. »
+- 3:153 (p. 69) : « affliction’, » : deux lectures différentes : « affliction’, » / « afflictions, » ; « connait » : mot absent du dictionnaire
+- 3:154 (p. 70) : « desopinions » : mot absent du dictionnaire ; « étaitdécrétée » : mot absent du dictionnaire
+- 3:161 (p. 71) : « plei-nementrétribué » : mot absent du dictionnaire ; « qu’ilauraacquis,etnulneseralésé. » : mot absent du dictionnaire
+- 3:164 (p. 71) : « !]Allah » : deux lectures différentes : « !]Allah » / « l}Allah »
+- 3:166 (p. 72) : « permissiond’Allah, » : mot absent du dictionnaire
+- 3:167 (p. 72) : «  etqu’Ildistingueles » : mot absent du dictionnaire
+- 3:170 (p. 72) : « pasencorerejoints,n’auront » : mot absent du dictionnaire
+- 3:179 (p. 73) : « jusqu’àcequ’Il » : mot absent du dictionnaire
+- 3:180 (p. 73) : « montrentavares » : mot absent du dictionnaire ; « connait » : mot absent du dictionnaire
+- 3:185 (p. 74) : « mortf, » : mot absent du dictionnaire ; « votreentièrerétribution. » : mot absent du dictionnaire ; « seraalorsécarté » : mot absent du dictionnaire ; « etintroduit » : mot absent du dictionnaire ; « réussÿ?, » : mot absent du dictionnaire
+- 3:186 (p. 74) : « !]Vous » : deux lectures différentes : « !]Vous » / « ||Vous »
+- 3:187 (p. 75) : « commerce » : deux lectures différentes : « commerce » / « COMINEICE »
+- 3:190 (p. 75) : « quiraisonnent. » : mot absent du dictionnaire
+- 3:193 (p. 75) : « l», » : lettre isolée
+- 3:194 (p. 75) : « messagers, » : deux lectures différentes : « messagers, » / « messagersé, » ; « manquesjamais » : mot absent du dictionnaire
+- 3:199 (p. 76) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:4 (p. 77) : « bonnegrâce, » : mot absent du dictionnaire
+- 4:6 (p. 77) : « [l'aptitude] » : deux lectures différentes : « [l'aptitude] » / « [l’aptitudel] »
+- 4:8 (p. 78) : « s’inquièteraient » : mot absent du dictionnaire ; « proposjustes. » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 4:9 (p. 78) : texte vide ; délimitation : numéro de verset non lu
+- 4:11 (p. 78) : « letiers. » : mot absent du dictionnaire ; « sage.'° » : mot absent du dictionnaire
+- 4:12 (p. 79) : « quelaissent » : mot absent du dictionnaire ; « héritiers].Tel » : mot absent du dictionnaire
+- 4:17 (p. 80) : « Allah » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 4:18 (p. 80) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « repens!»ni » : mot absent du dictionnaire
+- 4:19 (p. 80) : « car » : mots collés séparés (trois mots ou plus) : à vérifier ; « éprouviezde » : mot absent du dictionnaire ; « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « ‘Abbäs » ; « ‘Ikrimah » : mot absent du dictionnaire ; « Mujähid » : mot absent du dictionnaire ; « AI-Bukhäâri » : mot absent du dictionnaire ; autre lecture : « AlI-Bukhäri » ; « Qatâdah » : mot absent du dictionnaire ; « ‘Umar » : mot absent du dictionnaire ; « «Allah » : mots collés séparés (trois mots ou plus) : à vérifier ; « Sahfh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « At-Jâmi » : mot absent du dictionnaire ; autre lecture : « AtJâmi »
+- 4:20 (p. 81) : « [unedot]consi-dérable » : mot absent du dictionnaire ; « reprenezrien. » : mot absent du dictionnaire ; « c’ » : lettre isolée
+- 4:21 (p. 81) : « Commentoseriez-vousla » : mot absent du dictionnaire ; « avoirété » : mot absent du dictionnaire
+- 4:23 (p. 81) : « aveclesquelles » : mot absent du dictionnaire ; « d’épouser]les » : mot absent du dictionnaire ; « lombesf, » : mot absent du dictionnaire ; autre lecture : « lombess, »
+- 4:25 (p. 82) : « mariéesf, » : mot absent du dictionnaire
+- 4:26 (p. 82) : « vers » : deux lectures différentes : « vers » / « VEIS » ; « deceuxquivousont » : mot absent du dictionnaire
+- 4:27 (p. 83) : « 21Allah » : chiffre collé à des lettres
+- 4:29 (p. 83) : « (qu’iln’yait » : mot absent du dictionnaire ; « vous-mêmessé, » : mot absent du dictionnaire ; autre lecture : « vous-mêmes#, »
+- 4:31 (p. 83) : « méfaitsé, » : mot absent du dictionnaire
+- 4:32 (p. 83) : « grâce."° » : mot absent du dictionnaire ; autre lecture : « grace.'° »
+- 4:34 (p. 84) : « désobéissances, » : deux lectures différentes : « désobéissances, » / « désobéissanceï, »
+- 4:35 (p. 84) : « laréconciliation?, » : mot absent du dictionnaire
+- 4:36 (p. 84) : « AdorezAllah, » : mot absent du dictionnaire ; « Allah » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 4:37 (p. 84) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:38 (p. 85) : « détestablecompagnon! » : mot absent du dictionnaire
+- 4:39 (p. 85) : « subis’ils » : mot absent du dictionnaire
+- 4:40 (p. 85) : « lamultiplie » : mot absent du dictionnaire
+- 4:41 (p. 85) : « venircommetémoincontreeux? » : mot absent du dictionnaire
+- 4:42 (p. 85) : « Encejour,ceux » : mot absent du dictionnaire
+- 4:46 (p. 86) : « »,celaauraitété » : mot absent du dictionnaire ; « MaisAllahles » : mot absent du dictionnaire
+- 4:47 (p. 86) : « Nousn’effacions » : mot absent du dictionnaire ; autre lecture : « Nousn'’effacions » ; « d’Allahest » : mot absent du dictionnaire
+- 4:51 (p. 86) : « Satanf, » : mot absent du dictionnaire ; autre lecture : « Satané, »
+- 4:54 (p. 87) : « Oujalousent-ils » : mot absent du dictionnaire
+- 4:56 (p. 87) : « chà-timent » : mot absent du dictionnaire
+- 4:60 (p. 88) : « croire » : mots collés séparés (trois mots ou plus) : à vérifier ; « révélé » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:61 (p. 88) : « Etlorsqu’on » : mot absent du dictionnaire
+- 4:62 (p. 88) : « Qu’ensera-t-il » : mot absent du dictionnaire ; « concordel» » : mot absent du dictionnaire
+- 4:63 (p. 88) : «  Allahsaïit » : mot absent du dictionnaire
+- 4:65 (p. 88) : « l’ » : lettre isolée
+- 4:66 (p. 89) : « s’ » : lettre isolée
+- 4:68 (p. 89) : « vers » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:69 (p. 89) : « queceux-là! » : mot absent du dictionnaire
+- 4:70 (p. 89) : « Cette » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 4:74 (p. 89) : « l'au-delà. » : deux lectures différentes : « l'au-delà. » / « l’au-dela. »
+- 4:76 (p. 90) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:77 (p. 90) : « lazakat.» » : mot absent du dictionnaire ; « lecombatleurfutprescrit, » : mot absent du dictionnaire
+- 4:81 (p. 91) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:89 (p. 92) : « mécréants,commeils » : mot absent du dictionnaire
+- 4:90 (p. 92) : « combattus.S’ilssetiennent » : mot absent du dictionnaire ; « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « lapaix,Allah » : mot absent du dictionnaire
+- 4:91 (p. 92) : « Vousentrouverez » : mot absent du dictionnaire
+- 4:92 (p. 93) : « tueinvo-lontairement » : mot absent du dictionnaire
+- 4:93 (p. 93) : « prépareun » : mot absent du dictionnaire
+- 4:94 (p. 93) : « connait » : mot absent du dictionnaire
+- 4:95 (p. 94) : « croyantsquirestent » : mot absent du dictionnaire
+- 4:99 (p. 94) : « Allahestindulgent » : mot absent du dictionnaire
+- 4:100 (p. 94) : « pourémigrer » : mot absent du dictionnaire
+- 4:102 (p. 95) : « Lorsquetute » : mot absent du dictionnaire
+- 4:103 (p. 95) : « êtesensécurité,observezla » : mot absent du dictionnaire
+- 4:108 (p. 96) : « maïisils » : mot absent du dictionnaire ; autre lecture : « maisils » ; « secachentpas » : mot absent du dictionnaire ; « qu’Ilest » : mot absent du dictionnaire ; « ce » : mots collés séparés (trois mots ou plus) : à vérifier ; « font. » : deux lectures différentes : « font. » / « cequ’ilsfont »
+- 4:109 (p. 96) : « Et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:110 (p. 96) : « Quiconque » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:114 (p. 97) : « conciliabules', » : deux lectures différentes : « conciliabules', » / « conciliabules", » ; « l’aumôûne, » : mot absent du dictionnaire ; « laréconciliationentre » : mot absent du dictionnaire
+- 4:116 (p. 97) : « quillveut. » : mot absent du dictionnaire ; « Allahs’égareprofondément. » : mot absent du dictionnaire
+- 4:119 (p. 97) : « altèreront » : mot absent du dictionnaire ; « àuneperteévidente. » : mot absent du dictionnaire ; autre lecture : « auneperteévidente »
+- 4:120 (p. 97) : «  Illeur » : mot absent du dictionnaire
+- 4:122 (p. 98) : « véridiquequ’Allahen » : mot absent du dictionnaire
+- 4:123 (p. 98) : « d’Allah]ne » : mot absent du dictionnaire ; « nisecours. » : mot absent du dictionnaire
+- 4:125 (p. 98) : « ?Allah » : deux lectures différentes : « ?Allah » / « ‘3Allaha » ; « Sonbien-aimésingulier. » : mot absent du dictionnaire
+- 4:128 (p. 99) : « maïs » : deux lectures différentes : « maïs » / « mais »
+- 4:129 (p. 99) : « vers » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- 4:130 (p. 99) : «  Siles » : mot absent du dictionnaire
+- 4:135 (p. 100) : « Faced’]Allah » : mot absent du dictionnaire
+- 4:140 (p. 100) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « serezcommeeux. » : mot absent du dictionnaire
+- 4:141 (p. 101) : « l’avantagerevient » : mot absent du dictionnaire
+- 4:142 (p. 101) : « très » : deux lectures différentes : « très » / « tres »
+- 4:143 (p. 101) : «  Toujoursindécis » : mot absent du dictionnaire ; « ni » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:145 (p. 101) : «  Leshypocrites » : mot absent du dictionnaire
+- 4:154 (p. 102) : « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « porteinclinés » : mot absent du dictionnaire
+- 4:157 (p. 103) : « d'Allah.» » : deux lectures différentes : « d'Allah.» » / « d’Allan.» » ; « de » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- 4:159 (p. 103) : « mortf, » : mot absent du dictionnaire
+- 4:160 (p. 103) : « d’Allahë, » : mot absent du dictionnaire ; autre lecture : « d’Allahs, »
+- 4:162 (p. 103) : « zakat'°, » : mot absent du dictionnaire
+- 4:166 (p. 104) : « I] » : lettre isolée ; « .Les » : mots collés séparés (trois mots ou plus) : à vérifier ; « Allah » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:168 (p. 104) : « croient » : deux lectures différentes : « croient » / « necroient » ; « pardonnerapas » : mot absent du dictionnaire ; « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 4:169 (p. 104) : «  sice » : mot absent du dictionnaire
+- 4:171 (p. 105) : « religion',etnedites » : mot absent du dictionnaire ; « quela » : mot absent du dictionnaire ; « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « suffitcomme » : mot absent du dictionnaire
+- 4:172 (p. 105) : « [d’Allah]. » : deux lectures différentes : « [d’Allah]. » / « [d’Allah]} »
+- 4:173 (p. 105) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier
 - 4:176 (p. 106) : texte vide
-- 5:1 (p. 106) : mots inconnus : deuxtiers, u
-- 5:2 (p. 106) : mots inconnus : visà-vis
-- 5:3 (p. 107) : mots inconnus : J
-- 5:6 (p. 108) : numéro de verset non lu ; mots inconnus : l, e, janâbah, lavez(lavez-vous, d, s
-- 5:7 (p. 108) : numéro de verset non lu ; texte vide
-- 5:8 (p. 108) : numéro de verset non lu ; texte vide
-- 5:9 (p. 108) : numéro de verset non lu ; texte vide
-- 5:12 (p. 109) : mots inconnus : zakat
-- 5:17 (p. 110) : mots inconnus : s
-- 5:18 (p. 111) : numéro de verset non lu
-- 5:19 (p. 111) : numéro de verset non lu ; texte vide
-- 5:27 (p. 112) : mots inconnus : l'autre.2
-- 5:37 (p. 114) : mots inconnus : de!'Enfer
-- 5:41 (p. 114) : mots inconnus : de!'accepter, d
-- 5:49 (p. 116) : numéro de verset non lu ; mots inconnus : so, I
-- 5:50 (p. 116) : numéro de verset non lu ; texte vide
-- 5:55 (p. 117) : mots inconnus : zakat
-- 5:65 (p. 119) : mots inconnus : S, i, d, u
-- 5:72 (p. 120) : mots inconnus : sera!'Enfer
-- 5:78 (p. 121) : mots inconnus : d, e
-- 5:82 (p. 121) : mots inconnus : l
-- 5:84 (p. 122) : mots inconnus : d, e, l
-- 5:90 (p. 122) : mots inconnus : al-maysir
-- 5:91 (p. 123) : mots inconnus : al-maysir
-- 5:96 (p. 124) : mots inconnus : d, e, c, n
-- 5:103 (p. 124) : mots inconnus : sâ, ibah, hâmî
-- 5:104 (p. 125) : mots inconnus : Disentils
-- 5:107 (p. 125) : numéro de verset non lu ; mots inconnus : 10a
-- 5:108 (p. 125) : numéro de verset non lu ; texte vide
-- 5:109 (p. 126) : mots inconnus : 10s, o, ù, e, t, connais!'Invisible
-- 5:110 (p. 126) : mots inconnus : peut-I
-- 5:111 (p. 126) : numéro de verset non lu
-- 5:112 (p. 126) : numéro de verset non lu ; texte vide
-- 5:113 (p. 126) : numéro de verset non lu ; texte vide
-- 5:116 (p. 127) : mots inconnus : connais!'Invisible, rn
-- 5:118 (p. 127) : numéro de verset non lu
-- 5:119 (p. 127) : numéro de verset non lu ; texte vide
-- 6:5 (p. 128) : numéro de verset non lu ; mots inconnus : s, n'a-t-on
-- 6:6 (p. 128) : numéro de verset non lu ; texte vide
-- 6:7 (p. 128) : numéro de verset non lu ; texte vide
-- 6:8 (p. 128) : numéro de verset non lu ; texte vide
-- 6:11 (p. 129) : mots inconnus : dénégateurs
-- 6:13 (p. 129) : mots inconnus : Audient
-- 6:26 (p. 130) : numéro de verset non lu ; mots inconnus : devant!'Enfer
-- 6:27 (p. 130) : numéro de verset non lu ; texte vide
-- 6:31 (p. 131) : mots inconnus : soudain!'Heure
-- 6:37 (p. 132) : mots inconnus : n'a-t-on
-- 6:46 (p. 133) : mots inconnus : Dis[-leur
-- 6:47 (p. 133) : mots inconnus : contre!'Enfer
-- 6:48 (p. 133) : numéro de verset non lu
-- 6:49 (p. 133) : numéro de verset non lu ; texte vide
-- 6:50 (p. 133) : mots inconnus : connais!'Invisible
-- 6:54 (p. 134) : mots inconnus : Luimême
-- 6:63 (p. 135) : mots inconnus : S'Ii
-- 6:70 (p. 136) : mots inconnus : à!'Enfer, n, Dis[-leur
-- 6:71 (p. 136) : numéro de verset non lu ; mots inconnus : connait, de!'Invisible, Sage,!'Omniscient
-- 6:72 (p. 136) : numéro de verset non lu ; texte vide
-- 6:73 (p. 136) : numéro de verset non lu ; texte vide
-- 6:74 (p. 137) : mots inconnus : Âzar
-- 6:75 (p. 137) : mots inconnus : l
-- 6:79 (p. 137) : numéro de verset non lu ; mots inconnus : BO, m, BI, d, l, n
-- 6:80 (p. 137) : numéro de verset non lu ; texte vide
-- 6:81 (p. 137) : numéro de verset non lu ; texte vide
-- 6:85 (p. 138) : mots inconnus : Elie
-- 6:96 (p. 140) : mots inconnus : Tout-Puissant,!'Omniscient
-- 6:105 (p. 141) : mots inconnus : 10s, d, I
-- 6:106 (p. 141) : numéro de verset non lu ; mots inconnus : n, I, 10a, 10s, al-latîf, signifi
-- 6:107 (p. 141) : numéro de verset non lu ; texte vide
-- 6:108 (p. 141) : numéro de verset non lu ; texte vide
-- 6:109 (p. 141) : numéro de verset non lu ; texte vide
-- 6:110 (p. 141) : numéro de verset non lu ; texte vide
-- 6:111 (p. 142) : mots inconnus : m
-- 6:112 (p. 142) : mots inconnus : l
-- 6:113 (p. 142) : mots inconnus : m
-- 6:114 (p. 142) : mots inconnus : m
-- 6:115 (p. 142) : numéro de verset non lu
-- 6:116 (p. 142) : numéro de verset non lu ; texte vide
-- 6:117 (p. 142) : numéro de verset non lu ; texte vide
-- 6:118 (p. 142) : numéro de verset non lu ; texte vide
-- 6:122 (p. 143) : mots inconnus : a-t-on
-- 6:127 (p. 144) : mots inconnus : protègera
-- 6:130 (p. 144) : mots inconnus : vous'0, sontils
-- 6:133 (p. 145) : mots inconnus : S'Ii
-- 6:143 (p. 147) : mots inconnus : A-t-il
-- 6:144 (p. 147) : mots inconnus : A-t-il
-- 7:1 (p. 151) : mots inconnus : Lâm, Mim
-- 7:18 (p. 152) : numéro de verset non lu ; mots inconnus : 1s
-- 7:19 (p. 152) : numéro de verset non lu ; texte vide
-- 7:37 (p. 154) : mots inconnus : 1'âme
-- 7:46 (p. 156) : mots inconnus : espèreront
-- 7:65 (p. 158) : mots inconnus : cÂd, Hûd
-- 7:68 (p. 159) : mots inconnus : L, A'RÀf
-- 7:73 (p. 159) : mots inconnus : frère.S.âlih
-- 7:74 (p. 160) : mots inconnus : Âd
-- 7:79 (p. 160) : mots inconnus : ââlihl
-- 7:86 (p. 161) : mots inconnus : nombre.s
-- 7:88 (p. 162) : numéro de verset non lu
-- 7:89 (p. 162) : numéro de verset non lu ; texte vide
-- 7:97 (p. 163) : mots inconnus : l
-- 7:98 (p. 163) : mots inconnus : s
-- 7:105 (p. 164) : mots inconnus : RÂf
-- 7:108 (p. 164) : numéro de verset non lu ; mots inconnus : 10s, prescrivezvous, Ill, JJ, m, euxl
-- 7:109 (p. 164) : numéro de verset non lu ; texte vide
-- 7:110 (p. 164) : numéro de verset non lu ; texte vide
-- 7:111 (p. 164) : numéro de verset non lu ; texte vide
-- 7:112 (p. 164) : numéro de verset non lu ; texte vide
-- 7:113 (p. 164) : numéro de verset non lu ; texte vide
-- 7:114 (p. 164) : numéro de verset non lu ; texte vide
-- 7:115 (p. 164) : numéro de verset non lu ; texte vide
-- 7:116 (p. 164) : numéro de verset non lu ; texte vide
-- 7:117 (p. 164) : numéro de verset non lu ; texte vide
-- 7:118 (p. 164) : numéro de verset non lu ; texte vide
-- 7:119 (p. 164) : numéro de verset non lu ; texte vide
-- 7:120 (p. 164) : numéro de verset non lu ; texte vide
-- 7:145 (p. 168) : mots inconnus : Observeles
-- 7:148 (p. 168) : mots inconnus : mugirS
-- 7:152 (p. 169) : mots inconnus : croients
-- 7:154 (p. 169) : numéro de verset non lu
-- 7:155 (p. 169) : numéro de verset non lu ; texte vide
-- 7:156 (p. 170) : mots inconnus : zakat
-- 7:157 (p. 170) : mots inconnus : l
-- 7:167 (p. 172) : mots inconnus : repententl
-- 7:169 (p. 172) : mots inconnus : N'a-t-on, l'audelà
-- 7:186 (p. 174) : mots inconnus : 10s
-- 7:187 (p. 174) : mots inconnus : sur!'Heure, surviendra-t-elle
-- 7:188 (p. 175) : mots inconnus : connaissais!'Invisible, possèderais, contre!'Enfer
-- 7:196 (p. 176) : mots inconnus : AL-A'RÀf
-- 8:1 (p. 177) : mots inconnus : P, lt, l, S, E, G
-- 8:4 (p. 177) : numéro de verset non lu ; mots inconnus : s, e
-- 8:5 (p. 177) : numéro de verset non lu ; texte vide
-- 8:6 (p. 177) : numéro de verset non lu ; texte vide
-- 8:7 (p. 177) : numéro de verset non lu ; texte vide
-- 8:8 (p. 177) : numéro de verset non lu ; texte vide
-- 8:14 (p. 178) : mots inconnus : de!'Enfer
-- 8:21 (p. 179) : numéro de verset non lu
-- 8:22 (p. 179) : numéro de verset non lu ; texte vide
-- 8:23 (p. 179) : numéro de verset non lu ; texte vide
-- 8:24 (p. 179) : numéro de verset non lu ; texte vide
-- 8:25 (p. 179) : numéro de verset non lu ; texte vide
-- 8:26 (p. 180) : numéro de verset non lu
-- 8:27 (p. 180) : numéro de verset non lu ; texte vide
-- 8:28 (p. 180) : numéro de verset non lu ; texte vide
-- 8:29 (p. 180) : numéro de verset non lu ; texte vide
-- 8:30 (p. 180) : numéro de verset non lu ; texte vide
-- 8:31 (p. 180) : numéro de verset non lu ; texte vide
-- 8:32 (p. 180) : numéro de verset non lu ; texte vide
-- 8:33 (p. 180) : numéro de verset non lu ; texte vide
-- 8:36 (p. 181) : mots inconnus : vers!'Enfer
-- 8:70 (p. 186) : mots inconnus : reconnait
-- 9:1 (p. 187) : mots inconnus : l
-- 9:2 (p. 187) : mots inconnus : d
-- 9:5 (p. 187) : numéro de verset non lu ; mots inconnus : S, zakat, s
-- 9:6 (p. 187) : numéro de verset non lu ; texte vide
-- 9:7 (p. 188) : numéro de verset non lu ; mots inconnus : s
-- 9:8 (p. 188) : numéro de verset non lu ; texte vide
-- 9:9 (p. 188) : numéro de verset non lu ; texte vide
-- 9:11 (p. 188) : mots inconnus : zakat
-- 9:16 (p. 189) : mots inconnus : I
-- 9:17 (p. 189) : mots inconnus : 1a, zakat
-- 9:25 (p. 190) : mots inconnus : de!:!unayn
-- 9:31 (p. 191) : mots inconnus : i, nduite, qurayshites, uzayr, Adiyy, Ibn!::!âtim
-- 9:34 (p. 192) : mots inconnus : s
-- 9:55 (p. 196) : mots inconnus : l
-- 9:62 (p. 197) : mots inconnus : s
-- 9:64 (p. 197) : mots inconnus : Moquezvous
-- 9:66 (p. 197) : mots inconnus : s
-- 9:67 (p. 197) : mots inconnus : l
-- 9:69 (p. 198) : mots inconnus : ss, basmonde
-- 9:70 (p. 198) : mots inconnus : Âd
-- 9:71 (p. 198) : mots inconnus : zakat
-- 9:78 (p. 199) : numéro de verset non lu ; mots inconnus : s
-- 9:79 (p. 199) : numéro de verset non lu ; texte vide
-- 9:81 (p. 200) : mots inconnus : 1'Enfer
-- 9:86 (p. 200) : mots inconnus : Laissenous, soixantedix, éJJ-'--:'.'ls, fâsiqûn, fisq
-- 9:105 (p. 203) : numéro de verset non lu ; mots inconnus : de!'Invisible, 10s
-- 9:106 (p. 203) : numéro de verset non lu ; texte vide
-- 9:109 (p. 204) : mots inconnus : de!'Enfer
-- 9:111 (p. 204) : mots inconnus : m
-- 9:120 (p. 206) : mots inconnus : récom
-- 9:122 (p. 206) : mots inconnus : lance-t-il
-- 9:124 (p. 207) : mots inconnus : a-t-elle
-- 9:128 (p. 207) : mots inconnus : 12a
-- 10:1 (p. 208) : mots inconnus : Lâm
-- 10:2 (p. 208) : mots inconnus : u, contre!'Enfer
-- 10:7 (p. 209) : numéro de verset non lu
-- 10:8 (p. 209) : numéro de verset non lu ; texte vide
-- 10:9 (p. 209) : numéro de verset non lu ; texte vide
-- 10:12 (p. 209) : mots inconnus : a-t-on
-- 10:15 (p. 210) : mots inconnus : Répondsleur, terrible.»1s
-- 10:16 (p. 210) : mots inconnus : 1a
-- 10:17 (p. 210) : numéro de verset non lu
-- 10:18 (p. 210) : numéro de verset non lu ; texte vide
-- 10:19 (p. 210) : numéro de verset non lu ; texte vide
-- 10:20 (p. 210) : mots inconnus : Répondsleur, de]!'Invisible
-- 10:23 (p. 211) : mots inconnus : vousmêmes
-- 10:26 (p. 212) : mots inconnus : ni!'humiliation
-- 10:27 (p. 212) : mots inconnus : d, de!'Enfer
-- 10:32 (p. 212) : mots inconnus : a-t-il
-- 10:38 (p. 213) : mots inconnus : Répondsleur
-- 10:43 (p. 214) : mots inconnus : D
-- 10:49 (p. 214) : mots inconnus : Répondsleur
-- 10:50 (p. 214) : mots inconnus : aura-t-il
-- 10:58 (p. 215) : mots inconnus : qu'ilsdoivent
-- 10:65 (p. 216) : mots inconnus : L'Audient
-- 10:107 (p. 221) : numéro de verset non lu ; mots inconnus : HÛD, S, i, e, t, 10s
-- 10:108 (p. 221) : numéro de verset non lu ; texte vide
-- 10:109 (p. 221) : numéro de verset non lu ; texte vide
-- 11:1 (p. 221) : numéro de verset non lu ; texte vide
-- 11:2 (p. 221) : numéro de verset non lu ; texte vide
-- 11:3 (p. 221) : numéro de verset non lu ; texte vide
-- 11:4 (p. 221) : numéro de verset non lu ; texte vide
-- 11:5 (p. 221) : numéro de verset non lu ; texte vide
-- 11:6 (p. 222) : numéro de verset non lu ; mots inconnus : s, I, l, o, ù, H
-- 11:7 (p. 222) : numéro de verset non lu ; texte vide
-- 11:8 (p. 222) : numéro de verset non lu ; texte vide
-- 11:9 (p. 222) : numéro de verset non lu ; texte vide
-- 11:10 (p. 222) : numéro de verset non lu ; texte vide
-- 11:11 (p. 222) : numéro de verset non lu ; texte vide
-- 11:12 (p. 222) : numéro de verset non lu ; texte vide
-- 11:13 (p. 223) : mots inconnus : I, l, H, Ù, D
-- 11:20 (p. 224) : mots inconnus : HÙD
-- 11:29 (p. 225) : mots inconnus : 2s, I, l, H, ÙD
-- 11:38 (p. 226) : mots inconnus : I, l, e, t, d, H
-- 11:44 (p. 226) : mots inconnus : Djoudi
-- 11:46 (p. 227) : mots inconnus : I, l, N, e, HÙD
-- 11:48 (p. 227) : numéro de verset non lu
-- 11:49 (p. 227) : numéro de verset non lu ; texte vide
-- 11:50 (p. 227) : mots inconnus : Âd, Hûd
-- 11:53 (p. 227) : mots inconnus : Hûd
-- 11:54 (p. 228) : mots inconnus : HÙD
-- 11:58 (p. 228) : mots inconnus : Hûd
-- 11:59 (p. 228) : mots inconnus : Âd
-- 11:60 (p. 228) : mots inconnus : Âd, Hûd
-- 11:63 (p. 229) : mots inconnus : H, Ü, D
-- 11:72 (p. 230) : mots inconnus : I, l, HÛD
-- 11:82 (p. 231) : mots inconnus : HÙD
-- 11:89 (p. 232) : mots inconnus : châI, l, H, ÙD, timents, Hûd
-- 11:96 (p. 232) : mots inconnus : J
-- 11:98 (p. 233) : mots inconnus : HÛD
-- 11:109 (p. 234) : mots inconnus : HÛD, m
-- 11:111 (p. 234) : mots inconnus : carle, ll, m
-- 11:112 (p. 234) : numéro de verset non lu
-- 11:113 (p. 234) : numéro de verset non lu ; texte vide
-- 11:114 (p. 234) : numéro de verset non lu ; texte vide
-- 11:115 (p. 234) : numéro de verset non lu ; texte vide
-- 11:116 (p. 234) : numéro de verset non lu ; texte vide
-- 11:117 (p. 234) : numéro de verset non lu ; texte vide
-- 11:119 (p. 235) : mots inconnus : s
-- 12:1 (p. 235) : mots inconnus : Lâm
-- 12:2 (p. 235) : mots inconnus : m, iséricorde
-- 12:3 (p. 235) : mots inconnus : n
-- 12:5 (p. 236) : numéro de verset non lu ; mots inconnus : s, complètera
-- 12:6 (p. 236) : numéro de verset non lu ; texte vide
-- 12:7 (p. 236) : numéro de verset non lu ; texte vide
-- 12:8 (p. 236) : numéro de verset non lu ; texte vide
-- 12:9 (p. 236) : numéro de verset non lu ; texte vide
-- 12:10 (p. 236) : numéro de verset non lu ; texte vide
-- 12:11 (p. 236) : numéro de verset non lu ; texte vide
-- 12:12 (p. 236) : numéro de verset non lu ; texte vide
-- 12:13 (p. 236) : numéro de verset non lu ; texte vide
-- 12:14 (p. 236) : numéro de verset non lu ; texte vide
-- 12:21 (p. 237) : numéro de verset non lu
-- 12:22 (p. 237) : numéro de verset non lu ; texte vide
-- 12:24 (p. 238) : mots inconnus : 2s, 1s
-- 12:26 (p. 238) : numéro de verset non lu
-- 12:27 (p. 238) : numéro de verset non lu ; texte vide
-- 12:28 (p. 238) : numéro de verset non lu ; texte vide
-- 12:29 (p. 238) : numéro de verset non lu ; texte vide
-- 12:30 (p. 238) : numéro de verset non lu ; texte vide
-- 12:32 (p. 239) : mots inconnus : d, e, l, E, t, n
-- 12:39 (p. 240) : mots inconnus : d'Allah,!'Unique
-- 12:45 (p. 241) : mots inconnus : envoyezmoi
-- 12:47 (p. 241) : mots inconnus : d
-- 12:48 (p. 241) : numéro de verset non lu
-- 12:49 (p. 241) : numéro de verset non lu ; texte vide
-- 12:50 (p. 241) : mots inconnus : l
-- 12:53 (p. 242) : mots inconnus : neur
-- 12:58 (p. 242) : mots inconnus : gypte
-- 12:85 (p. 245) : numéro de verset non lu ; mots inconnus : S
-- 12:86 (p. 245) : numéro de verset non lu ; texte vide
-- 12:100 (p. 247) : mots inconnus : est!'Omniscient
-- 12:104 (p. 248) : mots inconnus : l
-- 12:107 (p. 248) : mots inconnus : attenden, t
-- 12:108 (p. 248) : mots inconnus : m, j, e, t
-- 12:109 (p. 248) : numéro de verset non lu ; mots inconnus : n, m
-- 12:110 (p. 248) : numéro de verset non lu ; texte vide
-- 12:111 (p. 248) : numéro de verset non lu ; texte vide
-- 13:1 (p. 249) : mots inconnus : Lâm, Mîm
-- 13:5 (p. 249) : mots inconnus : de!'Enfer
-- 13:6 (p. 250) : numéro de verset non lu ; mots inconnus : s, n, a-t-on
-- 13:7 (p. 250) : numéro de verset non lu ; texte vide
-- 13:8 (p. 250) : numéro de verset non lu ; texte vide
-- 13:9 (p. 250) : numéro de verset non lu ; texte vide
-- 13:10 (p. 250) : numéro de verset non lu ; texte vide
-- 13:11 (p. 250) : numéro de verset non lu ; texte vide
-- 13:12 (p. 250) : numéro de verset non lu ; texte vide
-- 13:13 (p. 250) : numéro de verset non lu ; texte vide
-- 13:16 (p. 251) : mots inconnus : Luimême, est!'Unique
-- 13:27 (p. 252) : mots inconnus : n'a-t-on
-- 13:29 (p. 253) : mots inconnus : 2s
-- 13:35 (p. 254) : mots inconnus : sera!'Enfer
-- 13:43 (p. 255) : mots inconnus : u, fai, t, m, iséricorde
-- 14:1 (p. 255) : mots inconnus : Lâm
-- 14:3 (p. 255) : mots inconnus : d
-- 14:5 (p. 255) : mots inconnus : d
-- 14:6 (p. 256) : mots inconnus : s
-- 14:7 (p. 256) : numéro de verset non lu ; mots inconnus : J'accroitrais, e, s
-- 14:8 (p. 256) : numéro de verset non lu ; texte vide
-- 14:9 (p. 256) : numéro de verset non lu ; texte vide
-- 14:10 (p. 256) : mots inconnus : d, 1.C'est, IG, balâ
-- 14:19 (p. 258) : mots inconnus : S'Ii
-- 14:21 (p. 258) : numéro de verset non lu ; mots inconnus : Pouvezvous
-- 14:22 (p. 258) : numéro de verset non lu ; texte vide
-- 14:23 (p. 258) : numéro de verset non lu ; texte vide
-- 14:24 (p. 258) : numéro de verset non lu ; texte vide
-- 14:37 (p. 260) : mots inconnus : ka'ba
-- 14:44 (p. 261) : mots inconnus : Accordenous
-- 14:48 (p. 261) : mots inconnus : Allah,!'Unique
-- 15:1 (p. 262) : mots inconnus : u, l, e, Lâm
-- 15:2 (p. 262) : mots inconnus : l'audelà
-- 15:5 (p. 262) : numéro de verset non lu ; mots inconnus : s, B
-- 15:6 (p. 262) : numéro de verset non lu ; texte vide
-- 15:7 (p. 262) : numéro de verset non lu ; texte vide
-- 15:8 (p. 262) : numéro de verset non lu ; texte vide
-- 15:9 (p. 262) : numéro de verset non lu ; texte vide
-- 15:10 (p. 262) : numéro de verset non lu ; texte vide
-- 15:11 (p. 262) : numéro de verset non lu ; texte vide
-- 15:12 (p. 262) : numéro de verset non lu ; texte vide
-- 15:13 (p. 262) : numéro de verset non lu ; texte vide
-- 15:14 (p. 262) : numéro de verset non lu ; texte vide
-- 15:15 (p. 262) : numéro de verset non lu ; texte vide
-- 15:17 (p. 263) : mots inconnus : L, H, l, R
-- 15:25 (p. 263) : mots inconnus : Sage,!'Omniscient
-- 15:38 (p. 264) : mots inconnus : seull
-- 15:69 (p. 265) : numéro de verset non lu
-- 15:70 (p. 265) : numéro de verset non lu ; texte vide
-- 15:71 (p. 266) : mots inconnus : n, s, i
-- 15:72 (p. 266) : mots inconnus : u
-- 15:76 (p. 266) : mots inconnus : d'Al-Aykah
-- 15:77 (p. 266) : numéro de verset non lu
-- 15:78 (p. 266) : numéro de verset non lu ; texte vide
-- 15:79 (p. 266) : numéro de verset non lu ; texte vide
-- 15:80 (p. 266) : mots inconnus : d'Al-!:!ijr
-- 15:86 (p. 266) : mots inconnus : Créateur,!'Omniscient
-- 16:5 (p. 267) : numéro de verset non lu ; mots inconnus : s
-- 16:6 (p. 267) : numéro de verset non lu ; texte vide
-- 16:7 (p. 268) : mots inconnus : B, E, i
-- 16:14 (p. 268) : texte vide
-- 16:18 (p. 269) : mots inconnus : IB
-- 16:22 (p. 269) : mots inconnus : l'audelà
-- 16:25 (p. 269) : mots inconnus : encourentl
-- 16:28 (p. 270) : mots inconnus : à!'Ordre
-- 16:29 (p. 270) : mots inconnus : de!'Enfer
-- 16:30 (p. 270) : mots inconnus : répon, dront
-- 16:33 (p. 270) : mots inconnus : 1'ordre
-- 16:36 (p. 271) : mots inconnus : L, E, S, B, i
-- 16:37 (p. 271) : mots inconnus : dénégateurs
-- 16:43 (p. 272) : mots inconnus : B, E, i
-- 16:60 (p. 273) : mots inconnus : qu'àAllah
-- 16:62 (p. 273) : mots inconnus : obtiendront!'Enfer, oub!iés
-- 16:67 (p. 274) : mots inconnus : B
-- 16:68 (p. 274) : numéro de verset non lu
-- 16:69 (p. 274) : numéro de verset non lu ; texte vide
-- 16:70 (p. 274) : numéro de verset non lu ; texte vide
-- 16:71 (p. 274) : mots inconnus : d'Allah?s
-- 16:73 (p. 275) : mots inconnus : B, E, i
-- 16:77 (p. 275) : mots inconnus : de!'Heure
-- 16:85 (p. 276) : numéro de verset non lu
-- 16:86 (p. 276) : numéro de verset non lu ; texte vide
-- 16:87 (p. 276) : numéro de verset non lu ; texte vide
-- 16:104 (p. 279) : mots inconnus : B, E, i
-- 16:108 (p. 279) : mots inconnus : 10a
-- 16:111 (p. 280) : mots inconnus : m
-- 16:117 (p. 280) : mots inconnus : 11B
-- 16:118 (p. 280) : texte vide
-- 16:119 (p. 281) : mots inconnus : B, E, i
-- 16:122 (p. 281) : mots inconnus : icibas
-- 16:125 (p. 281) : mots inconnus : 12s
-- 16:126 (p. 281) : numéro de verset non lu ; mots inconnus : 12a
-- 16:127 (p. 281) : numéro de verset non lu ; texte vide
-- 16:128 (p. 281) : numéro de verset non lu ; texte vide
-- 17:1 (p. 282) : mots inconnus : serAu, viteur, d'Al-Quds
-- 17:7 (p. 282) : mots inconnus : d'Al-Quds
-- 17:8 (p. 283) : mots inconnus : B
-- 17:14 (p. 283) : mots inconnus : 1s
-- 17:15 (p. 283) : numéro de verset non lu
-- 17:16 (p. 283) : numéro de verset non lu ; texte vide
-- 17:17 (p. 283) : numéro de verset non lu ; texte vide
-- 17:18 (p. 284) : numéro de verset non lu ; mots inconnus : 1e, à!'Enfer, 1s
-- 17:19 (p. 284) : numéro de verset non lu ; texte vide
-- 17:28 (p. 285) : numéro de verset non lu ; mots inconnus : 1s
-- 17:29 (p. 285) : numéro de verset non lu ; texte vide
-- 17:30 (p. 285) : mots inconnus : connait
-- 17:33 (p. 285) : mots inconnus : l'ayantdroit
-- 17:48 (p. 286) : numéro de verset non lu
-- 17:49 (p. 286) : numéro de verset non lu ; texte vide
-- 17:54 (p. 287) : mots inconnus : S'Ii
-- 17:68 (p. 289) : mots inconnus : l
-- 17:93 (p. 291) : mots inconnus : r
-- 17:95 (p. 291) : mots inconnus : Répondsleur
-- 17:96 (p. 291) : mots inconnus : connait
-- 17:105 (p. 293) : mots inconnus : 1os
-- 17:108 (p. 293) : numéro de verset non lu ; mots inconnus : m
-- 17:109 (p. 293) : numéro de verset non lu ; texte vide
-- 17:110 (p. 293) : numéro de verset non lu ; texte vide
-- 17:111 (p. 293) : numéro de verset non lu ; texte vide
-- 18:1 (p. 293) : numéro de verset non lu ; texte vide
-- 18:2 (p. 293) : numéro de verset non lu ; texte vide
-- 18:3 (p. 293) : numéro de verset non lu ; texte vide
-- 18:4 (p. 293) : numéro de verset non lu ; texte vide
-- 18:5 (p. 294) : mots inconnus : s
-- 18:7 (p. 294) : numéro de verset non lu ; mots inconnus : e, d'Ar-Raqîm
-- 18:8 (p. 294) : numéro de verset non lu ; texte vide
-- 18:9 (p. 294) : numéro de verset non lu ; texte vide
-- 18:14 (p. 294) : mots inconnus : profèrerions
-- 18:18 (p. 295) : mots inconnus : 1s, s
-- 18:19 (p. 295) : numéro de verset non lu
-- 18:20 (p. 295) : numéro de verset non lu ; texte vide
-- 18:21 (p. 296) : mots inconnus : de]!'Heure
-- 18:25 (p. 296) : mots inconnus : 2s
-- 18:26 (p. 296) : numéro de verset non lu
-- 18:27 (p. 296) : numéro de verset non lu ; texte vide
-- 18:36 (p. 298) : mots inconnus : que!'Heure, Sije
-- 18:44 (p. 298) : numéro de verset non lu
-- 18:45 (p. 298) : numéro de verset non lu ; texte vide
-- 18:53 (p. 299) : mots inconnus : alors!'Enfer
-- 18:56 (p. 300) : mots inconnus : contre!'Enfer
-- 18:58 (p. 300) : mots inconnus : S'Ii
-- 18:70 (p. 301) : mots inconnus : n, Al-Khagir
-- 18:72 (p. 301) : numéro de verset non lu ; mots inconnus : qu'Al-Khagir
-- 18:73 (p. 301) : numéro de verset non lu ; texte vide
-- 18:74 (p. 301) : numéro de verset non lu ; texte vide
-- 18:75 (p. 302) : mots inconnus : 1s, Sije
-- 18:76 (p. 302) : mots inconnus : Khagir
-- 18:82 (p. 302) : mots inconnus : Dhû-1-Qarnayn
-- 18:86 (p. 303) : mots inconnus : Dhû-1-Qarnayn
-- 18:87 (p. 303) : mots inconnus : mécréancel
-- 18:94 (p. 303) : mots inconnus : Dhû-1-Qarnayn, Gog
-- 18:97 (p. 303) : mots inconnus : Gog
-- 18:109 (p. 304) : numéro de verset non lu
-- 18:110 (p. 304) : numéro de verset non lu ; texte vide
-- 19:1 (p. 305) : mots inconnus : Kaf, Hâ, Yâ, Ayn, ââd
-- 19:5 (p. 305) : numéro de verset non lu ; mots inconnus : s, e
-- 19:6 (p. 305) : numéro de verset non lu ; texte vide
-- 19:7 (p. 305) : numéro de verset non lu ; texte vide
-- 19:8 (p. 305) : numéro de verset non lu ; texte vide
-- 19:9 (p. 305) : numéro de verset non lu ; texte vide
-- 19:10 (p. 305) : numéro de verset non lu ; texte vide
-- 19:11 (p. 305) : numéro de verset non lu ; texte vide
-- 19:18 (p. 306) : numéro de verset non lu
-- 19:19 (p. 306) : numéro de verset non lu ; texte vide
-- 19:26 (p. 307) : mots inconnus : zakat
-- 19:28 (p. 307) : numéro de verset non lu
-- 19:29 (p. 307) : numéro de verset non lu ; texte vide
-- 19:30 (p. 307) : numéro de verset non lu ; texte vide
-- 19:31 (p. 307) : numéro de verset non lu ; texte vide
-- 19:32 (p. 307) : numéro de verset non lu ; texte vide
-- 19:33 (p. 307) : numéro de verset non lu ; texte vide
-- 19:34 (p. 307) : numéro de verset non lu ; texte vide
-- 19:35 (p. 307) : numéro de verset non lu ; texte vide
-- 19:36 (p. 307) : numéro de verset non lu ; texte vide
-- 19:37 (p. 307) : numéro de verset non lu ; texte vide
-- 19:38 (p. 307) : numéro de verset non lu ; texte vide
-- 19:41 (p. 308) : mots inconnus : d
-- 19:49 (p. 308) : mots inconnus : prophètes.'0
-- 19:54 (p. 309) : mots inconnus : d
-- 19:55 (p. 309) : mots inconnus : zakat
-- 19:56 (p. 309) : mots inconnus : d, Enoch, Idrîs
-- 19:68 (p. 310) : mots inconnus : de!'Enfer
-- 19:70 (p. 310) : mots inconnus : n
-- 19:75 (p. 310) : numéro de verset non lu
-- 19:76 (p. 310) : numéro de verset non lu ; texte vide
-- 19:77 (p. 311) : mots inconnus : l'audelà
-- 19:78 (p. 311) : mots inconnus : Connaît-il!'Invisible, a-t-il
-- 19:87 (p. 311) : mots inconnus : de!'Intercession
-- 20:1 (p. 312) : mots inconnus : â-Hâ
-- 20:2 (p. 312) : numéro de verset non lu ; mots inconnus : u, s, uwâ
-- 20:3 (p. 312) : numéro de verset non lu ; texte vide
-- 20:4 (p. 312) : numéro de verset non lu ; texte vide
-- 20:5 (p. 312) : numéro de verset non lu ; texte vide
-- 20:6 (p. 312) : numéro de verset non lu ; texte vide
-- 20:7 (p. 312) : numéro de verset non lu ; texte vide
-- 20:8 (p. 312) : numéro de verset non lu ; texte vide
-- 20:9 (p. 312) : numéro de verset non lu ; texte vide
-- 20:10 (p. 312) : numéro de verset non lu ; texte vide
-- 20:11 (p. 312) : numéro de verset non lu ; texte vide
-- 20:12 (p. 312) : numéro de verset non lu ; texte vide
-- 20:14 (p. 313) : mots inconnus : men, tionner
-- 20:25 (p. 313) : mots inconnus : s
-- 20:63 (p. 315) : numéro de verset non lu
-- 20:64 (p. 315) : numéro de verset non lu ; texte vide
-- 20:70 (p. 316) : mots inconnus : n
-- 20:74 (p. 316) : numéro de verset non lu
-- 20:75 (p. 316) : numéro de verset non lu ; texte vide
-- 20:76 (p. 316) : numéro de verset non lu ; texte vide
-- 20:77 (p. 317) : mots inconnus : ouvreleur
-- 20:78 (p. 317) : numéro de verset non lu
-- 20:79 (p. 317) : numéro de verset non lu ; texte vide
-- 20:86 (p. 317) : mots inconnus : s, a-t-il
-- 20:96 (p. 318) : mots inconnus : de!'Envoyé
-- 20:97 (p. 318) : mots inconnus : Va-t-en
-- 20:105 (p. 319) : mots inconnus : 10s
-- 20:106 (p. 319) : mots inconnus : 10a
-- 20:107 (p. 319) : numéro de verset non lu
-- 20:108 (p. 319) : numéro de verset non lu ; texte vide
-- 20:109 (p. 319) : numéro de verset non lu ; texte vide
-- 20:110 (p. 319) : mots inconnus : Ill
-- 20:111 (p. 319) : numéro de verset non lu ; mots inconnus : m
-- 20:112 (p. 319) : numéro de verset non lu ; texte vide
-- 20:113 (p. 319) : numéro de verset non lu ; texte vide
-- 20:115 (p. 320) : mots inconnus : J, 11s, m
-- 20:117 (p. 320) : numéro de verset non lu
-- 20:118 (p. 320) : numéro de verset non lu ; texte vide
-- 20:119 (p. 320) : numéro de verset non lu ; texte vide
-- 20:124 (p. 320) : numéro de verset non lu ; mots inconnus : 12s
-- 20:125 (p. 320) : numéro de verset non lu ; texte vide
-- 20:133 (p. 321) : mots inconnus : apporte-t-il
-- 21:1 (p. 322) : numéro de verset non lu ; mots inconnus : répondit3, s
-- 21:2 (p. 322) : numéro de verset non lu ; texte vide
-- 21:3 (p. 322) : numéro de verset non lu ; texte vide
-- 21:4 (p. 322) : numéro de verset non lu ; texte vide
-- 21:5 (p. 322) : numéro de verset non lu ; texte vide
-- 21:6 (p. 322) : numéro de verset non lu ; texte vide
-- 21:7 (p. 322) : numéro de verset non lu ; texte vide
-- 21:8 (p. 322) : numéro de verset non lu ; texte vide
-- 21:9 (p. 322) : numéro de verset non lu ; texte vide
-- 21:10 (p. 322) : numéro de verset non lu ; texte vide
-- 21:44 (p. 325) : mots inconnus : côtés?s
-- 21:49 (p. 326) : mots inconnus : de!'Heure, so
-- 21:56 (p. 326) : numéro de verset non lu
-- 21:57 (p. 326) : numéro de verset non lu ; texte vide
-- 21:68 (p. 327) : numéro de verset non lu ; mots inconnus : surcroits
-- 21:69 (p. 327) : numéro de verset non lu ; texte vide
-- 21:70 (p. 327) : numéro de verset non lu ; texte vide
-- 21:71 (p. 327) : numéro de verset non lu ; texte vide
-- 21:72 (p. 327) : numéro de verset non lu ; texte vide
-- 21:73 (p. 328) : mots inconnus : zakat
-- 21:74 (p. 328) : mots inconnus : e, t, d, l, o, ù
-- 21:75 (p. 328) : mots inconnus : l
-- 21:76 (p. 328) : mots inconnus : l
-- 21:78 (p. 328) : mots inconnus : d
-- 21:79 (p. 328) : mots inconnus : C
-- 21:80 (p. 328) : mots inconnus : êtesvous
-- 21:81 (p. 328) : mots inconnus : al-b.ukm, M, propriétai, Al-!::!asan, Shanqitî
-- 21:85 (p. 329) : mots inconnus : Enoch, Dhû-l-Kifl
-- 21:87 (p. 329) : mots inconnus : poisson(Jonas
-- 21:88 (p. 329) : numéro de verset non lu
-- 21:89 (p. 329) : numéro de verset non lu ; texte vide
-- 21:90 (p. 329) : numéro de verset non lu ; texte vide
-- 21:95 (p. 330) : mots inconnus : d'ici-basl
-- 21:96 (p. 330) : mots inconnus : Gog
-- 21:101 (p. 330) : mots inconnus : comm, unautés, seu, l, I, bn
-- 21:105 (p. 331) : mots inconnus : 10s
-- 21:107 (p. 331) : numéro de verset non lu ; mots inconnus : 10s, m, Ill
-- 21:108 (p. 331) : numéro de verset non lu ; texte vide
-- 21:109 (p. 331) : numéro de verset non lu ; texte vide
-- 21:110 (p. 331) : numéro de verset non lu ; texte vide
-- 21:111 (p. 331) : numéro de verset non lu ; texte vide
-- 21:112 (p. 331) : numéro de verset non lu ; texte vide
-- 22:2 (p. 332) : mots inconnus : d
-- 22:3 (p. 332) : mots inconnus : d
-- 22:5 (p. 332) : mots inconnus : d, s
-- 22:6 (p. 333) : numéro de verset non lu ; mots inconnus : s, MessagerJ
-- 22:7 (p. 333) : numéro de verset non lu ; texte vide
-- 22:8 (p. 333) : numéro de verset non lu ; texte vide
-- 22:9 (p. 333) : numéro de verset non lu ; texte vide
-- 22:10 (p. 333) : numéro de verset non lu ; texte vide
-- 22:11 (p. 333) : numéro de verset non lu ; texte vide
-- 22:12 (p. 333) : numéro de verset non lu ; texte vide
-- 22:13 (p. 333) : numéro de verset non lu ; texte vide
-- 22:14 (p. 333) : numéro de verset non lu ; texte vide
-- 22:15 (p. 333) : numéro de verset non lu ; texte vide
-- 22:16 (p. 334) : mots inconnus : 1s, 1a
-- 22:17 (p. 334) : numéro de verset non lu ; mots inconnus : 1'eau
-- 22:18 (p. 334) : numéro de verset non lu ; texte vide
-- 22:19 (p. 334) : numéro de verset non lu ; texte vide
-- 22:26 (p. 335) : mots inconnus : circumambulations
-- 22:27 (p. 335) : numéro de verset non lu ; mots inconnus : 2a, 2s, circumambulations, l
-- 22:28 (p. 335) : numéro de verset non lu ; texte vide
-- 22:29 (p. 335) : numéro de verset non lu ; texte vide
-- 22:32 (p. 336) : mots inconnus : d
-- 22:33 (p. 336) : mots inconnus : d, l
-- 22:34 (p. 336) : mots inconnus : d
-- 22:35 (p. 336) : mots inconnus : d
-- 22:36 (p. 336) : mots inconnus : l, d
-- 22:37 (p. 336) : mots inconnus : a-t
-- 22:41 (p. 337) : mots inconnus : zakat
-- 22:42 (p. 337) : mots inconnus : Âd
-- 22:50 (p. 338) : mots inconnus : d
-- 22:51 (p. 338) : mots inconnus : d
-- 22:55 (p. 338) : mots inconnus : d
-- 22:70 (p. 340) : mots inconnus : connait, n
-- 22:71 (p. 340) : numéro de verset non lu ; mots inconnus : Disleur
-- 22:72 (p. 340) : numéro de verset non lu ; texte vide
-- 22:76 (p. 341) : mots inconnus : c
-- 22:78 (p. 341) : mots inconnus : zakat, C
-- 23:1 (p. 342) : mots inconnus : d, l, e, m, iséricorde
-- 23:2 (p. 342) : mots inconnus : recueillementJ
-- 23:4 (p. 342) : mots inconnus : zakat
-- 23:5 (p. 342) : numéro de verset non lu ; mots inconnus : s, B, l, d, al-mu'minûn, al-khushû
-- 23:6 (p. 342) : numéro de verset non lu ; texte vide
-- 23:7 (p. 342) : numéro de verset non lu ; texte vide
-- 23:8 (p. 342) : numéro de verset non lu ; texte vide
-- 23:9 (p. 342) : numéro de verset non lu ; texte vide
-- 23:10 (p. 342) : numéro de verset non lu ; texte vide
-- 23:11 (p. 342) : numéro de verset non lu ; texte vide
-- 23:12 (p. 342) : numéro de verset non lu ; texte vide
-- 23:13 (p. 342) : numéro de verset non lu ; texte vide
-- 23:14 (p. 342) : numéro de verset non lu ; texte vide
-- 23:15 (p. 342) : numéro de verset non lu ; texte vide
-- 23:16 (p. 342) : numéro de verset non lu ; texte vide
-- 23:17 (p. 342) : numéro de verset non lu ; texte vide
-- 23:27 (p. 343) : mots inconnus : mécréanceJ
-- 23:37 (p. 344) : mots inconnus : d'icibas
-- 23:48 (p. 345) : numéro de verset non lu
-- 23:49 (p. 345) : numéro de verset non lu ; texte vide
-- 23:50 (p. 345) : mots inconnus : toutepuissance
-- 23:70 (p. 346) : mots inconnus : n
-- 23:73 (p. 346) : numéro de verset non lu
-- 23:74 (p. 346) : numéro de verset non lu ; texte vide
-- 23:76 (p. 347) : mots inconnus : désespèreront
-- 23:78 (p. 347) : numéro de verset non lu
-- 23:79 (p. 347) : numéro de verset non lu ; texte vide
-- 23:81 (p. 347) : mots inconnus : seronsnous
-- 23:85 (p. 347) : mots inconnus : Demandeleur
-- 23:86 (p. 347) : numéro de verset non lu
-- 23:87 (p. 347) : numéro de verset non lu ; texte vide
-- 23:88 (p. 347) : numéro de verset non lu ; texte vide
-- 23:89 (p. 347) : numéro de verset non lu ; texte vide
-- 23:92 (p. 348) : mots inconnus : de!'Invisible
-- 23:98 (p. 348) : numéro de verset non lu
-- 23:99 (p. 348) : numéro de verset non lu ; texte vide
-- 23:104 (p. 348) : mots inconnus : de!'Enfer, M, ujâhid, kulûb
-- 23:107 (p. 349) : numéro de verset non lu ; mots inconnus : de!'Enfer, 10a, 10s
-- 23:108 (p. 349) : numéro de verset non lu ; texte vide
-- 23:109 (p. 349) : numéro de verset non lu ; texte vide
-- 23:110 (p. 349) : mots inconnus : m
-- 23:115 (p. 349) : numéro de verset non lu ; mots inconnus : m, iconque
-- 23:116 (p. 349) : numéro de verset non lu ; texte vide
-- 23:117 (p. 349) : numéro de verset non lu ; texte vide
-- 23:118 (p. 349) : numéro de verset non lu ; texte vide
-- 24:3 (p. 350) : mots inconnus : d, s
-- 24:6 (p. 350) : numéro de verset non lu ; mots inconnus : s, e
-- 24:7 (p. 350) : numéro de verset non lu ; texte vide
-- 24:8 (p. 350) : numéro de verset non lu ; texte vide
-- 24:9 (p. 350) : numéro de verset non lu ; texte vide
-- 24:10 (p. 350) : numéro de verset non lu ; texte vide
-- 24:15 (p. 351) : mots inconnus : d
-- 24:17 (p. 351) : mots inconnus : 1a
-- 24:18 (p. 351) : numéro de verset non lu
-- 24:19 (p. 351) : numéro de verset non lu ; texte vide
-- 24:31 (p. 353) : mots inconnus : e, t, d, n, c, sœurss
-- 24:32 (p. 354) : mots inconnus : d
-- 24:33 (p. 354) : mots inconnus : donnezleur, miséricorde.s
-- 24:37 (p. 355) : mots inconnus : zakat
-- 24:38 (p. 355) : mots inconnus : surcroit
-- 24:48 (p. 356) : numéro de verset non lu
-- 24:49 (p. 356) : numéro de verset non lu ; texte vide
-- 24:56 (p. 357) : mots inconnus : zakat
-- 24:57 (p. 357) : mots inconnus : sera!'Enfer
-- 24:60 (p. 358) : mots inconnus : s
-- 24:63 (p. 359) : mots inconnus : N
-- 24:64 (p. 359) : mots inconnus : d
-- 25:2 (p. 359) : mots inconnus : s, l
-- 25:5 (p. 360) : numéro de verset non lu ; mots inconnus : n'a-t-on, possède-t-il, vérité].s, de!'Heure
-- 25:6 (p. 360) : numéro de verset non lu ; texte vide
-- 25:7 (p. 360) : numéro de verset non lu ; texte vide
-- 25:8 (p. 360) : numéro de verset non lu ; texte vide
-- 25:9 (p. 360) : numéro de verset non lu ; texte vide
-- 25:10 (p. 360) : numéro de verset non lu ; texte vide
-- 25:11 (p. 360) : numéro de verset non lu ; texte vide
-- 25:15 (p. 361) : mots inconnus : C
-- 25:18 (p. 361) : mots inconnus : n
-- 25:21 (p. 362) : mots inconnus : n, a-t-on, d
-- 25:23 (p. 362) : mots inconnus : considèrerons
-- 25:28 (p. 362) : mots inconnus : n
-- 25:29 (p. 362) : mots inconnus : m, l
-- 25:32 (p. 362) : mots inconnus : a-t-on
-- 25:45 (p. 364) : mots inconnus : l, S, Ii
-- 25:50 (p. 364) : mots inconnus : S
-- 25:53 (p. 364) : mots inconnus : l
-- 25:54 (p. 364) : mots inconnus : l
-- 25:55 (p. 364) : mots inconnus : d
-- 25:56 (p. 365) : mots inconnus : contre!'Enfer
-- 25:65 (p. 365) : mots inconnus : de!'Enfer
-- 25:76 (p. 366) : numéro de verset non lu
-- 25:77 (p. 366) : numéro de verset non lu ; texte vide
-- 26:1 (p. 367) : mots inconnus : Iâ, Mîm
-- 26:3 (p. 367) : mots inconnus : d
-- 26:5 (p. 367) : numéro de verset non lu ; mots inconnus : s, 1a, as-shu'arâ, indrait, insi
-- 26:6 (p. 367) : numéro de verset non lu ; texte vide
-- 26:7 (p. 367) : numéro de verset non lu ; texte vide
-- 26:8 (p. 367) : numéro de verset non lu ; texte vide
-- 26:9 (p. 367) : numéro de verset non lu ; texte vide
-- 26:10 (p. 367) : numéro de verset non lu ; texte vide
-- 26:11 (p. 367) : numéro de verset non lu ; texte vide
-- 26:12 (p. 367) : numéro de verset non lu ; texte vide
-- 26:13 (p. 367) : numéro de verset non lu ; texte vide
-- 26:14 (p. 367) : numéro de verset non lu ; texte vide
-- 26:15 (p. 367) : numéro de verset non lu ; texte vide
-- 26:16 (p. 367) : numéro de verset non lu ; texte vide
-- 26:17 (p. 367) : numéro de verset non lu ; texte vide
-- 26:18 (p. 367) : numéro de verset non lu ; texte vide
-- 26:19 (p. 367) : numéro de verset non lu ; texte vide
-- 26:58 (p. 369) : numéro de verset non lu
-- 26:59 (p. 369) : numéro de verset non lu ; texte vide
-- 26:70 (p. 370) : mots inconnus : Qu'adorezvous
-- 26:80 (p. 370) : numéro de verset non lu ; mots inconnus : placemoi
-- 26:81 (p. 370) : numéro de verset non lu ; texte vide
-- 26:82 (p. 370) : numéro de verset non lu ; texte vide
-- 26:83 (p. 370) : numéro de verset non lu ; texte vide
-- 26:93 (p. 371) : mots inconnus : I
-- 26:97 (p. 371) : mots inconnus : 10rsque
-- 26:98 (p. 371) : numéro de verset non lu
-- 26:99 (p. 371) : numéro de verset non lu ; texte vide
-- 26:109 (p. 371) : numéro de verset non lu ; mots inconnus : m
-- 26:110 (p. 371) : numéro de verset non lu ; texte vide
-- 26:111 (p. 371) : numéro de verset non lu ; texte vide
-- 26:112 (p. 372) : mots inconnus : lJ
-- 26:113 (p. 372) : mots inconnus : m, ll
-- 26:115 (p. 372) : mots inconnus : Âd, Hûd
-- 26:116 (p. 372) : numéro de verset non lu ; mots inconnus : troupeauxs
-- 26:117 (p. 372) : numéro de verset non lu ; texte vide
-- 26:118 (p. 372) : numéro de verset non lu ; texte vide
-- 26:119 (p. 372) : numéro de verset non lu ; texte vide
-- 26:120 (p. 372) : numéro de verset non lu ; texte vide
-- 26:121 (p. 372) : numéro de verset non lu ; texte vide
-- 26:122 (p. 372) : numéro de verset non lu ; texte vide
-- 26:123 (p. 372) : numéro de verset non lu ; texte vide
-- 26:124 (p. 372) : numéro de verset non lu ; texte vide
-- 26:125 (p. 372) : numéro de verset non lu ; texte vide
-- 26:126 (p. 372) : numéro de verset non lu ; texte vide
-- 26:127 (p. 372) : numéro de verset non lu ; texte vide
-- 26:128 (p. 372) : numéro de verset non lu ; texte vide
-- 26:129 (p. 372) : numéro de verset non lu ; texte vide
-- 26:130 (p. 372) : numéro de verset non lu ; texte vide
-- 26:131 (p. 372) : numéro de verset non lu ; texte vide
-- 26:132 (p. 372) : numéro de verset non lu ; texte vide
-- 26:133 (p. 372) : numéro de verset non lu ; texte vide
-- 26:134 (p. 372) : numéro de verset non lu ; texte vide
-- 26:135 (p. 372) : numéro de verset non lu ; texte vide
-- 26:136 (p. 372) : numéro de verset non lu ; texte vide
-- 26:145 (p. 373) : mots inconnus : l
-- 26:174 (p. 374) : mots inconnus : d'Al-Aykah, m
-- 26:176 (p. 374) : numéro de verset non lu
-- 26:177 (p. 374) : numéro de verset non lu ; texte vide
-- 26:178 (p. 374) : numéro de verset non lu ; texte vide
-- 26:179 (p. 374) : numéro de verset non lu ; texte vide
-- 26:180 (p. 374) : numéro de verset non lu ; texte vide
-- 26:181 (p. 374) : numéro de verset non lu ; texte vide
-- 26:182 (p. 374) : numéro de verset non lu ; texte vide
-- 26:183 (p. 374) : numéro de verset non lu ; texte vide
-- 26:187 (p. 375) : numéro de verset non lu
-- 26:188 (p. 375) : numéro de verset non lu ; texte vide
-- 26:189 (p. 375) : numéro de verset non lu ; texte vide
-- 26:199 (p. 375) : mots inconnus : qurayshites
-- 26:201 (p. 375) : numéro de verset non lu ; mots inconnus : accordera-t-on, 10s
-- 26:202 (p. 375) : numéro de verset non lu ; texte vide
-- 26:203 (p. 375) : numéro de verset non lu ; texte vide
-- 26:204 (p. 375) : numéro de verset non lu ; texte vide
-- 26:205 (p. 375) : numéro de verset non lu ; texte vide
-- 26:206 (p. 375) : numéro de verset non lu ; texte vide
-- 26:220 (p. 376) : mots inconnus : l'Audient,!'Omniscient
-- 27:1 (p. 377) : mots inconnus : S, O, U, E, V, RS
-- 27:2 (p. 377) : numéro de verset non lu ; mots inconnus : J, zakat, s, l, N, n
-- 27:3 (p. 377) : numéro de verset non lu ; texte vide
-- 27:4 (p. 377) : numéro de verset non lu ; texte vide
-- 27:5 (p. 377) : numéro de verset non lu ; texte vide
-- 27:6 (p. 377) : numéro de verset non lu ; texte vide
-- 27:7 (p. 377) : numéro de verset non lu ; texte vide
-- 27:8 (p. 377) : numéro de verset non lu ; texte vide
-- 27:9 (p. 377) : numéro de verset non lu ; texte vide
-- 27:10 (p. 377) : numéro de verset non lu ; texte vide
-- 27:11 (p. 377) : numéro de verset non lu ; texte vide
-- 27:12 (p. 377) : numéro de verset non lu ; texte vide
-- 27:13 (p. 377) : numéro de verset non lu ; texte vide
-- 27:15 (p. 378) : mots inconnus : 1s
-- 27:22 (p. 378) : texte vide
-- 27:45 (p. 381) : mots inconnus : u, d, e
-- 27:48 (p. 381) : mots inconnus : d'Al-!!ijr
-- 27:56 (p. 382) : mots inconnus : e, t
-- 27:57 (p. 382) : mots inconnus : B
-- 27:65 (p. 383) : mots inconnus : connaît!'Invisible
-- 27:69 (p. 383) : mots inconnus : Répondsleur
-- 27:71 (p. 383) : mots inconnus : réalisera-t-elle
-- 27:78 (p. 384) : mots inconnus : Puissant,!'Omniscient
-- 28:1 (p. 385) : numéro de verset non lu ; mots inconnus : â, Mîm, q, u, i, l
-- 28:2 (p. 385) : numéro de verset non lu ; texte vide
-- 28:3 (p. 385) : numéro de verset non lu ; texte vide
-- 28:4 (p. 385) : numéro de verset non lu ; texte vide
-- 28:5 (p. 385) : numéro de verset non lu ; texte vide
-- 28:6 (p. 386) : mots inconnus : s
-- 28:8 (p. 386) : mots inconnus : messager.»e, Hamân
-- 28:9 (p. 386) : mots inconnus : sera-t-il
-- 28:15 (p. 387) : mots inconnus : C
-- 28:17 (p. 387) : mots inconnus : m, j, amais
-- 28:19 (p. 387) : mots inconnus : l, d
-- 28:29 (p. 389) : mots inconnus : j
-- 28:33 (p. 389) : mots inconnus : J
-- 28:43 (p. 390) : mots inconnus : générationss
-- 28:57 (p. 392) : mots inconnus : qurayshites
-- 28:75 (p. 394) : mots inconnus : Qârûn
-- 28:83 (p. 395) : numéro de verset non lu
-- 28:84 (p. 395) : numéro de verset non lu ; texte vide
-- 28:87 (p. 396) : numéro de verset non lu ; mots inconnus : Lâm, Mîm, d, s
-- 28:88 (p. 396) : numéro de verset non lu ; texte vide
-- 29:1 (p. 396) : numéro de verset non lu ; texte vide
-- 29:2 (p. 396) : numéro de verset non lu ; texte vide
-- 29:3 (p. 396) : numéro de verset non lu ; texte vide
-- 29:4 (p. 396) : numéro de verset non lu ; texte vide
-- 29:5 (p. 396) : numéro de verset non lu ; texte vide
-- 29:6 (p. 396) : numéro de verset non lu ; texte vide
-- 29:18 (p. 398) : numéro de verset non lu ; mots inconnus : 1s
-- 29:19 (p. 398) : numéro de verset non lu ; texte vide
-- 29:22 (p. 398) : mots inconnus : n, i
-- 29:25 (p. 399) : mots inconnus : entretenir!'union, sera!'Enfer, 1s
-- 29:27 (p. 399) : numéro de verset non lu ; mots inconnus : 2s
-- 29:28 (p. 399) : numéro de verset non lu ; texte vide
-- 29:29 (p. 399) : numéro de verset non lu ; texte vide
-- 29:36 (p. 400) : mots inconnus : Shucayb
-- 29:38 (p. 400) : mots inconnus : cÂd
-- 29:39 (p. 401) : mots inconnus : e, t, l, d
-- 29:40 (p. 401) : mots inconnus : d
-- 29:41 (p. 401) : mots inconnus : d, l, s
-- 29:42 (p. 401) : mots inconnus : C
-- 29:45 (p. 401) : mots inconnus : t
-- 29:48 (p. 402) : mots inconnus : dénégateurs
-- 29:50 (p. 402) : mots inconnus : n'a-t-on
-- 29:51 (p. 402) : numéro de verset non lu
-- 29:52 (p. 402) : numéro de verset non lu ; texte vide
-- 29:54 (p. 403) : mots inconnus : que!'Enfer
-- 29:67 (p. 404) : mots inconnus : d, I
-- 30:1 (p. 404) : mots inconnus : Lâm, Mîm
-- 30:5 (p. 404) : mots inconnus : d, ToutPuissant, qurayshites, s'entretuaient, Abû, Ad-Darrânî
-- 30:6 (p. 405) : numéro de verset non lu ; mots inconnus : s, B, où!'Heure
-- 30:7 (p. 405) : numéro de verset non lu ; texte vide
-- 30:8 (p. 405) : numéro de verset non lu ; texte vide
-- 30:9 (p. 405) : numéro de verset non lu ; texte vide
-- 30:10 (p. 405) : numéro de verset non lu ; texte vide
-- 30:11 (p. 405) : numéro de verset non lu ; texte vide
-- 30:12 (p. 405) : numéro de verset non lu ; texte vide
-- 30:13 (p. 405) : numéro de verset non lu ; texte vide
-- 30:14 (p. 405) : numéro de verset non lu ; texte vide
-- 30:15 (p. 405) : numéro de verset non lu ; texte vide
-- 30:16 (p. 406) : mots inconnus : l'audelà, IB
-- 30:17 (p. 406) : numéro de verset non lu
-- 30:18 (p. 406) : numéro de verset non lu ; texte vide
-- 30:19 (p. 406) : numéro de verset non lu ; texte vide
-- 30:24 (p. 406) : mots inconnus : espoir'0
-- 30:28 (p. 407) : mots inconnus : I
-- 30:29 (p. 407) : mots inconnus : I
-- 30:38 (p. 408) : mots inconnus : d
-- 30:55 (p. 410) : mots inconnus : où!'Heure
-- 31:1 (p. 411) : numéro de verset non lu ; mots inconnus : LUQb'ÀN, Lâm, Mîm, zakat, B, s
-- 31:2 (p. 411) : numéro de verset non lu ; texte vide
-- 31:3 (p. 411) : numéro de verset non lu ; texte vide
-- 31:4 (p. 411) : numéro de verset non lu ; texte vide
-- 31:5 (p. 411) : numéro de verset non lu ; texte vide
-- 31:6 (p. 411) : numéro de verset non lu ; texte vide
-- 31:7 (p. 411) : numéro de verset non lu ; texte vide
-- 31:8 (p. 411) : numéro de verset non lu ; texte vide
-- 31:9 (p. 411) : numéro de verset non lu ; texte vide
-- 31:10 (p. 411) : numéro de verset non lu ; texte vide
-- 31:11 (p. 411) : numéro de verset non lu ; texte vide
-- 31:12 (p. 412) : mots inconnus : l
-- 31:16 (p. 412) : mots inconnus : 1a
-- 31:17 (p. 412) : numéro de verset non lu ; mots inconnus : braiement
-- 31:18 (p. 412) : numéro de verset non lu ; texte vide
-- 31:19 (p. 412) : numéro de verset non lu ; texte vide
-- 31:28 (p. 413) : mots inconnus : lah
-- 32:1 (p. 415) : mots inconnus : Lâm, Mîm
-- 32:15 (p. 416) : mots inconnus : prosternéss
-- 32:20 (p. 416) : mots inconnus : sera!'Enfer, de!'Enfer
-- 32:29 (p. 417) : mots inconnus : Répondsleur
-- 33:3 (p. 418) : mots inconnus : d
-- 33:7 (p. 419) : numéro de verset non lu
-- 33:8 (p. 419) : numéro de verset non lu ; texte vide
-- 33:9 (p. 419) : numéro de verset non lu ; texte vide
-- 33:13 (p. 419) : mots inconnus : deYathrib
-- 33:25 (p. 421) : numéro de verset non lu ; mots inconnus : 1s
-- 33:26 (p. 421) : numéro de verset non lu ; texte vide
-- 33:27 (p. 421) : numéro de verset non lu ; texte vide
-- 33:28 (p. 421) : numéro de verset non lu ; texte vide
-- 33:29 (p. 421) : numéro de verset non lu ; texte vide
-- 33:30 (p. 421) : numéro de verset non lu ; texte vide
-- 33:33 (p. 422) : mots inconnus : n, zakat
-- 33:36 (p. 423) : mots inconnus : n, d
-- 33:37 (p. 423) : mots inconnus : n
-- 33:38 (p. 423) : mots inconnus : l
-- 33:40 (p. 423) : mots inconnus : n, d
-- 33:51 (p. 425) : mots inconnus : ganime
-- 33:53 (p. 425) : mots inconnus : J
-- 33:62 (p. 426) : mots inconnus : u:c.ÎJI, ad-du'â, ngue, o)l.;,JI, as-,.alâh, lah
-- 33:63 (p. 427) : mots inconnus : sur!'Heure, que!'Heure
-- 33:70 (p. 427) : mots inconnus : s, n
-- 33:72 (p. 427) : numéro de verset non lu
-- 33:73 (p. 427) : numéro de verset non lu ; texte vide
-- 34:1 (p. 428) : mots inconnus : Sage,!'Omniscient
-- 34:3 (p. 428) : mots inconnus : de!'Invisible
-- 34:5 (p. 428) : numéro de verset non lu ; mots inconnus : s
-- 34:6 (p. 428) : numéro de verset non lu ; texte vide
-- 34:7 (p. 428) : numéro de verset non lu ; texte vide
-- 34:8 (p. 429) : mots inconnus : Forge-t-il
-- 34:13 (p. 429) : mots inconnus : élevéss
-- 34:14 (p. 429) : mots inconnus : connaissaient!'Invisible
-- 34:15 (p. 430) : mots inconnus : 1s, d, Al-'Arim
-- 34:17 (p. 430) : numéro de verset non lu ; mots inconnus : 1s
-- 34:18 (p. 430) : numéro de verset non lu ; texte vide
-- 34:19 (p. 430) : numéro de verset non lu ; texte vide
-- 34:26 (p. 431) : mots inconnus : suprême,!'Omniscient
-- 34:28 (p. 431) : mots inconnus : contre!'Enfer
-- 34:34 (p. 432) : mots inconnus : l
-- 34:39 (p. 432) : mots inconnus : I, l
-- 35:2 (p. 434) : numéro de verset non lu
-- 35:3 (p. 434) : numéro de verset non lu ; texte vide
-- 35:16 (p. 436) : mots inconnus : S'Ii
-- 35:30 (p. 437) : mots inconnus : surcroit
-- 35:36 (p. 438) : mots inconnus : allègera
-- 35:37 (p. 438) : numéro de verset non lu ; mots inconnus : avonsNous, 3B
-- 35:38 (p. 438) : numéro de verset non lu ; texte vide
-- 35:45 (p. 440) : mots inconnus : d
-- 36:1 (p. 440) : mots inconnus : Yâ
-- 36:7 (p. 440) : numéro de verset non lu
-- 36:8 (p. 440) : numéro de verset non lu ; texte vide
-- 36:9 (p. 440) : numéro de verset non lu ; texte vide
-- 36:12 (p. 440) : texte vide
-- 36:19 (p. 441) : numéro de verset non lu
-- 36:20 (p. 441) : numéro de verset non lu ; texte vide
-- 36:21 (p. 441) : numéro de verset non lu ; texte vide
-- 36:22 (p. 441) : numéro de verset non lu ; texte vide
-- 36:23 (p. 441) : numéro de verset non lu ; texte vide
-- 36:24 (p. 441) : numéro de verset non lu ; texte vide
-- 36:25 (p. 441) : numéro de verset non lu ; texte vide
-- 36:26 (p. 441) : numéro de verset non lu ; texte vide
-- 36:27 (p. 441) : numéro de verset non lu ; texte vide
-- 36:28 (p. 442) : mots inconnus : YÂ-S, i, N, d, u, s
-- 36:29 (p. 442) : mots inconnus : d
-- 36:30 (p. 442) : mots inconnus : s
-- 36:31 (p. 442) : mots inconnus : j, amais
-- 36:36 (p. 442) : mots inconnus : d'euxmêmes
-- 36:41 (p. 443) : mots inconnus : I, l, u, n, d, e
-- 36:48 (p. 443) : numéro de verset non lu
-- 36:49 (p. 443) : numéro de verset non lu ; texte vide
-- 36:59 (p. 444) : mots inconnus : so
-- 36:67 (p. 444) : numéro de verset non lu
-- 36:68 (p. 444) : numéro de verset non lu ; texte vide
-- 36:69 (p. 444) : numéro de verset non lu ; texte vide
-- 36:70 (p. 444) : numéro de verset non lu ; texte vide
-- 36:71 (p. 445) : mots inconnus : n
-- 36:81 (p. 445) : mots inconnus : I, Créateur,!'Omniscient
-- 37:6 (p. 446) : numéro de verset non lu ; mots inconnus : s, seronsnous
-- 37:7 (p. 446) : numéro de verset non lu ; texte vide
-- 37:8 (p. 446) : numéro de verset non lu ; texte vide
-- 37:9 (p. 446) : numéro de verset non lu ; texte vide
-- 37:10 (p. 446) : numéro de verset non lu ; texte vide
-- 37:11 (p. 446) : numéro de verset non lu ; texte vide
-- 37:12 (p. 446) : numéro de verset non lu ; texte vide
-- 37:13 (p. 446) : numéro de verset non lu ; texte vide
-- 37:14 (p. 446) : numéro de verset non lu ; texte vide
-- 37:15 (p. 446) : numéro de verset non lu ; texte vide
-- 37:16 (p. 446) : numéro de verset non lu ; texte vide
-- 37:17 (p. 446) : numéro de verset non lu ; texte vide
-- 37:18 (p. 446) : numéro de verset non lu ; texte vide
-- 37:19 (p. 446) : numéro de verset non lu ; texte vide
-- 37:20 (p. 446) : numéro de verset non lu ; texte vide
-- 37:21 (p. 446) : numéro de verset non lu ; texte vide
-- 37:22 (p. 446) : numéro de verset non lu ; texte vide
-- 37:23 (p. 446) : numéro de verset non lu ; texte vide
-- 37:24 (p. 446) : numéro de verset non lu ; texte vide
-- 37:27 (p. 447) : mots inconnus : précédentsl
-- 37:31 (p. 447) : numéro de verset non lu
-- 37:32 (p. 447) : numéro de verset non lu ; texte vide
-- 37:33 (p. 447) : numéro de verset non lu ; texte vide
-- 37:34 (p. 447) : numéro de verset non lu ; texte vide
-- 37:35 (p. 447) : numéro de verset non lu ; texte vide
-- 37:36 (p. 447) : numéro de verset non lu ; texte vide
-- 37:37 (p. 447) : numéro de verset non lu ; texte vide
-- 37:38 (p. 447) : numéro de verset non lu ; texte vide
-- 37:39 (p. 447) : numéro de verset non lu ; texte vide
-- 37:40 (p. 447) : numéro de verset non lu ; texte vide
-- 37:41 (p. 447) : numéro de verset non lu ; texte vide
-- 37:42 (p. 447) : numéro de verset non lu ; texte vide
-- 37:43 (p. 447) : numéro de verset non lu ; texte vide
-- 37:44 (p. 447) : numéro de verset non lu ; texte vide
-- 37:45 (p. 447) : numéro de verset non lu ; texte vide
-- 37:46 (p. 447) : numéro de verset non lu ; texte vide
-- 37:47 (p. 447) : numéro de verset non lu ; texte vide
-- 37:48 (p. 447) : numéro de verset non lu ; texte vide
-- 37:49 (p. 447) : numéro de verset non lu ; texte vide
-- 37:50 (p. 447) : numéro de verset non lu ; texte vide
-- 37:51 (p. 447) : numéro de verset non lu ; texte vide
-- 37:70 (p. 448) : mots inconnus : n
-- 37:75 (p. 448) : numéro de verset non lu
-- 37:76 (p. 448) : numéro de verset non lu ; texte vide
-- 37:78 (p. 449) : numéro de verset non lu
-- 37:79 (p. 449) : numéro de verset non lu ; texte vide
-- 37:86 (p. 449) : mots inconnus : Cherchezvous
-- 37:92 (p. 449) : mots inconnus : Qu'avezvous
-- 37:103 (p. 450) : mots inconnus : 1'ordre
-- 37:110 (p. 450) : mots inconnus : m
-- 37:115 (p. 450) : mots inconnus : m
-- 37:116 (p. 450) : numéro de verset non lu
-- 37:117 (p. 450) : numéro de verset non lu ; texte vide
-- 37:118 (p. 450) : numéro de verset non lu ; texte vide
-- 37:119 (p. 450) : numéro de verset non lu ; texte vide
-- 37:120 (p. 450) : numéro de verset non lu ; texte vide
-- 37:121 (p. 450) : numéro de verset non lu ; texte vide
-- 37:122 (p. 450) : numéro de verset non lu ; texte vide
-- 37:123 (p. 450) : numéro de verset non lu ; texte vide
-- 37:124 (p. 450) : numéro de verset non lu ; texte vide
-- 37:125 (p. 450) : numéro de verset non lu ; texte vide
-- 37:126 (p. 450) : numéro de verset non lu ; texte vide
-- 37:143 (p. 451) : mots inconnus : n
-- 37:168 (p. 452) : numéro de verset non lu
-- 37:169 (p. 452) : numéro de verset non lu ; texte vide
-- 37:170 (p. 452) : mots inconnus : m
-- 37:178 (p. 452) : numéro de verset non lu
-- 37:179 (p. 452) : numéro de verset non lu ; texte vide
-- 37:180 (p. 452) : numéro de verset non lu ; texte vide
-- 37:181 (p. 452) : numéro de verset non lu ; texte vide
-- 37:182 (p. 452) : numéro de verset non lu ; texte vide
-- 38:1 (p. 453) : mots inconnus : SÀD, SÂD, q, u, i, ââd
-- 38:5 (p. 453) : numéro de verset non lu ; mots inconnus : Cherche-t-il, s, e, d'Al-Aykah, 1s
-- 38:6 (p. 453) : numéro de verset non lu ; texte vide
-- 38:7 (p. 453) : numéro de verset non lu ; texte vide
-- 38:8 (p. 453) : numéro de verset non lu ; texte vide
-- 38:9 (p. 453) : numéro de verset non lu ; texte vide
-- 38:10 (p. 453) : numéro de verset non lu ; texte vide
-- 38:11 (p. 453) : numéro de verset non lu ; texte vide
-- 38:12 (p. 453) : numéro de verset non lu ; texte vide
-- 38:13 (p. 453) : numéro de verset non lu ; texte vide
-- 38:14 (p. 453) : numéro de verset non lu ; texte vide
-- 38:15 (p. 453) : numéro de verset non lu ; texte vide
-- 38:16 (p. 453) : numéro de verset non lu ; texte vide
-- 38:18 (p. 454) : mots inconnus : SÀD
-- 38:24 (p. 454) : mots inconnus : 2s
-- 38:25 (p. 454) : numéro de verset non lu
-- 38:26 (p. 454) : numéro de verset non lu ; texte vide
+- 5:1 (p. 106) : « sœurs.Allah » : mot absent du dictionnaire
+- 5:2 (p. 106) : « sacrésf, » : mot absent du dictionnaire
+- 5:3 (p. 107) : « sacrifiéel', » : mot absent du dictionnaire ; autre lecture : « sacrifiéel", » ; « fait » : deux lectures différentes : « fait » / « afait » ; « bêteimmoléesur » : mot absent du dictionnaire ; « éga-lementinterdit] » : mot absent du dictionnaire ; « lesaugures » : mot absent du dictionnaire ; « moyendesflèches » : mot absent du dictionnaire ; « Ceci » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « chosesinterdites], » : mot absent du dictionnaire ; « alorsAllah » : mot absent du dictionnaire
+- 5:5 (p. 107) : « quela » : mot absent du dictionnaire ; « d’amantes.'° » : mot absent du dictionnaire
+- 5:6 (p. 108) : « janäbah, » : mot absent du dictionnaire ; autre lecture : « Janabah:, »
+- 5:8 (p. 108) : « Ô » : mots collés séparés (trois mots ou plus) : à vérifier
+- 5:10 (p. 109) : « 10Quant » : chiffre collé à des lettres
+- 5:12 (p. 109) : « etconsentez » : mot absent du dictionnaire
+- 5:13 (p. 109) : « Pouravoir » : mot absent du dictionnaire
+- 5:14 (p. 110) : « informeraalors » : mot absent du dictionnaire
+- 5:18 (p. 111) : « 18Les » : chiffre collé à des lettres
+- 5:24 (p. 112) : « restonsici.» » : mot absent du dictionnaire ; autre lecture : « restonsICI.» »
+- 5:26 (p. 112) : « :Cetteterreleurserainterdite » : mot absent du dictionnaire
+- 5:32 (p. 113) : « cela,nombre » : mot absent du dictionnaire
+- 5:33 (p. 113) : « quisèment » : mot absent du dictionnaire ; « désordresurterre, » : mot absent du dictionnaire
+- 5:38 (p. 114) : « EtAllahest » : mot absent du dictionnaire
+- 5:41 (p. 114) : « garde(del’accepter]!» » : mot absent du dictionnaire ; autre lecture : « garde{del’accepter]!» » ; « Celuiqu’Allah » : mot absent du dictionnaire ; « d’] » : lettre isolée ; « d’ignominieici-bas, » : mot absent du dictionnaire
+- 5:42 (p. 115) : « biens » : mots collés séparés (trois mots ou plus) : à vérifier ; « équité, » : deux lectures différentes : « équité, » / « equite*, »
+- 5:46 (p. 116) : « à » : mots collés séparés (trois mots ou plus) : à vérifier
+- 5:48 (p. 116) : « lui.‘ » : mot absent du dictionnaire ; autre lecture : « [ui.4 » ; « leurs » : deux lectures différentes : « leurs » / « pasleurs » ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 5:49 (p. 116) : « ne » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 5:50 (p. 116) : «  Est-ceuniquement » : mot absent du dictionnaire ; « lejugement » : mot absent du dictionnaire
+- 5:51 (p. 117) : « s1 » : chiffre collé à des lettres
+- 5:56 (p. 117) : « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « d'Allah], » : deux lectures différentes : « d'Allah], » / « d'Allah}, »
+- 5:61 (p. 118) : « qu’ilsarrivent » : mot absent du dictionnaire
+- 5:63 (p. 118) : « gainsillicites. » : mot absent du dictionnaire
+- 5:64 (p. 118) : « commelIl » : mot absent du dictionnaire
+- 5:65 (p. 119) : « 65Siles » : chiffre collé à des lettres
+- 5:66 (p. 119) : « S’ilsavaientobservé » : mot absent du dictionnaire ; « l’Évangileet » : mot absent du dictionnaire ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 5:70 (p. 119) : « Allah » : deux lectures différentes : « Allah » / « Allat » ; « d’Israël”, » : deux lectures différentes : « d’Israël”, » / « d'Israël, »
+- 5:72 (p. 120) : « AdorezAllah, » : mot absent du dictionnaire ; « finaleseral’Enfer. » : mot absent du dictionnaire
+- 5:73 (p. 120) : « qu’Allahest » : mot absent du dictionnaire ; « trois’, » : deux lectures différentes : « trois’, » / « trois, » ; « parmieux. » : mot absent du dictionnaire
+- 5:75 (p. 120) : « mère » : deux lectures différentes : « mère » / « mére »
+- 5:81 (p. 121) : « & » : lettre isolée ; délimitation : numéro de verset non lu
+- 5:82 (p. 121) : texte vide ; délimitation : numéro de verset non lu
+- 5:85 (p. 122) : « dirent', » : deux lectures différentes : « dirent', » / « dirent!, »
+- 5:87 (p. 122) : « pas » : mots collés séparés (trois mots ou plus) : à vérifier ; « netransgressez » : mot absent du dictionnaire
+- 5:89 (p. 122) : « serments! » : deux lectures différentes : « serments! » / « serments!4 »
+- 5:91 (p. 123) : « g » : lettre isolée
+- 5:93 (p. 123) : « ontconsommé » : mot absent du dictionnaire
+- 5:94 (p. 123) : « annonce » : mots collés séparés (trois mots ou plus) : à vérifier
+- 5:95 (p. 123) : « Ô » : mots collés séparés (trois mots ou plus) : à vérifier ; « | » : lettre isolée ; « maïis » : mot absent du dictionnaire
+- 5:97 (p. 124) : « Ka‘ba, » : mot absent du dictionnaire ; « mondain]des » : mot absent du dictionnaire ; « colliers’, » : deux lectures différentes : « colliers’, » / « colliers, »
+- 5:101 (p. 124) : « celas, » : deux lectures différentes : « celas, » / « cela, »
+- 5:103 (p. 124) : « bahirah, » : mot absent du dictionnaire ; « sd’ibah, » : mot absent du dictionnaire ; « wasilah » : mot absent du dictionnaire ; « hâmi, » : mot absent du dictionnaire
+- 5:106 (p. 125) : « vôtress, » : mot absent du dictionnaire ; autre lecture : « vôtressé, » ; « lesretiendrezaprès » : mot absent du dictionnaire
+- 5:107 (p. 125) : «  Sil’on » : mot absent du dictionnaire ; « ontcommis » : mot absent du dictionnaire ; « d’ » : lettre isolée ; « autres » : mots collés séparés (trois mots ou plus) : à vérifier ; « témoignagef, » : mot absent du dictionnaire
+- 5:108 (p. 125) : «  Ceciestplus » : mot absent du dictionnaire
+- 5:110 (p. 126) : « Mesbienfaits » : mot absent du dictionnaire ; « berceaucomme » : mot absent du dictionnaire ; « t’aienseignél’écriture, » : mot absent du dictionnaire
+- 5:113 (p. 126) : « renforcernotreconvictionque » : mot absent du dictionnaire
+- 5:116 (p. 127) : « lIne » : deux lectures différentes : « lIne » / « Ilne » ; « l’ » : lettre isolée
+- 6:7 (p. 128) : « «Ceci » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 6:9 (p. 129) : « sEtsi » : mot absent du dictionnaire ; autre lecture : « JEtsi »
+- 6:11 (p. 129) : « dénégateurs.» » : mot absent du dictionnaire
+- 6:12 (p. 129) : « »I1 » : chiffre collé à des lettres ; « Lui-mêmela » : mot absent du dictionnaire ; « n’ » : lettre isolée
+- 6:13 (p. 129) : « etIlest » : mot absent du dictionnaire
+- 6:17 (p. 129) : « s’Ilt’accorde » : mot absent du dictionnaire ; « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:19 (p. 130) : « Qu’est-ilde » : mot absent du dictionnaire ; « vous.CeCoranm'aété » : mot absent du dictionnaire ; autre lecture : « vous.CeCoranm'’aété » ; « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:20 (p. 130) : « commeils » : mot absent du dictionnaire ; « leurs » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:22 (p. 130) : « Nousdironsensuite » : mot absent du dictionnaire
+- 6:25 (p. 130) : « viennent » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée ; « avonsentouré » : mot absent du dictionnaire
+- 6:28 (p. 131) : « que]leur » : mot absent du dictionnaire ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:34 (p. 131) : « d’Allahf, » : mot absent du dictionnaire
+- 6:35 (p. 131) : « sois » : deux lectures différentes : « sois » / « SOIS »
+- 6:37 (p. 132) : « lui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:38 (p. 132) : « vers » : deux lectures différentes : « vers » / « VEIS »
+- 6:40 (p. 132) : « Disf-leur] » : mot absent du dictionnaire ; autre lecture : « Dis!-leur] »
+- 6:41 (p. 132) : « [Lui]associez. » : mot absent du dictionnaire
+- 6:44 (p. 132) : « ouvrîimestoutes » : mot absent du dictionnaire ; « bas-monde] » : deux lectures différentes : « bas-monde] » / « bas-mondel] »
+- 6:46 (p. 133) : « Dis(-leur] » : mot absent du dictionnaire ; « »Voiscomment » : mot absent du dictionnaire
+- 6:47 (p. 133) : « Dis[-leur]: » : mot absent du dictionnaire
+- 6:48 (p. 133) : « Nousn’envoyonsles » : mot absent du dictionnaire ; « s’amendentn’aurontrien » : mot absent du dictionnaire
+- 6:50 (p. 133) : « Dis[-leur]: » : mot absent du dictionnaire
+- 6:54 (p. 134) : « quiconque » : deux lectures différentes : « quiconque » / « quiconqu »
+- 6:56 (p. 134) : « m’ » : lettre isolée
+- 6:57 (p. 134) : « etvouslaniez.Ce » : mot absent du dictionnaire
+- 6:61 (p. 135) : « Nosenvoyésluiretirent » : mot absent du dictionnaire
+- 6:67 (p. 135) : « Chaqueannonceverrasa » : mot absent du dictionnaire
+- 6:68 (p. 135) : « Lorsquetu » : mot absent du dictionnaire
+- 6:70 (p. 136) : « ce » : mots collés séparés (trois mots ou plus) : à vérifier ; « auracommis. » : mot absent du dictionnaire ; « niintercesseur » : mot absent du dictionnaire ; « étélivrés » : mot absent du dictionnaire ; « l’eaubouillante, » : mot absent du dictionnaire
+- 6:71 (p. 136) : « Dis(-leur] » : mot absent du dictionnaire ; « ninousprofiterninous » : mot absent du dictionnaire
+- 6:73 (p. 136) : « connait » : mot absent du dictionnaire
+- 6:76 (p. 137) : « quidisparaissent.» » : mot absent du dictionnaire
+- 6:77 (p. 137) : « Ilvitensuite » : mot absent du dictionnaire
+- 6:80 (p. 137) : « aidit]? » : mot absent du dictionnaire ; autre lecture : « aidit]?° »
+- 6:81 (p. 137) : « l’abri[duchâtiment], » : mot absent du dictionnaire ; « si » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:84 (p. 138) : « rétribuonsles » : mot absent du dictionnaire
+- 6:85 (p. 138) : « Elie, » : mot absent du dictionnaire
+- 6:90 (p. 138) : « polythéistes]:«Jene » : mot absent du dictionnaire
+- 6:91 (p. 139) : « commellle » : mot absent du dictionnaire
+- 6:93 (p. 139) : « avoirproféré » : mot absent du dictionnaire
+- 6:95 (p. 140) : « vous » : deux lectures différentes : « vous » / « vou » ; « qu’àatraverselles, » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 6:96 (p. 140) : texte vide ; délimitation : numéro de verset non lu
+- 6:97 (p. 140) : texte vide ; délimitation : numéro de verset non lu
+- 6:98 (p. 140) : « desrégimes » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 6:99 (p. 140) : texte vide ; délimitation : numéro de verset non lu
+- 6:101 (p. 140) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:102 (p. 141) : « ade » : mot absent du dictionnaire ; « Luiquialachargedetout. » : mot absent du dictionnaire
+- 6:103 (p. 141) : «  Lesregards » : mot absent du dictionnaire ; « qu’Ilsaisittousles » : mot absent du dictionnaire
+- 6:105 (p. 141) : « »f, » : lettre isolée
+- 6:108 (p. 141) : « chaque » : mots collés séparés (trois mots ou plus) : à vérifier ; « Puis,c’estvers » : mot absent du dictionnaire
+- 6:112 (p. 142) : « cequ'ilsinventent. » : mot absent du dictionnaire ; autre lecture : « cequ’'ilsinventent. »
+- 6:113 (p. 142) : « f[Ilss’insufflent » : mot absent du dictionnaire ; autre lecture : « [Ilss’insufflent »
+- 6:114 (p. 142) : « qui[en]doutent. » : mot absent du dictionnaire
+- 6:123 (p. 143) : « d'Allah]. » : deux lectures différentes : « d'Allah]. » / « d’Allah|. »
+- 6:124 (p. 143) : « Lorsqu’unsigne » : mot absent du dictionnaire ; « quiconfier » : mot absent du dictionnaire
+- 6:127 (p. 144) : « protègera » : mot absent du dictionnaire
+- 6:128 (p. 144) : « deshumains.» » : mot absent du dictionnaire ; « Etleurssuppôts » : mot absent du dictionnaire
+- 6:129 (p. 144) : « à » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:132 (p. 145) : « œuvres.Ton » : mot absent du dictionnaire
+- 6:134 (p. 145) : « surviendra[inéluctablement], » : mot absent du dictionnaire ; autre lecture : « surviendra{inéluctablement|, »
+- 6:137 (p. 145) : « Toutcommelils » : mot absent du dictionnaire ; autre lecture : « Toutcomme{ils » ; « ontétéincités » : mot absent du dictionnaire ; « fait.'° » : mot absent du dictionnaire
+- 6:141 (p. 146) : « treillagés;, » : deux lectures différentes : « treillagés;, » / « treillagés3, » ; « [mais » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:142 (p. 146) : « desomme, » : mot absent du dictionnaire
+- 6:143 (p. 147) : « aunombrede]huit, » : mot absent du dictionnaire ; autre lecture : « unombrede]jhuit, »
+- 6:145 (p. 147) : « sans » : mots collés séparés (trois mots ou plus) : à vérifier ; « nitransgresser, » : mot absent du dictionnaire
+- 6:148 (p. 148) : « jusqu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:149 (p. 148) : « aurait » : mots collés séparés (trois mots ou plus) : à vérifier
+- 6:150 (p. 148) : « «Amenezvostémoinsquiattestentqu’Allaha » : mot absent du dictionnaire ; autre lecture : « Dis-leur:«Amenezvostémoinsquiattestentqu’Allah »
+- 6:151 (p. 148) : « soyezbienfaisantsenvers » : mot absent du dictionnaire ; « deplein » : mot absent du dictionnaire ; « qu’Ilvous » : mot absent du dictionnaire
+- 6:155 (p. 149) : « doncetcraignez » : mot absent du dictionnaire ; « afinqu’onvousfasse » : mot absent du dictionnaire
+- 6:158 (p. 150) : « seracompté » : mot absent du dictionnaire ; « «Attendezdonc! » : mot absent du dictionnaire
+- 6:162 (p. 150) : « «Maprière,monsacrifices, » : mot absent du dictionnaire ; autre lecture : « Dis:«Maprière,monsacrificeÿ, » ; « mavieet » : mot absent du dictionnaire ; « mamort » : mot absent du dictionnaire
+- 6:164 (p. 150) : « c’ » : lettre isolée
+- 6:165 (p. 150) : « TonSeigneur » : mot absent du dictionnaire
+- 7:1 (p. 151) : « Läm, » : mot absent du dictionnaire ; « Mim, » : mot absent du dictionnaire ; « Säd. » : mot absent du dictionnaire
+- 7:2 (p. 151) : « Qu’1n’y » : chiffre collé à des lettres
+- 7:9 (p. 151) : « à » : mots collés séparés (trois mots ou plus) : à vérifier
+- 7:11 (p. 151) : « créésf, » : mot absent du dictionnaire ; autre lecture : « créésé, » ; « d’Iblîs » : mot absent du dictionnaire
+- 7:12 (p. 152) : « [Allah]dit » : mot absent du dictionnaire ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée ; « Jetel’aiordonné » : mot absent du dictionnaire ; « m’ascréé » : mot absent du dictionnaire
+- 7:13 (p. 152) : « d’icil » : mot absent du dictionnaire
+- 7:16 (p. 152) : « égaréi, » : mot absent du dictionnaire
+- 7:17 (p. 152) : « puis » : mots collés séparés (trois mots ou plus) : à vérifier ; « attaqueraipar-devant » : mot absent du dictionnaire
+- 7:18 (p. 152) : «  — » : lettre isolée
+- 7:20 (p. 152) : « d’êtreimmortels!» » : mot absent du dictionnaire
+- 7:22 (p. 152) : « satromperie. » : mot absent du dictionnaire
+- 7:23 (p. 153) : « seronsperdus.» » : mot absent du dictionnaire
+- 7:27 (p. 153) : « car » : mots collés séparés (trois mots ou plus) : à vérifier ; « d’oùvousnelesvoyezpas. » : mot absent du dictionnaire ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 7:28 (p. 153) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 7:32 (p. 154) : « déclaréillicites » : mot absent du dictionnaire
+- 7:33 (p. 154) : « n’ » : lettre isolée
+- 7:34 (p. 154) : « d’ » : lettre isolée
+- 7:37 (p. 154) : « Et » : mots collés séparés (trois mots ou plus) : à vérifier ; « contreeux-mêmes » : mot absent du dictionnaire
+- 7:38 (p. 155) : « I] » : lettre isolée
+- 7:40 (p. 155) : « ouvertesé, » : mot absent du dictionnaire ; autre lecture : « ouvertes#, »
+- 7:42 (p. 155) : « -ceux-làserontles » : mot absent du dictionnaire
+- 7:46 (p. 156) : « quireconnaîtront » : mot absent du dictionnaire ; « espèreront » : mot absent du dictionnaire
+- 7:48 (p. 156) : « d’ » : lettre isolée
+- 7:51 (p. 156) : « quiprenaientleur » : mot absent du dictionnaire ; « commeils » : mot absent du dictionnaire ; « jourf, » : mot absent du dictionnaire
+- 7:53 (p. 157) : « sinonla » : mot absent du dictionnaire ; « leCoranleur » : mot absent du dictionnaire
+- 7:54 (p. 157) : « d’Allahs, » : mot absent du dictionnaire ; autre lecture : « d'Allah, »
+- 7:55 (p. 157) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 7:56 (p. 157) : « d’Allahest » : mot absent du dictionnaire
+- 7:57 (p. 157) : « miséricordef, » : mot absent du dictionnaire ; « aveclaquelle » : mot absent du dictionnaire
+- 7:59 (p. 158) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 7:63 (p. 158) : « Êtes-vousétonnésqu’unrappelde » : mot absent du dictionnaire
+- 7:65 (p. 158) : « ‘Âd, » : mot absent du dictionnaire ; « avonsenvoyé]leur » : mot absent du dictionnaire ; « Hûd » : mot absent du dictionnaire
+- 7:67 (p. 158) : « mais » : deux lectures différentes : « mais » / « mails »
+- 7:69 (p. 159) : « lorsqu’Ilvous » : mot absent du dictionnaire ; « qu’Ilaccrutvotrestature » : mot absent du dictionnaire
+- 7:70 (p. 159) : « adoraïient » : mot absent du dictionnaire
+- 7:73 (p. 159) : « Thamûd:, » : mot absent du dictionnaire ; « Sâlih » : mot absent du dictionnaire ; « qu’Allah!Vousn’avez » : mot absent du dictionnaire
+- 7:74 (p. 160) : « ‘Âd » : mot absent du dictionnaire
+- 7:75 (p. 160) : « Sâlih » : mot absent du dictionnaire
+- 7:77 (p. 160) : « Sâlih, » : mot absent du dictionnaire
+- 7:79 (p. 160) : « [Sâlih] » : mot absent du dictionnaire
+- 7:84 (p. 161) : « fimes » : mot absent du dictionnaire ; « dévastatrice. » : deux lectures différentes : « dévastatrice. » / « dévastatrice.Vois »
+- 7:92 (p. 162) : « Shu‘ayb[disparurent], » : mot absent du dictionnaire ; autre lecture : « Shu‘ayb{disparurent], »
+- 7:97 (p. 163) : « l‘abri » : mot absent du dictionnaire
+- 7:105 (p. 164) : « d’Israëll» » : mot absent du dictionnaire
+- 7:106 (p. 164) : « «Situ » : deux lectures différentes : « «Situ » / « dit:«Situ »
+- 7:107 (p. 164) : « jetason » : mot absent du dictionnaire
+- 7:109 (p. 164) : « «C’ » : lettre isolée
+- 7:110 (p. 164) : « vouschasser » : mot absent du dictionnaire
+- 7:116 (p. 164) : «  Illeur » : mot absent du dictionnaire ; « puissante[seloneux]. » : mot absent du dictionnaire ; autre lecture : « puissante{seloneux] »
+- 7:117 (p. 164) : «  Nousinspirâmes » : mot absent du dictionnaire ; autre lecture : « Nousinspirames »
+- 7:120 (p. 164) : « [Sa‘di] » : mot absent du dictionnaire
+- 7:131 (p. 166) : « dépenduniquement » : mot absent du dictionnaire ; « d’ » : lettre isolée
+- 7:132 (p. 166) : « necroironspasentoil» » : mot absent du dictionnaire
+- 7:134 (p. 166) : « Si » : mots collés séparés (trois mots ou plus) : à vérifier
+- 7:137 (p. 166) : « avonsbénies » : mot absent du dictionnaire ; « .Ainsis’estaccomplie » : mot absent du dictionnaire
+- 7:138 (p. 167) : « fîmes » : deux lectures différentes : « fîmes » / « fimes » ; « passèrentauprès » : mot absent du dictionnaire
+- 7:142 (p. 167) : « complétämes » : mot absent du dictionnaire ; autre lecture : « complétiämes » ; « sorte » : mots collés séparés (trois mots ou plus) : à vérifier
+- 7:143 (p. 167) : « I] » : lettre isolée ; « s’iltient » : mot absent du dictionnaire
+- 7:144 (p. 168) : « t’aiélu » : mot absent du dictionnaire ; autre lecture : « t’aielu »
+- 7:146 (p. 168) : « n’ » : lettre isolée ; « croient » : deux lectures différentes : « croient » / « n'ycroient »
+- 7:148 (p. 168) : « pour » : mots collés séparés (trois mots ou plus) : à vérifier ; « mugirs, » : mot absent du dictionnaire
+- 7:150 (p. 169) : « agiaprès » : mot absent du dictionnaire ; « Vouliez-voushâter » : mot absent du dictionnaire ; « devotreSeigneur? » : mot absent du dictionnaire ; « »]Iljeta » : mot absent du dictionnaire
+- 7:151 (p. 169) : «  [Moïse]dit » : mot absent du dictionnaire
+- 7:155 (p. 169) : « moi » : mots collés séparés (trois mots ou plus) : à vérifier ; « feras-tupérir » : mot absent du dictionnaire
+- 7:158 (p. 170) : « Prophèteillettré » : mot absent du dictionnaire
+- 7:160 (p. 171) : « Cen’estpasNousqu’ils » : mot absent du dictionnaire ; autre lecture : « Cen’estpasNousqu'’ils » ; « ontlésé, » : mot absent du dictionnaire ; « [mais]ils » : mot absent du dictionnaire
+- 7:161 (p. 171) : «  [Rappelez-vous], » : mot absent du dictionnaire ; autre lecture : « [Rappelez-vous]|, »
+- 7:162 (p. 171) : « parmieux » : mot absent du dictionnaire ; « Nousfîimes » : mot absent du dictionnaire ; autre lecture : « Nousfimes »
+- 7:163 (p. 171) : « quit’entourent] » : mot absent du dictionnaire
+- 7:164 (p. 172) : « d’entreeuxquidit » : mot absent du dictionnaire ; « nousinnocenter » : mot absent du dictionnaire ; « devantvotreSeigneur, » : mot absent du dictionnaire ; « peut-êtreils[Le]craignent.» » : mot absent du dictionnaire
+- 7:168 (p. 172) : « parmieux » : mot absent du dictionnaire
+- 7:169 (p. 172) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 7:171 (p. 173) : « avonsélevéau-dessus » : mot absent du dictionnaire
+- 7:173 (p. 173) : «  ouque » : mot absent du dictionnaire ; « nedisiez » : mot absent du dictionnaire
+- 7:174 (p. 173) : « 175Raconte-leur » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 7:175 (p. 173) : texte vide ; délimitation : numéro de verset non lu
+- 7:188 (p. 175) : « possèderais » : mot absent du dictionnaire
+- 7:189 (p. 175) : « etlorsqu’ileutcohabité » : mot absent du dictionnaire
+- 7:190 (p. 175) : «  Puis,lorsqu’Illeur » : mot absent du dictionnaire ; « attribuèrent » : deux lectures différentes : « attribuèrent » / « attribuerent »
+- 7:193 (p. 175) : « les » : mots collés séparés (trois mots ou plus) : à vérifier
+- 7:194 (p. 175) : « vous » : mots collés séparés (trois mots ou plus) : à vérifier ; « commevous.Invoquez-les » : mot absent du dictionnaire ; « doncet » : mot absent du dictionnaire
+- 7:197 (p. 176) : « secourirelles-mêmes. » : mot absent du dictionnaire
+- 7:200 (p. 176) : « Etsiuneinsufflation » : mot absent du dictionnaire
+- 7:202 (p. 176) : « danslefourvoiement. » : mot absent du dictionnaire
+- 7:203 (p. 176) : « Quand » : mots collés séparés (trois mots ou plus) : à vérifier ; « «Pourquoine » : mot absent du dictionnaire
+- 8:1 (p. 177) : « t’nterrogent » : mot absent du dictionnaire ; autre lecture : « t’interrogent »
+- 8:10 (p. 178) : « d’Allah.Allah » : mot absent du dictionnaire
+- 8:14 (p. 178) : «  Telest » : mot absent du dictionnaire
+- 8:20 (p. 179) : « quoi » : mots collés séparés (trois mots ou plus) : à vérifier
+- 8:22 (p. 179) : « quineraisonnent » : mot absent du dictionnaire
+- 8:24 (p. 179) : « etsachezqu’Allahs’interpose » : mot absent du dictionnaire ; « entre » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- 8:27 (p. 180) : « confiés. » : deux lectures différentes : « confiés. » / « confiés.2 »
+- 8:29 (p. 180) : « | » : lettre isolée
+- 8:30 (p. 180) : « Ilsrusèrent » : mot absent du dictionnaire ; « deceuxquirusent. » : mot absent du dictionnaire
+- 8:34 (p. 181) : « sont » : mots collés séparés (trois mots ou plus) : à vérifier
+- 8:43 (p. 182) : « nombreuxf, » : mot absent du dictionnaire
+- 8:47 (p. 183) : « commelles » : mot absent du dictionnaire
+- 8:49 (p. 183) : «  [Mentionne] » : mot absent du dictionnaire
+- 8:59 (p. 184) : « échapper’, » : deux lectures différentes : « échapper’, » / « échapper?, »
+- 8:60 (p. 184) : « [pourlutter]contreeuxtout » : mot absent du dictionnaire
+- 8:61 (p. 184) : « placetaconfiance » : mot absent du dictionnaire
+- 8:62 (p. 185) : « Lui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 8:70 (p. 186) : « reconnait » : mot absent du dictionnaire
+- 9:2 (p. 187) : « d’ignominieles » : mot absent du dictionnaire
+- 9:3 (p. 187) : « pèlerinage:, » : deux lectures différentes : « pèlerinage:, » / « pêlerinage:, » ; « Allah.Annonceauxmécréants » : mot absent du dictionnaire
+- 9:4 (p. 187) : « n’ontsoutenu » : mot absent du dictionnaire ; « pacte » : mots collés séparés (trois mots ou plus) : à vérifier
+- 9:7 (p. 188) : « [Le]craignent. » : mot absent du dictionnaire
+- 9:9 (p. 188) : « Sonchemin.Combienest » : mot absent du dictionnaire ; « mauvais » : deux lectures différentes : « mauvais » / « mauvaisce »
+- 9:10 (p. 188) : « Ilsnerespectent » : mot absent du dictionnaire
+- 9:16 (p. 189) : « vous » : mots collés séparés (trois mots ou plus) : à vérifier
+- 9:18 (p. 189) : « Nevouentd’adorations » : mot absent du dictionnaire ; « lazakat » : mot absent du dictionnaire
+- 9:23 (p. 190) : « vous » : mots collés séparés (trois mots ou plus) : à vérifier
+- 9:25 (p. 190) : « Hunayn » : mot absent du dictionnaire
+- 9:31 (p. 191) : « d’Allahé, » : mot absent du dictionnaire
+- 9:32 (p. 192) : « éteindrelalumière » : mot absent du dictionnaire
+- 9:36 (p. 192) : « combattref, » : mot absent du dictionnaire
+- 9:37 (p. 193) : « profaneune » : mot absent du dictionnaire
+- 9:40 (p. 193) : « past, » : mot absent du dictionnaire ; « rabaïssa » : mot absent du dictionnaire ; autre lecture : « rabaissa » ; « al-muharram » : mot absent du dictionnaire ; « safar, » : mot absent du dictionnaire ; « Tabük » : mot absent du dictionnaire ; « As-Suhaylf » : mot absent du dictionnaire ; autre lecture : « As-Suhayli » ; « d'Abû » : mot absent du dictionnaire ; autre lecture : « d'Abü » ; « Thawr » : mot absent du dictionnaire ; « Abû » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- 9:42 (p. 194) : « ils » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée ; « |! » : lettre isolée
+- 9:44 (p. 194) : « leurs » : mots collés séparés (trois mots ou plus) : à vérifier ; « parfaitementceuxqui » : mot absent du dictionnaire
+- 9:49 (p. 195) : « d’ » : lettre isolée
+- 9:50 (p. 195) : « que » : mots collés séparés (trois mots ou plus) : à vérifier ; « d’avancenos » : mot absent du dictionnaire
+- 9:52 (p. 195) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 9:54 (p. 195) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 9:58 (p. 196) : « maiss’ilsn’en » : mot absent du dictionnaire ; « secourroucent. » : mot absent du dictionnaire
+- 9:61 (p. 196) : « «Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « châtiment » : mots collés séparés (trois mots ou plus) : à vérifier
+- 9:64 (p. 197) : « Moquez-vous!Allahdévoileracequevousredoutez!» » : mot absent du dictionnaire
+- 9:68 (p. 197) : «  Auxhypocrites, » : mot absent du dictionnaire
+- 9:69 (p. 198) : « lemensonge]commeils » : mot absent du dictionnaire
+- 9:70 (p. 198) : « ‘Âd, » : mot absent du dictionnaire ; « Thamûd, » : mot absent du dictionnaire
+- 9:71 (p. 198) : « miséricorde.Allah » : mot absent du dictionnaire
+- 9:72 (p. 198) : « Etl’agrémentd’Allah » : mot absent du dictionnaire
+- 9:74 (p. 199) : « onttramé » : mot absent du dictionnaire ; « terreniallié » : mot absent du dictionnaire
+- 9:75 (p. 199) : « parmieuxquiont » : mot absent du dictionnaire ; « enversAllah » : mot absent du dictionnaire ; « «S’ » : lettre isolée
+- 9:77 (p. 199) : « Ilsuscitaalors » : mot absent du dictionnaire ; « etpourprixdeleurmensonge. » : mot absent du dictionnaire
+- 9:80 (p. 200) : « eux,ouquetu » : mot absent du dictionnaire ; « même » : mots collés séparés (trois mots ou plus) : à vérifier
+- 9:81 (p. 200) : « l’ » : lettre isolée
+- 9:82 (p. 200) : « l’ici-bas], » : deux lectures différentes : « l’ici-bas], » / « [ici-bas], »
+- 9:85 (p. 200) : « Que » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- 9:91 (p. 201) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 9:98 (p. 202) : « sentier » : deux lectures différentes : « sentier » / « sentierd » ; « revers. » : deux lectures différentes : « revers. » / « TEVETS. » ; « eux!*Allahentendetsaittout. » : mot absent du dictionnaire ; autre lecture : « eux!+Allahentendetsaittout »
+- 9:104 (p. 203) : « aumôness, » : mot absent du dictionnaire
+- 9:108 (p. 204) : « purifier5, » : chiffre collé à des lettres
+- 9:112 (p. 205) : « Lelouent, » : mot absent du dictionnaire
+- 9:117 (p. 205) : « muhäjirün » : mot absent du dictionnaire ; « ansär » : mot absent du dictionnaire
+- 9:120 (p. 206) : « I » : lettre isolée
+- 9:121 (p. 206) : « ne » : mots collés séparés (trois mots ou plus) : à vérifier
+- 9:122 (p. 206) : « d’ » : lettre isolée ; « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 9:123 (p. 207) : « qui(Le]craignent. » : mot absent du dictionnaire
+- 9:127 (p. 207) : « croyants]vous » : mot absent du dictionnaire
+- 9:129 (p. 207) : « Silles » : mot absent du dictionnaire ; « mécréants]se » : mot absent du dictionnaire
+- 10:1 (p. 208) : « Läm, » : mot absent du dictionnaire ; « Rd. » : mot absent du dictionnaire
+- 10:2 (p. 208) : « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « ici-bas]ils » : mot absent du dictionnaire ; « belle » : deux lectures différentes : « belle » / « unebelle » ; « avérél» » : mot absent du dictionnaire
+- 10:4 (p. 208) : « promessed’Allah » : mot absent du dictionnaire ; « réaliser » : mots collés séparés (trois mots ou plus) : à vérifier
+- 10:5 (p. 208) : « une » : mots collés séparés (trois mots ou plus) : à vérifier ; « déterminéles » : mot absent du dictionnaire ; « dénombrerles » : mot absent du dictionnaire
+- 10:11 (p. 209) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 10:13 (p. 209) : « même » : deux lectures différentes : « même » / « méme »
+- 10:15 (p. 210) : « «I1ne » : chiffre collé à des lettres
+- 10:16 (p. 210) : « longmoment » : mot absent du dictionnaire
+- 10:17 (p. 210) : « mécréance]ne » : mot absent du dictionnaire
+- 10:20 (p. 210) : « «Siseulement » : mot absent du dictionnaire
+- 10:24 (p. 211) : « Lavieprésenteestcomparable » : mot absent du dictionnaire ; « à » : mots collés séparés (trois mots ou plus) : à vérifier
+- 10:27 (p. 212) : « d’] » : lettre isolée
+- 10:36 (p. 213) : « d’ » : lettre isolée
+- 10:45 (p. 214) : « [Mentionnel]le » : mot absent du dictionnaire ; autre lecture : « [Mentionne]le »
+- 10:46 (p. 214) : « seul » : mots collés séparés (trois mots ou plus) : à vérifier
+- 10:48 (p. 214) : délimitation : numéro de verset non lu
+- 10:49 (p. 214) : texte vide ; délimitation : numéro de verset non lu
+- 10:51 (p. 214) : « vousenhâtiezl’avènement!» » : mot absent du dictionnaire
+- 10:52 (p. 214) : « Puis,on » : mot absent du dictionnaire ; « quevouscommettiez » : mot absent du dictionnaire
+- 10:54 (p. 215) : « Si » : mots collés séparés (trois mots ou plus) : à vérifier
+- 10:58 (p. 215) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « seréjouir.Ceciest » : mot absent du dictionnaire ; « toutes[les » : mot absent du dictionnaire ; « vanités]qu’ils » : mot absent du dictionnaire
+- 10:59 (p. 215) : « pourvouscomme » : mot absent du dictionnaire ; autre lecture : « pourvouSCOoMmIme »
+- 10:64 (p. 216) : « Ilsreçoivent » : mot absent du dictionnaire
+- 10:68 (p. 216) : « appartient » : deux lectures différentes : « appartient » / « appartienttout » ; « tout » : deux lectures différentes : « tout » / « appartienttout » ; « quiexistedanslescieuxet » : mot absent du dictionnaire ; « vous » : deux lectures différentes : « vous » / « vousn'’avez » ; « n’ » : lettre isolée ; « avez » : deux lectures différentes : « avez » / « vousn'’avez »
+- 10:71 (p. 217) : « aucunrépit! » : mot absent du dictionnaire
+- 10:78 (p. 217) : « | » : lettre isolée
+- 10:79 (p. 218) : « «Amenez-moitout » : mot absent du dictionnaire
+- 10:80 (p. 218) : « Moïse » : deux lectures différentes : « Moïse » / « Moise » ; « «Jetezce » : mot absent du dictionnaire ; « quevousavezàjeter!» » : mot absent du dictionnaire
+- 10:87 (p. 218) : « Nousrévélâmesalors » : mot absent du dictionnaire
+- 10:88 (p. 218) : « accordé » : deux lectures différentes : « accordé » / « accordéaà »
+- 10:90 (p. 219) : « en » : mots collés séparés (trois mots ou plus) : à vérifier ; « jusqu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « d’étreenglouti, » : mot absent du dictionnaire
+- 10:92 (p. 219) : « corps, » : deux lectures différentes : « corps, » / « COrPSà, »
+- 10:94 (p. 219) : « quilen]doutent. » : mot absent du dictionnaire
+- 10:98 (p. 220) : « l’infamieici-bas » : mot absent du dictionnaire
+- 10:102 (p. 220) : « aussij’attends » : mot absent du dictionnaire
+- 10:103 (p. 220) : «  [Ainsi, » : mot absent du dictionnaire
+- 10:107 (p. 221) : délimitation : numéro de verset non lu
+- 10:108 (p. 221) : texte vide ; délimitation : numéro de verset non lu
+- 10:109 (p. 221) : texte vide ; délimitation : numéro de verset non lu
+- 11:1 (p. 221) : « HÜD » : mot absent du dictionnaire ; « SiAllah » : mot absent du dictionnaire ; « ets’Ilteveutun » : mot absent du dictionnaire ; autre lecture : « ets’IIteveutun » ; « 1[Les » : chiffre collé à des lettres ; « Alif, » : deux lectures différentes : « Alif, » / « Alf, » ; « Läm, » : mot absent du dictionnaire ; « Rà. » : mot absent du dictionnaire ; « détailléss, » : mot absent du dictionnaire ; « émanant » : mots collés séparés (trois mots ou plus) : à vérifier ; « d’ » : lettre isolée
+- 11:4 (p. 221) : « etIlestomnipotent. » : mot absent du dictionnaire
+- 11:6 (p. 222) : « ü » : lettre isolée ; « HÜD » : mot absent du dictionnaire ; « I1n’y » : chiffre collé à des lettres ; « Ilsaitotüelle » : mot absent du dictionnaire ; autre lecture : « Ilsaitouelle »
+- 11:7 (p. 222) : « créé » : deux lectures différentes : « créé » / « Créé » ; « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- 11:8 (p. 222) : « Nousretardons » : mot absent du dictionnaire ; « oùilles » : mot absent du dictionnaire ; « moquaïient. » : mot absent du dictionnaire ; autre lecture : « moquaient. » ; « Nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « etingrat. » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 11:9 (p. 222) : texte vide ; délimitation : numéro de verset non lu
+- 11:12 (p. 222) : « dedélaisser » : mot absent du dictionnaire ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée ; « révéléf, » : mot absent du dictionnaire
+- 11:13 (p. 223) : « ï » : lettre isolée ; « HÜD » : mot absent du dictionnaire ; « 131ls » : chiffre collé à des lettres
+- 11:15 (p. 223) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier ; « quelavie » : mot absent du dictionnaire
+- 11:16 (p. 223) : « Feu.Ce » : mot absent du dictionnaire ; « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 11:17 (p. 223) : «  [Sont-ils » : mot absent du dictionnaire ; « Coran|, » : mot absent du dictionnaire ; autre lecture : « Coran], »
+- 11:18 (p. 223) : « queceluiqui » : mot absent du dictionnaire ; « contreAllah » : mot absent du dictionnaire
+- 11:20 (p. 224) : texte vide
+- 11:21 (p. 224) : « HÜD » : mot absent du dictionnaire
+- 11:22 (p. 224) : « ce » : mots collés séparés (trois mots ou plus) : à vérifier
+- 11:24 (p. 224) : « ceux-là » : deux lectures différentes : « ceux-là » / « ceux-la » ; « demeurerontéternellement. » : mot absent du dictionnaire
+- 11:28 (p. 224) : « hommecomme » : mot absent du dictionnaire
+- 11:29 (p. 225) : « HÜD » : mot absent du dictionnaire ; « carilsren-contreront » : mot absent du dictionnaire
+- 11:31 (p. 225) : « jedétienslestrésors » : mot absent du dictionnaire ; « connaisl’Invisible, » : mot absent du dictionnaire
+- 11:35 (p. 225) : « suisinnocent » : mot absent du dictionnaire
+- 11:38 (p. 226) : « HÜD » : mot absent du dictionnaire
+- 11:44 (p. 226) : « Djoudiä, » : mot absent du dictionnaire ; autre lecture : « Djoudi, »
+- 11:46 (p. 227) : « HÜD » : mot absent du dictionnaire ; « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « destiens » : mot absent du dictionnaire ; « impies.Nem’interroge » : mot absent du dictionnaire
+- 11:49 (p. 227) : « 50Etau » : chiffre collé à des lettres ; « ‘Âd, » : mot absent du dictionnaire ; « Hûd » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 11:50 (p. 227) : texte vide ; délimitation : numéro de verset non lu
+- 11:53 (p. 227) : « Hûd! » : mot absent du dictionnaire
+- 11:54 (p. 228) : « HÜD » : mot absent du dictionnaire
+- 11:58 (p. 228) : « Hûd » : mot absent du dictionnaire
+- 11:59 (p. 228) : « ‘Âd!Ilsrenièrent » : mot absent du dictionnaire
+- 11:60 (p. 228) : « ‘Âd » : mot absent du dictionnaire ; « ‘Âd, » : mot absent du dictionnaire ; « Hûd! » : mot absent du dictionnaire
+- 11:61 (p. 228) : « Thamäûd, » : mot absent du dictionnaire ; autre lecture : « Thamüd, » ; « Sâlih » : mot absent du dictionnaire ; « peupler.Implorez » : mot absent du dictionnaire ; « exauce[les » : mot absent du dictionnaire ; autre lecture : « exauce{les »
+- 11:62 (p. 228) : « ÔSâlih, » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- 11:63 (p. 229) : « HÜD » : mot absent du dictionnaire
+- 11:66 (p. 229) : « chàâ-timent, » : mot absent du dictionnaire ; autre lecture : « chà- » ; « Sâlih » : mot absent du dictionnaire
+- 11:68 (p. 229) : « Thamûd » : mot absent du dictionnaire ; « Thamüd! » : mot absent du dictionnaire
+- 11:70 (p. 229) : « que » : mots collés séparés (trois mots ou plus) : à vérifier
+- 11:72 (p. 230) : « HÜD » : mot absent du dictionnaire
+- 11:80 (p. 230) : « »& » : lettre isolée ; délimitation : numéro de verset non lu
+- 11:81 (p. 230) : texte vide ; délimitation : numéro de verset non lu
+- 11:82 (p. 231) : « HÜD » : mot absent du dictionnaire ; « renversämes » : mot absent du dictionnaire ; autre lecture : « renversames » ; « fimes » : mot absent du dictionnaire
+- 11:84 (p. 231) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 11:85 (p. 231) : « poidsexact, » : mot absent du dictionnaire
+- 11:87 (p. 231) : « denousfairerenoncer » : mot absent du dictionnaire
+- 11:88 (p. 231) : «  —Ô » : mot absent du dictionnaire
+- 11:89 (p. 232) : « HÜD » : mot absent du dictionnaire ; « Hûd, » : mot absent du dictionnaire ; autre lecture : « Hüd, » ; « Sâlih. » : mot absent du dictionnaire ; « vous. » : deux lectures différentes : « vous. » / « VOUS. »
+- 11:90 (p. 232) : « pardonà » : mot absent du dictionnaire ; autre lecture : « pardon »
+- 11:95 (p. 232) : « Thamüd » : mot absent du dictionnaire
+- 11:98 (p. 233) : « HÜD » : mot absent du dictionnaire
+- 11:99 (p. 233) : « malédictions/'! » : mot absent du dictionnaire
+- 11:100 (p. 233) : « Nousteracontons, » : mot absent du dictionnaire
+- 11:101 (p. 233) : « secourslorsquesurvintle » : mot absent du dictionnaire
+- 11:107 (p. 233) : « l’au-delàp, » : mot absent du dictionnaire ; autre lecture : « l'au-delà}, » ; « voulus, » : deux lectures différentes : « voulus, » / « voulut, »
+- 11:108 (p. 233) : « bienheureukx, » : mot absent du dictionnaire ; autre lecture : « bienheureux, »
+- 11:109 (p. 234) : « HÜD » : mot absent du dictionnaire
+- 11:110 (p. 234) : «  (ParAllah!] » : mot absent du dictionnaire ; autre lecture : « [ParAllah!|] » ; « doutetroublant » : mot absent du dictionnaire
+- 11:114 (p. 234) : « Ceci » : mots collés séparés (trois mots ou plus) : à vérifier ; « quiréfléchissent. » : mot absent du dictionnaire
+- 11:116 (p. 234) : « leluxe » : mot absent du dictionnaire
+- 11:118 (p. 235) : « S' » : lettre isolée
+- 11:121 (p. 235) : « àlanôtre! » : mot absent du dictionnaire
+- 12:1 (p. 235) : « Läm, » : mot absent du dictionnaire ; « Rä. » : mot absent du dictionnaire
+- 12:4 (p. 235) : « [Mentionne]lorsque » : mot absent du dictionnaire ; « «Père! » : deux lectures différentes : « «Père! » / « Pere! »
+- 12:6 (p. 236) : « complètera » : mot absent du dictionnaire
+- 12:15 (p. 237) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « se » : mots collés séparés (trois mots ou plus) : à vérifier ; « [qu’ils’agitdetoi].» » : mot absent du dictionnaire
+- 12:16 (p. 237) : « Ausoir, » : mot absent du dictionnaire ; « pèreenpleurant » : mot absent du dictionnaire
+- 12:17 (p. 237) : « dirent: » : deux lectures différentes : « dirent: » / « etdirent: »
+- 12:18 (p. 237) : « Etilsluiprésentèrent » : mot absent du dictionnaire ; « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « ontinspiré » : mot absent du dictionnaire
+- 12:19 (p. 237) : « telleune » : mot absent du dictionnaire
+- 12:21 (p. 237) : « avons » : deux lectures différentes : « avons » / « avonsétabli » ; « établi » : deux lectures différentes : « établi » / « avonsétabli »
+- 12:23 (p. 238) : « tentadele » : mot absent du dictionnaire
+- 12:25 (p. 238) : « pourceluiqui » : mot absent du dictionnaire ; « sinonla » : mot absent du dictionnaire
+- 12:27 (p. 238) : « dit » : mots collés séparés (trois mots ou plus) : à vérifier
+- 12:28 (p. 238) : « l'arrière » : deux lectures différentes : « l'arrière » / « l'arriere »
+- 12:31 (p. 239) : « t2 » : chiffre collé à des lettres
+- 12:32 (p. 239) : « moi.Ets’ilne » : mot absent du dictionnaire ; « que » : mots collés séparés (trois mots ou plus) : à vérifier
+- 12:38 (p. 240) : « Etj’aisuivi » : mot absent du dictionnaire
+- 12:43 (p. 240) : « maïigres, » : mot absent du dictionnaire
+- 12:44 (p. 241) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 12:45 (p. 241) : « [d’oubli]etdit: » : mot absent du dictionnaire ; autre lecture : « [d’oubliletdit: »
+- 12:46 (p. 241) : « Joseph, » : deux lectures différentes : « Joseph, » / « ÔJoseph, » ; « nforme-nous » : mot absent du dictionnaire
+- 12:47 (p. 241) : « sèmerez » : deux lectures différentes : « sèmerez » / « semerez »
+- 12:64 (p. 243) : « Vaïis-je » : mot absent du dictionnaire ; autre lecture : « Vais-je »
+- 12:65 (p. 243) : « supplémentaireï, » : mot absent du dictionnaire ; autre lecture : « supplémentaire, » ; « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- 12:71 (p. 244) : « «Qu’avez-vousperdu » : mot absent du dictionnaire
+- 12:80 (p. 245) : « quitteraipas » : mot absent du dictionnaire ; « cepays, » : mot absent du dictionnaire ; « ce » : mots collés séparés (trois mots ou plus) : à vérifier ; « etIl » : mot absent du dictionnaire
+- 12:81 (p. 245) : « savoircequiétaitcaché. » : mot absent du dictionnaire
+- 12:83 (p. 245) : « tous, » : deux lectures différentes : « tous, » / « tous#, »
+- 12:86 (p. 245) : « leur » : deux lectures différentes : « leur » / « Illeur » ; « d’Allah;s » : mot absent du dictionnaire ; autre lecture : « d'Allah,5 »
+- 12:96 (p. 247) : « Lorsqu’arrivale » : mot absent du dictionnaire ; « tuniquesurle » : mot absent du dictionnaire
+- 12:99 (p. 247) : « siAllahle » : mot absent du dictionnaire
+- 12:100 (p. 247) : «  Ilfitasseoirses » : mot absent du dictionnaire ; « veut, » : deux lectures différentes : « veut, » / « veul*?, » ; « Ilestl’Omniscient, » : mot absent du dictionnaire
+- 12:101 (p. 247) : « partie » : deux lectures différentes : « partie » / « unepartie » ; « desrêves.Créateur » : mot absent du dictionnaire
+- 12:102 (p. 247) : « ignoraïis » : mot absent du dictionnaire
+- 12:108 (p. 248) : « moi » : mots collés séparés (trois mots ou plus) : à vérifier
+- 12:109 (p. 248) : « cités, » : deux lectures différentes : « cités, » / « citésé, »
+- 12:110 (p. 248) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « Notresecours, » : mot absent du dictionnaire
+- 13:1 (p. 249) : « Lâm, » : mot absent du dictionnaire ; autre lecture : « Lam, » ; « Mim, » : mot absent du dictionnaire ; « Rà. » : mot absent du dictionnaire
+- 13:2 (p. 249) : « votreSeigneur. » : mot absent du dictionnaire
+- 13:16 (p. 251) : « celuiqui » : mot absent du dictionnaire ; « de » : mots collés séparés (trois mots ou plus) : à vérifier ; « deuxcréations » : mot absent du dictionnaire ; « àleursyeux? » : mot absent du dictionnaire
+- 13:19 (p. 252) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée ; « n’ » : lettre isolée
+- 13:21 (p. 252) : « leursœuvres]ne » : mot absent du dictionnaire
+- 13:22 (p. 252) : « quiendurent » : mot absent du dictionnaire
+- 13:23 (p. 252) : « De » : mots collés séparés (trois mots ou plus) : à vérifier ; « angesentreront » : mot absent du dictionnaire
+- 13:25 (p. 252) : « concluavecAllah, » : mot absent du dictionnaire
+- 13:27 (p. 252) : « etIl » : mot absent du dictionnaire
+- 13:31 (p. 253) : « maisl’ordren’appartient » : mot absent du dictionnaire
+- 13:32 (p. 253) : « Allah!]On » : mot absent du dictionnaire
+- 13:33 (p. 253) : « empêé-chés » : mot absent du dictionnaire ; autre lecture : « empêé- »
+- 13:36 (p. 254) : « Nous » : deux lectures différentes : « Nous » / « Nousavons » ; « avons » : deux lectures différentes : « avons » / « Nousavons » ; « y » : mots collés séparés (trois mots ou plus) : à vérifier ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée ; « associer.C’est » : mot absent du dictionnaire
+- 13:41 (p. 254) : « mécréants]ne » : mot absent du dictionnaire
+- 13:43 (p. 255) : « i4 » : chiffre collé à des lettres
+- 14:1 (p. 255) : « Läm, » : mot absent du dictionnaire ; « Rà. » : mot absent du dictionnaire ; autre lecture : « Ra. »
+- 14:5 (p. 255) : « »1Il » : chiffre collé à des lettres
+- 14:6 (p. 256) : « vousinfligeaient » : mot absent du dictionnaire
+- 14:7 (p. 256) : « J’accroitrais » : mot absent du dictionnaire
+- 14:9 (p. 256) : « ‘Âd, » : mot absent du dictionnaire ; « Thamûd, » : mot absent du dictionnaire ; « Leurs » : mots collés séparés (trois mots ou plus) : à vérifier
+- 14:10 (p. 256) : « d’] » : lettre isolée
+- 14:19 (p. 258) : « créé » : mots collés séparés (trois mots ou plus) : à vérifier ; « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- 14:20 (p. 258) : « etcelan’estnullement » : mot absent du dictionnaire
+- 14:22 (p. 258) : « m’avoirjadis » : mot absent du dictionnaire
+- 14:24 (p. 258) : « cielé, » : mot absent du dictionnaire
+- 14:27 (p. 259) : « dansl’au-delà, » : mot absent du dictionnaire ; autre lecture : « dansl’au-delài, » ; « qu’Ilégare » : mot absent du dictionnaire ; « qu’Ilveut. » : mot absent du dictionnaire
+- 14:29 (p. 259) : « d’ » : lettre isolée
+- 14:30 (p. 259) : « égauxafin » : mot absent du dictionnaire ; « finaleseral’Enfer!» » : mot absent du dictionnaire
+- 14:31 (p. 259) : « serviteurs » : deux lectures différentes : « serviteurs » / « serviteurscroyants » ; « croyants » : deux lectures différentes : « croyants » / « serviteurscroyants » ; « l'avènement » : deux lectures différentes : « l'avènement » / « l’avenement »
+- 14:34 (p. 260) : « Et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 14:36 (p. 260) : « miens.Quant » : mot absent du dictionnaire
+- 14:37 (p. 260) : « ka‘ba], » : mot absent du dictionnaire ; autre lecture : « ka‘ba|, »
+- 14:38 (p. 260) : « ni » : mots collés séparés (trois mots ou plus) : à vérifier
+- 14:39 (p. 260) : « Celuiquirépond » : mot absent du dictionnaire
+- 14:40 (p. 260) : « ainsi » : mots collés séparés (trois mots ou plus) : à vérifier ; « prière! » : deux lectures différentes : « prière! » / « prière| »
+- 14:41 (p. 260) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 14:43 (p. 261) : « figéetlecœurvide. » : mot absent du dictionnaire
+- 14:44 (p. 261) : « Et » : mots collés séparés (trois mots ou plus) : à vérifier ; « vous » : deux lectures différentes : « vous » / « VOUS »
+- 14:46 (p. 261) : « leurscomplots » : mot absent du dictionnaire
+- 14:52 (p. 261) : « Ceci » : deux lectures différentes : « Ceci » / « Cecile »
+- 15:1 (p. 262) : « Läm, » : mot absent du dictionnaire ; « Rà. » : mot absent du dictionnaire
+- 15:8 (p. 262) : « etalors, » : mot absent du dictionnaire
+- 15:12 (p. 262) : « Toutcomme » : mot absent du dictionnaire
+- 15:13 (p. 262) : « past, » : mot absent du dictionnaire ; autre lecture : « pass, »
+- 15:19 (p. 263) : « proportiondéterminée, » : mot absent du dictionnaire
+- 15:21 (p. 263) : « trésors’, » : deux lectures différentes : « trésors’, » / « trésors, »
+- 15:23 (p. 263) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « s’ » : lettre isolée
+- 15:29 (p. 263) : « âmesf, » : mot absent du dictionnaire
+- 15:30 (p. 263) : « prosternèrenttousensemble, » : mot absent du dictionnaire
+- 15:31 (p. 263) : « à » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée ; « d’Iblîs » : mot absent du dictionnaire
+- 15:32 (p. 264) : « Iblis » : mot absent du dictionnaire
+- 15:33 (p. 264) : « —Je » : mots collés séparés (trois mots ou plus) : à vérifier
+- 15:34 (p. 264) : « —Horsd’icil! » : mot absent du dictionnaire ; autre lecture : « —Horsd'ici! »
+- 15:35 (p. 264) : texte vide
+- 15:36 (p. 264) : « la » : mots collés séparés (trois mots ou plus) : à vérifier ; « laRétribution! » : mot absent du dictionnaire
+- 15:37 (p. 264) : « Seigneur! » : deux lectures différentes : « Seigneur! » / « Seigneur| »
+- 15:39 (p. 264) : « égareraitous, » : mot absent du dictionnaire
+- 15:40 (p. 264) : « à » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- 15:45 (p. 264) : « séjournerontaumilieude » : mot absent du dictionnaire ; « jardins » : mots collés séparés (trois mots ou plus) : à vérifier
+- 15:53 (p. 265) : « garçonplein » : mot absent du dictionnaire
+- 15:54 (p. 265) : « m’annoncez-vous » : deux lectures différentes : « m’annoncez-vous » / « m’'annoncez-vous »
+- 15:55 (p. 265) : « -—Noust’annonçonsla » : mot absent du dictionnaire ; autre lecture : « -Noust’annonçonsla »
+- 15:57 (p. 265) : « Quelleest » : mot absent du dictionnaire
+- 15:58 (p. 265) : « peuplecriminel, » : mot absent du dictionnaire
+- 15:62 (p. 265) : « celui-cidit: » : mot absent du dictionnaire
+- 15:65 (p. 265) : « laoùilvousseraordonné.» » : mot absent du dictionnaire
+- 15:66 (p. 265) : « Nousluirévélâmes » : mot absent du dictionnaire
+- 15:71 (p. 266) : « [épousez-les]sivous » : mot absent du dictionnaire ; « »12Parta » : chiffre collé à des lettres ; « 73Au » : chiffre collé à des lettres ; « Criterrifiant, » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 15:72 (p. 266) : texte vide ; délimitation : numéro de verset non lu
+- 15:73 (p. 266) : texte vide ; délimitation : numéro de verset non lu
+- 15:74 (p. 266) : « fimes » : mot absent du dictionnaire
+- 15:76 (p. 266) : « suruneroute » : mot absent du dictionnaire
+- 15:78 (p. 266) : « d’Al-Aykah » : mot absent du dictionnaire
+- 15:83 (p. 266) : « Cri » : mots collés séparés (trois mots ou plus) : à vérifier
+- 15:88 (p. 266) : « mécréancel] » : mot absent du dictionnaire
+- 15:89 (p. 266) : « suis » : deux lectures différentes : « suis » / « SUIS »
+- 15:92 (p. 267) : « interroge-ronstous » : mot absent du dictionnaire
+- 16:2 (p. 267) : « disant]: » : deux lectures différentes : « disant]: » / « disant|: » ; « «Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 16:6 (p. 267) : « (:x2e, » : chiffre collé à des lettres ; « ‘dîn) » : mot absent du dictionnaire ; « quraysh, » : mot absent du dictionnaire ; « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « || » : mot absent du dictionnaire ; « an-nahl » : mot absent du dictionnaire ; « [(Baghawî] » : mot absent du dictionnaire ; autre lecture : « [Baghawi] » ; « Al-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- 16:7 (p. 268) : « qu’avecpeine.Votre » : mot absent du dictionnaire
+- 16:8 (p. 268) : « EtIl » : mot absent du dictionnaire
+- 16:9 (p. 268) : « guider » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:10 (p. 268) : « vostroupeaux. » : mot absent du dictionnaire
+- 16:12 (p. 268) : « celades » : mot absent du dictionnaire ; « pourceuxquiraisonnent. » : mot absent du dictionnaire
+- 16:15 (p. 269) : « ancréles » : mot absent du dictionnaire
+- 16:24 (p. 269) : « d'anciens!» » : deux lectures différentes : « d'anciens!» » / « d'anciens|» »
+- 16:25 (p. 269) : « [Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:26 (p. 269) : « sur » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:30 (p. 270) : « Combienest » : mot absent du dictionnaire
+- 16:34 (p. 270) : « moquaïient » : mot absent du dictionnaire
+- 16:36 (p. 271) : « dénégateurs. » : mot absent du dictionnaire
+- 16:39 (p. 271) : « mécréantssachent » : mot absent du dictionnaire ; « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:41 (p. 271) : « savaient!+ » : mot absent du dictionnaire
+- 16:44 (p. 272) : « Nous » : deux lectures différentes : « Nous » / « Nousles »
+- 16:49 (p. 272) : « anges,etces » : mot absent du dictionnaire
+- 16:52 (p. 272) : « Craindrez-vousautre » : mot absent du dictionnaire
+- 16:54 (p. 272) : « adissipé » : mot absent du dictionnaire
+- 16:56 (p. 273) : « Vous » : deux lectures différentes : « Vous » / « vous » ; « serez » : deux lectures différentes : « serez » / « SeTez » ; « vousinventiez. » : mot absent du dictionnaire
+- 16:58 (p. 273) : « lenvahissent]. » : mot absent du dictionnaire ; autre lecture : « l’envahissent|. »
+- 16:59 (p. 273) : « Ilfuitles » : mot absent du dictionnaire ; « cette » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- 16:60 (p. 273) : « tandisqu’àAllahreviennentles » : mot absent du dictionnaire ; autre lecture : « tandisqu’aAllahreviennentles »
+- 16:62 (p. 273) : « ce » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:63 (p. 273) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée ; « lici-bas]f, » : mot absent du dictionnaire ; autre lecture : « [ici-bas]$f, »
+- 16:65 (p. 274) : « morte.Ilest » : mot absent du dictionnaire
+- 16:71 (p. 274) : « favorisécertains » : mot absent du dictionnaire
+- 16:73 (p. 275) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 16:78 (p. 275) : « raisons, » : deux lectures différentes : « raisons, » / « raison#, »
+- 16:79 (p. 275) : « pour » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:80 (p. 276) : « pour » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:82 (p. 276) : « S’ » : lettre isolée ; « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:84 (p. 276) : « [Mentionnel] » : mot absent du dictionnaire ; autre lecture : « [Mentionne] »
+- 16:88 (p. 277) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:89 (p. 277) : « ([Mentionnel] » : mot absent du dictionnaire ; autre lecture : « [Mentionne] »
+- 16:90 (p. 277) : « l’assistanceauxproches. » : mot absent du dictionnaire
+- 16:97 (p. 278) : « accomplitune » : mot absent du dictionnaire ; « vief, » : mot absent du dictionnaire
+- 16:98 (p. 278) : « Satan » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:99 (p. 278) : « Iln’aaucunpouvoir » : mot absent du dictionnaire
+- 16:101 (p. 278) : « qu’Ilrévèle » : mot absent du dictionnaire ; « n’esqu’un » : mot absent du dictionnaire ; « d’ » : lettre isolée
+- 16:103 (p. 279) : « Coran]est » : mot absent du dictionnaire ; autre lecture : « Coranlest »
+- 16:106 (p. 279) : « demeureserein » : mot absent du dictionnaire ; « etouvrent » : mot absent du dictionnaire
+- 16:116 (p. 280) : «  Nedites » : mot absent du dictionnaire ; « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « àAllahneréussiront » : mot absent du dictionnaire
+- 16:119 (p. 281) : « u3 » : chiffre collé à des lettres
+- 16:122 (p. 281) : « du » : mots collés séparés (trois mots ou plus) : à vérifier
+- 16:125 (p. 281) : « exhortationf, » : mot absent du dictionnaire
+- 16:126 (p. 281) : « letalion]pourceuxquipatientent. » : mot absent du dictionnaire
+- 17:1 (p. 282) : « [d’Al-Quds] » : mot absent du dictionnaire
+- 17:3 (p. 282) : « | » : lettre isolée
+- 17:7 (p. 282) : « [d’Al-Quds] » : mot absent du dictionnaire
+- 17:21 (p. 284) : « [ici-bas]. » : deux lectures différentes : « [ici-bas]. » / « (ici-bas|. »
+- 17:24 (p. 284) : « euxé, » : mot absent du dictionnaire ; « comme » : deux lectures différentes : « comme » / « COMINNE »
+- 17:26 (p. 284) : « |], » : lettre isolée
+- 17:28 (p. 285) : « Si » : mots collés séparés (trois mots ou plus) : à vérifier
+- 17:30 (p. 285) : « connait » : mot absent du dictionnaire
+- 17:42 (p. 286) : « commeilsle » : mot absent du dictionnaire
+- 17:44 (p. 286) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « vous » : deux lectures différentes : « vous » / « VOUS » ; « [Allah]est » : mot absent du dictionnaire ; autre lecture : « (Allahlest »
+- 17:48 (p. 286) : « quoi » : mots collés séparés (trois mots ou plus) : à vérifier
+- 17:51 (p. 287) : « «Celaest » : mot absent du dictionnaire
+- 17:52 (p. 287) : « répondrezaussitôt » : mot absent du dictionnaire
+- 17:59 (p. 288) : « Thamûd » : mot absent du dictionnaire ; autre lecture : « Thamüd »
+- 17:60 (p. 288) : « hommest, » : mot absent du dictionnaire
+- 17:61 (p. 288) : « d’Iblîs, » : mot absent du dictionnaire
+- 17:67 (p. 289) : « estingrat! » : mot absent du dictionnaire
+- 17:73 (p. 289) : « etilst’auraientalors » : mot absent du dictionnaire ; « pourbien-aimé. » : mot absent du dictionnaire
+- 17:74 (p. 289) : « SiNous » : mot absent du dictionnaire ; « ne » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 17:76 (p. 290) : « n’ » : lettre isolée
+- 17:80 (p. 290) : « Permets-moid’entrer » : mot absent du dictionnaire ; « louablef, » : mot absent du dictionnaire
+- 17:84 (p. 290) : « »'° » : lettre isolée
+- 17:86 (p. 290) : « Nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée ; « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 17:94 (p. 291) : « des » : mots collés séparés (trois mots ou plus) : à vérifier
+- 17:96 (p. 291) : « connait » : mot absent du dictionnaire
+- 17:99 (p. 292) : « terre » : deux lectures différentes : « terre » / « terreest »
+- 17:104 (p. 292) : « cetteterre! » : mot absent du dictionnaire ; « ensemble? » : deux lectures différentes : « ensemble? » / « ensemble.7 »
+- 17:105 (p. 293) : « qu’l » : lettre isolée
+- 17:110 (p. 293) : « nel’abaisse » : mot absent du dictionnaire
+- 18:2 (p. 293) : « récompensef, » : mot absent du dictionnaire
+- 18:5 (p. 294) : « Ni » : mots collés séparés (trois mots ou plus) : à vérifier
+- 18:7 (p. 294) : « d’ » : lettre isolée
+- 18:8 (p. 294) : « EtNoustransformerons » : mot absent du dictionnaire ; « sasurfaceen » : mot absent du dictionnaire ; « s » : lettre isolée ; « d’Ar-Raqgim » : mot absent du dictionnaire ; autre lecture : « d’Ar-Ragqim » ; délimitation : numéro de verset non lu
+- 18:9 (p. 294) : texte vide ; délimitation : numéro de verset non lu
+- 18:10 (p. 294) : «  [Mentionne] » : mot absent du dictionnaire
+- 18:14 (p. 294) : « profèrerions » : mot absent du dictionnaire
+- 18:15 (p. 294) : « |! » : lettre isolée
+- 18:16 (p. 295) : « serezéloignésd’eux » : mot absent du dictionnaire
+- 18:24 (p. 296) : « d’oubliers » : mot absent du dictionnaire
+- 18:27 (p. 296) : « [Sa‘di] » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- 18:28 (p. 297) : « dont » : mots collés séparés (trois mots ou plus) : à vérifier
+- 18:29 (p. 297) : « dumétalfondu » : mot absent du dictionnaire ; « quileurbrûlerale » : mot absent du dictionnaire ; autre lecture : « quileurbrülerale » ; « détestableboisson » : mot absent du dictionnaire
+- 18:33 (p. 297) : « entreeuxunerivière. » : mot absent du dictionnaire
+- 18:34 (p. 297) : « récoltess, » : mot absent du dictionnaire
+- 18:35 (p. 298) : « mécréancel] » : mot absent du dictionnaire
+- 18:46 (p. 299) : « etlesgarçons » : mot absent du dictionnaire
+- 18:48 (p. 299) : « !]Vous » : deux lectures différentes : « !]Vous » / « |]Vous »
+- 18:49 (p. 299) : « samain], » : mot absent du dictionnaire ; autre lecture : « samain|], » ; « àn’omettre » : mot absent du dictionnaire
+- 18:50 (p. 299) : « d’Iblis, » : mot absent du dictionnaire
+- 18:52 (p. 299) : « auronsplacé » : mot absent du dictionnaire
+- 18:56 (p. 300) : « s » : lettre isolée ; délimitation : numéro de verset non lu
+- 18:57 (p. 300) : texte vide ; délimitation : numéro de verset non lu
+- 18:58 (p. 300) : « TonSeigneur » : mot absent du dictionnaire
+- 18:60 (p. 300) : « delongues » : mot absent du dictionnaire
+- 18:61 (p. 300) : « [Uthaymin] » : mot absent du dictionnaire ; « d'AI-Khadir, » : mot absent du dictionnaire
+- 18:67 (p. 301) : « macompagnie. » : mot absent du dictionnaire
+- 18:69 (p. 301) : «  — » : lettre isolée
+- 18:71 (p. 301) : « [Al-Khadir] » : mot absent du dictionnaire
+- 18:72 (p. 301) : «  — » : lettre isolée
+- 18:74 (p. 301) : « [qu’Al-Khadir] » : mot absent du dictionnaire
+- 18:75 (p. 302) : « Net’avais-je » : mot absent du dictionnaire ; « macompagnie? » : mot absent du dictionnaire
+- 18:76 (p. 302) : « —Si » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 18:77 (p. 302) : « refusèrent » : deux lectures différentes : « refusèrent » / « refuserent » ; « Khadir] » : mot absent du dictionnaire
+- 18:82 (p. 302) : « propreinitiative. » : mot absent du dictionnaire
+- 18:83 (p. 302) : « Dhû-l-Qarnayn. » : mot absent du dictionnaire
+- 18:86 (p. 303) : « d’eauboueuse » : mot absent du dictionnaire ; « Dhû-l-Qarnayn! » : mot absent du dictionnaire ; autre lecture : « Dhüû-l-Qarnayn! »
+- 18:89 (p. 303) : « autreroute » : mot absent du dictionnaire
+- 18:93 (p. 303) : « [quelasienne]. » : mot absent du dictionnaire
+- 18:94 (p. 303) : « Dhû-l-Qarnayn » : mot absent du dictionnaire ; « Gog » : mot absent du dictionnaire
+- 18:97 (p. 303) : « [Gog » : mot absent du dictionnaire ; autre lecture : « [GOg »
+- 18:101 (p. 304) : « quinepouvaiententendre » : mot absent du dictionnaire
+- 18:107 (p. 304) : « Paradisé, » : mot absent du dictionnaire
+- 19:1 (p. 305) : « Kaf, » : mot absent du dictionnaire ; « Hä, » : mot absent du dictionnaire ; « Yä,‘Ayn, » : mot absent du dictionnaire ; « Säd. » : mot absent du dictionnaire
+- 19:2 (p. 305) : « Seigneurenvers » : mot absent du dictionnaire
+- 19:3 (p. 305) : « lorsqu’ilinvoquasonSeigneur » : mot absent du dictionnaire ; « à » : mots collés séparés (trois mots ou plus) : à vérifier
+- 19:5 (p. 305) : « mafemmeeststérile. » : mot absent du dictionnaire
+- 19:6 (p. 305) : « quihériterade » : mot absent du dictionnaire ; « qu’ilsoitagréé!s » : mot absent du dictionnaire
+- 19:16 (p. 306) : « Marie, » : deux lectures différentes : « Marie, » / « Marieï, »
+- 19:23 (p. 306) : «  Puisles » : mot absent du dictionnaire
+- 19:31 (p. 307) : « soiss, » : mot absent du dictionnaire ; autre lecture : « SOIS3, » ; « vivrai*, » : deux lectures différentes : « vivrai*, » / « vivrais, »
+- 19:35 (p. 307) : «  Ilest » : mot absent du dictionnaire ; « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 19:37 (p. 307) : « l'avènement » : deux lectures différentes : « l'avènement » / « l’avenement »
+- 19:40 (p. 308) : « quihériterons » : mot absent du dictionnaire
+- 19:41 (p. 308) : « d’] » : lettre isolée
+- 19:42 (p. 308) : « profiteenrien? » : mot absent du dictionnaire
+- 19:46 (p. 308) : «  — » : lettre isolée ; « longmoment. » : mot absent du dictionnaire
+- 19:47 (p. 308) : « -—Paix » : deux lectures différentes : « -—Paix » / « —Paixsurtoi! » ; « carIla » : mot absent du dictionnaire
+- 19:49 (p. 308) : « fimes » : mot absent du dictionnaire ; « fimes, » : mot absent du dictionnaire
+- 19:54 (p. 309) : « d’] » : lettre isolée
+- 19:55 (p. 309) : « Ilordonnaiïit » : mot absent du dictionnaire
+- 19:56 (p. 309) : « d’] » : lettre isolée ; « Enoch » : mot absent du dictionnaire ; « (Idrîs) » : mot absent du dictionnaire
+- 19:60 (p. 309) : « lésés. » : deux lectures différentes : « lésés. » / « léses. »
+- 19:65 (p. 310) : « des » : mots collés séparés (trois mots ou plus) : à vérifier ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 19:66 (p. 310) : « :«Une » : mots collés séparés (trois mots ou plus) : à vérifier ; « matombe]?» » : mot absent du dictionnaire
+- 19:79 (p. 311) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 19:85 (p. 311) : texte vide
+- 19:86 (p. 311) : « [Mentionne]leJour » : mot absent du dictionnaire ; « honorées*, » : deux lectures différentes : « honorées*, » / « honoréess, »
+- 19:88 (p. 311) : « queceluiquiaurapris » : mot absent du dictionnaire
+- 19:94 (p. 311) : « IIIes » : deux lectures différentes : « IIIes » / « Illes »
+- 19:98 (p. 312) : « 1[Les » : chiffre collé à des lettres ; « Tä-Hä. » : mot absent du dictionnaire ; autre lecture : « Ta-Ha. » ; délimitation : numéro de verset non lu
+- 20:1 (p. 312) : texte vide ; délimitation : numéro de verset non lu
+- 20:2 (p. 312) : « Nousnet’avonspasrévéléleCoranpourt’accabler, » : mot absent du dictionnaire ; autre lecture : « Nousnet’avonspasrévéléleCoranpourt’accableri, »
+- 20:8 (p. 312) : « s » : lettre isolée ; « Moïset’est-il » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 20:9 (p. 312) : texte vide ; délimitation : numéro de verset non lu
+- 20:10 (p. 312) : « m’ » : lettre isolée
+- 20:12 (p. 312) : « Tuwäà. » : mot absent du dictionnaire ; autre lecture : « Tuwä. »
+- 20:17 (p. 313) : « Quetiens-tu » : mot absent du dictionnaire
+- 20:18 (p. 313) : «  — » : lettre isolée
+- 20:20 (p. 313) : « ramper.21 » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 20:21 (p. 313) : texte vide ; délimitation : numéro de verset non lu
+- 20:24 (p. 313) : « Vatrouver » : mot absent du dictionnaire
+- 20:25 (p. 313) : « poitrine5, » : chiffre collé à des lettres
+- 20:27 (p. 313) : texte vide
+- 20:28 (p. 313) : « langue‘, » : mot absent du dictionnaire ; autre lecture : « langues, »
+- 20:29 (p. 313) : « Assigne-moiun » : mot absent du dictionnaire ; « parmilesmiens, » : mot absent du dictionnaire
+- 20:38 (p. 314) : « inspiràmes » : mot absent du dictionnaire ; autre lecture : « inspirames »
+- 20:39 (p. 314) : « Maprotection. » : mot absent du dictionnaire
+- 20:40 (p. 314) : « Nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 20:42 (p. 314) : « toi » : mots collés séparés (trois mots ou plus) : à vérifier
+- 20:43 (p. 314) : « carilatransgressé. » : mot absent du dictionnaire
+- 20:47 (p. 314) : « lesalutsoitsurceluiquisuitla » : mot absent du dictionnaire
+- 20:58 (p. 315) : « Noust’apporterons » : mot absent du dictionnaire ; « auquelninousnitoine » : mot absent du dictionnaire ; « enunlieuconvenable.» » : mot absent du dictionnaire
+- 20:60 (p. 315) : « ruse‘, » : mot absent du dictionnaire ; autre lecture : « ruse#, »
+- 20:65 (p. 316) : « premier » : mots collés séparés (trois mots ou plus) : à vérifier
+- 20:66 (p. 316) : « »1I1 » : chiffre collé à des lettres ; « s7 » : chiffre collé à des lettres ; « c’esttoiquitriompheras. » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 20:67 (p. 316) : texte vide ; délimitation : numéro de verset non lu
+- 20:68 (p. 316) : texte vide ; délimitation : numéro de verset non lu
+- 20:69 (p. 316) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 20:72 (p. 316) : délimitation : numéro de verset non lu
+- 20:73 (p. 316) : texte vide ; délimitation : numéro de verset non lu
+- 20:74 (p. 316) : délimitation : numéro de verset non lu
+- 20:75 (p. 316) : texte vide ; délimitation : numéro de verset non lu
+- 20:76 (p. 316) : texte vide ; délimitation : numéro de verset non lu
+- 20:77 (p. 317) : « nuitavecMes » : mot absent du dictionnaire
+- 20:84 (p. 317) : «  —Ils » : mot absent du dictionnaire ; autre lecture : « —I]s »
+- 20:87 (p. 317) : « debijoux » : mot absent du dictionnaire
+- 20:88 (p. 318) : « Puis » : mots collés séparés (trois mots ou plus) : à vérifier ; « d’Israël]le » : mot absent du dictionnaire
+- 20:91 (p. 318) : « l’ » : lettre isolée
+- 20:92 (p. 318) : « vuss’égarer, » : mot absent du dictionnaire
+- 20:94 (p. 318) : « craignaïis » : mot absent du dictionnaire
+- 20:97 (p. 318) : « adoraïis. » : mot absent du dictionnaire ; « brûülerons, » : mot absent du dictionnaire
+- 20:99 (p. 319) : « relatéle » : mot absent du dictionnaire
+- 20:100 (p. 319) : « s’ » : lettre isolée
+- 20:105 (p. 319) : « Is » : mot absent du dictionnaire
+- 20:108 (p. 319) : « hérautt, » : mot absent du dictionnaire ; autre lecture : « hérauts, »
+- 20:112 (p. 319) : « necraindrani » : mot absent du dictionnaire
+- 20:115 (p. 320) : « observéi, » : mot absent du dictionnaire ; autre lecture : « observé, »
+- 20:116 (p. 320) : « prosternèrent,exceptélblisquirefusa. » : mot absent du dictionnaire ; autre lecture : « prosternèrent,exceptélIblisquirefusa. »
+- 20:117 (p. 320) : « Adam!Ilest » : mot absent du dictionnaire
+- 20:118 (p. 320) : « nilanudité, » : mot absent du dictionnaire
+- 20:121 (p. 320) : « Seigneuretils’égara. » : mot absent du dictionnaire
+- 20:125 (p. 320) : «  Ildira:« » : mot absent du dictionnaire
+- 20:127 (p. 321) : «  Decette » : mot absent du dictionnaire ; « même » : deux lectures différentes : « même » / « meme » ; « Nousrétribuerons » : mot absent du dictionnaire
+- 20:133 (p. 321) : « leurest-il » : mot absent du dictionnaire
+- 20:135 (p. 321) : « bientôt » : mots collés séparés (trois mots ou plus) : à vérifier ; « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- 21:1 (p. 322) : « les » : mots collés séparés (trois mots ou plus) : à vérifier
+- 21:3 (p. 322) : « clairementcela?» » : mot absent du dictionnaire
+- 21:7 (p. 322) : « accordé » : deux lectures différentes : « accordé » / « accordéde »
+- 21:8 (p. 322) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 21:11 (p. 323) : « dont » : mots collés séparés (trois mots ou plus) : à vérifier
+- 21:22 (p. 323) : « S’ » : lettre isolée ; « attribuent! » : deux lectures différentes : « attribuent! » / « attribuent| »
+- 21:23 (p. 323) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 21:34 (p. 324) : « euxéternels » : mot absent du dictionnaire
+- 21:35 (p. 324) : « parlebient, » : mot absent du dictionnaire
+- 21:44 (p. 325) : « [cequ’ilssoienttrompés]par » : mot absent du dictionnaire
+- 21:46 (p. 326) : délimitation : numéro de verset non lu
+- 21:47 (p. 326) : texte vide ; délimitation : numéro de verset non lu
+- 21:48 (p. 326) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 21:51 (p. 326) : « qu' » : mots collés séparés (trois mots ou plus) : à vérifier
+- 21:54 (p. 326) : « —[ParAllah!]Vousêtes, » : mot absent du dictionnaire ; autre lecture : « —[ParAllah!]Vousèêtes, »
+- 21:56 (p. 326) : « des » : mots collés séparés (trois mots ou plus) : à vérifier
+- 21:58 (p. 327) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 21:59 (p. 327) : « ?Celui-cin’estqu’untransgresseur!» » : mot absent du dictionnaire
+- 21:63 (p. 327) : « Ilrépon-dit: » : mot absent du dictionnaire
+- 21:67 (p. 327) : « Fide » : mot absent du dictionnaire
+- 21:70 (p. 327) : « Ilsvoulurent » : mot absent du dictionnaire
+- 21:71 (p. 327) : « Nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée ; « lesconduisant » : mot absent du dictionnaire
+- 21:72 (p. 327) : « surcroits, » : mot absent du dictionnaire
+- 21:73 (p. 328) : « quidirigeaient » : mot absent du dictionnaire
+- 21:74 (p. 328) : « sauvé » : mots collés séparés (trois mots ou plus) : à vérifier
+- 21:80 (p. 328) : « maïlles?, » : mot absent du dictionnaire ; autre lecture : « mailles?, »
+- 21:85 (p. 329) : « Enoch » : mot absent du dictionnaire ; « Dhû-I-Kifl » : mot absent du dictionnaire ; autre lecture : « Dhü-Il-Kifl »
+- 21:96 (p. 330) : « Gog » : mot absent du dictionnaire
+- 21:97 (p. 330) : « | » : lettre isolée
+- 21:98 (p. 330) : « serezprécipités. » : mot absent du dictionnaire
+- 21:100 (p. 330) : « etn’yentendront » : mot absent du dictionnaire
+- 21:103 (p. 331) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « vous » : deux lectures différentes : « vous » / « quivousétait » ; « était » : deux lectures différentes : « était » / « quivousétait »
+- 21:104 (p. 331) : « Nousenrou-lerons » : mot absent du dictionnaire
+- 21:111 (p. 331) : « qu’Ilvousaccorde]est » : mot absent du dictionnaire
+- 22:2 (p. 332) : « ‘vres, » : mot absent du dictionnaire
+- 22:5 (p. 332) : « embryoné, » : mot absent du dictionnaire ; autre lecture : « embryon, » ; « voit » : mots collés séparés (trois mots ou plus) : à vérifier
+- 22:6 (p. 333) : « la » : mots collés séparés (trois mots ou plus) : à vérifier ; « mortsetIlest » : mot absent du dictionnaire
+- 22:7 (p. 333) : « L'Heure » : deux lectures différentes : « L'Heure » / « L’'Heure »
+- 22:8 (p. 333) : « quidisputent » : mot absent du dictionnaire
+- 22:10 (p. 333) : « [I] » : lettre isolée
+- 22:11 (p. 333) : « manifestels » : mot absent du dictionnaire
+- 22:16 (p. 334) : « enversetsclairs, » : mot absent du dictionnaire ; « quillveut. » : mot absent du dictionnaire
+- 22:17 (p. 334) : « jugeraentre » : mot absent du dictionnaire ; « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 22:18 (p. 334) : « Nevois-tu » : mot absent du dictionnaire ; « dans » : mots collés séparés (trois mots ou plus) : à vérifier
+- 22:19 (p. 334) : « feué, » : mot absent du dictionnaire ; « l’eaubouillante » : mot absent du dictionnaire
+- 22:24 (p. 335) : « etilsontété » : mot absent du dictionnaire
+- 22:26 (p. 335) : « circumambulations, » : mot absent du dictionnaire
+- 22:29 (p. 335) : « circumambulations » : mot absent du dictionnaire
+- 22:30 (p. 335) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « honorelesrites » : mot absent du dictionnaire ; « mensongers.'° » : mot absent du dictionnaire
+- 22:32 (p. 336) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 22:34 (p. 336) : « bonneannonceà » : mot absent du dictionnaire
+- 22:36 (p. 336) : « l’ » : lettre isolée
+- 22:37 (p. 336) : « Allah, » : deux lectures différentes : « Allah, » / « Allah£, »
+- 22:38 (p. 336) : « aucuntraître » : mot absent du dictionnaire
+- 22:39 (p. 337) : « combat]. » : deux lectures différentes : « combat]. » / « combat]2. »
+- 22:40 (p. 337) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « droit,chassés » : mot absent du dictionnaire ; « nerepoussaitcertainshommes » : mot absent du dictionnaire
+- 22:42 (p. 337) : « ‘Âd, » : mot absent du dictionnaire ; « Thamûd, » : mot absent du dictionnaire
+- 22:45 (p. 337) : « depalais » : mot absent du dictionnaire
+- 22:46 (p. 337) : « maïs » : deux lectures différentes : « maïs » / « mais »
+- 22:54 (p. 338) : « Etafin » : mot absent du dictionnaire
+- 22:59 (p. 339) : « etlonganime. » : mot absent du dictionnaire
+- 22:60 (p. 339) : « | » : lettre isolée ; « victime » : deux lectures différentes : « victime » / « victimed’une » ; « d’ » : lettre isolée
+- 22:61 (p. 339) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 22:62 (p. 339) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 22:67 (p. 340) : « Nedispute » : mot absent du dictionnaire ; « donc » : mots collés séparés (trois mots ou plus) : à vérifier ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 22:70 (p. 340) : « connait » : mot absent du dictionnaire
+- 22:71 (p. 340) : « I] » : lettre isolée
+- 22:74 (p. 341) : « commell » : mot absent du dictionnaire ; autre lecture : « commeIl »
+- 22:78 (p. 341) : « Allahcomme » : mot absent du dictionnaire ; « élusf, » : mot absent du dictionnaire ; autre lecture : « élus, »
+- 23:1 (p. 342) : « croyants’, » : deux lectures différentes : « croyants’, » / « croyants?, »
+- 23:4 (p. 342) : « delazakats, » : mot absent du dictionnaire
+- 23:6 (p. 342) : « aucun » : deux lectures différentes : « aucun » / « aucuï) »
+- 23:7 (p. 342) : «  -— » : lettre isolée
+- 23:13 (p. 342) : « sperme]déposée » : mot absent du dictionnaire
+- 23:27 (p. 343) : « chaqueespèce » : mot absent du dictionnaire
+- 23:29 (p. 344) : « unlieubéni.Tu » : mot absent du dictionnaire
+- 23:30 (p. 344) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 23:38 (p. 344) : « Ce » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « pas » : mots collés séparés (trois mots ou plus) : à vérifier
+- 23:41 (p. 344) : « réduisimes » : mot absent du dictionnaire ; « letorrent.Que » : mot absent du dictionnaire
+- 23:43 (p. 345) : « ouretarder » : mot absent du dictionnaire
+- 23:53 (p. 345) : « Maislles » : mot absent du dictionnaire ; autre lecture : « Mais[les »
+- 23:55 (p. 345) : « accordonscommebiensetenfants » : mot absent du dictionnaire
+- 23:63 (p. 346) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 23:65 (p. 346) : « vous » : mots collés séparés (trois mots ou plus) : à vérifier
+- 23:72 (p. 346) : « rien]et » : mot absent du dictionnaire
+- 23:77 (p. 347) : « désespèreront » : mot absent du dictionnaire
+- 23:86 (p. 347) : « sept » : mots collés séparés (trois mots ou plus) : à vérifier
+- 23:88 (p. 347) : « [Répondez]sivoussavez?» » : mot absent du dictionnaire
+- 23:91 (p. 348) : « s’enirait » : mot absent du dictionnaire ; « ce » : mots collés séparés (trois mots ou plus) : à vérifier
+- 23:100 (p. 348) : « quej’accomplisse » : mot absent du dictionnaire
+- 23:101 (p. 348) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 23:102 (p. 348) : « lourdserontles » : mot absent du dictionnaire
+- 23:110 (p. 349) : «  Vousles » : mot absent du dictionnaire
+- 23:114 (p. 349) : « —-Vous » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 23:116 (p. 349) : «  Allahest » : mot absent du dictionnaire ; « cela]é, » : mot absent du dictionnaire ; autre lecture : « cela}, » ; « Trônesublime! » : mot absent du dictionnaire
+- 24:3 (p. 350) : « fornicateurne » : mot absent du dictionnaire
+- 24:12 (p. 351) : « unebonne » : mot absent du dictionnaire ; « :«C’estunecalomnie » : mot absent du dictionnaire
+- 24:14 (p. 351) : « livréss, » : mot absent du dictionnaire
+- 24:17 (p. 351) : « vousexhorte » : mot absent du dictionnaire ; « si » : mots collés séparés (trois mots ou plus) : à vérifier
+- 24:20 (p. 351) : « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- 24:21 (p. 352) : « Maïs » : deux lectures différentes : « Maïs » / « Mais »
+- 24:30 (p. 353) : « decacherleurs » : mot absent du dictionnaire
+- 24:31 (p. 353) : « charnelillicite], » : mot absent du dictionnaire ; « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « musulmanesf, » : mot absent du dictionnaire ; autre lecture : « musulmanessf, »
+- 24:32 (p. 354) : « Mariezles » : mot absent du dictionnaire ; « d’] » : lettre isolée
+- 24:33 (p. 354) : « qu’Allahlesenrichisse » : mot absent du dictionnaire ; « cebas-monde,alorsqu’ellesveulent » : mot absent du dictionnaire ; « Si » : mots collés séparés (trois mots ou plus) : à vérifier ; « ycontraint, » : mot absent du dictionnaire
+- 24:34 (p. 354) : « vous, » : deux lectures différentes : « vous, » / « VOUS »
+- 24:43 (p. 355) : « veut.'° » : mot absent du dictionnaire
+- 24:47 (p. 356) : « détourne.Ceux-là » : mot absent du dictionnaire
+- 24:58 (p. 357) : « permission » : mots collés séparés (trois mots ou plus) : à vérifier ; « d’ » : lettre isolée
+- 24:60 (p. 358) : « Quant » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- 24:61 (p. 358) : « enfantss, » : mot absent du dictionnaire ; autre lecture : « enfantsé, »
+- 24:62 (p. 359) : « seretirent » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 24:63 (p. 359) : texte vide ; délimitation : numéro de verset non lu
+- 24:64 (p. 359) : texte vide ; délimitation : numéro de verset non lu
+- 25:1 (p. 359) : « mplore » : mot absent du dictionnaire ; autre lecture : « implore » ; « dissimulant.+Queceux » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « nelesatteigne » : mot absent du dictionnaire ; « Iles » : mot absent du dictionnaire ; autre lecture : « Illes » ; « 1Infinieest » : chiffre collé à des lettres
+- 25:2 (p. 359) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « s’ » : lettre isolée
+- 25:5 (p. 360) : « etqu’onluidicte » : mot absent du dictionnaire ; autre lecture : « etqu'’onluidicte » ; « etsoir!» » : mot absent du dictionnaire
+- 25:7 (p. 360) : « quiconsommede » : mot absent du dictionnaire
+- 25:11 (p. 360) : « l’Heuref, » : mot absent du dictionnaire
+- 25:17 (p. 361) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « vous » : mots collés séparés (trois mots ou plus) : à vérifier
+- 25:22 (p. 362) : « ,il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « Paradis]vousesttotalementinterdite!» » : mot absent du dictionnaire
+- 25:23 (p. 362) : « considèrerons » : mot absent du dictionnaire ; autre lecture : « considererons » ; « lesréduirons » : mot absent du dictionnaire
+- 25:30 (p. 362) : « délaisséce » : mot absent du dictionnaire
+- 25:32 (p. 362) : « »Nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée ; « raffermirtoncœur, » : mot absent du dictionnaire
+- 25:34 (p. 363) : « dessituations » : mot absent du dictionnaire ; « lespluséloignés » : mot absent du dictionnaire
+- 25:37 (p. 363) : « fimes » : mot absent du dictionnaire
+- 25:38 (p. 363) : « ‘Âd » : mot absent du dictionnaire ; « Thamûd, » : mot absent du dictionnaire
+- 25:43 (p. 363) : « |! » : lettre isolée ; « Thamüd, » : mot absent du dictionnaire ; « ya-sin, » : mot absent du dictionnaire ; « al-burûj, » : mot absent du dictionnaire ; « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- 25:45 (p. 364) : « vucomment » : mot absent du dictionnaire
+- 25:46 (p. 364) : « laramenant » : mot absent du dictionnaire
+- 25:48 (p. 364) : « pureet » : mot absent du dictionnaire
+- 25:52 (p. 364) : « parleCoran. » : mot absent du dictionnaire
+- 25:54 (p. 364) : « esttout-puissant. » : mot absent du dictionnaire
+- 25:57 (p. 365) : « si » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- 25:58 (p. 365) : « péchéscommis » : mot absent du dictionnaire
+- 25:59 (p. 365) : « cequiestentreeux » : mot absent du dictionnaire ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 25:61 (p. 365) : « |! » : lettre isolée
+- 25:62 (p. 365) : « établil’alternance » : mot absent du dictionnaire ; « yréfléchir » : mot absent du dictionnaire
+- 25:68 (p. 366) : « Quiconques’enrendcoupable » : mot absent du dictionnaire ; « encourralapunition. » : mot absent du dictionnaire
+- 25:70 (p. 366) : « œuvres’, » : deux lectures différentes : « œuvres’, » / « œuvres, »
+- 25:72 (p. 366) : « péchéi, » : mot absent du dictionnaire
+- 25:75 (p. 366) : « ytrouverontsalutation » : mot absent du dictionnaire ; « paixf, » : mot absent du dictionnaire ; autre lecture : « paix, »
+- 26:1 (p. 367) : « Tä, » : mot absent du dictionnaire ; autre lecture : « Ta, » ; « Mim. » : mot absent du dictionnaire
+- 26:3 (p. 367) : « qu’Is » : mot absent du dictionnaire ; autre lecture : « qu’ils »
+- 26:14 (p. 367) : « ilsontun » : mot absent du dictionnaire ; « metuent.» » : mot absent du dictionnaire
+- 26:15 (p. 367) : texte vide
+- 26:16 (p. 367) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 26:29 (p. 368) : «  —Si » : mot absent du dictionnaire ; « en » : mots collés séparés (trois mots ou plus) : à vérifier
+- 26:30 (p. 368) : « —Même » : mots collés séparés (trois mots ou plus) : à vérifier
+- 26:31 (p. 368) : « doncsitues » : mot absent du dictionnaire
+- 26:40 (p. 369) : « afinquenoussuivionsles » : mot absent du dictionnaire
+- 26:50 (p. 369) : « quenousretournerons. » : mot absent du dictionnaire
+- 26:54 (p. 369) : « «Il1ne » : chiffre collé à des lettres ; « groupeinsignifiant, » : mot absent du dictionnaire
+- 26:61 (p. 370) : « Lorsqueles » : mot absent du dictionnaire
+- 26:64 (p. 370) : « fimes » : mot absent du dictionnaire
+- 26:67 (p. 370) : « d'Allah], » : deux lectures différentes : « d'Allah], » / « d'Allah}, »
+- 26:69 (p. 370) : « Raconte-leurle » : mot absent du dictionnaire
+- 26:77 (p. 370) : « de » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- 26:78 (p. 370) : « quim’acrééetmeguide, » : mot absent du dictionnaire
+- 26:79 (p. 370) : « menourritetm’abreuve, » : mot absent du dictionnaire
+- 26:88 (p. 371) : « d’ » : lettre isolée
+- 26:95 (p. 371) : « d’Iblîs. » : mot absent du dictionnaire
+- 26:98 (p. 371) : « de » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- 26:99 (p. 371) : «  Seulslescriminels » : mot absent du dictionnaire
+- 26:100 (p. 371) : « niintercesseur, » : mot absent du dictionnaire
+- 26:101 (p. 371) : « niamisincère. » : mot absent du dictionnaire
+- 26:102 (p. 371) : «  Siunretour » : mot absent du dictionnaire
+- 26:103 (p. 371) : «  Ilest » : mot absent du dictionnaire
+- 26:109 (p. 371) : « retour » : deux lectures différentes : « retour » / « enretour » ; « l’univers.'° » : mot absent du dictionnaire
+- 26:117 (p. 372) : «  Ildit: » : mot absent du dictionnaire
+- 26:123 (p. 372) : « ‘Âd » : mot absent du dictionnaire
+- 26:124 (p. 372) : « Hûd » : mot absent du dictionnaire
+- 26:141 (p. 373) : « Thamüûd » : mot absent du dictionnaire ; autre lecture : « Thamüd »
+- 26:142 (p. 373) : « Sâlih » : mot absent du dictionnaire
+- 26:151 (p. 373) : « trans-gresseursé, » : mot absent du dictionnaire
+- 26:152 (p. 373) : « quisèmentlacorruptionsurterreetn’amendentrien. » : mot absent du dictionnaire
+- 26:153 (p. 373) : « -Tun’es » : mot absent du dictionnaire
+- 26:154 (p. 373) : « Tun’es » : mot absent du dictionnaire ; autre lecture : « Tun'’es »
+- 26:155 (p. 373) : « derôle. » : mot absent du dictionnaire
+- 26:167 (p. 374) : « -Loth!si » : mot absent du dictionnaire ; autre lecture : « —Loth!sSi » ; « serasbanni! » : mot absent du dictionnaire
+- 26:168 (p. 374) : « —J'exècrece » : mot absent du dictionnaire ; « que » : mots collés séparés (trois mots ou plus) : à vérifier
+- 26:172 (p. 374) : « détruisimes » : mot absent du dictionnaire ; « 173en » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 26:173 (p. 374) : texte vide ; délimitation : numéro de verset non lu
+- 26:174 (p. 374) : «  Ilest » : mot absent du dictionnaire
+- 26:175 (p. 374) : texte vide
+- 26:177 (p. 374) : « d’Al-Aykah » : mot absent du dictionnaire
+- 26:181 (p. 374) : « quiescroquent » : mot absent du dictionnaire
+- 26:185 (p. 375) : « -Tun’es » : mot absent du dictionnaire ; autre lecture : « —Tun’es »
+- 26:186 (p. 375) : « Tun’es » : mot absent du dictionnaire
+- 26:189 (p. 375) : «  Maisils » : mot absent du dictionnaire ; « lanuée » : mot absent du dictionnaire
+- 26:196 (p. 375) : «  ilétait » : mot absent du dictionnaire
+- 26:198 (p. 375) : « l’arabef, » : mot absent du dictionnaire ; autre lecture : « l’arabet, »
+- 26:201 (p. 375) : « Ilsn’ycroiront » : mot absent du dictionnaire
+- 26:202 (p. 375) : « s’ » : lettre isolée
+- 26:206 (p. 375) : « menaçaït, » : mot absent du dictionnaire ; autre lecture : « menaçait, »
+- 26:207 (p. 376) : « dontilsjouissaient » : mot absent du dictionnaire
+- 26:209 (p. 376) : «  àtitre » : mot absent du dictionnaire
+- 26:214 (p. 376) : « detatribu, » : mot absent du dictionnaire
+- 26:215 (p. 376) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 26:221 (p. 376) : « Vousapprendrai-Je » : mot absent du dictionnaire ; « quidescendentles » : mot absent du dictionnaire
+- 26:224 (p. 376) : «  Quantaux » : mot absent du dictionnaire ; « cesont » : mot absent du dictionnaire ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 27:7 (p. 377) : « uneindication » : mot absent du dictionnaire
+- 27:8 (p. 377) : délimitation : numéro de verset non lu
+- 27:9 (p. 377) : texte vide ; délimitation : numéro de verset non lu
+- 27:16 (p. 378) : « C’estläuneinsigne » : mot absent du dictionnaire ; autre lecture : « C’estlàuneinsigne »
+- 27:17 (p. 378) : « misesenrangs. » : mot absent du dictionnaire
+- 27:18 (p. 378) : « sanss’enrendrecomptel» » : mot absent du dictionnaire ; autre lecture : « sanss’enrendrecompte|!» »
+- 27:23 (p. 379) : « 23J’ai » : chiffre collé à des lettres
+- 27:26 (p. 379) : « il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 27:29 (p. 379) : « Uneillustre » : mot absent du dictionnaire
+- 27:32 (p. 379) : « cetteaffaire » : mot absent du dictionnaire ; « de » : mots collés séparés (trois mots ou plus) : à vérifier ; « votreconseil. » : mot absent du dictionnaire
+- 27:35 (p. 379) : « »'° » : lettre isolée
+- 27:38 (p. 380) : «  Ildit: » : mot absent du dictionnaire
+- 27:40 (p. 380) : « Lui-mêmeetIlest » : mot absent du dictionnaire
+- 27:43 (p. 380) : « mécréant.'° » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 27:44 (p. 380) : texte vide ; délimitation : numéro de verset non lu
+- 27:45 (p. 381) : « Thamûd » : mot absent du dictionnaire ; autre lecture : « Thamüd » ; « Sâlih » : mot absent du dictionnaire
+- 27:46 (p. 381) : « I] » : lettre isolée ; « àAllah, » : mot absent du dictionnaire ; « vous » : deux lectures différentes : « vous » / « VOU* »
+- 27:48 (p. 381) : « semaient » : deux lectures différentes : « semaient » / « semalent »
+- 27:49 (p. 381) : « [Sâlih] » : mot absent du dictionnaire ; autre lecture : « [Sälih] »
+- 27:55 (p. 381) : «  enassouvissant » : mot absent du dictionnaire
+- 27:56 (p. 382) : « Lothetsa » : mot absent du dictionnaire
+- 27:57 (p. 382) : « décrétâmes » : deux lectures différentes : « décrétâmes » / « décrétames »
+- 27:62 (p. 382) : « Quiexauce » : mot absent du dictionnaire ; « voussuccédersurterre » : mot absent du dictionnaire ; « ?Est-ilun » : mot absent du dictionnaire ; « vousréfléchissez » : mot absent du dictionnaire
+- 27:64 (p. 383) : « Qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « du » : mots collés séparés (trois mots ou plus) : à vérifier ; « Est-ilun » : mot absent du dictionnaire
+- 27:67 (p. 383) : « denossépultures]? » : mot absent du dictionnaire
+- 27:69 (p. 383) : « x » : lettre isolée ; délimitation : numéro de verset non lu
+- 27:70 (p. 383) : texte vide ; délimitation : numéro de verset non lu
+- 27:75 (p. 383) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 27:77 (p. 384) : « retilest » : mot absent du dictionnaire ; autre lecture : « 11etilest »
+- 27:82 (p. 384) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 27:83 (p. 384) : « serontréunis » : mot absent du dictionnaire
+- 27:84 (p. 384) : « Etlorsqu’ils » : mot absent du dictionnaire ; « lesenssf, » : mot absent du dictionnaire ; autre lecture : « lesenss, »
+- 27:89 (p. 385) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier ; « 1s » : chiffre collé à des lettres
+- 27:91 (p. 385) : « :]«Jen’aireçu » : mot absent du dictionnaire ; autre lecture : « :J«Jen’aireçu » ; « decettecité, » : mot absent du dictionnaire ; « dontIl » : mot absent du dictionnaire
+- 28:1 (p. 385) : « Mim. » : mot absent du dictionnaire
+- 28:5 (p. 385) : « cetteterre, » : mot absent du dictionnaire
+- 28:6 (p. 386) : « Hämän » : mot absent du dictionnaire ; autre lecture : « Haman »
+- 28:8 (p. 386) : « Hamäân » : mot absent du dictionnaire ; autre lecture : « Haman »
+- 28:10 (p. 386) : « videf, » : mot absent du dictionnaire
+- 28:14 (p. 387) : « Nousrécompensonsles » : mot absent du dictionnaire
+- 28:15 (p. 387) : « Ilentra » : mot absent du dictionnaire ; « habitants3, » : chiffre collé à des lettres
+- 28:17 (p. 387) : « l4 » : chiffre collé à des lettres
+- 28:20 (p. 387) : «  Unhomme » : mot absent du dictionnaire
+- 28:21 (p. 387) : « [Sa‘di] » : mot absent du dictionnaire ; « (oixhl, » : mot absent du dictionnaire ; autre lecture : « (pis, » ; « al-‘ilm) » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] » ; « [Tabari] » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- 28:26 (p. 388) : « ton » : mots collés séparés (trois mots ou plus) : à vérifier
+- 28:27 (p. 388) : « «/J’aimerais » : mot absent du dictionnaire ; autre lecture : « Ildit:«J'aimerais »
+- 28:28 (p. 388) : « ['emprunta » : deux lectures différentes : « ['emprunta » / « Ilemprunta » ; « l'au-delà. » : deux lectures différentes : « l'au-delà. » / « l'au-dela. » ; « [Sa‘di] » : mot absent du dictionnaire ; « ‘Abbäs » : mot absent du dictionnaire
+- 28:29 (p. 389) : « qu’ilsemiten » : mot absent du dictionnaire
+- 28:35 (p. 389) : « Nousallonste » : mot absent du dictionnaire
+- 28:38 (p. 390) : « Hämân! » : mot absent du dictionnaire ; autre lecture : « Hämäân! »
+- 28:39 (p. 390) : « arméesrefusèrent » : mot absent du dictionnaire
+- 28:40 (p. 390) : « jetâmes » : deux lectures différentes : « jetâmes » / « jetèmes »
+- 28:41 (p. 390) : « fimes » : mot absent du dictionnaire ; « l’Enferi, » : mot absent du dictionnaire
+- 28:44 (p. 391) : « avonsinvesti » : mot absent du dictionnaire ; « tun’enétaispastémoin. » : mot absent du dictionnaire
+- 28:51 (p. 392) : « parvenirceCoran » : mot absent du dictionnaire ; « qu’ilssesouviennent » : mot absent du dictionnaire ; « [et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 28:55 (p. 392) : « offensantess, » : mot absent du dictionnaire ; « vous » : deux lectures différentes : « vous » / « VOUS »
+- 28:56 (p. 392) : « sontlesbien-guidés. » : mot absent du dictionnaire
+- 28:58 (p. 392) : « désertesaprèseux, » : mot absent du dictionnaire ; « Nousquienavonshérité. » : mot absent du dictionnaire
+- 28:59 (p. 392) : « TonSeigneur » : mot absent du dictionnaire ; « Sad » : mot absent du dictionnaire ; autre lecture : « Sa‘id » ; « [Tabari] » : mot absent du dictionnaire ; « (bi, » : mot absent du dictionnaire ; autre lecture : « (sx, » ; « al-laghw) » : mot absent du dictionnaire ; « [Qurtubi]. » : mot absent du dictionnaire ; « salâm) » : mot absent du dictionnaire ; « [Shawkänîl. » : mot absent du dictionnaire ; autre lecture : « [Shawkäni]. » ; « Abû » : mot absent du dictionnaire ; « Tälib, » : mot absent du dictionnaire ; « Atà’ » : mot absent du dictionnaire ; autre lecture : « ‘Atà » ; « «lls » : mot absent du dictionnaire ; autre lecture : « dit:«Ils » ; « [Shawkänî]. » : mot absent du dictionnaire
+- 28:76 (p. 394) : « [Qârûn] » : mot absent du dictionnaire
+- 28:78 (p. 395) : « (mécréantes]bien » : mot absent du dictionnaire
+- 28:81 (p. 395) : « secourir.lui-même. » : mot absent du dictionnaire
+- 28:86 (p. 396) : « Livre » : mots collés séparés (trois mots ou plus) : à vérifier
+- 28:87 (p. 396) : « Qu’Isnete » : mot absent du dictionnaire ; autre lecture : « Qu'ilsnete » ; délimitation : numéro de verset non lu
+- 28:88 (p. 396) : texte vide ; délimitation : numéro de verset non lu
+- 29:1 (p. 396) : « Lâäm. » : mot absent du dictionnaire ; autre lecture : « Lam. » ; « Mim. » : mot absent du dictionnaire
+- 29:3 (p. 396) : « ceux » : deux lectures différentes : « ceux » / « CEUX »
+- 29:5 (p. 396) : « Que » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « s » : lettre isolée ; délimitation : numéro de verset non lu
+- 29:6 (p. 396) : texte vide ; délimitation : numéro de verset non lu
+- 29:12 (p. 397) : « «Suivez » : deux lectures différentes : « «Suivez » / « «SuIvez »
+- 29:15 (p. 398) : « sauvàmes » : mot absent du dictionnaire ; autre lecture : « sauvames » ; « l’ » : lettre isolée ; « fîimes » : mot absent du dictionnaire ; autre lecture : « fimes »
+- 29:16 (p. 398) : « crai-gnez-Le! » : mot absent du dictionnaire
+- 29:22 (p. 398) : « Allah]nisur » : mot absent du dictionnaire
+- 29:24 (p. 399) : « croient. » : deux lectures différentes : « croient. » / « crolent. »
+- 29:25 (p. 399) : « [Abraham] » : deux lectures différentes : « [Abraham] » / « [Abrahaml] » ; « vous » : deux lectures différentes : « vous » / « Vous » ; « vousrenierez » : mot absent du dictionnaire
+- 29:26 (p. 399) : « Loth?cruten » : mot absent du dictionnaire
+- 29:27 (p. 399) : « Jacobs, » : mot absent du dictionnaire
+- 29:28 (p. 399) : « aumonden’acommise » : mot absent du dictionnaire
+- 29:29 (p. 399) : « pratiquezle » : mot absent du dictionnaire ; « sur » : mots collés séparés (trois mots ou plus) : à vérifier
+- 29:33 (p. 400) : « [dans » : mots collés séparés (trois mots ou plus) : à vérifier
+- 29:36 (p. 400) : « Dernier, » : deux lectures différentes : « Dernier, » / « Dernieri, » ; « surterrel» » : mot absent du dictionnaire ; autre lecture : « surterre|!» »
+- 29:38 (p. 400) : « ‘Âd » : mot absent du dictionnaire ; « Thamûd, » : mot absent du dictionnaire
+- 29:39 (p. 401) : « 33Coré, » : chiffre collé à des lettres ; « Hämân » : mot absent du dictionnaire ; autre lecture : « Haman »
+- 29:40 (p. 401) : « péché.Contre » : mot absent du dictionnaire
+- 29:42 (p. 401) : «  Allahconnaît » : mot absent du dictionnaire
+- 29:45 (p. 401) : « ya » : mot absent du dictionnaire
+- 29:46 (p. 402) : « Nediscutez » : mot absent du dictionnaire
+- 29:48 (p. 402) : « dénégateurs » : mot absent du dictionnaire
+- 29:51 (p. 402) : « renfermeunemiséricordeetunrappel » : mot absent du dictionnaire ; « pour » : mots collés séparés (trois mots ou plus) : à vérifier
+- 29:53 (p. 403) : « hâter » : deux lectures différentes : « hâter » / « dehäâter » ; « duchâtiment.Sile » : mot absent du dictionnaire
+- 29:57 (p. 403) : « vous » : deux lectures différentes : « vous » / « Vous » ; « serez » : deux lectures différentes : « serez » / « SETeZz »
+- 29:58 (p. 403) : « éternellement.Combien » : mot absent du dictionnaire
+- 29:61 (p. 403) : « assujettile » : mot absent du dictionnaire
+- 29:64 (p. 404) : « d’ci-bas » : deux lectures différentes : « d’ci-bas » / « d’ici-bas »
+- 29:65 (p. 404) : «  Quandils » : mot absent du dictionnaire
+- 29:69 (p. 404) : « 1[Leslettres]Alif. » : chiffre collé à des lettres ; « Läm.Mim. » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 30:1 (p. 404) : texte vide ; délimitation : numéro de verset non lu
+- 30:7 (p. 405) : « qu’ilssontinattentifs » : mot absent du dictionnaire
+- 30:9 (p. 405) : « parcourulaterre » : mot absent du dictionnaire ; « pluspuissantsqu’euxet » : mot absent du dictionnaire ; « àeux-mêmes. » : mot absent du dictionnaire
+- 30:12 (p. 405) : « mécréance]seront » : mot absent du dictionnaire
+- 30:13 (p. 405) : « Ils » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 30:20 (p. 406) : « deSes » : mot absent du dictionnaire ; « qu’Ilvousacréésdeterre, » : mot absent du dictionnaire ; « vous » : deux lectures différentes : « vous » / « VOUS » ; « voilà » : deux lectures différentes : « voilà » / « voila »
+- 30:24 (p. 406) : « Un » : mots collés séparés (trois mots ou plus) : à vérifier ; « laterremorte.Ilest » : mot absent du dictionnaire
+- 30:25 (p. 407) : « quelecieletlaterre » : mot absent du dictionnaire ; « terre' » : deux lectures différentes : « terre' » / « laterre. »
+- 30:28 (p. 407) : « lessignespourceuxquiraisonnent. » : mot absent du dictionnaire
+- 30:29 (p. 407) : « Secours. » : deux lectures différentes : « Secours. » / « SECOUTS. »
+- 30:40 (p. 408) : « LuilIlest » : mot absent du dictionnaire
+- 30:41 (p. 408) : « la » : mots collés séparés (trois mots ou plus) : à vérifier ; « péchés/, » : mot absent du dictionnaire ; autre lecture : « péchés}/?, »
+- 30:42 (p. 409) : « 42Dis » : chiffre collé à des lettres ; « Parcourezlaterre » : mot absent du dictionnaire
+- 30:46 (p. 409) : « qu’Ilenvoieles » : mot absent du dictionnaire
+- 30:48 (p. 409) : « seréjouissent, » : mot absent du dictionnaire
+- 30:50 (p. 409) : « quiressusciterales » : mot absent du dictionnaire ; « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 30:51 (p. 410) : « envoyonsunventet » : mot absent du dictionnaire ; « leuringratitude. » : mot absent du dictionnaire
+- 30:54 (p. 410) : « veuts, » : mot absent du dictionnaire
+- 30:56 (p. 410) : « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « écrit”, » : deux lectures différentes : « écrit”, » / « écrit?, »
+- 31:1 (p. 411) : « Läm. » : mot absent du dictionnaire ; autre lecture : « Lam. » ; « Mim. » : mot absent du dictionnaire
+- 31:4 (p. 411) : « lazakat » : mot absent du dictionnaire
+- 31:6 (p. 411) : « distrayants, » : deux lectures différentes : « distrayants, » / « distrayantsà, » ; « d’égarerleshommes » : mot absent du dictionnaire ; « duchemind’Allahet » : mot absent du dictionnaire ; « moquer.Ceux-là » : mot absent du dictionnaire
+- 31:12 (p. 412) : « Lugmän » : mot absent du dictionnaire
+- 31:13 (p. 412) : « Lugmän » : mot absent du dictionnaire
+- 31:16 (p. 412) : « dissimuléedans » : mot absent du dictionnaire ; « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 31:17 (p. 412) : « endure[les » : mot absent du dictionnaire ; autre lecture : « endure{les »
+- 31:19 (p. 412) : « braiement » : mot absent du dictionnaire
+- 31:20 (p. 413) : « quidisputent » : mot absent du dictionnaire
+- 31:30 (p. 414) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 32:1 (p. 415) : « Lâm,Mîm. » : mot absent du dictionnaire
+- 32:4 (p. 415) : « s’ » : lettre isolée
+- 32:9 (p. 415) : « crééepar » : mot absent du dictionnaire ; « reconnaïissants. » : mot absent du dictionnaire
+- 32:12 (p. 416) : « voyaisceuxquise » : mot absent du dictionnaire
+- 32:16 (p. 416) : « leurslits » : mot absent du dictionnaire
+- 32:20 (p. 416) : « seral’Enfer.Chaque » : mot absent du dictionnaire ; « qu’ilsvoudront » : mot absent du dictionnaire
+- 33:3 (p. 418) : « taconfianceen » : mot absent du dictionnaire
+- 33:4 (p. 418) : « mêmetitreque » : mot absent du dictionnaire
+- 33:7 (p. 419) : « letien, » : mot absent du dictionnaire
+- 33:10 (p. 419) : « assaïillirent, » : mot absent du dictionnaire
+- 33:13 (p. 419) : « Yathrib » : mot absent du dictionnaire
+- 33:14 (p. 419) : « sanstarder, » : mot absent du dictionnaire
+- 33:18 (p. 420) : « querarement » : mot absent du dictionnaire ; « part » : deux lectures différentes : « part » / « partau »
+- 33:20 (p. 420) : « coalisésrevenaient, » : mot absent du dictionnaire
+- 33:21 (p. 420) : « Allah!]Vous » : mot absent du dictionnaire
+- 33:23 (p. 421) : « d’ » : lettre isolée
+- 33:26 (p. 421) : « coalisés]s, » : mot absent du dictionnaire ; autre lecture : « coalisés]sé, »
+- 33:30 (p. 421) : « avéréef, » : mot absent du dictionnaire
+- 33:32 (p. 422) : « convoitepas. » : mot absent du dictionnaire ; « Ettenez » : mot absent du dictionnaire
+- 33:35 (p. 422) : « endurent”, » : deux lectures différentes : « endurent”, » / « endurent?, » ; « humbles'°, » : mot absent du dictionnaire ; autre lecture : « humbles', » ; « charnelillicite], » : mot absent du dictionnaire
+- 33:36 (p. 423) : « I » : lettre isolée
+- 33:37 (p. 423) : « cessétoute » : mot absent du dictionnaire ; « romputoute » : mot absent du dictionnaire
+- 33:39 (p. 423) : « craignaïient » : mot absent du dictionnaire ; autre lecture : « craignaient »
+- 33:43 (p. 423) : « quiétend » : mot absent du dictionnaire
+- 33:46 (p. 424) : « flambeauétincelants, » : mot absent du dictionnaire
+- 33:48 (p. 424) : « N’obéis » : deux lectures différentes : « N’obéis » / « N'obeis » ; « etplacetaconfiance » : mot absent du dictionnaire
+- 33:50 (p. 424) : « testantes » : mot absent du dictionnaire
+- 33:51 (p. 425) : « elles,ettunecommets » : mot absent du dictionnaire
+- 33:53 (p. 425) : « N’ » : lettre isolée
+- 33:67 (p. 427) : « | » : lettre isolée
+- 33:69 (p. 427) : « calomnieï, » : mot absent du dictionnaire
+- 33:73 (p. 427) : « descroyantes.Allah » : mot absent du dictionnaire
+- 34:3 (p. 428) : « | » : lettre isolée
+- 34:8 (p. 429) : « Forge-t-ilun » : mot absent du dictionnaire ; « profond.3 » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 34:9 (p. 429) : texte vide ; délimitation : numéro de verset non lu
+- 34:14 (p. 429) : « nes’enrendirent » : mot absent du dictionnaire ; « s’appuvyait. » : mot absent du dictionnaire ; autre lecture : « s’appuyait. » ; « Invisible, » : deux lectures différentes : « Invisible, » / « l’Invisible, »
+- 34:15 (p. 430) : texte vide
+- 34:16 (p. 430) : « Luil » : mot absent du dictionnaire
+- 34:17 (p. 430) : « fimes » : mot absent du dictionnaire ; « d’Al-‘Arim', » : mot absent du dictionnaire ; autre lecture : « d’Al-<Arim', »
+- 34:19 (p. 430) : « 1811s » : chiffre collé à des lettres
+- 34:20 (p. 430) : « Iblis » : mot absent du dictionnaire
+- 34:21 (p. 430) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 34:33 (p. 432) : « auxcousdes » : mot absent du dictionnaire
+- 34:35 (p. 432) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 34:41 (p. 433) : « «Gloirelet » : mot absent du dictionnaire ; « Tuesnotreseul » : mot absent du dictionnaire ; « d’ » : lettre isolée
+- 34:42 (p. 433) : « être » : mots collés séparés (trois mots ou plus) : à vérifier ; « autrui,et » : mot absent du dictionnaire ; « Nousdironsaux » : mot absent du dictionnaire
+- 34:45 (p. 433) : « |! » : lettre isolée
+- 34:47 (p. 433) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 34:49 (p. 434) : « 43Dis » : chiffre collé à des lettres ; « etnereviendra » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 34:50 (p. 434) : texte vide ; délimitation : numéro de verset non lu
+- 34:51 (p. 434) : « frayeurlorsqu’ils » : mot absent du dictionnaire ; « netrouveront » : mot absent du dictionnaire
+- 34:52 (p. 434) : « foid’unlieusiéloigné?, » : mot absent du dictionnaire
+- 34:54 (p. 434) : « désirents, » : mot absent du dictionnaire
+- 35:13 (p. 436) : « à » : mots collés séparés (trois mots ou plus) : à vérifier
+- 35:15 (p. 436) : « avezbesoind’Allah. » : mot absent du dictionnaire ; « Lui-MêmeetIlest » : mot absent du dictionnaire ; « leDigne » : mot absent du dictionnaire
+- 35:16 (p. 436) : « S’Ilvoulait, » : mot absent du dictionnaire ; « vous » : mots collés séparés (trois mots ou plus) : à vérifier
+- 35:17 (p. 436) : « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « cela » : deux lectures différentes : « cela » / « etcelan’est » ; « n’ » : lettre isolée
+- 35:23 (p. 437) : « Tun’es » : mot absent du dictionnaire
+- 35:24 (p. 437) : « Nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 35:25 (p. 437) : « Livrelumineux. » : mot absent du dictionnaire
+- 35:28 (p. 437) : « Parmi » : mots collés séparés (trois mots ou plus) : à vérifier
+- 35:31 (p. 438) : « deSes » : mot absent du dictionnaire
+- 35:36 (p. 438) : « allègera » : mot absent du dictionnaire
+- 35:39 (p. 439) : « mécréancen’ajoute » : mot absent du dictionnaire
+- 35:40 (p. 439) : « Montrez-moice » : mot absent du dictionnaire
+- 35:42 (p. 439) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 35:45 (p. 440) : « S’ » : lettre isolée
+- 36:1 (p. 440) : « Yà. » : mot absent du dictionnaire ; autre lecture : « Ya. »
+- 36:12 (p. 440) : « explicite.'° » : mot absent du dictionnaire
+- 36:13 (p. 441) : « YÂÀ-SiN » : mot absent du dictionnaire ; autre lecture : « YA-SIN » ; « Propose-leurenexemple » : mot absent du dictionnaire ; « habitants » : mots collés séparés (trois mots ou plus) : à vérifier
+- 36:14 (p. 441) : « renforçàmes » : mot absent du dictionnaire
+- 36:15 (p. 441) : texte vide
+- 36:17 (p. 441) : « -—NotreSeigneur » : mot absent du dictionnaire ; autre lecture : « —NotreSeigneur »
+- 36:18 (p. 441) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 36:19 (p. 441) : « -Nous » : deux lectures différentes : « -Nous » / « —Nousvous » ; « vous » : deux lectures différentes : « vous » / « —Nousvous » ; « mauvais » : mots collés séparés (trois mots ou plus) : à vérifier
+- 36:23 (p. 441) : « d’unmal,etquine » : mot absent du dictionnaire
+- 36:26 (p. 441) : « Ils’exclama: » : mot absent du dictionnaire
+- 36:28 (p. 442) : « Nous » : mots collés séparés (trois mots ou plus) : à vérifier
+- 36:33 (p. 442) : « pour » : mots collés séparés (trois mots ou plus) : à vérifier ; « en » : mots collés séparés (trois mots ou plus) : à vérifier ; « Noustirons » : mot absent du dictionnaire ; « desgrains » : mot absent du dictionnaire
+- 36:34 (p. 442) : « palmeraieset » : mot absent du dictionnaire
+- 36:51 (p. 443) : « Trompef, » : mot absent du dictionnaire
+- 36:53 (p. 443) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 36:55 (p. 444) : « ,56en » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 36:56 (p. 444) : texte vide ; délimitation : numéro de verset non lu
+- 36:61 (p. 444) : « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- 36:64 (p. 444) : « pour » : mots collés séparés (trois mots ou plus) : à vérifier
+- 36:65 (p. 444) : « En » : mots collés séparés (trois mots ou plus) : à vérifier
+- 36:66 (p. 444) : « maiscomment » : mot absent du dictionnaire
+- 36:69 (p. 444) : « celane » : mot absent du dictionnaire
+- 36:80 (p. 445) : « feux.5 » : chiffre collé à des lettres
+- 36:81 (p. 445) : « Celuiquiacrééles » : mot absent du dictionnaire ; « Certes!C’est » : mot absent du dictionnaire ; « Créateur,l'Omniscient. » : mot absent du dictionnaire ; autre lecture : « Créateur,l’'Omniscient »
+- 36:82 (p. 445) : « «Sois!»etlachoseest. » : mot absent du dictionnaire
+- 36:83 (p. 445) : « vers » : deux lectures différentes : « vers » / « Vers »
+- 37:7 (p. 446) : « l’avonsprotégé » : mot absent du dictionnaire ; « démonrebelle. » : mot absent du dictionnaire
+- 37:12 (p. 446) : « tu » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 37:14 (p. 446) : « deplaisanterie » : mot absent du dictionnaire
+- 37:16 (p. 446) : «  Lorsquenousmourrons » : mot absent du dictionnaire
+- 37:25 (p. 447) : « préten-diez]j?» » : mot absent du dictionnaire
+- 37:28 (p. 447) : « mécréance]|! » : mot absent du dictionnaire
+- 37:33 (p. 447) : « dans » : mots collés séparés (trois mots ou plus) : à vérifier
+- 37:38 (p. 447) : « au » : mots collés séparés (trois mots ou plus) : à vérifier
+- 37:40 (p. 447) : « d’Allahs, » : mot absent du dictionnaire
+- 37:42 (p. 447) : « seronthonorés, » : mot absent du dictionnaire
+- 37:45 (p. 447) : « à » : mots collés séparés (trois mots ou plus) : à vérifier
+- 37:46 (p. 447) : « d’uneblancheuréclatanteet » : mot absent du dictionnaire ; « délicieuxa » : mot absent du dictionnaire ; autre lecture : « délicieuxà »
+- 37:47 (p. 447) : « niivresse. » : mot absent du dictionnaire
+- 37:48 (p. 447) : « regardchastef, » : mot absent du dictionnaire ; autre lecture : « regardchastes, »
+- 37:52 (p. 448) : « «Es-tudeceux » : mot absent du dictionnaire
+- 37:54 (p. 448) : « d’ » : lettre isolée
+- 37:62 (p. 448) : « Zagqûm? » : mot absent du dictionnaire
+- 37:88 (p. 449) : « Iljeta » : mot absent du dictionnaire
+- 37:89 (p. 449) : « «Jesuissouffrant.» » : mot absent du dictionnaire
+- 37:90 (p. 449) : «  Ilsluitournèrentledosets’enallèrent. » : mot absent du dictionnaire
+- 37:91 (p. 449) : « précipitaalorsversleursdivinités » : mot absent du dictionnaire
+- 37:94 (p. 449) : « [Lorsqu'ilsrevinrentet » : mot absent du dictionnaire
+- 37:101 (p. 449) : « fimes » : mot absent du dictionnaire
+- 37:103 (p. 450) : « etqu’Abraham » : mot absent du dictionnaire ; « couchésonfils » : mot absent du dictionnaire
+- 37:105 (p. 450) : « Tuascruett’es » : mot absent du dictionnaire
+- 37:108 (p. 450) : « Nousavonsperpétué » : mot absent du dictionnaire ; « souvenirdansla » : mot absent du dictionnaire ; autre lecture : « souvenirdansila »
+- 37:109 (p. 450) : « Que » : mots collés séparés (trois mots ou plus) : à vérifier
+- 37:112 (p. 450) : « fimes » : mot absent du dictionnaire
+- 37:121 (p. 450) : « rétribuonslesbienfaisants. » : mot absent du dictionnaire
+- 37:124 (p. 450) : «  [Mentionne] » : mot absent du dictionnaire ; autre lecture : « [Mentionnel] »
+- 37:125 (p. 450) : « [votreidole] » : mot absent du dictionnaire
+- 37:127 (p. 451) : « Isle » : mot absent du dictionnaire ; autre lecture : « Ilsle »
+- 37:129 (p. 451) : « Nousavonsperpétué » : mot absent du dictionnaire
+- 37:130 (p. 451) : « QuelesalutsoitsurÉlie. » : mot absent du dictionnaire
+- 37:131 (p. 451) : «  C’estainsique » : mot absent du dictionnaire ; « Nousrétribuons » : mot absent du dictionnaire
+- 37:134 (p. 451) : «  [Mentionne] » : mot absent du dictionnaire
+- 37:135 (p. 451) : « citéetpérirent]. » : mot absent du dictionnaire
+- 37:140 (p. 451) : «  [Mentionne] » : mot absent du dictionnaire
+- 37:142 (p. 451) : « qu'ilétaitblâmé, » : mot absent du dictionnaire ; autre lecture : « qu'ilétaitblâmés, »
+- 37:147 (p. 451) : « Nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée ; « envoyécommeprophète » : mot absent du dictionnaire
+- 37:155 (p. 452) : «  Neréfléchissez-vous » : mot absent du dictionnaire
+- 37:160 (p. 452) : « serviteursélus » : mot absent du dictionnaire
+- 37:163 (p. 452) : « sicen’estcelui » : mot absent du dictionnaire
+- 37:165 (p. 452) : texte vide
+- 37:171 (p. 452) : « déja » : mot absent du dictionnaire ; « 172Ce » : chiffre collé à des lettres ; « sont » : mots collés séparés (trois mots ou plus) : à vérifier ; délimitation : numéro de verset non lu
+- 37:172 (p. 452) : texte vide ; délimitation : numéro de verset non lu
+- 37:174 (p. 452) : «  Détourne-toid’euxpouruntemps » : mot absent du dictionnaire
+- 37:177 (p. 452) : « funestematin » : mot absent du dictionnaire
+- 37:178 (p. 452) : « d’euxpouruntemps » : mot absent du dictionnaire
+- 37:181 (p. 452) : «  Quele » : mot absent du dictionnaire ; « salutsoitsurlesenvoyés! » : mot absent du dictionnaire
+- 37:182 (p. 452) : « LouangeàAllah, » : mot absent du dictionnaire
+- 38:1 (p. 453) : « SÂD » : mot absent du dictionnaire ; autre lecture : « SAD » ; « SAD » : mot absent du dictionnaire ; « Säd. » : mot absent du dictionnaire
+- 38:2 (p. 453) : « [n’ » : lettre isolée ; « 'Is]sontdansl’orgueil » : mot absent du dictionnaire ; autre lecture : « ils)sontdansl’orgueil »
+- 38:7 (p. 453) : « dernièrereligions, » : mot absent du dictionnaire ; « cen’estqu’unepureinvention! » : mot absent du dictionnaire
+- 38:8 (p. 453) : « s » : lettre isolée ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; délimitation : numéro de verset non lu
+- 38:9 (p. 453) : texte vide ; délimitation : numéro de verset non lu
+- 38:12 (p. 453) : « ‘Âd » : mot absent du dictionnaire ; « pieuf, » : mot absent du dictionnaire
+- 38:13 (p. 453) : « Thamäûd, » : mot absent du dictionnaire ; autre lecture : « Thamüd, » ; « d’Al-Aykah. » : mot absent du dictionnaire
+- 38:17 (p. 454) : texte vide
+- 38:18 (p. 454) : « SÂD » : mot absent du dictionnaire ; autre lecture : « SAD »
+- 38:21 (p. 454) : « lemur » : mot absent du dictionnaire ; « l’oratoiret’est-il » : mot absent du dictionnaire
+- 38:24 (p. 454) : « tabrebispour » : mot absent du dictionnaire ; « serepentit. » : mot absent du dictionnaire
+- 38:26 (p. 454) : « Nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
 - 38:27 (p. 455) : texte vide
-- 38:28 (p. 455) : mots inconnus : SÀD, pour!'Enfer
-- 38:33 (p. 455) : mots inconnus : j, arrets
-- 38:38 (p. 455) : numéro de verset non lu ; mots inconnus : gardeles
-- 38:39 (p. 455) : numéro de verset non lu ; texte vide
-- 38:43 (p. 456) : mots inconnus : SÀD
-- 38:48 (p. 456) : mots inconnus : Dhû-1-Kifl
-- 38:62 (p. 457) : mots inconnus : SÂD
-- 38:64 (p. 457) : mots inconnus : de!'Enfer
-- 38:65 (p. 457) : mots inconnus : d'Allah,!'Unique
-- 38:72 (p. 457) : mots inconnus : Je!'aurai
-- 38:80 (p. 457) : numéro de verset non lu
-- 38:81 (p. 457) : numéro de verset non lu ; texte vide
-- 38:82 (p. 457) : numéro de verset non lu ; texte vide
-- 38:83 (p. 457) : numéro de verset non lu ; texte vide
-- 39:4 (p. 458) : mots inconnus : Allah,!'Unique
-- 39:6 (p. 459) : numéro de verset non lu
-- 39:7 (p. 459) : numéro de verset non lu ; texte vide
-- 39:8 (p. 459) : numéro de verset non lu ; texte vide
-- 39:9 (p. 459) : numéro de verset non lu ; texte vide
-- 39:10 (p. 459) : numéro de verset non lu ; texte vide
-- 39:17 (p. 460) : mots inconnus : 1a, 1s, à!'Enfer
-- 39:19 (p. 460) : numéro de verset non lu
-- 39:20 (p. 460) : numéro de verset non lu ; texte vide
-- 39:21 (p. 460) : numéro de verset non lu ; texte vide
-- 39:25 (p. 461) : mots inconnus : 2s
-- 39:28 (p. 461) : numéro de verset non lu ; mots inconnus : Sontils
-- 39:29 (p. 461) : numéro de verset non lu ; texte vide
-- 39:39 (p. 462) : numéro de verset non lu ; mots inconnus : 4o
-- 39:40 (p. 462) : numéro de verset non lu ; texte vide
-- 39:46 (p. 463) : mots inconnus : parfaitement!'Invisible
-- 39:49 (p. 464) : mots inconnus : j
-- 39:54 (p. 464) : mots inconnus : sivement
-- 39:65 (p. 465) : mots inconnus : J
-- 39:70 (p. 466) : mots inconnus : n
-- 39:71 (p. 466) : mots inconnus : terre]'0
-- 39:72 (p. 466) : numéro de verset non lu
-- 39:73 (p. 466) : numéro de verset non lu ; texte vide
-- 39:74 (p. 466) : numéro de verset non lu ; texte vide
-- 40:1 (p. 467) : mots inconnus : tJ.â, Mîm
-- 40:2 (p. 467) : mots inconnus : Tout-Puissant,!'OmniAu
-- 40:8 (p. 468) : mots inconnus : PAllDO, N, E, U, R, B
-- 40:11 (p. 468) : mots inconnus : de!'Enfer
-- 40:16 (p. 468) : mots inconnus : Allah,!'Unique
-- 40:19 (p. 469) : mots inconnus : connait
-- 40:21 (p. 469) : mots inconnus : I
-- 40:22 (p. 469) : mots inconnus : a-t-il
-- 40:26 (p. 470) : numéro de verset non lu ; mots inconnus : s, d
-- 40:27 (p. 470) : numéro de verset non lu ; texte vide
-- 40:28 (p. 470) : numéro de verset non lu ; texte vide
-- 40:29 (p. 470) : numéro de verset non lu ; texte vide
-- 40:30 (p. 470) : numéro de verset non lu ; texte vide
-- 40:31 (p. 470) : numéro de verset non lu ; texte vide
-- 40:32 (p. 470) : numéro de verset non lu ; texte vide
-- 40:33 (p. 470) : numéro de verset non lu ; texte vide
-- 40:34 (p. 471) : mots inconnus : l'ARDONNEUR
-- 40:41 (p. 472) : mots inconnus : j, e, u
-- 40:46 (p. 472) : mots inconnus : de!'Heure
-- 40:50 (p. 473) : mots inconnus : l, n
-- 40:51 (p. 473) : mots inconnus : d
-- 40:52 (p. 473) : mots inconnus : d
-- 40:54 (p. 473) : mots inconnus : d
-- 40:55 (p. 473) : mots inconnus : d, l
-- 40:56 (p. 473) : mots inconnus : n, d
-- 40:78 (p. 476) : mots inconnus : apparait
-- 41:1 (p. 477) : mots inconnus : Mîm
-- 41:5 (p. 477) : numéro de verset non lu ; mots inconnus : s, l, B
-- 41:6 (p. 477) : numéro de verset non lu ; texte vide
-- 41:7 (p. 477) : numéro de verset non lu ; texte vide
-- 41:8 (p. 477) : numéro de verset non lu ; texte vide
-- 41:9 (p. 477) : numéro de verset non lu ; texte vide
-- 41:10 (p. 477) : numéro de verset non lu ; texte vide
-- 41:11 (p. 477) : numéro de verset non lu ; texte vide
-- 41:13 (p. 478) : mots inconnus : Tout-Puissant,!'Omniscient
-- 41:14 (p. 478) : mots inconnus : Âd
-- 41:15 (p. 478) : mots inconnus : Âd
-- 41:17 (p. 478) : mots inconnus : préféré!'aveuglement, 1a
-- 41:18 (p. 478) : mots inconnus : vers!'Enfer
-- 41:20 (p. 478) : texte vide
-- 41:24 (p. 479) : mots inconnus : châtiment],!'Enfer
-- 41:28 (p. 479) : mots inconnus : d'Allah:!'Enfer
-- 41:29 (p. 479) : mots inconnus : de!'Enfer
-- 41:36 (p. 480) : mots inconnus : l'Audient,!'Omniscient
-- 41:42 (p. 481) : mots inconnus : d
-- 41:45 (p. 481) : mots inconnus : s, i
-- 41:47 (p. 482) : mots inconnus : de!'Heure
-- 41:50 (p. 482) : mots inconnus : que!'Heure
-- 42:1 (p. 483) : mots inconnus : Jiâ, Mîm
-- 42:2 (p. 483) : mots inconnus : Ayn, Qâf
-- 42:5 (p. 483) : numéro de verset non lu ; mots inconnus : s
-- 42:6 (p. 483) : numéro de verset non lu ; texte vide
-- 42:7 (p. 483) : numéro de verset non lu ; texte vide
-- 42:8 (p. 483) : numéro de verset non lu ; texte vide
-- 42:9 (p. 483) : numéro de verset non lu ; texte vide
-- 42:10 (p. 483) : numéro de verset non lu ; texte vide
-- 42:17 (p. 485) : mots inconnus : que!'Heure, de!'Heure
-- 42:19 (p. 485) : numéro de verset non lu ; mots inconnus : l'audelà
-- 42:20 (p. 485) : numéro de verset non lu ; texte vide
-- 42:21 (p. 485) : numéro de verset non lu ; texte vide
-- 42:22 (p. 485) : numéro de verset non lu ; texte vide
-- 42:26 (p. 486) : mots inconnus : surcroit
-- 42:27 (p. 486) : mots inconnus : dispense-t-Il
-- 42:33 (p. 487) : mots inconnus : S'Ii
-- 42:44 (p. 487) : mots inconnus : a-t-il
-- 42:45 (p. 488) : mots inconnus : de!'Enfer
-- 42:52 (p. 489) : mots inconnus : révélation.aux
-- 42:53 (p. 489) : mots inconnus : L'OllN, E, M, N, T
-- 43:1 (p. 489) : mots inconnus : H,â, Mîm
-- 43:3 (p. 489) : mots inconnus : m, iséricorde
-- 43:4 (p. 489) : mots inconnus : s
-- 43:5 (p. 489) : numéro de verset non lu ; mots inconnus : s, e, Tout-Puissant,!'Omniscient
-- 43:6 (p. 489) : numéro de verset non lu ; texte vide
-- 43:7 (p. 489) : numéro de verset non lu ; texte vide
-- 43:8 (p. 489) : numéro de verset non lu ; texte vide
-- 43:9 (p. 489) : numéro de verset non lu ; texte vide
-- 43:10 (p. 489) : numéro de verset non lu ; texte vide
-- 43:27 (p. 491) : mots inconnus : n
-- 43:31 (p. 491) : mots inconnus : n, a-t-il
-- 43:46 (p. 492) : numéro de verset non lu
-- 43:47 (p. 492) : numéro de verset non lu ; texte vide
-- 43:48 (p. 493) : mots inconnus : L'OllN, ENT, B
-- 43:49 (p. 493) : mots inconnus : t
-- 43:51 (p. 493) : mots inconnus : d, N
-- 43:52 (p. 493) : mots inconnus : s
-- 43:53 (p. 493) : mots inconnus : S, n, a-t-il, d
-- 43:57 (p. 493) : mots inconnus : 5B
-- 43:58 (p. 493) : numéro de verset non lu ; mots inconnus : d
-- 43:59 (p. 493) : numéro de verset non lu ; texte vide
-- 43:66 (p. 494) : mots inconnus : que!'Heure
-- 43:70 (p. 494) : mots inconnus : n
-- 43:71 (p. 494) : numéro de verset non lu
-- 43:72 (p. 494) : numéro de verset non lu ; texte vide
-- 43:73 (p. 494) : numéro de verset non lu ; texte vide
-- 43:76 (p. 495) : mots inconnus : de!'Enfer
-- 43:78 (p. 495) : numéro de verset non lu
-- 43:79 (p. 495) : numéro de verset non lu ; texte vide
-- 43:84 (p. 495) : mots inconnus : Sage,!'Omniscient
-- 43:85 (p. 495) : mots inconnus : de!'Heure
-- 44:1 (p. 496) : mots inconnus : Mîm
-- 44:4 (p. 496) : numéro de verset non lu ; mots inconnus : s, l'Audient,!'Omniscient, B
-- 44:5 (p. 496) : numéro de verset non lu ; texte vide
-- 44:6 (p. 496) : numéro de verset non lu ; texte vide
-- 44:7 (p. 496) : numéro de verset non lu ; texte vide
-- 44:8 (p. 496) : numéro de verset non lu ; texte vide
-- 44:9 (p. 496) : numéro de verset non lu ; texte vide
-- 44:10 (p. 496) : numéro de verset non lu ; texte vide
-- 44:11 (p. 496) : numéro de verset non lu ; texte vide
-- 44:12 (p. 496) : numéro de verset non lu ; texte vide
-- 44:13 (p. 496) : numéro de verset non lu ; texte vide
-- 44:14 (p. 496) : numéro de verset non lu ; texte vide
-- 44:15 (p. 496) : numéro de verset non lu ; texte vide
-- 44:16 (p. 496) : numéro de verset non lu ; texte vide
-- 44:17 (p. 496) : numéro de verset non lu ; texte vide
-- 44:18 (p. 496) : numéro de verset non lu ; texte vide
-- 44:34 (p. 497) : mots inconnus : qurayshites
-- 44:37 (p. 497) : mots inconnus : TubbaCJ
-- 44:47 (p. 498) : mots inconnus : trainez-le
-- 45:1 (p. 499) : mots inconnus : Mîm
-- 45:2 (p. 499) : mots inconnus : l, e, q, u, i
-- 45:4 (p. 499) : mots inconnus : s, n
-- 45:5 (p. 499) : numéro de verset non lu
-- 45:6 (p. 499) : numéro de verset non lu ; texte vide
-- 45:7 (p. 499) : numéro de verset non lu ; texte vide
-- 45:8 (p. 499) : numéro de verset non lu ; texte vide
-- 45:9 (p. 499) : numéro de verset non lu ; texte vide
-- 45:10 (p. 499) : numéro de verset non lu ; texte vide
-- 45:11 (p. 499) : numéro de verset non lu ; texte vide
-- 45:12 (p. 499) : numéro de verset non lu ; texte vide
-- 45:13 (p. 499) : numéro de verset non lu ; texte vide
-- 45:22 (p. 500) : mots inconnus : al-b.ukm, l, jij, s
-- 45:26 (p. 501) : mots inconnus : Répondsleur
-- 45:27 (p. 501) : mots inconnus : où!'Heure, apparaitra
-- 45:32 (p. 501) : mots inconnus : de!'Heure, qu'est!'Heure
-- 45:34 (p. 502) : mots inconnus : sera!'Enfer
-- 45:36 (p. 502) : mots inconnus : de!'Enfer
-- 46:2 (p. 502) : mots inconnus : Mîm
-- 46:3 (p. 502) : mots inconnus : d
-- 46:6 (p. 503) : mots inconnus : AL-A!:!QbF, s
-- 46:8 (p. 503) : mots inconnus : connait
-- 46:10 (p. 503) : mots inconnus : d, IsraëJ
-- 46:15 (p. 504) : texte vide
-- 46:16 (p. 504) : mots inconnus : AL-A!iQt.F
-- 46:20 (p. 504) : mots inconnus : à!'Enfer, i, nsi, trentetrois, nvoque, ab.s
-- 46:21 (p. 505) : mots inconnus : Mentionne,[Hûd, cÂd, Al-Ahqâf, AL-A!!Qt'.F, v.ous
-- 46:22 (p. 505) : mots inconnus : div:inités.?ifais
-- 46:23 (p. 505) : mots inconnus : a,connaissance, lR, mess.age
-- 46:24 (p. 505) : mots inconnus : Apercev.ant, hâter:.un
-- 46:34 (p. 506) : mots inconnus : Rappelleleur
-- 47:1 (p. 507) : mots inconnus : l, d
-- 47:6 (p. 507) : mots inconnus : d, s
-- 47:7 (p. 507) : numéro de verset non lu ; mots inconnus : d
-- 47:8 (p. 507) : numéro de verset non lu ; texte vide
-- 47:9 (p. 507) : numéro de verset non lu ; texte vide
-- 47:10 (p. 507) : mots inconnus : N
-- 47:11 (p. 507) : mots inconnus : n
-- 47:12 (p. 508) : mots inconnus : iAMMAD, et!'Enfer
-- 47:17 (p. 508) : mots inconnus : 1e, que!'Heure
-- 47:18 (p. 508) : numéro de verset non lu
-- 47:19 (p. 508) : numéro de verset non lu ; texte vide
-- 47:20 (p. 509) : mots inconnus : MAD
-- 47:27 (p. 509) : mots inconnus : sera-t-il
-- 47:30 (p. 510) : mots inconnus : reconnaitre
-- 47:37 (p. 510) : mots inconnus : S'Ii
-- 48:1 (p. 511) : mots inconnus : d
-- 48:4 (p. 511) : mots inconnus : d
-- 48:5 (p. 511) : mots inconnus : d
-- 48:7 (p. 511) : numéro de verset non lu ; mots inconnus : s, l, d
-- 48:8 (p. 511) : numéro de verset non lu ; texte vide
-- 48:9 (p. 511) : numéro de verset non lu ; texte vide
-- 48:15 (p. 512) : mots inconnus : d'Al-!:!udaybiyah
-- 48:25 (p. 514) : mots inconnus : S, d
-- 49:1 (p. 515) : numéro de verset non lu
-- 49:2 (p. 515) : numéro de verset non lu ; texte vide
-- 49:3 (p. 515) : numéro de verset non lu ; texte vide
-- 49:4 (p. 515) : numéro de verset non lu ; texte vide
-- 49:7 (p. 516) : mots inconnus : B
-- 49:11 (p. 516) : mots inconnus : peutêtre
-- 49:14 (p. 517) : mots inconnus : lèsera
-- 50:1 (p. 518) : mots inconnus : Qh, f, m, iséricorde, Qâf
-- 50:5 (p. 518) : numéro de verset non lu ; mots inconnus : s, e, Âd, contribules, d'Al-Aykah, Tubba
-- 50:6 (p. 518) : numéro de verset non lu ; texte vide
-- 50:7 (p. 518) : numéro de verset non lu ; texte vide
-- 50:8 (p. 518) : numéro de verset non lu ; texte vide
-- 50:9 (p. 518) : numéro de verset non lu ; texte vide
-- 50:10 (p. 518) : numéro de verset non lu ; texte vide
-- 50:11 (p. 518) : numéro de verset non lu ; texte vide
-- 50:12 (p. 518) : numéro de verset non lu ; texte vide
-- 50:13 (p. 518) : numéro de verset non lu ; texte vide
-- 50:14 (p. 518) : numéro de verset non lu ; texte vide
-- 50:15 (p. 518) : numéro de verset non lu ; texte vide
-- 50:16 (p. 519) : mots inconnus : Qbf
-- 50:17 (p. 519) : mots inconnus : 1a
-- 50:18 (p. 519) : numéro de verset non lu
-- 50:19 (p. 519) : numéro de verset non lu ; texte vide
-- 50:22 (p. 519) : mots inconnus : T, u
-- 50:27 (p. 519) : mots inconnus : 2a
-- 50:28 (p. 519) : numéro de verset non lu
-- 50:29 (p. 519) : numéro de verset non lu ; texte vide
-- 50:36 (p. 520) : mots inconnus : a-t-il
-- 51:3 (p. 520) : mots inconnus : m, iséricorde
-- 51:4 (p. 520) : mots inconnus : distribuent!'Ordre
-- 51:5 (p. 520) : numéro de verset non lu ; mots inconnus : s
-- 51:6 (p. 520) : numéro de verset non lu ; texte vide
-- 51:24 (p. 521) : numéro de verset non lu ; mots inconnus : Sage,!'Omniscient, Al-.!::iasan, celu, i, mône, r3;J
-- 51:25 (p. 521) : numéro de verset non lu ; texte vide
-- 51:26 (p. 521) : numéro de verset non lu ; texte vide
-- 51:27 (p. 521) : numéro de verset non lu ; texte vide
-- 51:28 (p. 521) : numéro de verset non lu ; texte vide
-- 51:29 (p. 521) : numéro de verset non lu ; texte vide
-- 51:30 (p. 521) : numéro de verset non lu ; texte vide
-- 51:48 (p. 522) : numéro de verset non lu
-- 51:49 (p. 522) : numéro de verset non lu ; texte vide
-- 52:4 (p. 523) : mots inconnus : d
-- 52:7 (p. 523) : numéro de verset non lu ; mots inconnus : B, s
-- 52:8 (p. 523) : numéro de verset non lu ; texte vide
-- 52:9 (p. 523) : numéro de verset non lu ; texte vide
-- 52:11 (p. 523) : mots inconnus : dénégateurs
-- 52:14 (p. 523) : mots inconnus : Voici!'Enfer
-- 52:18 (p. 524) : numéro de verset non lu
-- 52:19 (p. 524) : numéro de verset non lu ; texte vide
-- 52:27 (p. 524) : mots inconnus : de!'Enfer
-- 53:2 (p. 526) : mots inconnus : fourAu, d, voyé
-- 53:5 (p. 526) : numéro de verset non lu ; mots inconnus : s, arcss, 1s, 1a, al-lâtet, al-'uzzâ
-- 53:6 (p. 526) : numéro de verset non lu ; texte vide
-- 53:7 (p. 526) : numéro de verset non lu ; texte vide
-- 53:8 (p. 526) : numéro de verset non lu ; texte vide
-- 53:9 (p. 526) : numéro de verset non lu ; texte vide
-- 53:10 (p. 526) : numéro de verset non lu ; texte vide
-- 53:11 (p. 526) : numéro de verset non lu ; texte vide
-- 53:12 (p. 526) : numéro de verset non lu ; texte vide
-- 53:13 (p. 526) : numéro de verset non lu ; texte vide
-- 53:14 (p. 526) : numéro de verset non lu ; texte vide
-- 53:15 (p. 526) : numéro de verset non lu ; texte vide
-- 53:16 (p. 526) : numéro de verset non lu ; texte vide
-- 53:17 (p. 526) : numéro de verset non lu ; texte vide
-- 53:18 (p. 526) : numéro de verset non lu ; texte vide
-- 53:19 (p. 526) : numéro de verset non lu ; texte vide
-- 53:20 (p. 526) : numéro de verset non lu ; texte vide
-- 53:21 (p. 526) : numéro de verset non lu ; texte vide
-- 53:22 (p. 526) : numéro de verset non lu ; texte vide
-- 53:23 (p. 526) : numéro de verset non lu ; texte vide
-- 53:24 (p. 526) : numéro de verset non lu ; texte vide
-- 53:25 (p. 526) : numéro de verset non lu ; texte vide
-- 53:26 (p. 526) : numéro de verset non lu ; texte vide
-- 53:35 (p. 527) : mots inconnus : de!'Invisible
-- 53:36 (p. 527) : mots inconnus : N'a-t-il
-- 53:50 (p. 528) : mots inconnus : Âd
-- 53:62 (p. 528) : mots inconnus : S, O, U, V, E, RS
-- 54:1 (p. 528) : mots inconnus : S, E
-- 54:6 (p. 528) : mots inconnus : Isrâfil
-- 54:7 (p. 529) : numéro de verset non lu ; mots inconnus : e, s
-- 54:8 (p. 529) : numéro de verset non lu ; texte vide
-- 54:9 (p. 529) : numéro de verset non lu ; texte vide
-- 54:25 (p. 529) : mots inconnus : auraitelle
-- 54:27 (p. 529) : mots inconnus : ââlihl
-- 54:32 (p. 530) : mots inconnus : e, n
-- 54:43 (p. 530) : mots inconnus : qurayshites, a-t-il
-- 54:46 (p. 530) : mots inconnus : contraire,!'Heure, et!'Heure
-- 54:47 (p. 530) : mots inconnus : icibas
-- 54:55 (p. 531) : mots inconnus : règnera, d, L, E, M, l
-- 55:3 (p. 531) : mots inconnus : l
-- 55:4 (p. 531) : mots inconnus : s
-- 55:7 (p. 531) : numéro de verset non lu ; mots inconnus : B
-- 55:8 (p. 531) : numéro de verset non lu ; texte vide
-- 55:9 (p. 531) : numéro de verset non lu ; texte vide
-- 55:13 (p. 531) : mots inconnus : d
-- 55:14 (p. 531) : mots inconnus : d
-- 55:15 (p. 531) : mots inconnus : nierez-vou, s
-- 55:16 (p. 531) : numéro de verset non lu ; mots inconnus : I, l, IB
-- 55:17 (p. 531) : numéro de verset non lu ; texte vide
-- 55:18 (p. 531) : numéro de verset non lu ; texte vide
-- 55:60 (p. 533) : mots inconnus : a-t-il
-- 55:78 (p. 534) : mots inconnus : d
-- 56:5 (p. 534) : numéro de verset non lu ; mots inconnus : s, sera-t-il
-- 56:6 (p. 534) : numéro de verset non lu ; texte vide
-- 56:7 (p. 534) : numéro de verset non lu ; texte vide
-- 56:8 (p. 534) : numéro de verset non lu ; texte vide
-- 56:9 (p. 534) : numéro de verset non lu ; texte vide
-- 56:10 (p. 534) : numéro de verset non lu ; texte vide
-- 56:11 (p. 534) : numéro de verset non lu ; texte vide
-- 56:12 (p. 534) : numéro de verset non lu ; texte vide
-- 56:13 (p. 534) : numéro de verset non lu ; texte vide
-- 56:14 (p. 534) : numéro de verset non lu ; texte vide
-- 56:15 (p. 534) : numéro de verset non lu ; texte vide
-- 56:16 (p. 534) : numéro de verset non lu ; texte vide
-- 56:25 (p. 535) : mots inconnus : vilénie
-- 56:27 (p. 535) : mots inconnus : sera-t-il
-- 56:41 (p. 535) : mots inconnus : sera-t-il
-- 56:68 (p. 536) : numéro de verset non lu ; mots inconnus : n, sommesNous, de!'Enfer
-- 56:69 (p. 536) : numéro de verset non lu ; texte vide
-- 56:70 (p. 536) : numéro de verset non lu ; texte vide
-- 56:71 (p. 536) : numéro de verset non lu ; texte vide
-- 56:72 (p. 536) : numéro de verset non lu ; texte vide
-- 56:73 (p. 536) : numéro de verset non lu ; texte vide
-- 56:74 (p. 536) : numéro de verset non lu ; texte vide
-- 56:75 (p. 536) : numéro de verset non lu ; texte vide
-- 56:76 (p. 536) : numéro de verset non lu ; texte vide
-- 56:78 (p. 537) : numéro de verset non lu
-- 56:79 (p. 537) : numéro de verset non lu ; texte vide
-- 56:82 (p. 537) : mots inconnus : repose-t-elle
-- 56:93 (p. 537) : mots inconnus : l
-- 56:96 (p. 537) : mots inconnus : Seigneur,!'Immense
-- 57:3 (p. 537) : mots inconnus : l";!.,S, karîm, qurayshites, h, Al-.t!asan, al-hadîd
-- 57:4 (p. 538) : mots inconnus : C, S
-- 57:5 (p. 538) : mots inconnus : c, s, d, avezvous, Al-!!udaybiyah
-- 57:6 (p. 538) : numéro de verset non lu ; mots inconnus : connait, u, n, Ziyâd, AI-Farâ, ad-dhâhir
-- 57:7 (p. 538) : numéro de verset non lu ; texte vide
-- 57:8 (p. 538) : numéro de verset non lu ; texte vide
-- 57:9 (p. 538) : numéro de verset non lu ; texte vide
-- 57:10 (p. 538) : numéro de verset non lu ; texte vide
-- 57:11 (p. 538) : numéro de verset non lu ; texte vide
-- 57:12 (p. 539) : mots inconnus : de!'Enfer
-- 57:13 (p. 539) : mots inconnus : vers!'Enfer
-- 57:14 (p. 539) : mots inconnus : trompéss, d
-- 57:15 (p. 539) : mots inconnus : est!'Enfer
-- 57:25 (p. 541) : mots inconnus : del
-- 57:27 (p. 541) : mots inconnus : coeur
-- 57:29 (p. 541) : mots inconnus : q, u, i, l, I, s
-- 58:3 (p. 542) : mots inconnus : connait
-- 58:5 (p. 542) : numéro de verset non lu ; mots inconnus : s
-- 58:6 (p. 542) : numéro de verset non lu ; texte vide
-- 58:7 (p. 543) : numéro de verset non lu ; mots inconnus : B
-- 58:8 (p. 543) : numéro de verset non lu ; texte vide
-- 58:9 (p. 543) : numéro de verset non lu ; texte vide
-- 58:13 (p. 544) : mots inconnus : zakat
-- 58:14 (p. 544) : mots inconnus : d
-- 58:17 (p. 544) : mots inconnus : à!'Enfer
-- 59:2 (p. 545) : mots inconnus : protègeraient
-- 59:5 (p. 546) : mots inconnus : d, s
-- 59:7 (p. 546) : mots inconnus : B, l, d
-- 59:14 (p. 547) : mots inconnus : 1s
-- 59:15 (p. 547) : numéro de verset non lu
-- 59:16 (p. 547) : numéro de verset non lu ; texte vide
-- 59:17 (p. 548) : mots inconnus : 1a
-- 59:18 (p. 548) : numéro de verset non lu
-- 59:19 (p. 548) : numéro de verset non lu ; texte vide
-- 59:20 (p. 548) : mots inconnus : de!'Enfer
-- 59:22 (p. 548) : mots inconnus : connait, de!'Invisible
-- 60:1 (p. 549) : mots inconnus : M, l, S, E, L, P
-- 60:9 (p. 550) : mots inconnus : connait
-- 60:13 (p. 551) : mots inconnus : d
-- 61:1 (p. 551) : mots inconnus : d, m, iséricorde
-- 61:7 (p. 552) : numéro de verset non lu ; mots inconnus : s
-- 61:8 (p. 552) : numéro de verset non lu ; texte vide
-- 61:9 (p. 552) : numéro de verset non lu ; texte vide
-- 61:11 (p. 552) : mots inconnus : d
-- 62:1 (p. 553) : mots inconnus : S, O, U, E, I, l
-- 62:8 (p. 553) : mots inconnus : de!'Invisible
-- 62:9 (p. 554) : mots inconnus : s
-- 62:11 (p. 554) : mots inconnus : L, E, S, HYPO, C, R
-- 63:6 (p. 555) : numéro de verset non lu ; mots inconnus : e, s, u
-- 63:7 (p. 555) : numéro de verset non lu ; texte vide
-- 63:8 (p. 555) : numéro de verset non lu ; texte vide
-- 63:9 (p. 555) : numéro de verset non lu ; texte vide
-- 63:10 (p. 555) : numéro de verset non lu ; texte vide
-- 63:11 (p. 555) : numéro de verset non lu ; texte vide
-- 64:2 (p. 556) : mots inconnus : connait
-- 64:5 (p. 556) : numéro de verset non lu ; mots inconnus : l'audelà, s, e
-- 64:6 (p. 556) : numéro de verset non lu ; texte vide
-- 64:7 (p. 556) : numéro de verset non lu ; texte vide
-- 64:8 (p. 556) : numéro de verset non lu ; texte vide
-- 64:9 (p. 556) : numéro de verset non lu ; texte vide
-- 64:10 (p. 557) : mots inconnus : de!'Enfer
-- 64:16 (p. 557) : numéro de verset non lu
-- 64:17 (p. 557) : numéro de verset non lu ; texte vide
-- 64:18 (p. 557) : mots inconnus : de!'Invisible, I, l, e, Qur1ubî, Az-Zuhrî
-- 65:3 (p. 558) : mots inconnus : conjugale]?s
-- 65:7 (p. 559) : numéro de verset non lu ; mots inconnus : e
-- 65:8 (p. 559) : numéro de verset non lu ; texte vide
-- 65:9 (p. 559) : numéro de verset non lu ; texte vide
-- 66:2 (p. 560) : mots inconnus : est!'Omniscient
-- 66:3 (p. 560) : mots inconnus : cela?»Il, C'est!'Omniscient
-- 66:5 (p. 560) : mots inconnus : S'Ii
-- 66:8 (p. 561) : numéro de verset non lu ; mots inconnus : l, s
-- 66:9 (p. 561) : numéro de verset non lu ; texte vide
-- 66:10 (p. 561) : mots inconnus : d, l
-- 66:12 (p. 561) : mots inconnus : d, Imran
-- 67:1 (p. 562) : mots inconnus : d, m, iséricorde
-- 67:14 (p. 563) : mots inconnus : subtiles,!'Omniscient
-- 67:15 (p. 563) : mots inconnus : qu'[Allah
-- 67:19 (p. 563) : mots inconnus : connait
-- 67:27 (p. 564) : mots inconnus : s
-- 67:28 (p. 564) : mots inconnus : d
-- 67:30 (p. 564) : mots inconnus : d, l, u, m, iséricorde
-- 68:1 (p. 564) : mots inconnus : Nûn
-- 68:7 (p. 564) : numéro de verset non lu ; mots inconnus : s, e
-- 68:8 (p. 564) : numéro de verset non lu ; texte vide
-- 68:9 (p. 564) : numéro de verset non lu ; texte vide
-- 68:13 (p. 564) : mots inconnus : surcroit
-- 68:14 (p. 564) : mots inconnus : s
-- 68:15 (p. 564) : numéro de verset non lu ; mots inconnus : 1s
-- 68:16 (p. 564) : numéro de verset non lu ; texte vide
-- 68:41 (p. 565) : mots inconnus : Ontils
-- 68:42 (p. 565) : mots inconnus : q, u, i, l, e, qurayshites
-- 68:47 (p. 566) : mots inconnus : Connaissent-ils!'Invisible
-- 68:52 (p. 566) : mots inconnus : S, O, U, E, V, RS
-- 69:4 (p. 566) : mots inconnus : Âd
-- 69:6 (p. 566) : mots inconnus : Âd
-- 69:7 (p. 566) : numéro de verset non lu ; mots inconnus : qu'[Allah, e
-- 69:8 (p. 566) : numéro de verset non lu ; texte vide
-- 69:19 (p. 567) : mots inconnus : I
-- 69:33 (p. 567) : mots inconnus : Allah!'Immense
-- 69:36 (p. 568) : mots inconnus : de!'Enfer
-- 69:37 (p. 568) : mots inconnus : VOi, C
-- 69:43 (p. 568) : mots inconnus : de!'univers
-- 69:52 (p. 568) : mots inconnus : Seigneur,!'Immense, L, E, S, i, C
-- 70:4 (p. 568) : mots inconnus : et!'Esprit
-- 70:10 (p. 568) : mots inconnus : i, al-ma'ârij, d'An-Nagr, Al-.!::!ârith, vt.J, voiés
-- 70:11 (p. 569) : mots inconnus : L, E, S, VOi, C, STES
-- 70:28 (p. 569) : numéro de verset non lu
-- 70:29 (p. 569) : numéro de verset non lu ; texte vide
-- 70:32 (p. 569) : mots inconnus : engagementss
-- 70:38 (p. 569) : mots inconnus : espère-t-il
-- 70:41 (p. 570) : mots inconnus : empê
-- 71:1 (p. 570) : numéro de verset non lu ; mots inconnus : contre!'Enfer, J, obéissezmoi, s
-- 71:2 (p. 570) : numéro de verset non lu ; texte vide
-- 71:3 (p. 570) : numéro de verset non lu ; texte vide
-- 71:4 (p. 570) : numéro de verset non lu ; texte vide
-- 71:5 (p. 570) : numéro de verset non lu ; texte vide
-- 71:6 (p. 570) : numéro de verset non lu ; texte vide
-- 71:7 (p. 570) : numéro de verset non lu ; texte vide
-- 71:8 (p. 570) : numéro de verset non lu ; texte vide
-- 71:9 (p. 570) : numéro de verset non lu ; texte vide
-- 71:10 (p. 570) : numéro de verset non lu ; texte vide
-- 71:23 (p. 571) : numéro de verset non lu ; mots inconnus : Wadd, Suwâ, Yaghûth, Ya'ûq, Na?.r
-- 71:24 (p. 571) : numéro de verset non lu ; texte vide
-- 71:25 (p. 571) : mots inconnus : E, n, e, t
-- 72:1 (p. 572) : mots inconnus : DJlNNS, m, iséricorde
-- 72:5 (p. 572) : mots inconnus : s
-- 72:6 (p. 572) : numéro de verset non lu ; mots inconnus : s
-- 72:7 (p. 572) : numéro de verset non lu ; texte vide
-- 72:8 (p. 572) : numéro de verset non lu ; texte vide
-- 72:9 (p. 572) : numéro de verset non lu ; texte vide
-- 72:10 (p. 572) : numéro de verset non lu ; texte vide
-- 72:11 (p. 572) : numéro de verset non lu ; texte vide
-- 72:12 (p. 572) : numéro de verset non lu ; texte vide
-- 72:13 (p. 572) : numéro de verset non lu ; texte vide
-- 72:20 (p. 573) : mots inconnus : etje
-- 73:1 (p. 574) : numéro de verset non lu ; mots inconnus : C, E, l, Ql, S, N
-- 73:2 (p. 574) : numéro de verset non lu ; texte vide
-- 73:3 (p. 574) : numéro de verset non lu ; texte vide
-- 73:4 (p. 574) : numéro de verset non lu ; texte vide
-- 73:5 (p. 574) : numéro de verset non lu ; texte vide
-- 73:6 (p. 574) : numéro de verset non lu ; texte vide
-- 73:7 (p. 574) : numéro de verset non lu ; texte vide
-- 73:8 (p. 574) : numéro de verset non lu ; texte vide
-- 73:9 (p. 574) : numéro de verset non lu ; texte vide
-- 73:10 (p. 574) : numéro de verset non lu ; texte vide
-- 73:11 (p. 574) : numéro de verset non lu ; texte vide
-- 73:12 (p. 574) : numéro de verset non lu ; texte vide
-- 73:13 (p. 574) : numéro de verset non lu ; texte vide
-- 73:14 (p. 574) : numéro de verset non lu ; texte vide
-- 73:15 (p. 574) : numéro de verset non lu ; texte vide
-- 73:16 (p. 574) : numéro de verset non lu ; texte vide
-- 73:17 (p. 574) : numéro de verset non lu ; texte vide
-- 73:18 (p. 574) : numéro de verset non lu ; texte vide
-- 73:19 (p. 574) : numéro de verset non lu ; texte vide
-- 73:20 (p. 575) : mots inconnus : zakat
-- 74:3 (p. 575) : mots inconnus : d
-- 74:4 (p. 575) : numéro de verset non lu ; mots inconnus : s, e
-- 74:5 (p. 575) : numéro de verset non lu ; texte vide
-- 74:6 (p. 575) : numéro de verset non lu ; texte vide
-- 74:7 (p. 575) : numéro de verset non lu ; texte vide
-- 74:8 (p. 575) : numéro de verset non lu ; texte vide
-- 74:9 (p. 575) : numéro de verset non lu ; texte vide
-- 74:10 (p. 575) : numéro de verset non lu ; texte vide
-- 74:11 (p. 575) : numéro de verset non lu ; texte vide
-- 74:12 (p. 575) : numéro de verset non lu ; texte vide
-- 74:13 (p. 575) : numéro de verset non lu ; texte vide
-- 74:14 (p. 575) : numéro de verset non lu ; texte vide
-- 74:15 (p. 575) : numéro de verset non lu ; texte vide
-- 74:16 (p. 575) : numéro de verset non lu ; texte vide
-- 74:17 (p. 575) : numéro de verset non lu ; texte vide
-- 74:18 (p. 575) : numéro de verset non lu ; texte vide
-- 74:21 (p. 576) : numéro de verset non lu ; mots inconnus : de!'Enfer, d'AI-Wa, lîd, AI-Mughîrah, I, l
-- 74:22 (p. 576) : numéro de verset non lu ; texte vide
-- 74:23 (p. 576) : numéro de verset non lu ; texte vide
-- 74:24 (p. 576) : numéro de verset non lu ; texte vide
-- 74:25 (p. 576) : numéro de verset non lu ; texte vide
-- 74:26 (p. 576) : numéro de verset non lu ; texte vide
-- 74:27 (p. 576) : numéro de verset non lu ; texte vide
-- 74:28 (p. 576) : numéro de verset non lu ; texte vide
-- 74:29 (p. 576) : numéro de verset non lu ; texte vide
-- 74:30 (p. 576) : numéro de verset non lu ; texte vide
-- 74:31 (p. 576) : numéro de verset non lu ; texte vide
-- 74:32 (p. 576) : numéro de verset non lu ; texte vide
-- 74:33 (p. 576) : numéro de verset non lu ; texte vide
-- 74:34 (p. 576) : numéro de verset non lu ; texte vide
-- 74:35 (p. 576) : numéro de verset non lu ; texte vide
-- 74:36 (p. 576) : numéro de verset non lu ; texte vide
-- 74:37 (p. 576) : numéro de verset non lu ; texte vide
-- 74:38 (p. 576) : numéro de verset non lu ; texte vide
-- 74:39 (p. 576) : numéro de verset non lu ; texte vide
-- 74:40 (p. 576) : numéro de verset non lu ; texte vide
-- 74:41 (p. 576) : numéro de verset non lu ; texte vide
-- 74:42 (p. 576) : numéro de verset non lu ; texte vide
-- 74:43 (p. 576) : numéro de verset non lu ; texte vide
-- 74:44 (p. 576) : numéro de verset non lu ; texte vide
-- 74:45 (p. 576) : numéro de verset non lu ; texte vide
-- 74:46 (p. 576) : numéro de verset non lu ; texte vide
-- 74:47 (p. 576) : numéro de verset non lu ; texte vide
-- 74:56 (p. 577) : mots inconnus : u
-- 75:3 (p. 577) : mots inconnus : pense-t-il
-- 75:7 (p. 577) : numéro de verset non lu
-- 75:8 (p. 577) : numéro de verset non lu ; texte vide
-- 75:9 (p. 577) : numéro de verset non lu ; texte vide
-- 75:18 (p. 577) : numéro de verset non lu
-- 75:19 (p. 577) : numéro de verset non lu ; texte vide
-- 75:27 (p. 578) : mots inconnus : a-t-il
-- 75:36 (p. 578) : mots inconnus : pense-t-il
-- 75:39 (p. 578) : numéro de verset non lu ; mots inconnus : 4o, n'a-t-Il, a-t-il
-- 75:40 (p. 578) : numéro de verset non lu ; texte vide
-- 76:1 (p. 578) : numéro de verset non lu ; texte vide
-- 76:2 (p. 578) : numéro de verset non lu ; texte vide
-- 76:3 (p. 578) : numéro de verset non lu ; texte vide
-- 76:4 (p. 578) : numéro de verset non lu ; texte vide
-- 76:5 (p. 578) : numéro de verset non lu ; texte vide
-- 76:6 (p. 579) : mots inconnus : s
-- 76:7 (p. 579) : numéro de verset non lu
-- 76:8 (p. 579) : numéro de verset non lu ; texte vide
-- 76:9 (p. 579) : numéro de verset non lu ; texte vide
-- 76:10 (p. 579) : mots inconnus : plissés.4
-- 76:11 (p. 579) : mots inconnus : protègera
-- 76:19 (p. 579) : mots inconnus : éternellejeunesse
-- 76:21 (p. 579) : mots inconnus : brocart'0
-- 77:3 (p. 580) : mots inconnus : d, m, iséricorde
-- 77:4 (p. 580) : mots inconnus : s, dénégateurs
-- 77:6 (p. 580) : numéro de verset non lu ; mots inconnus : dénégateurs
-- 77:7 (p. 580) : numéro de verset non lu ; texte vide
-- 77:8 (p. 580) : numéro de verset non lu ; texte vide
-- 77:9 (p. 580) : numéro de verset non lu ; texte vide
-- 77:10 (p. 580) : numéro de verset non lu ; texte vide
-- 77:11 (p. 580) : numéro de verset non lu ; texte vide
-- 77:12 (p. 580) : numéro de verset non lu ; texte vide
-- 77:13 (p. 580) : numéro de verset non lu ; texte vide
-- 77:14 (p. 580) : numéro de verset non lu ; texte vide
-- 77:15 (p. 580) : numéro de verset non lu ; texte vide
-- 77:16 (p. 580) : numéro de verset non lu ; texte vide
-- 77:17 (p. 580) : numéro de verset non lu ; texte vide
-- 77:18 (p. 580) : numéro de verset non lu ; texte vide
-- 77:19 (p. 580) : numéro de verset non lu ; texte vide
-- 77:24 (p. 581) : mots inconnus : dénégateurs
-- 77:25 (p. 581) : mots inconnus : 2s
-- 77:26 (p. 581) : mots inconnus : dénégateurs
-- 77:27 (p. 581) : numéro de verset non lu
-- 77:28 (p. 581) : numéro de verset non lu ; texte vide
-- 77:29 (p. 581) : numéro de verset non lu ; texte vide
-- 77:30 (p. 581) : mots inconnus : de!'Enfer
-- 77:31 (p. 581) : mots inconnus : protègera
-- 77:33 (p. 581) : mots inconnus : dénégateurs
-- 77:36 (p. 581) : mots inconnus : dénégateurs
-- 77:37 (p. 581) : mots inconnus : dénégateurs
-- 77:38 (p. 581) : numéro de verset non lu ; mots inconnus : dénégateurs
-- 77:39 (p. 581) : numéro de verset non lu ; texte vide
-- 77:40 (p. 581) : numéro de verset non lu ; texte vide
-- 77:44 (p. 581) : mots inconnus : dénégateurs
-- 77:46 (p. 581) : mots inconnus : dénégateurs
-- 77:48 (p. 581) : numéro de verset non lu ; mots inconnus : dénégateurs
-- 77:49 (p. 581) : numéro de verset non lu ; texte vide
-- 78:1 (p. 582) : mots inconnus : n, N, O, NC, E, t
-- 78:2 (p. 582) : mots inconnus : de!'Heure
-- 78:5 (p. 582) : mots inconnus : s
-- 78:6 (p. 582) : numéro de verset non lu
-- 78:7 (p. 582) : numéro de verset non lu ; texte vide
-- 78:8 (p. 582) : numéro de verset non lu ; texte vide
-- 78:9 (p. 582) : numéro de verset non lu ; texte vide
-- 78:10 (p. 582) : numéro de verset non lu ; texte vide
-- 78:11 (p. 582) : numéro de verset non lu ; texte vide
-- 78:12 (p. 582) : numéro de verset non lu ; texte vide
-- 78:13 (p. 582) : numéro de verset non lu ; texte vide
-- 78:14 (p. 582) : numéro de verset non lu ; texte vide
-- 78:15 (p. 582) : numéro de verset non lu ; texte vide
-- 78:16 (p. 582) : numéro de verset non lu ; texte vide
-- 78:17 (p. 582) : numéro de verset non lu ; texte vide
-- 78:18 (p. 582) : numéro de verset non lu ; texte vide
-- 78:19 (p. 582) : numéro de verset non lu ; texte vide
-- 78:20 (p. 582) : numéro de verset non lu ; texte vide
-- 78:21 (p. 582) : numéro de verset non lu ; texte vide
-- 78:22 (p. 582) : numéro de verset non lu ; texte vide
-- 78:23 (p. 582) : numéro de verset non lu ; texte vide
-- 78:24 (p. 582) : numéro de verset non lu ; texte vide
-- 78:25 (p. 582) : numéro de verset non lu ; texte vide
-- 78:26 (p. 582) : numéro de verset non lu ; texte vide
-- 78:27 (p. 582) : numéro de verset non lu ; texte vide
-- 78:28 (p. 582) : numéro de verset non lu ; texte vide
-- 78:29 (p. 582) : numéro de verset non lu ; texte vide
-- 78:30 (p. 582) : numéro de verset non lu ; texte vide
-- 78:40 (p. 583) : mots inconnus : S, O, U, E, V, RS
-- 79:6 (p. 583) : numéro de verset non lu ; mots inconnus : e, Iuwâ
-- 79:7 (p. 583) : numéro de verset non lu ; texte vide
-- 79:8 (p. 583) : numéro de verset non lu ; texte vide
-- 79:9 (p. 583) : numéro de verset non lu ; texte vide
-- 79:10 (p. 583) : numéro de verset non lu ; texte vide
-- 79:11 (p. 583) : numéro de verset non lu ; texte vide
-- 79:12 (p. 583) : numéro de verset non lu ; texte vide
-- 79:13 (p. 583) : numéro de verset non lu ; texte vide
-- 79:14 (p. 583) : numéro de verset non lu ; texte vide
-- 79:15 (p. 583) : numéro de verset non lu ; texte vide
-- 79:16 (p. 583) : numéro de verset non lu ; texte vide
-- 79:28 (p. 584) : numéro de verset non lu
-- 79:29 (p. 584) : numéro de verset non lu ; texte vide
-- 79:42 (p. 584) : mots inconnus : sur!'Heure, surviendra-t-elle
-- 80:6 (p. 585) : numéro de verset non lu ; mots inconnus : l'a-t-Il
-- 80:7 (p. 585) : numéro de verset non lu ; texte vide
-- 80:8 (p. 585) : numéro de verset non lu ; texte vide
-- 80:9 (p. 585) : numéro de verset non lu ; texte vide
-- 80:10 (p. 585) : numéro de verset non lu ; texte vide
-- 80:11 (p. 585) : numéro de verset non lu ; texte vide
-- 80:12 (p. 585) : numéro de verset non lu ; texte vide
-- 80:13 (p. 585) : numéro de verset non lu ; texte vide
-- 80:14 (p. 585) : numéro de verset non lu ; texte vide
-- 80:15 (p. 585) : numéro de verset non lu ; texte vide
-- 80:16 (p. 585) : numéro de verset non lu ; texte vide
-- 80:17 (p. 585) : numéro de verset non lu ; texte vide
-- 80:18 (p. 585) : numéro de verset non lu ; texte vide
-- 80:19 (p. 585) : numéro de verset non lu ; texte vide
-- 80:20 (p. 585) : numéro de verset non lu ; texte vide
-- 80:21 (p. 585) : numéro de verset non lu ; texte vide
-- 80:22 (p. 585) : numéro de verset non lu ; texte vide
-- 80:23 (p. 585) : numéro de verset non lu ; texte vide
-- 80:24 (p. 585) : numéro de verset non lu ; texte vide
-- 80:25 (p. 585) : numéro de verset non lu ; texte vide
-- 80:26 (p. 585) : numéro de verset non lu ; texte vide
-- 80:27 (p. 585) : numéro de verset non lu ; texte vide
-- 80:28 (p. 585) : numéro de verset non lu ; texte vide
-- 80:29 (p. 585) : numéro de verset non lu ; texte vide
-- 80:30 (p. 585) : numéro de verset non lu ; texte vide
-- 80:31 (p. 585) : numéro de verset non lu ; texte vide
-- 80:32 (p. 585) : numéro de verset non lu ; texte vide
-- 80:33 (p. 585) : numéro de verset non lu ; texte vide
-- 80:34 (p. 585) : numéro de verset non lu ; texte vide
-- 80:35 (p. 585) : numéro de verset non lu ; texte vide
-- 80:36 (p. 585) : numéro de verset non lu ; texte vide
-- 80:37 (p. 585) : numéro de verset non lu ; texte vide
-- 80:38 (p. 585) : numéro de verset non lu ; texte vide
-- 80:39 (p. 585) : numéro de verset non lu ; texte vide
-- 80:40 (p. 585) : numéro de verset non lu ; texte vide
-- 80:42 (p. 586) : mots inconnus : L'O, B, S, C, U, RC
-- 81:4 (p. 586) : numéro de verset non lu ; mots inconnus : s, 1s, 1e, 2e
-- 81:5 (p. 586) : numéro de verset non lu ; texte vide
-- 81:6 (p. 586) : numéro de verset non lu ; texte vide
-- 81:7 (p. 586) : numéro de verset non lu ; texte vide
-- 81:8 (p. 586) : numéro de verset non lu ; texte vide
-- 81:9 (p. 586) : numéro de verset non lu ; texte vide
-- 81:10 (p. 586) : numéro de verset non lu ; texte vide
-- 81:11 (p. 586) : numéro de verset non lu ; texte vide
-- 81:12 (p. 586) : numéro de verset non lu ; texte vide
-- 81:13 (p. 586) : numéro de verset non lu ; texte vide
-- 81:14 (p. 586) : numéro de verset non lu ; texte vide
-- 81:15 (p. 586) : numéro de verset non lu ; texte vide
-- 81:16 (p. 586) : numéro de verset non lu ; texte vide
-- 81:17 (p. 586) : numéro de verset non lu ; texte vide
-- 81:18 (p. 586) : numéro de verset non lu ; texte vide
-- 81:19 (p. 586) : numéro de verset non lu ; texte vide
-- 81:20 (p. 586) : numéro de verset non lu ; texte vide
-- 81:21 (p. 586) : numéro de verset non lu ; texte vide
-- 81:22 (p. 586) : numéro de verset non lu ; texte vide
-- 81:23 (p. 586) : numéro de verset non lu ; texte vide
-- 81:24 (p. 586) : numéro de verset non lu ; texte vide
-- 81:25 (p. 586) : numéro de verset non lu ; texte vide
-- 81:26 (p. 586) : numéro de verset non lu ; texte vide
-- 81:27 (p. 586) : numéro de verset non lu ; texte vide
-- 81:28 (p. 586) : numéro de verset non lu ; texte vide
-- 81:29 (p. 586) : numéro de verset non lu ; texte vide
-- 82:1 (p. 587) : mots inconnus : l, e, m, iséricorde
-- 82:2 (p. 587) : mots inconnus : s
-- 82:3 (p. 587) : mots inconnus : 1a
-- 82:4 (p. 587) : numéro de verset non lu
-- 82:5 (p. 587) : numéro de verset non lu ; texte vide
-- 82:6 (p. 587) : numéro de verset non lu ; texte vide
-- 82:7 (p. 587) : numéro de verset non lu ; texte vide
-- 82:8 (p. 587) : numéro de verset non lu ; texte vide
-- 82:9 (p. 587) : numéro de verset non lu ; texte vide
-- 82:10 (p. 587) : numéro de verset non lu ; texte vide
-- 82:11 (p. 587) : numéro de verset non lu ; texte vide
-- 82:12 (p. 587) : numéro de verset non lu ; texte vide
-- 82:13 (p. 587) : numéro de verset non lu ; texte vide
-- 82:14 (p. 587) : numéro de verset non lu ; texte vide
-- 82:15 (p. 587) : numéro de verset non lu ; texte vide
-- 82:16 (p. 587) : numéro de verset non lu ; texte vide
-- 82:17 (p. 587) : numéro de verset non lu ; texte vide
-- 82:18 (p. 587) : numéro de verset non lu ; texte vide
-- 82:19 (p. 587) : numéro de verset non lu ; texte vide
-- 83:1 (p. 587) : numéro de verset non lu ; texte vide
-- 83:2 (p. 587) : numéro de verset non lu ; texte vide
-- 83:3 (p. 587) : numéro de verset non lu ; texte vide
-- 83:4 (p. 587) : numéro de verset non lu ; texte vide
-- 83:6 (p. 588) : mots inconnus : 1e
-- 83:7 (p. 588) : mots inconnus : del'Enfer
-- 83:10 (p. 588) : mots inconnus : dénégateurs
-- 83:17 (p. 588) : numéro de verset non lu
-- 83:18 (p. 588) : numéro de verset non lu ; texte vide
-- 83:19 (p. 588) : numéro de verset non lu ; texte vide
-- 83:28 (p. 588) : mots inconnus : d
-- 83:32 (p. 588) : numéro de verset non lu
-- 83:33 (p. 588) : numéro de verset non lu ; texte vide
-- 83:35 (p. 589) : mots inconnus : de!'Enfer
-- 84:2 (p. 589) : mots inconnus : m, iséricorde
-- 84:7 (p. 589) : numéro de verset non lu ; mots inconnus : B, s
-- 84:8 (p. 589) : numéro de verset non lu ; texte vide
-- 84:9 (p. 589) : numéro de verset non lu ; texte vide
-- 84:17 (p. 589) : mots inconnus : réunitS
-- 84:18 (p. 589) : numéro de verset non lu ; mots inconnus : 1s
-- 84:19 (p. 589) : numéro de verset non lu ; texte vide
-- 84:25 (p. 590) : mots inconnus : L, E, S, C, O, N
-- 85:5 (p. 590) : numéro de verset non lu ; mots inconnus : s, e, n, exhor, tation, t
-- 85:6 (p. 590) : numéro de verset non lu ; texte vide
-- 85:7 (p. 590) : numéro de verset non lu ; texte vide
-- 85:8 (p. 590) : numéro de verset non lu ; texte vide
-- 85:9 (p. 590) : numéro de verset non lu ; texte vide
-- 85:10 (p. 590) : numéro de verset non lu ; texte vide
-- 85:11 (p. 590) : numéro de verset non lu ; texte vide
-- 85:12 (p. 590) : numéro de verset non lu ; texte vide
-- 85:13 (p. 590) : numéro de verset non lu ; texte vide
-- 85:14 (p. 590) : numéro de verset non lu ; texte vide
-- 85:15 (p. 590) : numéro de verset non lu ; texte vide
-- 85:16 (p. 590) : numéro de verset non lu ; texte vide
-- 85:17 (p. 590) : numéro de verset non lu ; texte vide
-- 85:18 (p. 590) : numéro de verset non lu ; texte vide
-- 85:19 (p. 590) : numéro de verset non lu ; texte vide
-- 85:20 (p. 590) : numéro de verset non lu ; texte vide
-- 85:21 (p. 590) : numéro de verset non lu ; texte vide
-- 85:22 (p. 590) : numéro de verset non lu ; texte vide
-- 86:2 (p. 591) : mots inconnus : s
-- 86:5 (p. 591) : numéro de verset non lu ; mots inconnus : s
-- 86:6 (p. 591) : numéro de verset non lu ; texte vide
-- 86:7 (p. 591) : numéro de verset non lu ; texte vide
-- 86:8 (p. 591) : numéro de verset non lu ; texte vide
-- 86:9 (p. 591) : numéro de verset non lu ; texte vide
-- 86:10 (p. 591) : numéro de verset non lu ; texte vide
-- 86:11 (p. 591) : numéro de verset non lu ; texte vide
-- 86:12 (p. 591) : numéro de verset non lu ; texte vide
-- 86:13 (p. 591) : numéro de verset non lu ; texte vide
-- 86:14 (p. 591) : numéro de verset non lu ; texte vide
-- 86:15 (p. 591) : numéro de verset non lu ; texte vide
-- 86:16 (p. 591) : numéro de verset non lu ; texte vide
-- 86:17 (p. 591) : numéro de verset non lu ; texte vide
-- 87:1 (p. 591) : numéro de verset non lu ; texte vide
-- 87:2 (p. 591) : numéro de verset non lu ; texte vide
-- 87:3 (p. 591) : numéro de verset non lu ; texte vide
-- 87:4 (p. 591) : numéro de verset non lu ; texte vide
-- 87:5 (p. 591) : numéro de verset non lu ; texte vide
-- 87:6 (p. 591) : numéro de verset non lu ; texte vide
-- 87:7 (p. 591) : numéro de verset non lu ; texte vide
-- 87:8 (p. 591) : numéro de verset non lu ; texte vide
-- 87:9 (p. 591) : numéro de verset non lu ; texte vide
-- 87:10 (p. 591) : numéro de verset non lu ; texte vide
-- 87:19 (p. 592) : numéro de verset non lu
-- 88:1 (p. 592) : numéro de verset non lu ; texte vide
-- 88:2 (p. 592) : numéro de verset non lu ; texte vide
-- 88:3 (p. 592) : numéro de verset non lu ; texte vide
-- 88:4 (p. 592) : numéro de verset non lu ; texte vide
-- 88:5 (p. 592) : numéro de verset non lu ; texte vide
-- 88:6 (p. 592) : numéro de verset non lu ; texte vide
-- 88:7 (p. 592) : numéro de verset non lu ; texte vide
-- 88:8 (p. 592) : numéro de verset non lu ; texte vide
-- 88:9 (p. 592) : numéro de verset non lu ; texte vide
-- 88:10 (p. 592) : numéro de verset non lu ; texte vide
-- 88:11 (p. 592) : numéro de verset non lu ; texte vide
-- 88:12 (p. 592) : numéro de verset non lu ; texte vide
-- 88:13 (p. 592) : numéro de verset non lu ; texte vide
-- 88:14 (p. 592) : numéro de verset non lu ; texte vide
-- 88:15 (p. 592) : numéro de verset non lu ; texte vide
-- 88:16 (p. 592) : numéro de verset non lu ; texte vide
-- 88:17 (p. 592) : numéro de verset non lu ; texte vide
-- 88:18 (p. 592) : numéro de verset non lu ; texte vide
-- 88:19 (p. 592) : numéro de verset non lu ; texte vide
-- 88:20 (p. 592) : numéro de verset non lu ; texte vide
-- 88:21 (p. 592) : numéro de verset non lu ; texte vide
-- 88:22 (p. 592) : numéro de verset non lu ; texte vide
-- 89:4 (p. 593) : mots inconnus : u
-- 89:6 (p. 593) : numéro de verset non lu ; mots inconnus : d'Iram, d'Al-Qurâ, 1s
-- 89:7 (p. 593) : numéro de verset non lu ; texte vide
-- 89:8 (p. 593) : numéro de verset non lu ; texte vide
-- 89:9 (p. 593) : numéro de verset non lu ; texte vide
-- 89:10 (p. 593) : numéro de verset non lu ; texte vide
-- 89:11 (p. 593) : numéro de verset non lu ; texte vide
-- 89:12 (p. 593) : numéro de verset non lu ; texte vide
-- 89:13 (p. 593) : numéro de verset non lu ; texte vide
-- 89:14 (p. 593) : numéro de verset non lu ; texte vide
-- 89:15 (p. 593) : numéro de verset non lu ; texte vide
-- 89:16 (p. 593) : numéro de verset non lu ; texte vide
-- 89:17 (p. 593) : numéro de verset non lu ; texte vide
-- 89:18 (p. 593) : numéro de verset non lu ; texte vide
-- 89:19 (p. 593) : numéro de verset non lu ; texte vide
-- 89:20 (p. 593) : numéro de verset non lu ; texte vide
-- 89:21 (p. 593) : numéro de verset non lu ; texte vide
-- 89:22 (p. 593) : numéro de verset non lu ; texte vide
-- 89:23 (p. 594) : mots inconnus : servira-t-il
-- 89:24 (p. 594) : mots inconnus : j
-- 89:28 (p. 594) : numéro de verset non lu
-- 89:29 (p. 594) : numéro de verset non lu ; texte vide
-- 89:30 (p. 594) : mots inconnus : d
-- 90:5 (p. 594) : mots inconnus : pense-t-il
-- 90:7 (p. 594) : numéro de verset non lu ; mots inconnus : Pense-t-il, e, s
-- 90:8 (p. 594) : numéro de verset non lu ; texte vide
-- 90:9 (p. 594) : numéro de verset non lu ; texte vide
-- 90:17 (p. 594) : mots inconnus : s
-- 90:18 (p. 594) : mots inconnus : n, al-balad, lâ, b.ill, d, kabad
-- 91:5 (p. 595) : mots inconnus : s, ââlihl
-- 91:6 (p. 595) : numéro de verset non lu
-- 91:7 (p. 595) : numéro de verset non lu ; texte vide
-- 91:8 (p. 595) : numéro de verset non lu ; texte vide
-- 91:9 (p. 595) : numéro de verset non lu ; texte vide
-- 91:10 (p. 595) : numéro de verset non lu ; texte vide
-- 91:11 (p. 595) : numéro de verset non lu ; texte vide
-- 91:12 (p. 595) : numéro de verset non lu ; texte vide
-- 91:13 (p. 595) : numéro de verset non lu ; texte vide
-- 91:14 (p. 595) : numéro de verset non lu ; texte vide
-- 91:15 (p. 595) : numéro de verset non lu ; texte vide
-- 92:1 (p. 595) : numéro de verset non lu ; texte vide
-- 92:2 (p. 595) : numéro de verset non lu ; texte vide
-- 92:3 (p. 595) : numéro de verset non lu ; texte vide
-- 92:4 (p. 595) : numéro de verset non lu ; texte vide
-- 92:5 (p. 595) : numéro de verset non lu ; texte vide
-- 92:6 (p. 595) : numéro de verset non lu ; texte vide
-- 92:7 (p. 595) : numéro de verset non lu ; texte vide
-- 92:8 (p. 595) : numéro de verset non lu ; texte vide
-- 92:9 (p. 595) : numéro de verset non lu ; texte vide
-- 92:18 (p. 596) : numéro de verset non lu
-- 92:19 (p. 596) : numéro de verset non lu ; texte vide
-- 93:2 (p. 596) : numéro de verset non lu ; mots inconnus : d, s, t'a-t-Il, contenté?s
-- 93:3 (p. 596) : numéro de verset non lu ; texte vide
-- 93:4 (p. 596) : numéro de verset non lu ; texte vide
-- 93:5 (p. 596) : numéro de verset non lu ; texte vide
-- 93:6 (p. 596) : numéro de verset non lu ; texte vide
-- 93:7 (p. 596) : numéro de verset non lu ; texte vide
-- 93:8 (p. 596) : numéro de verset non lu ; texte vide
-- 93:9 (p. 596) : numéro de verset non lu ; texte vide
-- 93:10 (p. 596) : numéro de verset non lu ; texte vide
-- 93:11 (p. 596) : numéro de verset non lu ; texte vide
-- 94:1 (p. 596) : numéro de verset non lu ; texte vide
-- 94:2 (p. 596) : numéro de verset non lu ; texte vide
-- 94:3 (p. 597) : mots inconnus : CAi, LLOT
-- 94:5 (p. 597) : numéro de verset non lu ; mots inconnus : s, e, l, d, surcroit, lah
-- 94:6 (p. 597) : numéro de verset non lu ; texte vide
-- 94:7 (p. 597) : numéro de verset non lu ; texte vide
-- 94:8 (p. 597) : numéro de verset non lu ; texte vide
-- 95:1 (p. 597) : numéro de verset non lu ; texte vide
-- 95:2 (p. 597) : numéro de verset non lu ; texte vide
-- 95:3 (p. 597) : numéro de verset non lu ; texte vide
-- 95:4 (p. 597) : numéro de verset non lu ; texte vide
-- 95:5 (p. 597) : numéro de verset non lu ; texte vide
-- 95:6 (p. 597) : numéro de verset non lu ; texte vide
-- 95:7 (p. 597) : numéro de verset non lu ; texte vide
-- 95:8 (p. 597) : numéro de verset non lu ; texte vide
-- 96:1 (p. 597) : numéro de verset non lu ; texte vide
-- 96:2 (p. 597) : numéro de verset non lu ; texte vide
-- 96:3 (p. 597) : numéro de verset non lu ; texte vide
-- 96:4 (p. 597) : numéro de verset non lu ; texte vide
-- 96:5 (p. 597) : numéro de verset non lu ; texte vide
-- 96:6 (p. 597) : numéro de verset non lu ; texte vide
-- 96:7 (p. 597) : numéro de verset non lu ; texte vide
-- 96:8 (p. 597) : numéro de verset non lu ; texte vide
-- 96:9 (p. 597) : numéro de verset non lu ; texte vide
-- 96:10 (p. 597) : numéro de verset non lu ; texte vide
-- 96:11 (p. 597) : numéro de verset non lu ; texte vide
-- 96:12 (p. 597) : numéro de verset non lu ; texte vide
-- 96:14 (p. 598) : mots inconnus : 1s, trainerons, vers!'Enfer
-- 96:17 (p. 598) : mots inconnus : de!'Enfer
-- 96:18 (p. 598) : numéro de verset non lu ; mots inconnus : et!'Esprit, s, zakat
-- 96:19 (p. 598) : numéro de verset non lu ; texte vide
-- 97:1 (p. 598) : numéro de verset non lu ; texte vide
-- 97:2 (p. 598) : numéro de verset non lu ; texte vide
-- 97:3 (p. 598) : numéro de verset non lu ; texte vide
-- 97:4 (p. 598) : numéro de verset non lu ; texte vide
-- 97:5 (p. 598) : numéro de verset non lu ; texte vide
-- 98:1 (p. 598) : numéro de verset non lu ; texte vide
-- 98:2 (p. 598) : numéro de verset non lu ; texte vide
-- 98:3 (p. 598) : numéro de verset non lu ; texte vide
-- 98:4 (p. 598) : numéro de verset non lu ; texte vide
-- 98:5 (p. 598) : numéro de verset non lu ; texte vide
-- 98:6 (p. 599) : numéro de verset non lu ; mots inconnus : s, u, m, iséricorde, Qu'a-t-elle, d
-- 98:7 (p. 599) : numéro de verset non lu ; texte vide
-- 98:8 (p. 599) : numéro de verset non lu ; texte vide
-- 99:1 (p. 599) : numéro de verset non lu ; texte vide
-- 99:2 (p. 599) : numéro de verset non lu ; texte vide
-- 99:3 (p. 599) : numéro de verset non lu ; texte vide
-- 99:4 (p. 599) : numéro de verset non lu ; texte vide
-- 99:5 (p. 599) : numéro de verset non lu ; texte vide
-- 99:6 (p. 599) : numéro de verset non lu ; texte vide
-- 99:7 (p. 599) : numéro de verset non lu ; texte vide
-- 99:8 (p. 599) : numéro de verset non lu ; texte vide
-- 100:1 (p. 599) : numéro de verset non lu ; texte vide
-- 100:2 (p. 599) : numéro de verset non lu ; texte vide
-- 100:3 (p. 599) : numéro de verset non lu ; texte vide
-- 100:4 (p. 599) : numéro de verset non lu ; texte vide
-- 100:5 (p. 599) : numéro de verset non lu ; texte vide
-- 100:6 (p. 600) : mots inconnus : J, O, U, R, Ql, FRAP
-- 100:7 (p. 600) : numéro de verset non lu ; mots inconnus : l, c, e, I, t, n
-- 100:8 (p. 600) : numéro de verset non lu ; texte vide
-- 100:9 (p. 600) : numéro de verset non lu ; texte vide
-- 100:10 (p. 600) : numéro de verset non lu ; texte vide
-- 100:11 (p. 600) : numéro de verset non lu ; texte vide
-- 101:1 (p. 600) : numéro de verset non lu ; texte vide
-- 101:2 (p. 600) : numéro de verset non lu ; texte vide
-- 101:3 (p. 600) : numéro de verset non lu ; texte vide
-- 101:4 (p. 600) : numéro de verset non lu ; texte vide
-- 101:5 (p. 600) : numéro de verset non lu ; texte vide
-- 101:6 (p. 600) : numéro de verset non lu ; texte vide
-- 101:7 (p. 600) : numéro de verset non lu ; texte vide
-- 101:8 (p. 600) : numéro de verset non lu ; texte vide
-- 101:9 (p. 600) : numéro de verset non lu ; texte vide
-- 101:10 (p. 600) : numéro de verset non lu ; texte vide
-- 101:11 (p. 600) : numéro de verset non lu ; texte vide
-- 102:1 (p. 600) : numéro de verset non lu ; texte vide
-- 102:2 (p. 600) : numéro de verset non lu ; texte vide
-- 102:3 (p. 600) : numéro de verset non lu ; texte vide
-- 102:4 (p. 600) : numéro de verset non lu ; texte vide
-- 102:5 (p. 600) : numéro de verset non lu ; texte vide
-- 102:6 (p. 600) : numéro de verset non lu ; texte vide
-- 102:7 (p. 600) : numéro de verset non lu ; texte vide
-- 102:8 (p. 600) : numéro de verset non lu ; texte vide
-- 103:1 (p. 601) : mots inconnus : m, iséricorde
-- 103:3 (p. 601) : mots inconnus : L, E, S, C, LO, M
-- 104:2 (p. 601) : mots inconnus : complait
-- 104:5 (p. 601) : mots inconnus : s, e, m, iséricorde
-- 104:6 (p. 601) : numéro de verset non lu ; mots inconnus : N, a-t-il, d
-- 104:7 (p. 601) : numéro de verset non lu ; texte vide
-- 104:8 (p. 601) : numéro de verset non lu ; texte vide
-- 104:9 (p. 601) : numéro de verset non lu ; texte vide
-- 105:1 (p. 601) : numéro de verset non lu ; texte vide
-- 105:2 (p. 601) : numéro de verset non lu ; texte vide
-- 105:3 (p. 601) : numéro de verset non lu ; texte vide
-- 105:4 (p. 601) : numéro de verset non lu ; texte vide
-- 105:5 (p. 601) : numéro de verset non lu ; texte vide
-- 106:1 (p. 602) : mots inconnus : QjJ, RAYS, H, ITES, l08, qurayshites
-- 107:4 (p. 602) : numéro de verset non lu ; mots inconnus : s, m, iséricorde
-- 107:5 (p. 602) : numéro de verset non lu ; texte vide
-- 107:6 (p. 602) : numéro de verset non lu ; texte vide
-- 107:7 (p. 602) : numéro de verset non lu ; texte vide
-- 108:1 (p. 602) : numéro de verset non lu ; texte vide
-- 108:2 (p. 602) : numéro de verset non lu ; texte vide
-- 108:3 (p. 602) : numéro de verset non lu ; texte vide
-- 109:1 (p. 603) : mots inconnus : M, ÉCRÉANTS, I, l
-- 109:5 (p. 603) : mots inconnus : s, Qu'Abû, boiss
-- 109:6 (p. 603) : numéro de verset non lu ; mots inconnus : qurayshites, j:j, nnonçaient, i!i, d'Abû, Abû
-- 110:1 (p. 603) : numéro de verset non lu ; texte vide
-- 110:2 (p. 603) : numéro de verset non lu ; texte vide
-- 110:3 (p. 603) : numéro de verset non lu ; texte vide
-- 111:1 (p. 603) : numéro de verset non lu ; texte vide
-- 111:2 (p. 603) : numéro de verset non lu ; texte vide
-- 111:3 (p. 603) : numéro de verset non lu ; texte vide
-- 111:4 (p. 603) : numéro de verset non lu ; texte vide
-- 111:5 (p. 603) : numéro de verset non lu ; texte vide
-- 112:1 (p. 604) : mots inconnus : S, O, U
-- 112:2 (p. 604) : mots inconnus : V, E, RS, S, M, O
-- 112:4 (p. 604) : mots inconnus : S, O, U
-- 113:1 (p. 604) : mots inconnus : S, V, E, RS, M, O
-- 113:5 (p. 604) : numéro de verset non lu
-- 114:1 (p. 604) : numéro de verset non lu ; texte vide
-- 114:2 (p. 604) : numéro de verset non lu ; texte vide
-- 114:3 (p. 604) : numéro de verset non lu ; texte vide
-- 114:4 (p. 604) : numéro de verset non lu ; texte vide
-- 114:5 (p. 604) : numéro de verset non lu ; texte vide
-- 114:6 (p. 604) : numéro de verset non lu ; texte vide
+- 38:28 (p. 455) : « SÂD » : mot absent du dictionnaire ; autre lecture : « SAD »
+- 38:29 (p. 455) : « pascrééenvainlescieuxet » : mot absent du dictionnaire ; « la » : mots collés séparés (trois mots ou plus) : à vérifier ; « setrouveentreeux.Cette » : mot absent du dictionnaire
+- 38:33 (p. 455) : « trancherleurs » : mot absent du dictionnaire
+- 38:34 (p. 455) : « trône. » : deux lectures différentes : « trône. » / « trone. » ; « ilserepentit. » : mot absent du dictionnaire
+- 38:35 (p. 455) : « Pardonne-moiet » : mot absent du dictionnaire
+- 38:36 (p. 455) : « voulaité, » : mot absent du dictionnaire
+- 38:37 (p. 455) : « ainsi » : mots collés séparés (trois mots ou plus) : à vérifier
+- 38:39 (p. 455) : «  «Tels » : mot absent du dictionnaire
+- 38:41 (p. 455) : « m’aaffligé » : mot absent du dictionnaire
+- 38:42 (p. 455) : « Frappe » : mots collés séparés (trois mots ou plus) : à vérifier ; « »'° » : lettre isolée
+- 38:43 (p. 456) : « SÂD » : mot absent du dictionnaire
+- 38:48 (p. 456) : « Dhû-I-Kifl, » : mot absent du dictionnaire
+- 38:49 (p. 456) : « estunrappel.Lespieuxjouiront » : mot absent du dictionnaire ; « d’unexcellent » : mot absent du dictionnaire
+- 38:51 (p. 456) : « abondantset » : mot absent du dictionnaire
+- 38:56 (p. 456) : « sera » : mots collés séparés (trois mots ou plus) : à vérifier
+- 38:57 (p. 456) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « eaubouillanteet » : mot absent du dictionnaire ; « unliquide » : mot absent du dictionnaire
+- 38:58 (p. 456) : « etd’autrestourments » : mot absent du dictionnaire
+- 38:62 (p. 457) : « SAD » : mot absent du dictionnaire
+- 38:63 (p. 457) : « pasäles » : mot absent du dictionnaire
+- 38:64 (p. 457) : «  C’estainsi, » : mot absent du dictionnaire
+- 38:65 (p. 457) : texte vide
+- 38:71 (p. 457) : « [Mentionne]lorsque » : mot absent du dictionnaire ; « créer » : deux lectures différentes : « créer » / « Créer »
+- 38:72 (p. 457) : « etquandJe » : mot absent du dictionnaire ; « l’auraiharmonieu-sement » : mot absent du dictionnaire ; autre lecture : « l’auraiharmonieu- » ; « âmes“, » : deux lectures différentes : « âmes“, » / « amess#, »
+- 38:74 (p. 457) : « d’Iblîs » : mot absent du dictionnaire
+- 38:75 (p. 457) : « Iblis, » : mot absent du dictionnaire ; autre lecture : « Iblîs, »
+- 38:77 (p. 457) : « d’icil » : mot absent du dictionnaire
+- 38:79 (p. 457) : «  - » : lettre isolée ; « Accorde-moiun » : mot absent du dictionnaire ; « hommes]seront » : mot absent du dictionnaire
+- 38:86 (p. 458) : « etjen’yajouterien. » : mot absent du dictionnaire
+- 38:88 (p. 458) : « qu’1 » : chiffre collé à des lettres
+- 39:5 (p. 458) : « vérité.'° » : mot absent du dictionnaire
+- 39:6 (p. 459) : « Iltirason » : mot absent du dictionnaire ; « acréépourvoushuit » : mot absent du dictionnaire
+- 39:7 (p. 459) : « ferezretour, » : mot absent du dictionnaire
+- 39:9 (p. 459) : « à » : mots collés séparés (trois mots ou plus) : à vérifier ; « N’ » : lettre isolée
+- 39:15 (p. 460) : « que » : mots collés séparés (trois mots ou plus) : à vérifier
+- 39:17 (p. 460) : « Allahé, » : mot absent du dictionnaire
+- 39:21 (p. 460) : « différentesespèces » : mot absent du dictionnaire
+- 39:22 (p. 461) : « Celuidont » : mot absent du dictionnaire
+- 39:23 (p. 461) : « I] » : lettre isolée
+- 39:27 (p. 461) : « toutesformes » : mot absent du dictionnaire
+- 39:30 (p. 461) : « mourronteuxaussi. » : mot absent du dictionnaire
+- 39:35 (p. 462) : « effaceraleurs » : mot absent du dictionnaire
+- 39:36 (p. 462) : « égaren’apointde » : mot absent du dictionnaire
+- 39:38 (p. 462) : « Lui » : mots collés séparés (trois mots ou plus) : à vérifier ; « remettentceuxquiplacentleurconfiance.» » : mot absent du dictionnaire
+- 39:39 (p. 462) : « lamienne!Voussaurezbientôt » : mot absent du dictionnaire
+- 39:40 (p. 462) : « s’abattraun » : mot absent du dictionnaire ; « l[ici-bas], » : mot absent du dictionnaire ; autre lecture : « [ici-bas], » ; « subir » : mots collés séparés (trois mots ou plus) : à vérifier
+- 39:43 (p. 463) : « desintercesseurs » : mot absent du dictionnaire
+- 39:50 (p. 464) : « servitàrien, » : mot absent du dictionnaire
+- 39:53 (p. 464) : « quiavezcommis » : mot absent du dictionnaire
+- 39:54 (p. 464) : « sivement » : mot absent du dictionnaire
+- 39:55 (p. 464) : « nelepressentiez, » : mot absent du dictionnaire
+- 39:58 (p. 465) : « Ouqu’onnedise, » : mot absent du dictionnaire
+- 39:63 (p. 465) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 39:65 (p. 465) : « Allah!]Ilt’aété » : mot absent du dictionnaire ; autre lecture : « Allah!]lIlt'aété »
+- 39:73 (p. 466) : « avez » : mots collés séparés (trois mots ou plus) : à vérifier ; « terre]J"°,entrezau » : mot absent du dictionnaire ; autre lecture : « terre/'°,entrezau »
+- 39:75 (p. 467) : « 1[Les » : chiffre collé à des lettres ; « Hä, » : mot absent du dictionnaire ; autre lecture : « Hd, » ; « Mim. » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 40:1 (p. 467) : texte vide ; délimitation : numéro de verset non lu
+- 40:4 (p. 467) : « mécréantsdisputent » : mot absent du dictionnaire
+- 40:7 (p. 467) : « etimplorent » : mot absent du dictionnaire
+- 40:8 (p. 468) : « deceuxquiaurontété » : mot absent du dictionnaire
+- 40:15 (p. 468) : « delaRencontre. » : mot absent du dictionnaire
+- 40:19 (p. 469) : « connait » : mot absent du dictionnaire
+- 40:21 (p. 469) : « puissantsqu’euxet » : mot absent du dictionnaire ; « contreAllah. » : mot absent du dictionnaire
+- 40:22 (p. 469) : « fut » : mots collés séparés (trois mots ou plus) : à vérifier
+- 40:24 (p. 469) : « Hâmänet » : mot absent du dictionnaire
+- 40:26 (p. 470) : « Jecrainsqu’ilne » : mot absent du dictionnaire ; « fassechanger » : mot absent du dictionnaire
+- 40:29 (p. 470) : « s’ » : lettre isolée ; « vousindiquequelechoixqui » : mot absent du dictionnaire
+- 40:31 (p. 470) : « ‘Âd » : mot absent du dictionnaire ; « Thamûd, » : mot absent du dictionnaire
+- 40:33 (p. 470) : « d’] » : lettre isolée
+- 40:34 (p. 471) : « quitrans-gressent » : mot absent du dictionnaire
+- 40:36 (p. 471) : « Hâmän! » : mot absent du dictionnaire
+- 40:43 (p. 472) : « niici-bas » : mot absent du dictionnaire
+- 40:44 (p. 472) : « bientôt » : deux lectures différentes : « bientôt » / « bientot » ; « Allahs, » : mot absent du dictionnaire
+- 40:47 (p. 472) : « aujourd’huinoussoulager » : mot absent du dictionnaire
+- 40:48 (p. 472) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier
+- 40:54 (p. 473) : délimitation : numéro de verset non lu
+- 40:55 (p. 473) : texte vide ; délimitation : numéro de verset non lu
+- 40:56 (p. 473) : texte vide
+- 40:58 (p. 473) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 40:67 (p. 475) : « atteigniezvotre » : mot absent du dictionnaire ; « qu’aprèscela,vousdeveniezvieux » : mot absent du dictionnaire
+- 40:68 (p. 475) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 40:74 (p. 475) : « n’invoquionsrien, » : mot absent du dictionnaire ; « »C’estainsiqu’Allahégare » : mot absent du dictionnaire
+- 40:75 (p. 475) : « [Et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 40:76 (p. 475) : « Franchissezles » : mot absent du dictionnaire ; « oùvousdemeurerez » : mot absent du dictionnaire
+- 40:78 (p. 476) : « Nousnet’avonspas » : mot absent du dictionnaire ; « racontél’histoire. » : mot absent du dictionnaire ; « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « [apparait » : mot absent du dictionnaire
+- 40:82 (p. 476) : « d’au-cunsecours. » : mot absent du dictionnaire
+- 40:83 (p. 476) : « Lorsqueleurs » : mot absent du dictionnaire ; « posséder, » : deux lectures différentes : « posséder, » / « posséder*, »
+- 41:1 (p. 477) : « 1[Leslettres] » : chiffre collé à des lettres ; « Hä, » : mot absent du dictionnaire ; autre lecture : « Hü, » ; « Mim. » : mot absent du dictionnaire
+- 41:3 (p. 477) : « détaillés’, » : deux lectures différentes : « détaillés’, » / « détaillés?, » ; « en » : mots collés séparés (trois mots ou plus) : à vérifier
+- 41:4 (p. 477) : « [l'Enfer]. » : deux lectures différentes : « [l'Enfer]. » / « (l’Enfer|. »
+- 41:10 (p. 477) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 41:12 (p. 478) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 41:13 (p. 478) : « ‘Âd » : mot absent du dictionnaire ; « Thamüûd, » : mot absent du dictionnaire ; autre lecture : « Thamüd, »
+- 41:14 (p. 478) : « Ilauraïit » : mot absent du dictionnaire
+- 41:15 (p. 478) : texte vide
+- 41:16 (p. 478) : « ‘Âd, » : mot absent du dictionnaire
+- 41:18 (p. 478) : « Thamûd, » : mot absent du dictionnaire
+- 41:19 (p. 478) : « sauvâmesceuxd’entreeuxqui » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 41:20 (p. 478) : texte vide ; délimitation : numéro de verset non lu
+- 41:23 (p. 479) : « C’estcettemauvaiseopinion » : mot absent du dictionnaire
+- 41:24 (p. 479) : « l’Enferrestera » : mot absent du dictionnaire
+- 41:25 (p. 479) : « com-mettaientici-bas » : mot absent du dictionnaire
+- 41:27 (p. 479) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 41:38 (p. 480) : « !'° » : lettre isolée
+- 41:39 (p. 481) : « ParmiSessignesest » : mot absent du dictionnaire
+- 41:41 (p. 481) : « c’estunLivreinattaquable. » : mot absent du dictionnaire
+- 41:42 (p. 481) : « d'aucuneparti, » : mot absent du dictionnaire ; autre lecture : « d'aucunepart, »
+- 41:44 (p. 481) : « tropéloigné » : mot absent du dictionnaire ; « ce » : mots collés séparés (trois mots ou plus) : à vérifier
+- 41:45 (p. 481) : « Et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 41:47 (p. 482) : « sansqu’Ille » : mot absent du dictionnaire ; autre lecture : « sansqu’ille » ; « sache.[Mentionne] » : mot absent du dictionnaire
+- 41:49 (p. 482) : « si » : mots collés séparés (trois mots ou plus) : à vérifier
+- 41:53 (p. 482) : « eux-mêmess, » : mot absent du dictionnaire ; autre lecture : « eux-mêmess#, »
+- 42:1 (p. 483) : « 1[Leslettres] » : chiffre collé à des lettres ; « Hä. » : mot absent du dictionnaire ; autre lecture : « Ha. » ; « Mim. » : mot absent du dictionnaire
+- 42:2 (p. 483) : « ‘Ayn. » : mot absent du dictionnaire ; « Qàf. » : mot absent du dictionnaire ; autre lecture : « Of. »
+- 42:5 (p. 483) : « ‘ls » : mot absent du dictionnaire
+- 42:9 (p. 483) : « IlrendlavieauxmortsetIlestomnipotent. » : mot absent du dictionnaire
+- 42:11 (p. 484) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 42:13 (p. 484) : « d'Allah]. » : deux lectures différentes : « d'Allah]. » / « d’Allah|. »
+- 42:15 (p. 484) : « Jecrois » : mot absent du dictionnaire ; « controverseentre » : mot absent du dictionnaire ; « rassembleratous » : mot absent du dictionnaire
+- 42:16 (p. 485) : « Ilsencourent » : mot absent du dictionnaire ; autre lecture : « IIsencourent »
+- 42:19 (p. 485) : « quill » : mot absent du dictionnaire
+- 42:20 (p. 485) : « il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 42:22 (p. 485) : « On » : mots collés séparés (trois mots ou plus) : à vérifier
+- 42:32 (p. 487) : « ParmiSes » : mot absent du dictionnaire
+- 42:36 (p. 487) : « placentleur » : mot absent du dictionnaire
+- 42:37 (p. 487) : « ceuxquiévitent » : mot absent du dictionnaire ; « dans]les » : mot absent du dictionnaire
+- 42:38 (p. 487) : « seconsultent » : mot absent du dictionnaire
+- 42:40 (p. 487) : « sarétribution » : mot absent du dictionnaire
+- 42:47 (p. 488) : « l’ » : lettre isolée ; « nicache. » : mot absent du dictionnaire
+- 42:51 (p. 488) : « QuandAllah » : mot absent du dictionnaire ; « (&yi, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-hibah) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- 43:1 (p. 489) : « Hä. » : mot absent du dictionnaire ; « Mim. » : mot absent du dictionnaire
+- 43:9 (p. 489) : « Qui » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- 43:10 (p. 489) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 43:13 (p. 490) : « afinque,une » : mot absent du dictionnaire ; « àCeluiqui » : mot absent du dictionnaire
+- 43:16 (p. 490) : « l’ » : lettre isolée
+- 43:20 (p. 490) : « Miséricordieuxl’avaitvoulu,nous » : mot absent du dictionnaire
+- 43:21 (p. 490) : « auquelils » : mot absent du dictionnaire
+- 43:30 (p. 491) : « nous » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 43:31 (p. 491) : « hommeillustre » : mot absent du dictionnaire
+- 43:33 (p. 491) : « [mécréante/, » : mot absent du dictionnaire ; autre lecture : « [mécréante/7, »
+- 43:38 (p. 492) : « seule-mentilexistaitentre » : mot absent du dictionnaire ; « séparel’Orient » : mot absent du dictionnaire ; « compagnon([tues]!» » : mot absent du dictionnaire ; autre lecture : « compagnon/[tues]!» »
+- 43:41 (p. 492) : « vengeronsd’eux, » : mot absent du dictionnaire
+- 43:42 (p. 492) : « Nous » : deux lectures différentes : « Nous » / « Nouste »
+- 43:46 (p. 492) : « Nous » : mots collés séparés (trois mots ou plus) : à vérifier
+- 43:51 (p. 493) : « m’ap-partient-il » : mot absent du dictionnaire ; autre lecture : « m'ap- »
+- 43:53 (p. 493) : « [S’ » : lettre isolée ; « pasétéparé » : mot absent du dictionnaire ; « oun’est-ilvenu » : mot absent du dictionnaire
+- 43:54 (p. 493) : « ilétourdit » : mot absent du dictionnaire
+- 43:55 (p. 493) : « Ayantprovoqué » : mot absent du dictionnaire ; « noyâmestous. » : mot absent du dictionnaire
+- 43:56 (p. 493) : « fimes » : mot absent du dictionnaire
+- 43:57 (p. 493) : « Lorsquele » : mot absent du dictionnaire
+- 43:69 (p. 494) : « prescriptions], » : deux lectures différentes : « prescriptions], » / « prescriptions]J4, »
+- 43:77 (p. 495) : « Mâlik! » : mot absent du dictionnaire
+- 43:79 (p. 495) : « ao » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 43:80 (p. 495) : texte vide ; délimitation : numéro de verset non lu
+- 43:81 (p. 495) : « adorer!» » : deux lectures différentes : « adorer!» » / « l’adorer!» »
+- 43:83 (p. 495) : «  Laïisse-les » : mot absent du dictionnaire ; autre lecture : « Laisse-les »
+- 44:1 (p. 496) : « Hä. » : mot absent du dictionnaire ; « Mim. » : mot absent du dictionnaire
+- 44:9 (p. 496) : « ets’amusent. » : mot absent du dictionnaire
+- 44:11 (p. 496) : « quicouvrirales » : mot absent du dictionnaire ; « alors]:«Voiciun » : mot absent du dictionnaire
+- 44:15 (p. 496) : « Nousdissipions » : mot absent du dictionnaire
+- 44:18 (p. 496) : « [etleurdit]:«Livrez-moiles » : mot absent du dictionnaire ; autre lecture : « Letleurdit]:«Livrez-moiles »
+- 44:22 (p. 497) : « disant]:«1Ils » : chiffre collé à des lettres
+- 44:28 (p. 497) : « fimes » : mot absent du dictionnaire
+- 44:30 (p. 497) : « avilissanté, » : mot absent du dictionnaire ; autre lecture : « avilissant#, »
+- 44:31 (p. 497) : « Pharaon » : mots collés séparés (trois mots ou plus) : à vérifier
+- 44:37 (p. 497) : «  Sont-ilsmeilleursque » : mot absent du dictionnaire ; « Tubba » : mot absent du dictionnaire
+- 44:38 (p. 497) : « laterreettoutcequiestentreeux » : mot absent du dictionnaire
+- 44:40 (p. 498) : « Jugement » : deux lectures différentes : « Jugement » / « uJugement » ; « 41Lejouroünulnepourra » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 44:41 (p. 498) : texte vide ; délimitation : numéro de verset non lu
+- 44:42 (p. 498) : « miséricorde’, » : deux lectures différentes : « miséricorde’, » / « miséricorde?, » ; « carIlest » : mot absent du dictionnaire
+- 44:43 (p. 498) : « Zaqqûm » : mot absent du dictionnaire
+- 44:44 (p. 498) : «  serala » : mot absent du dictionnaire
+- 44:45 (p. 498) : « fusioné, » : mot absent du dictionnaire
+- 44:47 (p. 498) : texte vide
+- 44:48 (p. 498) : « trainez-le » : mot absent du dictionnaire
+- 44:49 (p. 498) : « l’eaubouillante. » : mot absent du dictionnaire ; « lenoble!s» » : mot absent du dictionnaire
+- 44:51 (p. 498) : « malé, » : mot absent du dictionnaire ; autre lecture : « malf, »
+- 44:59 (p. 498) : « attendent.'° » : mot absent du dictionnaire
+- 45:1 (p. 499) : « Hä. » : mot absent du dictionnaire ; « Mim. » : mot absent du dictionnaire
+- 45:8 (p. 499) : « entendus.Annonce-luiun » : mot absent du dictionnaire
+- 45:10 (p. 499) : « Géhennelesattend. » : mot absent du dictionnaire
+- 45:14 (p. 500) : « en » : mots collés séparés (trois mots ou plus) : à vérifier ; « qu’Illes » : mot absent du dictionnaire
+- 45:17 (p. 500) : « .Ils » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 45:20 (p. 500) : « [CeCoran]permet » : mot absent du dictionnaire
+- 45:25 (p. 501) : « clairsleur » : mot absent du dictionnaire
+- 45:26 (p. 501) : « laRésurrection, » : mot absent du dictionnaire
+- 45:27 (p. 501) : « [apparaitra » : mot absent du dictionnaire
+- 45:32 (p. 501) : « Lorsqu'ilétait » : mot absent du dictionnaire ; « sujet]que » : mot absent du dictionnaire
+- 45:33 (p. 502) : « qu’Is » : mot absent du dictionnaire ; autre lecture : « qu’ils » ; « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 45:34 (p. 502) : « On » : mots collés séparés (trois mots ou plus) : à vérifier
+- 46:1 (p. 502) : « Hä. » : mot absent du dictionnaire ; « Mim. » : mot absent du dictionnaire
+- 46:2 (p. 502) : « d’Allah,leTout-Puissant, » : mot absent du dictionnaire
+- 46:8 (p. 503) : « connait » : mot absent du dictionnaire
+- 46:11 (p. 503) : « n’ » : lettre isolée
+- 46:15 (p. 504) : « mère » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- 46:19 (p. 504) : « d’euxoccuperaun » : mot absent du dictionnaire ; « lesrétribue » : mot absent du dictionnaire ; « ne » : mots collés séparés (trois mots ou plus) : à vérifier
+- 46:20 (p. 504) : « jouroù » : mot absent du dictionnaire ; « [il » : mots collés séparés (trois mots ou plus) : à vérifier ; « de » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- 46:21 (p. 505) : « ‘Âd, » : mot absent du dictionnaire ; « Al-Ahqâf » : mot absent du dictionnaire
+- 46:23 (p. 505) : « a:connaissance » : mot absent du dictionnaire
+- 46:26 (p. 505) : « reniaientles » : mot absent du dictionnaire
+- 46:27 (p. 505) : « vous, » : deux lectures différentes : « vous, » / « vous“, »
+- 46:29 (p. 506) : « dirigeàmes » : mot absent du dictionnaire ; « vers » : mots collés séparés (trois mots ou plus) : à vérifier ; « Lorsqu'ilsassistèrent » : mot absent du dictionnaire ; « salecture]ils » : mot absent du dictionnaire
+- 46:33 (p. 506) : « acréésans » : mot absent du dictionnaire
+- 47:3 (p. 507) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 47:4 (p. 507) : « rançon.Ilenest » : mot absent du dictionnaire ; « triompheraïit » : mot absent du dictionnaire ; « I] » : lettre isolée
+- 47:7 (p. 507) : « d’] » : lettre isolée
+- 47:15 (p. 508) : « delaitau » : mot absent du dictionnaire ; « serontabreuvés » : mot absent du dictionnaire
+- 47:19 (p. 508) : « qu’Allahs, » : mot absent du dictionnaire
+- 47:20 (p. 509) : « peurde]lamort. » : mot absent du dictionnaire
+- 47:22 (p. 509) : « Sivousvousdétournez » : mot absent du dictionnaire
+- 47:29 (p. 509) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier
+- 47:30 (p. 510) : « reconnaitre » : mot absent du dictionnaire
+- 47:31 (p. 510) : « quiendurent, » : mot absent du dictionnaire
+- 47:34 (p. 510) : « pardonnerajamais. » : mot absent du dictionnaire
+- 47:38 (p. 510) : « avares.Quiconque » : mot absent du dictionnaire
+- 48:5 (p. 511) : « unimmensesuccès. » : mot absent du dictionnaire
+- 48:6 (p. 511) : « [I] » : lettre isolée ; « accordécette » : mot absent du dictionnaire
+- 48:8 (p. 511) : « lerévériezet » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 48:9 (p. 511) : texte vide ; délimitation : numéro de verset non lu
+- 48:10 (p. 512) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier ; « LaMain » : mot absent du dictionnaire ; « d’Allahest » : mot absent du dictionnaire ; « propredétriment.Quiconque » : mot absent du dictionnaire ; « I] » : lettre isolée
+- 48:12 (p. 512) : « aenjolivé » : mot absent du dictionnaire
+- 48:15 (p. 512) : « Jamaïs » : mot absent du dictionnaire ; « d’Al-Hudaybiyah]! » : mot absent du dictionnaire
+- 48:16 (p. 513) : « infligeraun » : mot absent du dictionnaire
+- 48:20 (p. 513) : « ahâté » : mot absent du dictionnaire
+- 48:22 (p. 513) : « nisecours. » : mot absent du dictionnaire
+- 48:24 (p. 514) : « vousatteindre, » : mot absent du dictionnaire
+- 48:25 (p. 514) : « Nousaurionsinfligé » : mot absent du dictionnaire
+- 48:26 (p. 514) : « piété, » : deux lectures différentes : « piété, » / « piétés, »
+- 48:27 (p. 514) : « veuts, » : mot absent du dictionnaire ; autre lecture : « veut, »
+- 49:1 (p. 515) : « signedistinctif » : mot absent du dictionnaire ; « Ô » : mots collés séparés (trois mots ou plus) : à vérifier
+- 49:11 (p. 516) : « sontpeut-êtremeilleures » : mot absent du dictionnaire ; « !° » : lettre isolée
+- 49:12 (p. 517) : « nemédisez » : mot absent du dictionnaire
+- 49:14 (p. 517) : « lèsera » : mot absent du dictionnaire
+- 49:17 (p. 517) : « l’ » : lettre isolée
+- 50:1 (p. 518) : « m'séricorde » : mot absent du dictionnaire ; « 1[Lalettre]Qäf. » : chiffre collé à des lettres ; « leCoranglorieux! » : mot absent du dictionnaire
+- 50:8 (p. 518) : « 3Nous » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 50:9 (p. 518) : texte vide ; délimitation : numéro de verset non lu
+- 50:11 (p. 518) : « cetteeau, » : mot absent du dictionnaire
+- 50:12 (p. 518) : « Thamûd » : mot absent du dictionnaire ; « démenti[leurs » : mot absent du dictionnaire ; autre lecture : « démenti{leurs »
+- 50:13 (p. 518) : « ‘Âd, » : mot absent du dictionnaire ; « contribules » : mot absent du dictionnaire
+- 50:14 (p. 518) : « d’Al-Aykah » : mot absent du dictionnaire ; « Tubba‘. » : mot absent du dictionnaire
+- 50:16 (p. 519) : « so » : mot absent du dictionnaire ; « QÂF » : mot absent du dictionnaire ; « l’ » : lettre isolée
+- 50:20 (p. 519) : «  [Puis, » : mot absent du dictionnaire
+- 50:23 (p. 519) : « j’aiconsignélesticiprésent.» » : mot absent du dictionnaire ; autre lecture : « j’aiconsigné]esticiprésent.» »
+- 50:28 (p. 519) : « auparavant! » : deux lectures différentes : « auparavant! » / « auparavant!+ »
+- 50:29 (p. 519) : « nelèse » : mot absent du dictionnaire ; « serviteurs.» » : deux lectures différentes : « serviteurs.» » / « serviteurs.»5 »
+- 50:30 (p. 519) : « répon-dra: » : mot absent du dictionnaire ; « «Enest-ilencore?» » : mot absent du dictionnaire
+- 50:34 (p. 519) : « l'éternité!» » : deux lectures différentes : « l'éternité!» » / « l'éternité|!» »
+- 50:36 (p. 520) : « [lorsqu’1les » : chiffre collé à des lettres
+- 50:37 (p. 520) : « Ilyalàuneexhortation » : mot absent du dictionnaire
+- 50:42 (p. 520) : « Lejouroùilsentendront » : mot absent du dictionnaire
+- 51:3 (p. 520) : « Parlles » : mot absent du dictionnaire ; autre lecture : « Pariles »
+- 51:4 (p. 520) : « Par[les » : mot absent du dictionnaire ; « quidistribuent » : mot absent du dictionnaire
+- 51:7 (p. 521) : « Par » : mots collés séparés (trois mots ou plus) : à vérifier
+- 51:17 (p. 521) : « ilsdormaientpeulanuit, » : mot absent du dictionnaire
+- 51:25 (p. 521) : « vouss, » : mot absent du dictionnaire ; autre lecture : « vous, »
+- 51:26 (p. 521) : « veaugras. » : mot absent du dictionnaire
+- 51:27 (p. 521) : texte vide
+- 51:28 (p. 521) : « Ill’approcha » : mot absent du dictionnaire
+- 51:34 (p. 522) : « portantune » : mot absent du dictionnaire
+- 51:35 (p. 522) : « quil’habitaient, » : mot absent du dictionnaire
+- 51:41 (p. 522) : « ‘Âd, » : mot absent du dictionnaire
+- 51:43 (p. 522) : « Thamûd, » : mot absent du dictionnaire ; « biens]pouruntemps!» » : mot absent du dictionnaire
+- 51:45 (p. 522) : « purentnis’en » : mot absent du dictionnaire
+- 51:47 (p. 522) : « Nousl’avonsétendu. » : mot absent du dictionnaire
+- 51:51 (p. 522) : « N’adoptezaucune » : mot absent du dictionnaire ; « chaquepierre » : mot absent du dictionnaire ; « 5s. » : chiffre collé à des lettres
+- 51:52 (p. 523) : « qu’ls » : mot absent du dictionnaire ; autre lecture : « qu’ils »
+- 51:58 (p. 523) : « forceinébranlable. » : mot absent du dictionnaire
+- 52:10 (p. 523) : « mettronten » : mot absent du dictionnaire
+- 52:11 (p. 523) : « dénégateurs » : mot absent du dictionnaire
+- 52:12 (p. 523) : « discoursfrivoles. » : mot absent du dictionnaire
+- 52:17 (p. 524) : « [obtiendront]la » : mot absent du dictionnaire
+- 52:23 (p. 524) : « quin’engendrera » : mot absent du dictionnaire
+- 52:25 (p. 524) : « Setournant » : mot absent du dictionnaire
+- 52:26 (p. 524) : « desnôtres » : mot absent du dictionnaire
+- 52:27 (p. 524) : « ventbrûlant » : mot absent du dictionnaire
+- 52:32 (p. 525) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 52:35 (p. 525) : texte vide
+- 52:36 (p. 525) : « sont-ilsleurs » : mot absent du dictionnaire
+- 52:37 (p. 525) : «  Ont-ilscréé » : mot absent du dictionnaire ; « plutôt » : deux lectures différentes : « plutôt » / « plutôtaucune » ; « aucune » : deux lectures différentes : « aucune » / « plutôtaucune »
+- 52:38 (p. 525) : « Détiennent-ilsles » : mot absent du dictionnaire ; « ousont-ilseuxles » : mot absent du dictionnaire
+- 52:41 (p. 525) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier
+- 52:47 (p. 525) : « lesavent » : mot absent du dictionnaire
+- 52:48 (p. 525) : « lorsquetutelèves » : mot absent du dictionnaire
+- 53:2 (p. 526) : « Votrecompagnonnes’est » : mot absent du dictionnaire
+- 53:6 (p. 526) : « appa-rence‘, » : mot absent du dictionnaire
+- 53:7 (p. 526) : « alorsqu’ilsetrouvait » : mot absent du dictionnaire ; « àl’horizon. » : mot absent du dictionnaire
+- 53:8 (p. 526) : « Puis,ils’approchaet » : mot absent du dictionnaire
+- 53:9 (p. 526) : « arcs, » : deux lectures différentes : « arcs, » / « arcs’, »
+- 53:12 (p. 526) : « cequ’ilavu? » : mot absent du dictionnaire
+- 53:13 (p. 526) : « !]1l » : chiffre collé à des lettres
+- 53:14 (p. 526) : « limite‘, » : mot absent du dictionnaire
+- 53:16 (p. 526) : « d’unechose[d’une » : mot absent du dictionnaire ; autre lecture : « d’unechose{d’une »
+- 53:19 (p. 526) : « al-lâtet » : mot absent du dictionnaire ; « al-‘uzzä, » : mot absent du dictionnaire ; autre lecture : « al-‘uzza, »
+- 53:20 (p. 526) : « manût, » : mot absent du dictionnaire
+- 53:29 (p. 527) : « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- 53:30 (p. 527) : « Voilà » : mots collés séparés (trois mots ou plus) : à vérifier
+- 53:36 (p. 527) : « contenaïient » : mot absent du dictionnaire ; autre lecture : « contenaient »
+- 53:47 (p. 528) : « ‘ncombe,; » : mot absent du dictionnaire ; autre lecture : « incombe; »
+- 53:50 (p. 528) : « anéantil’ancien » : mot absent du dictionnaire ; « de‘Âd, » : mot absent du dictionnaire
+- 53:51 (p. 528) : « Thamûd, » : mot absent du dictionnaire ; autre lecture : « Thamüd, »
+- 54:2 (p. 528) : « l°» » : mot absent du dictionnaire
+- 54:3 (p. 528) : « démentent » : deux lectures différentes : « démentent » / « Ilsdémentent »
+- 54:6 (p. 528) : « Isräfil] » : mot absent du dictionnaire ; autre lecture : « Israfil] »
+- 54:12 (p. 529) : « fimes » : mot absent du dictionnaire ; « parts.Leseauxse » : mot absent du dictionnaire ; « unordreprédestiné. » : mot absent du dictionnaire
+- 54:18 (p. 529) : « ‘Âd » : mot absent du dictionnaire
+- 54:23 (p. 529) : « Thamûd » : mot absent du dictionnaire ; autre lecture : « Thamüd »
+- 54:24 (p. 529) : « «Allons-noussuivreun » : mot absent du dictionnaire ; « Nousserions » : mot absent du dictionnaire
+- 54:25 (p. 529) : « luiaurait-elle » : mot absent du dictionnaire
+- 54:27 (p. 529) : « Sâlih] » : mot absent du dictionnaire
+- 54:29 (p. 530) : « prompte-mentetl’abattit. » : mot absent du dictionnaire
+- 54:32 (p. 530) : « [ParAllah!] » : mot absent du dictionnaire ; « pour » : mots collés séparés (trois mots ou plus) : à vérifier
+- 54:36 (p. 530) : « Allah!]1Il » : chiffre collé à des lettres
+- 54:37 (p. 530) : « Allah!]1Ils » : chiffre collé à des lettres ; « dîmes]:«Goûtez » : mot absent du dictionnaire
+- 54:44 (p. 530) : « | » : lettre isolée ; « et » : mots collés séparés (trois mots ou plus) : à vérifier ; délimitation : numéro de verset non lu
+- 54:45 (p. 530) : texte vide ; délimitation : numéro de verset non lu
+- 54:47 (p. 530) : « Ceux » : mots collés séparés (trois mots ou plus) : à vérifier ; « péchés]sontdans » : mot absent du dictionnaire
+- 54:51 (p. 531) : « pour » : mots collés séparés (trois mots ou plus) : à vérifier
+- 54:55 (p. 531) : « règnera » : mot absent du dictionnaire
+- 55:2 (p. 531) : « serviteurs], » : deux lectures différentes : « serviteurs], » / « serviteurs}, »
+- 55:4 (p. 531) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 55:10 (p. 531) : « à » : mots collés séparés (trois mots ou plus) : à vérifier
+- 55:11 (p. 531) : « Onytrouvedesfruits, » : mot absent du dictionnaire ; « fruitsenveloppés » : mot absent du dictionnaire ; « despathes, » : mot absent du dictionnaire
+- 55:12 (p. 531) : « feuillusodorants » : mot absent du dictionnaire
+- 55:13 (p. 531) : « devotreSeigneurnierez-vous? » : mot absent du dictionnaire
+- 55:17 (p. 531) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier
+- 55:21 (p. 532) : « devotreSeigneurnierez-vous? » : mot absent du dictionnaire
+- 55:26 (p. 532) : « terre » : deux lectures différentes : « terre » / « surterre »
+- 55:27 (p. 532) : « seuldemeurerale » : mot absent du dictionnaire ; « detonSeigneur, » : mot absent du dictionnaire
+- 55:29 (p. 532) : « seréalise. » : mot absent du dictionnaire
+- 55:30 (p. 532) : «  Quelbienfait » : mot absent du dictionnaire
+- 55:31 (p. 532) : « [sur » : mots collés séparés (trois mots ou plus) : à vérifier
+- 55:37 (p. 532) : « fusion.'° » : mot absent du dictionnaire
+- 55:46 (p. 533) : « y » : mots collés séparés (trois mots ou plus) : à vérifier
+- 55:48 (p. 533) : délimitation : numéro de verset non lu
+- 55:49 (p. 533) : texte vide ; délimitation : numéro de verset non lu
+- 55:52 (p. 533) : « chaquefruit. » : mot absent du dictionnaire
+- 55:56 (p. 533) : « ytrouveront » : mot absent du dictionnaire ; « chastef, » : mot absent du dictionnaire
+- 55:58 (p. 533) : « àlaperle. » : mot absent du dictionnaire
+- 55:59 (p. 533) : « devotreSeigneurnierez-vous? » : mot absent du dictionnaire
+- 55:68 (p. 533) : délimitation : numéro de verset non lu
+- 55:69 (p. 533) : texte vide ; délimitation : numéro de verset non lu
+- 55:74 (p. 534) : texte vide
+- 55:75 (p. 534) : « oudj » : mot absent du dictionnaire ; « nnneles » : mot absent du dictionnaire
+- 56:1 (p. 534) : « méluctable » : mot absent du dictionnaire ; autre lecture : « Inéluctable »
+- 56:3 (p. 534) : « abaïissera » : mot absent du dictionnaire
+- 56:8 (p. 534) : « —;sles » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 56:9 (p. 534) : texte vide ; délimitation : numéro de verset non lu
+- 56:10 (p. 534) : « etceuxquis’empressaient » : mot absent du dictionnaire ; « Paradis].'° » : mot absent du dictionnaire
+- 56:13 (p. 534) : « premiers[de » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 56:14 (p. 534) : texte vide ; délimitation : numéro de verset non lu
+- 56:19 (p. 535) : « niivresse. » : mot absent du dictionnaire
+- 56:22 (p. 535) : « deshouris » : mot absent du dictionnaire ; « grandsyeux, » : mot absent du dictionnaire
+- 56:25 (p. 535) : « vilénie, » : mot absent du dictionnaire
+- 56:30 (p. 535) : « [ls » : mot absent du dictionnaire
+- 56:31 (p. 535) : « d’uneeauintarissable, » : mot absent du dictionnaire
+- 56:33 (p. 535) : « manquantsniinterdits » : mot absent du dictionnaire
+- 56:37 (p. 535) : « d’uneégale » : mot absent du dictionnaire
+- 56:44 (p. 535) : « nibienfaisante. » : mot absent du dictionnaire
+- 56:52 (p. 536) : « Zaqqûm. » : mot absent du dictionnaire ; autre lecture : « Zaqqüm'. »
+- 56:53 (p. 536) : « Vousvousenemplirezle » : mot absent du dictionnaire
+- 56:64 (p. 536) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « faisons » : deux lectures différentes : « faisons » / « quilafaisons »
+- 56:65 (p. 536) : texte vide
+- 56:67 (p. 536) : « «Noussommesruinés! » : mot absent du dictionnaire
+- 56:76 (p. 536) : « zaqqama) » : mot absent du dictionnaire ; « [Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] » ; « As-Suddfi » : mot absent du dictionnaire ; autre lecture : « As-Suddi » ; « al-hîm) » : mot absent du dictionnaire ; « «/J’ai » : mot absent du dictionnaire ; autre lecture : « «/J’al » ; « As-Sahîhah » : mot absent du dictionnaire ; autre lecture : « As-Sahïhah » ; « révèreraient » : mot absent du dictionnaire
+- 56:77 (p. 537) : délimitation : numéro de verset non lu
+- 56:78 (p. 537) : texte vide ; délimitation : numéro de verset non lu
+- 56:79 (p. 537) : texte vide ; délimitation : numéro de verset non lu
+- 56:81 (p. 537) : « [faceauxgens]s? » : mot absent du dictionnaire ; autre lecture : « [faceauxgens]:? »
+- 56:83 (p. 537) : « lagorge » : mot absent du dictionnaire
+- 56:89 (p. 537) : « annoncent]miséricorde » : mot absent du dictionnaire ; « leJardin » : mot absent du dictionnaire
+- 56:96 (p. 537) : « | » : lettre isolée
+- 57:2 (p. 537) : « etIlest » : mot absent du dictionnaire
+- 57:4 (p. 538) : « du » : mots collés séparés (trois mots ou plus) : à vérifier
+- 57:7 (p. 538) : « votre]foienAllahet » : mot absent du dictionnaire ; « l’obéissance » : deux lectures différentes : « l’obéissance » / « l’'obéissance »
+- 57:8 (p. 538) : « votreSeigneur » : mot absent du dictionnaire
+- 57:10 (p. 538) : « connait » : mot absent du dictionnaire
+- 57:11 (p. 538) : « Allah » : mots collés séparés (trois mots ou plus) : à vérifier ; « Yahyâ » : mot absent du dictionnaire ; autre lecture : « Yahyà » ; « Ziyäd » : mot absent du dictionnaire ; autre lecture : « Ziyad » ; « Al-Farâ']:«(,+l51, » : chiffre collé à des lettres ; « ad-dhôhir) » : mot absent du dictionnaire ; « al-bâtin) » : mot absent du dictionnaire ; « Jarir » : mot absent du dictionnaire
+- 57:13 (p. 539) : « ([Mentionnel] » : mot absent du dictionnaire ; « l'Enfer]. » : deux lectures différentes : « l'Enfer]. » / « l’Enfer|. »
+- 57:15 (p. 539) : « méritezle » : mot absent du dictionnaire
+- 57:20 (p. 540) : « d’ici-basn’est » : mot absent du dictionnaire
+- 57:27 (p. 541) : « mmonachisme » : mot absent du dictionnaire ; autre lecture : « monachisme »
+- 58:1 (p. 542) : « Allahentendetvoittout. » : mot absent du dictionnaire
+- 58:2 (p. 542) : « quis’nterdisent » : mot absent du dictionnaire ; autre lecture : « quis’interdisent »
+- 58:3 (p. 542) : « quis’interdisent » : mot absent du dictionnaire ; « decette » : mot absent du dictionnaire ; « connait » : mot absent du dictionnaire
+- 58:4 (p. 542) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 58:5 (p. 542) : « Allah » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- 58:6 (p. 542) : « [Mentionne]le » : mot absent du dictionnaire ; autre lecture : « [Mentionnelle »
+- 58:7 (p. 543) : « quiestdanslescieuxet » : mot absent du dictionnaire ; « nientrecinq, » : mot absent du dictionnaire ; « qu’Ilnesoitlesixième.Qu’ils » : mot absent du dictionnaire ; autre lecture : « qu'Ilnesoitlesixième.Qur'ils »
+- 58:8 (p. 543) : « ona » : mot absent du dictionnaire ; autre lecture : « on » ; « Etlorsqu’ils » : mot absent du dictionnaire
+- 58:11 (p. 543) : « ménageraune » : mot absent du dictionnaire
+- 58:15 (p. 544) : « châtiment.Combienest » : mot absent du dictionnaire
+- 58:17 (p. 544) : « Nileursbiensnileursenfantsne » : mot absent du dictionnaire
+- 58:22 (p. 545) : « Tuneverras » : mot absent du dictionnaire ; « [réellement]en » : mot absent du dictionnaire ; « fussent-'ls » : mot absent du dictionnaire ; autre lecture : « fussent-ils »
+- 59:1 (p. 545) : « d’Allahÿ, » : mot absent du dictionnaire ; autre lecture : « d'Allah, »
+- 59:2 (p. 545) : « pas » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « protègeraient » : mot absent du dictionnaire
+- 59:3 (p. 545) : « SiAllah » : mot absent du dictionnaire ; « Iles » : mot absent du dictionnaire ; autre lecture : « Illes »
+- 59:8 (p. 546) : « d’] » : lettre isolée
+- 59:9 (p. 546) : « laterre[d’islam]etancrés » : mot absent du dictionnaire ; « la » : mots collés séparés (trois mots ou plus) : à vérifier ; « Ilsaimentceux » : mot absent du dictionnaire ; « émigrentverseux, » : mot absent du dictionnaire ; « quiontémigré/?, » : mot absent du dictionnaire
+- 59:11 (p. 547) : « secourrons.»Allahatteste » : mot absent du dictionnaire
+- 59:12 (p. 547) : « S’ » : lettre isolée
+- 59:14 (p. 547) : « vouscombattrontque » : mot absent du dictionnaire ; « L’inimitiéquiexisteentre » : mot absent du dictionnaire
+- 59:16 (p. 547) : « lorsqu’ildit » : mot absent du dictionnaire ; autre lecture : « lorsqu'’ildit »
+- 59:19 (p. 548) : « commeceux » : mot absent du dictionnaire
+- 59:22 (p. 548) : « connait » : mot absent du dictionnaire
+- 59:23 (p. 548) : « chose/J, » : mot absent du dictionnaire ; autre lecture : « chose/7, » ; « créatures]J5, » : chiffre collé à des lettres
+- 59:24 (p. 548) : « | » : lettre isolée
+- 60:3 (p. 549) : « d'Allah]. » : deux lectures différentes : « d'Allah]. » / « d’Allah|. »
+- 60:6 (p. 550) : « dernier.Quiconque » : mot absent du dictionnaire
+- 60:10 (p. 550) : « connait » : mot absent du dictionnaire
+- 60:12 (p. 551) : « ordonnes]|, » : mot absent du dictionnaire ; autre lecture : « ordonnesl}, » ; délimitation : numéro de verset non lu
+- 60:13 (p. 551) : texte vide ; délimitation : numéro de verset non lu
+- 61:1 (p. 551) : « mplore » : mot absent du dictionnaire ; « dans » : mots collés séparés (trois mots ou plus) : à vérifier ; « Allah.C’est » : mot absent du dictionnaire
+- 61:6 (p. 552) : « vous,confirmant » : mot absent du dictionnaire
+- 61:8 (p. 552) : « de]leurbouche,maisAllah » : mot absent du dictionnaire
+- 61:12 (p. 552) : « vousferaentrer » : mot absent du dictionnaire
+- 61:14 (p. 552) : « lareligion]d’Allah, » : mot absent du dictionnaire ; « comme » : deux lectures différentes : « comme » / « COIMIMME » ; « soutenules » : mot absent du dictionnaire
+- 62:2 (p. 553) : « aenvoyéauxillettrés » : mot absent du dictionnaire ; « Sagesses, » : deux lectures différentes : « Sagesses, » / « Sagesse#, »
+- 62:4 (p. 553) : « quil » : mot absent du dictionnaire
+- 62:9 (p. 554) : « vous » : deux lectures différentes : « vous » / « VOUS »
+- 63:1 (p. 554) : « ‘ls » : mot absent du dictionnaire ; « prononcertonsermon]. » : mot absent du dictionnaire ; « hypocrites » : mots collés séparés (trois mots ou plus) : à vérifier
+- 63:2 (p. 554) : « leurs » : mots collés séparés (trois mots ou plus) : à vérifier
+- 63:7 (p. 555) : « qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 64:2 (p. 556) : « d’ » : lettre isolée ; « connaît » : deux lectures différentes : « connaît » / « connait »
+- 64:8 (p. 556) : « s » : lettre isolée ; « effacerases » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 64:9 (p. 556) : texte vide ; délimitation : numéro de verset non lu
+- 64:16 (p. 557) : « l’ici-bas » : deux lectures différentes : « l’ici-bas » / « [ici-bas »
+- 64:17 (p. 557) : « Sivousaccordez » : mot absent du dictionnaire
+- 65:1 (p. 558) : « qu’elles-mêmesne » : mot absent du dictionnaire ; « vieconjugale]? » : mot absent du dictionnaire
+- 65:3 (p. 558) : « I] » : lettre isolée
+- 65:4 (p. 558) : « prendrafin » : mot absent du dictionnaire ; « accouchement.CeluiquicraintAllah,Illui » : mot absent du dictionnaire ; autre lecture : « accouchement.CeluiquicraintAllah,lllui » ; « facilitetoute » : mot absent du dictionnaire
+- 65:5 (p. 558) : « l’ordred’Allah » : mot absent du dictionnaire
+- 66:1 (p. 560) : « qu’Allaht’a » : mot absent du dictionnaire
+- 66:2 (p. 560) : « etIlestl’Omniscient, » : mot absent du dictionnaire
+- 66:3 (p. 560) : « t’aappriscela » : mot absent du dictionnaire
+- 66:8 (p. 561) : « Voyantles » : mot absent du dictionnaire
+- 66:10 (p. 561) : « d’] » : lettre isolée
+- 67:3 (p. 562) : « Miséricordieux.Regarde » : mot absent du dictionnaire
+- 67:10 (p. 562) : « ajouteront]:«Sinousavions » : mot absent du dictionnaire ; « raisonné’, » : deux lectures différentes : « raisonné’, » / « raisonné?, »
+- 67:11 (p. 562) : « leurspéchés.Que » : mot absent du dictionnaire
+- 67:16 (p. 563) : « vousfasseengloutir » : mot absent du dictionnaire
+- 67:19 (p. 563) : « mécréants]ne » : mot absent du dictionnaire ; « connait » : mot absent du dictionnaire
+- 67:27 (p. 564) : « vousréclamiez!» » : mot absent du dictionnaire
+- 67:28 (p. 564) : délimitation : numéro de verset non lu
+- 67:29 (p. 564) : texte vide ; délimitation : numéro de verset non lu
+- 67:30 (p. 564) : texte vide ; délimitation : numéro de verset non lu
+- 68:1 (p. 564) : « Dis-leur: » : deux lectures différentes : « Dis-leur: » / « Dis-leur:«Il » ; « «lIl » : mot absent du dictionnaire ; autre lecture : « Dis-leur:«Il » ; « vous] » : deux lectures différentes : « vous] » / « Vous] » ; « Nün. » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 68:2 (p. 564) : texte vide ; délimitation : numéro de verset non lu
+- 68:4 (p. 564) : « Toncomportementest » : mot absent du dictionnaire
+- 68:11 (p. 564) : « decalomnies, » : mot absent du dictionnaire
+- 68:13 (p. 564) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 68:14 (p. 564) : « obéis » : deux lectures différentes : « obéis » / « luiobéis » ; « même » : mots collés séparés (trois mots ou plus) : à vérifier ; « s' » : lettre isolée
+- 68:16 (p. 564) : « !s » : lettre isolée
+- 68:23 (p. 565) : « enrouteen » : mot absent du dictionnaire ; « voix » : mots collés séparés (trois mots ou plus) : à vérifier
+- 68:33 (p. 565) : « | » : lettre isolée
+- 68:37 (p. 565) : «  Déte-nez-vous, » : mot absent du dictionnaire
+- 68:38 (p. 565) : « vousobtiendreztoutcequevousdésirez? » : mot absent du dictionnaire
+- 68:40 (p. 565) : « d’entreeuxenest » : mot absent du dictionnaire
+- 68:43 (p. 566) : « qu’Is » : mot absent du dictionnaire ; autre lecture : « qu’ils »
+- 68:46 (p. 566) : « lourdedette? » : mot absent du dictionnaire
+- 68:47 (p. 566) : « qu’ilsécrivent » : mot absent du dictionnaire
+- 69:3 (p. 566) : « inévitable » : deux lectures différentes : « inévitable » / « Inévitable » ; « 4Les » : chiffre collé à des lettres ; « Thamûd » : mot absent du dictionnaire ; « ‘Âd » : mot absent du dictionnaire ; « frapperalles » : mot absent du dictionnaire ; « Thamüûd » : mot absent du dictionnaire ; autre lecture : « Thamüd » ; délimitation : numéro de verset non lu
+- 69:4 (p. 566) : texte vide ; délimitation : numéro de verset non lu
+- 69:5 (p. 566) : texte vide ; délimitation : numéro de verset non lu
+- 69:6 (p. 566) : « ‘Âd, » : mot absent du dictionnaire
+- 69:7 (p. 566) : « qu’[Allah] » : mot absent du dictionnaire
+- 69:9 (p. 567) : « ainsi » : mots collés séparés (trois mots ou plus) : à vérifier
+- 69:16 (p. 567) : « fragile‘, » : mot absent du dictionnaire ; autre lecture : « fragilef, »
+- 69:30 (p. 567) : « dira:]«Saisissez-le! » : mot absent du dictionnaire
+- 69:31 (p. 567) : « Etjetez-le » : mot absent du dictionnaire
+- 69:33 (p. 567) : « [Cecicar]ilnecroyait » : mot absent du dictionnaire ; autre lecture : « [Cecicar]ilnecrovyait » ; « pasenAllahl’Immense, » : mot absent du dictionnaire
+- 69:34 (p. 567) : « etn’incitait » : mot absent du dictionnaire
+- 69:38 (p. 568) : « Non!f[Iln’enest » : mot absent du dictionnaire ; autre lecture : « Non!{Iln’enest » ; « pas » : mots collés séparés (trois mots ou plus) : à vérifier
+- 69:44 (p. 568) : « S’1 » : chiffre collé à des lettres
+- 69:52 (p. 568) : « 1Un » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 70:1 (p. 568) : texte vide ; délimitation : numéro de verset non lu
+- 70:3 (p. 568) : « [car]il » : mot absent du dictionnaire
+- 70:5 (p. 568) : « !'° » : lettre isolée
+- 70:7 (p. 568) : « qu' » : mots collés séparés (trois mots ou plus) : à vérifier
+- 70:8 (p. 568) : « fondu’ » : deux lectures différentes : « fondu’ » / « fondu! »
+- 70:10 (p. 568) : « deson » : mot absent du dictionnaire
+- 70:12 (p. 569) : « sacompagne,sonfrère, » : mot absent du dictionnaire
+- 70:13 (p. 569) : « quiluiportait » : mot absent du dictionnaire
+- 70:15 (p. 569) : « Mais » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 70:20 (p. 569) : « ilsemontreabattu » : mot absent du dictionnaire
+- 70:28 (p. 569) : «  —car » : mot absent du dictionnaire ; autre lecture : « —Car »
+- 70:32 (p. 569) : « engagementss, » : mot absent du dictionnaire ; autre lecture : « engagements, »
+- 70:37 (p. 569) : « surtadroiteetta » : mot absent du dictionnaire
+- 70:39 (p. 569) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 70:40 (p. 569) : « couchants'° » : mot absent du dictionnaire
+- 70:41 (p. 570) : « NOË » : mot absent du dictionnaire ; « empé-cher. » : mot absent du dictionnaire
+- 70:42 (p. 570) : « qu’ls » : mot absent du dictionnaire ; autre lecture : « qu’ils » ; délimitation : numéro de verset non lu
+- 70:43 (p. 570) : texte vide ; délimitation : numéro de verset non lu
+- 70:44 (p. 570) : texte vide ; délimitation : numéro de verset non lu
+- 71:1 (p. 570) : « comme » : deux lectures différentes : « comme » / « COMNIE »
+- 71:5 (p. 570) : « nuit » : deux lectures différentes : « nuit » / « nuitet »
+- 71:6 (p. 570) : « leurpardonnes, » : mot absent du dictionnaire ; « vêtements, » : deux lectures différentes : « vêtements, » / « vêtementssé, » ; délimitation : numéro de verset non lu
+- 71:7 (p. 570) : texte vide ; délimitation : numéro de verset non lu
+- 71:8 (p. 570) : « Jelesai » : mot absent du dictionnaire
+- 71:17 (p. 571) : « I] » : lettre isolée
+- 71:18 (p. 571) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 71:23 (p. 571) : « «N’abandonnezjamaisvos » : mot absent du dictionnaire ; « Wadd, » : mot absent du dictionnaire ; « Suwd', » : mot absent du dictionnaire ; autre lecture : « Suwa!, » ; « Yaghüth, » : mot absent du dictionnaire ; « Ya‘üq » : mot absent du dictionnaire ; « Nasr.» » : mot absent du dictionnaire
+- 71:26 (p. 571) : « terre! » : deux lectures différentes : « terre! » / « surterre! »
+- 71:28 (p. 571) : « croyant » : mots collés séparés (trois mots ou plus) : à vérifier
+- 72:1 (p. 572) : « Coran]et » : mot absent du dictionnaire
+- 72:3 (p. 572) : « nicompagnenienfant. » : mot absent du dictionnaire
+- 72:4 (p. 572) : « L’nsensé » : mot absent du dictionnaire ; autre lecture : « L’insensé »
+- 72:6 (p. 572) : « djinnsé, » : mot absent du dictionnaire
+- 72:7 (p. 572) : « djinns]pensaientcomme » : mot absent du dictionnaire
+- 72:8 (p. 572) : « maisnousl’avonstrouvérempli[d’anges] » : mot absent du dictionnaire
+- 72:17 (p. 573) : « Coran/?, » : mot absent du dictionnaire
+- 72:20 (p. 573) : « «Jen’adorequemon » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 72:21 (p. 573) : texte vide ; délimitation : numéro de verset non lu
+- 72:23 (p. 573) : « quevoustransmettre » : mot absent du dictionnaire ; « cequ’Allah[m’ordonnel]et » : mot absent du dictionnaire ; autre lecture : « cequ’Allah{m'ordonne]et » ; « demeureéternelle. » : mot absent du dictionnaire
+- 72:27 (p. 573) : texte vide
+- 72:28 (p. 573) : « (d’anges]protecteurs. » : mot absent du dictionnaire
+- 73:9 (p. 574) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 73:11 (p. 574) : « dénégateurs » : mot absent du dictionnaire
+- 73:12 (p. 574) : « lourdeschaînes,unfeu » : mot absent du dictionnaire
+- 73:17 (p. 574) : « vousprémunirez-vous » : mot absent du dictionnaire
+- 74:1 (p. 575) : « mposées], » : mot absent du dictionnaire ; « Ilsaitqu’ily » : mot absent du dictionnaire ; « vous » : deux lectures différentes : « vous » / « vousdes » ; « quêtedes » : mot absent du dictionnaire ; « d’autresencorequicombattront » : mot absent du dictionnaire ; « Tout » : mots collés séparés (trois mots ou plus) : à vérifier
+- 74:2 (p. 575) : « Lève-toiet » : mot absent du dictionnaire
+- 74:5 (p. 575) : « l’adoration]des » : mot absent du dictionnaire
+- 74:8 (p. 575) : « Lorsquel’onsouffleradans » : mot absent du dictionnaire
+- 74:10 (p. 575) : « mmécréants. » : mot absent du dictionnaire ; autre lecture : « mécréants. »
+- 74:11 (p. 575) : « créé » : mots collés séparés (trois mots ou plus) : à vérifier
+- 74:13 (p. 575) : « quil’entourent, » : mot absent du dictionnaire
+- 74:16 (p. 575) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 74:17 (p. 575) : « châtimentincessant. » : mot absent du dictionnaire
+- 74:18 (p. 575) : « Ilréfléchit » : mot absent du dictionnaire
+- 74:19 (p. 576) : « ce » : mots collés séparés (trois mots ou plus) : à vérifier
+- 74:20 (p. 576) : « Qu’ » : mots collés séparés (trois mots ou plus) : à vérifier ; « pourcequ’ila » : mot absent du dictionnaire
+- 74:23 (p. 576) : « Iltournale » : mot absent du dictionnaire
+- 74:26 (p. 576) : « Sagar. » : mot absent du dictionnaire ; autre lecture : « sSaqar. »
+- 74:29 (p. 576) : « quicalcinela » : mot absent du dictionnaire
+- 74:30 (p. 576) : « [gardiens]ensont » : mot absent du dictionnaire
+- 74:35 (p. 576) : texte vide
+- 74:39 (p. 576) : « 3saufles » : chiffre collé à des lettres
+- 74:46 (p. 576) : « nousdémentions » : mot absent du dictionnaire
+- 74:48 (p. 577) : « ‘ntercession » : mot absent du dictionnaire ; autre lecture : « intercession »
+- 74:50 (p. 577) : « onagresterrorisés » : mot absent du dictionnaire
+- 74:51 (p. 577) : « devantunlion. » : mot absent du dictionnaire
+- 74:52 (p. 577) : « voudraitrecevoir » : mot absent du dictionnaire
+- 74:53 (p. 577) : « Iln’enserarien! » : mot absent du dictionnaire ; autre lecture : « In’enserarien! »
+- 74:56 (p. 577) : « 1Je » : chiffre collé à des lettres ; « parleJourdela » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 75:1 (p. 577) : texte vide ; délimitation : numéro de verset non lu
+- 75:2 (p. 577) : « l’ » : lettre isolée
+- 75:4 (p. 577) : « sommes » : deux lectures différentes : « sommes » / « SOMMES »
+- 75:13 (p. 577) : « vieici-bas]. » : mot absent du dictionnaire
+- 75:18 (p. 577) : « seule-mentrépète[commeilte » : mot absent du dictionnaire
+- 75:19 (p. 577) : « Nousensuite » : mot absent du dictionnaire
+- 75:22 (p. 578) : « Résurrection], » : deux lectures différentes : « Résurrection], » / « Résurrection!|, »
+- 75:28 (p. 578) : « quel[lemourant]jest » : mot absent du dictionnaire ; autre lecture : « que[lemourantjest »
+- 75:29 (p. 578) : « et » : mots collés séparés (trois mots ou plus) : à vérifier ; « mort]se » : mot absent du dictionnaire ; autre lecture : « mortlse »
+- 75:30 (p. 578) : « qu’Isera » : mot absent du dictionnaire ; autre lecture : « qu’ilsera »
+- 75:31 (p. 578) : « Iln’anicru,niaccomplilaprière, » : mot absent du dictionnaire
+- 75:32 (p. 578) : « démenti[lavéritélet » : mot absent du dictionnaire ; autre lecture : « démentillavéritélet » ; « détourné[desamiseenpratique], » : mot absent du dictionnaire
+- 75:33 (p. 578) : « pourensuite » : mot absent du dictionnaire
+- 75:37 (p. 578) : « spermeéjaculée, » : mot absent du dictionnaire
+- 76:6 (p. 579) : « commebon » : mot absent du dictionnaire
+- 76:10 (p. 579) : « fronts]plissés. » : mot absent du dictionnaire
+- 76:11 (p. 579) : « protègera » : mot absent du dictionnaire
+- 76:15 (p. 579) : texte vide
+- 76:19 (p. 579) : « d’uneéternellejeunesse » : mot absent du dictionnaire
+- 76:21 (p. 579) : « brocart'°, » : mot absent du dictionnaire ; autre lecture : « brocart'®, » ; « purelet » : mot absent du dictionnaire ; autre lecture : « pure{et » ; « purifiante].' » : deux lectures différentes : « purifiante].' » / « purifiante|].' »
+- 76:24 (p. 579) : « parmieux.' » : mot absent du dictionnaire
+- 76:26 (p. 580) : « nu't » : mot absent du dictionnaire
+- 77:2 (p. 580) : délimitation : numéro de verset non lu
+- 77:3 (p. 580) : texte vide ; délimitation : numéro de verset non lu
+- 77:8 (p. 580) : « serontéteintes, » : mot absent du dictionnaire
+- 77:15 (p. 580) : « dénégateurs » : mot absent du dictionnaire ; « | » : lettre isolée
+- 77:19 (p. 580) : « dénégateurs! » : mot absent du dictionnaire
+- 77:20 (p. 581) : « d’unliquide » : mot absent du dictionnaire
+- 77:24 (p. 581) : « dénégateurs! » : mot absent du dictionnaire
+- 77:28 (p. 581) : « dénégateurs! » : mot absent du dictionnaire
+- 77:31 (p. 581) : « protègera » : mot absent du dictionnaire
+- 77:32 (p. 581) : « forteresses’, » : deux lectures différentes : « forteresses’, » / « forteresses? »
+- 77:34 (p. 581) : « dénégateurs! » : mot absent du dictionnaire
+- 77:36 (p. 581) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 77:37 (p. 581) : « dénégateurs! » : mot absent du dictionnaire
+- 77:38 (p. 581) : « [dénégateurs]. » : mot absent du dictionnaire
+- 77:39 (p. 581) : « dénégateurs! » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 77:40 (p. 581) : texte vide ; délimitation : numéro de verset non lu
+- 77:41 (p. 581) : « sourcesvives, » : mot absent du dictionnaire
+- 77:45 (p. 581) : « dénégateurs! » : mot absent du dictionnaire
+- 77:47 (p. 581) : « Malheurencejourauxdénégateurs! » : mot absent du dictionnaire
+- 77:48 (p. 581) : « »,ilsnes’inclinentpas. » : mot absent du dictionnaire
+- 77:49 (p. 581) : « dénégateurs! » : mot absent du dictionnaire
+- 78:4 (p. 582) : « ‘ls » : mot absent du dictionnaire ; autre lecture : « ils »
+- 78:5 (p. 582) : « vérité, » : deux lectures différentes : « vérité, » / « vérités, »
+- 78:6 (p. 582) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 78:12 (p. 582) : « Nousavonsédifié, » : mot absent du dictionnaire
+- 78:13 (p. 582) : « etbrûlant, » : mot absent du dictionnaire
+- 78:15 (p. 582) : texte vide
+- 78:18 (p. 582) : « à]untermedéjafixé. » : mot absent du dictionnaire ; autre lecture : « a]Juntermedéjafixé »
+- 78:25 (p. 582) : « purulent', » : deux lectures différentes : « purulent', » / « purulent'®, »
+- 78:31 (p. 583) : « ceuxqu' » : mot absent du dictionnaire ; autre lecture : « ceuxqui »
+- 78:36 (p. 583) : « accorderaton » : mot absent du dictionnaire
+- 78:40 (p. 583) : « 1Par » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 79:1 (p. 583) : texte vide ; délimitation : numéro de verset non lu
+- 79:6 (p. 583) : « [Mentionne]le » : mot absent du dictionnaire
+- 79:12 (p. 583) : « Ce » : mots collés séparés (trois mots ou plus) : à vérifier ; « nous]l!l» » : mot absent du dictionnaire ; autre lecture : « nous)!» »
+- 79:16 (p. 583) : « Tuwà » : mot absent du dictionnaire
+- 79:22 (p. 584) : « à » : mots collés séparés (trois mots ou plus) : à vérifier
+- 79:23 (p. 584) : « Ilrassemblalles » : mot absent du dictionnaire ; « gens]etleurproclama: » : mot absent du dictionnaire
+- 79:27 (p. 584) : « plusdifficiles » : mot absent du dictionnaire ; « I] » : lettre isolée ; « pourtantédifié: » : mot absent du dictionnaire
+- 79:30 (p. 584) : « étendulaterre:311len » : chiffre collé à des lettres ; « d’ » : lettre isolée ; « etIl » : mot absent du dictionnaire ; autre lecture : « 32etiIl » ; délimitation : numéro de verset non lu
+- 79:31 (p. 584) : texte vide ; délimitation : numéro de verset non lu
+- 79:32 (p. 584) : texte vide ; délimitation : numéro de verset non lu
+- 79:35 (p. 584) : texte vide
+- 79:36 (p. 584) : « cequ’ilaaccomplilici-bas] » : mot absent du dictionnaire
+- 79:42 (p. 584) : « Ils » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 80:4 (p. 585) : « en » : mots collés séparés (trois mots ou plus) : à vérifier
+- 80:5 (p. 585) : « sarichesseet » : mot absent du dictionnaire
+- 80:8 (p. 585) : « tois » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 80:9 (p. 585) : texte vide ; délimitation : numéro de verset non lu
+- 80:10 (p. 585) : « tu » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 80:12 (p. 585) : « celuiquileveutentireuneexhortation! » : mot absent du dictionnaire
+- 80:18 (p. 585) : « l’a-t-Ilcréé? » : mot absent du dictionnaire
+- 80:19 (p. 585) : « sperme]Il » : mot absent du dictionnaire ; « l’ » : lettre isolée
+- 80:20 (p. 585) : « I] » : lettre isolée ; « [ici-bas], » : deux lectures différentes : « [ici-bas], » / « [ici-bas}s, »
+- 80:21 (p. 585) : « etinhumer. » : mot absent du dictionnaire
+- 80:26 (p. 585) : « fendonslaterre » : mot absent du dictionnaire
+- 80:28 (p. 585) : « delaluzerne, » : mot absent du dictionnaire
+- 80:29 (p. 585) : « desoliviers, » : mot absent du dictionnaire
+- 80:37 (p. 585) : « chacun » : mots collés séparés (trois mots ou plus) : à vérifier ; « d’ » : lettre isolée
+- 81:1 (p. 586) : « seraenroulé, » : mot absent du dictionnaire
+- 81:11 (p. 586) : « arrachélet » : mot absent du dictionnaire
+- 81:15 (p. 586) : « dans » : mots collés séparés (trois mots ou plus) : à vérifier
+- 81:17 (p. 586) : « par » : mots collés séparés (trois mots ou plus) : à vérifier ; « quis’étend » : mot absent du dictionnaire
+- 81:22 (p. 586) : « Votre » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 81:23 (p. 586) : « !]1I1 » : chiffre collé à des lettres
+- 81:24 (p. 586) : délimitation : numéro de verset non lu
+- 81:25 (p. 586) : texte vide ; délimitation : numéro de verset non lu
+- 81:26 (p. 586) : « ainsi? » : deux lectures différentes : « ainsi? » / « ainsi?'° »
+- 82:2 (p. 587) : « étoiles » : mots collés séparés (trois mots ou plus) : à vérifier
+- 82:7 (p. 587) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée
+- 82:9 (p. 587) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 82:12 (p. 587) : « vous » : deux lectures différentes : « vous » / « vou »
+- 82:15 (p. 587) : « oùils » : mot absent du dictionnaire
+- 82:17 (p. 587) : « Qui » : mots collés séparés (trois mots ou plus) : à vérifier
+- 83:2 (p. 587) : « autres.4 » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 83:3 (p. 587) : texte vide ; délimitation : numéro de verset non lu
+- 83:4 (p. 587) : texte vide ; délimitation : numéro de verset non lu
+- 83:5 (p. 588) : « en » : mots collés séparés (trois mots ou plus) : à vérifier
+- 83:6 (p. 588) : « les » : mots collés séparés (trois mots ou plus) : à vérifier
+- 83:7 (p. 588) : « del’Enfer]. » : mot absent du dictionnaire
+- 83:8 (p. 588) : « Quitediracequ’est » : mot absent du dictionnaire
+- 83:10 (p. 588) : « dénégateurs » : mot absent du dictionnaire
+- 83:14 (p. 588) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « pastel » : deux lectures différentes : « pastel » / « pas{tel »
+- 83:15 (p. 588) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 83:17 (p. 588) : « démentiez!l» » : mot absent du dictionnaire ; autre lecture : « démentiez!» »
+- 83:20 (p. 588) : «  Cecileur » : mot absent du dictionnaire ; « manièreimmuable. » : mot absent du dictionnaire ; « entémoignent. » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 83:21 (p. 588) : texte vide ; délimitation : numéro de verset non lu
+- 83:22 (p. 588) : « Lesgensdebienvivront » : mot absent du dictionnaire
+- 83:24 (p. 588) : « Onreconnaîtra » : mot absent du dictionnaire
+- 83:27 (p. 588) : texte vide
+- 83:28 (p. 588) : « [Cenectar] » : mot absent du dictionnaire
+- 83:29 (p. 588) : « f[jail-lissant » : mot absent du dictionnaire ; autre lecture : « [jail- » ; « d’] » : lettre isolée
+- 83:30 (p. 588) : « échangeaïient » : mot absent du dictionnaire
+- 83:35 (p. 589) : délimitation : numéro de verset non lu
+- 83:36 (p. 589) : texte vide ; délimitation : numéro de verset non lu
+- 84:1 (p. 589) : « ‘ls » : mot absent du dictionnaire ; « del’Enfer]. » : mot absent du dictionnaire
+- 84:4 (p. 589) : « s’ » : lettre isolée ; délimitation : numéro de verset non lu
+- 84:5 (p. 589) : texte vide ; délimitation : numéro de verset non lu
+- 84:7 (p. 589) : « quionremettrale » : mot absent du dictionnaire
+- 84:9 (p. 589) : « fau » : mot absent du dictionnaire
+- 84:10 (p. 589) : « celuiqui » : mot absent du dictionnaire ; « recevra » : deux lectures différentes : « recevra » / « TECEVIAa » ; « dost, » : mot absent du dictionnaire
+- 84:17 (p. 589) : « réunits, » : mot absent du dictionnaire
+- 84:20 (p. 589) : « Qu’ont-ilsànepascroire » : mot absent du dictionnaire
+- 85:1 (p. 590) : « ‘Is » : mot absent du dictionnaire
+- 85:6 (p. 590) : « duquelils » : mot absent du dictionnaire
+- 85:8 (p. 590) : délimitation : numéro de verset non lu
+- 85:9 (p. 590) : texte vide ; délimitation : numéro de verset non lu
+- 85:14 (p. 590) : « pursanscommune » : mot absent du dictionnaire
+- 85:15 (p. 590) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « Glorieuxf, » : mot absent du dictionnaire ; autre lecture : « Glorieux*, »
+- 85:16 (p. 590) : « qu’Ilveut. » : mot absent du dictionnaire
+- 85:18 (p. 590) : « Thamüd? » : mot absent du dictionnaire
+- 86:3 (p. 591) : « lesétoilesétincelantes. » : mot absent du dictionnaire
+- 86:4 (p. 591) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 86:7 (p. 591) : « lombeset » : mot absent du dictionnaire
+- 86:8 (p. 591) : délimitation : numéro de verset non lu
+- 86:9 (p. 591) : texte vide ; délimitation : numéro de verset non lu
+- 87:1 (p. 591) : délimitation : numéro de verset non lu
+- 87:2 (p. 591) : texte vide ; délimitation : numéro de verset non lu
+- 87:3 (p. 591) : texte vide ; délimitation : numéro de verset non lu
+- 87:4 (p. 591) : texte vide ; délimitation : numéro de verset non lu
+- 87:5 (p. 591) : texte vide ; délimitation : numéro de verset non lu
+- 87:6 (p. 591) : texte vide ; délimitation : numéro de verset non lu
+- 87:7 (p. 591) : texte vide ; délimitation : numéro de verset non lu
+- 87:8 (p. 591) : texte vide ; délimitation : numéro de verset non lu
+- 87:9 (p. 591) : texte vide ; délimitation : numéro de verset non lu
+- 87:10 (p. 591) : texte vide ; délimitation : numéro de verset non lu
+- 87:11 (p. 592) : « s’enécarteralegrandmalheureux » : mot absent du dictionnaire
+- 87:12 (p. 592) : « quibrûlera » : mot absent du dictionnaire ; « plus » : mots collés séparés (trois mots ou plus) : à vérifier
+- 88:1 (p. 592) : « créatures]t’est-il » : mot absent du dictionnaire
+- 88:2 (p. 592) : « En » : mots collés séparés (trois mots ou plus) : à vérifier
+- 88:8 (p. 592) : « visagesd’autrestémoigneront » : mot absent du dictionnaire
+- 88:10 (p. 592) : « l’ » : lettre isolée ; délimitation : numéro de verset non lu
+- 88:11 (p. 592) : texte vide ; délimitation : numéro de verset non lu
+- 88:12 (p. 592) : « élevés, » : deux lectures différentes : « élevés, » / « élevéss, » ; délimitation : numéro de verset non lu
+- 88:13 (p. 592) : texte vide ; délimitation : numéro de verset non lu
+- 88:16 (p. 592) : délimitation : numéro de verset non lu
+- 88:17 (p. 592) : texte vide ; délimitation : numéro de verset non lu
+- 88:22 (p. 592) : «  ettu » : mot absent du dictionnaire
+- 88:24 (p. 593) : délimitation : numéro de verset non lu
+- 88:25 (p. 593) : texte vide ; délimitation : numéro de verset non lu
+- 88:26 (p. 593) : texte vide ; délimitation : numéro de verset non lu
+- 89:1 (p. 593) : « ‘nfligerale » : mot absent du dictionnaire
+- 89:3 (p. 593) : « pairetimpair! » : mot absent du dictionnaire
+- 89:6 (p. 593) : « ‘Âd, » : mot absent du dictionnaire
+- 89:7 (p. 593) : « d’Iram » : mot absent du dictionnaire ; « constructionsétaientélevéessur » : mot absent du dictionnaire ; « d’immenses]colonnes, » : mot absent du dictionnaire
+- 89:9 (p. 593) : « Thamûd, » : mot absent du dictionnaire ; « [d’Al-Qurâ]; » : mot absent du dictionnaire
+- 89:16 (p. 593) : « m’aavili!» » : mot absent du dictionnaire ; autre lecture : « m'aavilil» »
+- 89:17 (p. 593) : « Il » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 89:22 (p. 593) : « /[pourjuger » : mot absent du dictionnaire ; autre lecture : « [pourjuger »
+- 89:30 (p. 594) : « 1Jejure » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 90:1 (p. 594) : texte vide ; délimitation : numéro de verset non lu
+- 90:2 (p. 594) : texte vide ; délimitation : numéro de verset non lu
+- 90:5 (p. 594) : délimitation : numéro de verset non lu
+- 90:6 (p. 594) : texte vide ; délimitation : numéro de verset non lu
+- 90:7 (p. 594) : « Pense-t-ilquenulne » : mot absent du dictionnaire
+- 90:8 (p. 594) : « s’ » : lettre isolée ; « deuxlèvres » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 90:9 (p. 594) : texte vide ; délimitation : numéro de verset non lu
+- 90:11 (p. 594) : « Pourquoines’est-il » : mot absent du dictionnaire
+- 90:12 (p. 594) : «  Quitedirace » : mot absent du dictionnaire
+- 90:18 (p. 594) : « Résurrection].'° » : mot absent du dictionnaire
+- 90:19 (p. 595) : délimitation : numéro de verset non lu
+- 90:20 (p. 595) : texte vide ; délimitation : numéro de verset non lu
+- 91:1 (p. 595) : « Is » : mot absent du dictionnaire
+- 91:6 (p. 595) : « Par » : mots collés séparés (trois mots ou plus) : à vérifier
+- 91:7 (p. 595) : « bien!* » : deux lectures différentes : « bien!* » / « bien!4 » ; délimitation : numéro de verset non lu
+- 91:8 (p. 595) : texte vide ; délimitation : numéro de verset non lu
+- 91:11 (p. 595) : « Thamûd » : mot absent du dictionnaire
+- 91:13 (p. 595) : « [Säâlih] » : mot absent du dictionnaire ; autre lecture : « [Sâlih] » ; « pour]boire!» » : mot absent du dictionnaire
+- 91:15 (p. 595) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée
+- 92:3 (p. 595) : « s’ » : lettre isolée ; délimitation : numéro de verset non lu
+- 92:4 (p. 595) : texte vide ; délimitation : numéro de verset non lu
+- 92:5 (p. 595) : texte vide ; délimitation : numéro de verset non lu
+- 92:6 (p. 595) : texte vide ; délimitation : numéro de verset non lu
+- 92:7 (p. 595) : texte vide ; délimitation : numéro de verset non lu
+- 92:8 (p. 595) : texte vide ; délimitation : numéro de verset non lu
+- 92:9 (p. 595) : texte vide ; délimitation : numéro de verset non lu
+- 92:10 (p. 596) : « 1etses » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 92:11 (p. 596) : texte vide ; délimitation : numéro de verset non lu
+- 92:15 (p. 596) : texte vide
+- 92:16 (p. 596) : « nebrüûlera » : mot absent du dictionnaire ; autre lecture : « nebrülera »
+- 92:21 (p. 596) : « récompensequ’Allah » : mot absent du dictionnaire ; « 1Parlejourlevant! » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 93:1 (p. 596) : texte vide ; délimitation : numéro de verset non lu
+- 93:2 (p. 596) : « Parlanuitlorsqu’elleétendsa » : mot absent du dictionnaire ; « [surlemonde]! » : mot absent du dictionnaire
+- 93:3 (p. 596) : « TonSeigneur » : mot absent du dictionnaire ; « ne » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée ; « nihaï. » : mot absent du dictionnaire
+- 93:6 (p. 596) : « Net’a-t-Il » : mot absent du dictionnaire
+- 94:1 (p. 596) : « Net’avons-Nous » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 94:2 (p. 596) : texte vide ; délimitation : numéro de verset non lu
+- 94:4 (p. 597) : « de » : mots collés séparés (trois mots ou plus) : à vérifier
+- 95:5 (p. 597) : « n’est-I]l » : mot absent du dictionnaire ; « s » : lettre isolée ; « la » : mots collés séparés (trois mots ou plus) : à vérifier ; « ous’ilordonnela » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 95:6 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 95:7 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 95:8 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:1 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:2 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:3 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:4 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:5 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:6 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:7 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:8 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:9 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:10 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:11 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:12 (p. 597) : texte vide ; délimitation : numéro de verset non lu
+- 96:13 (p. 598) : « vérité]ets’en » : mot absent du dictionnaire
+- 96:14 (p. 598) : « Nesait-il » : mot absent du dictionnaire
+- 96:15 (p. 598) : « lil » : mot absent du dictionnaire ; « S’ » : lettre isolée ; « trainerons » : mot absent du dictionnaire
+- 98:3 (p. 598) : « rectitude.4 » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 98:4 (p. 598) : texte vide ; délimitation : numéro de verset non lu
+- 98:5 (p. 598) : texte vide ; délimitation : numéro de verset non lu
+- 99:1 (p. 599) : « plusviolentséisme » : mot absent du dictionnaire ; « l'avènement » : deux lectures différentes : « l'avènement » / « l’avenement »
+- 99:2 (p. 599) : « porte » : mots collés séparés (trois mots ou plus) : à vérifier
+- 99:6 (p. 599) : « pour]leurs » : mot absent du dictionnaire
+- 100:1 (p. 599) : « galopÿ, » : mot absent du dictionnaire ; autre lecture : « galop», » ; « d’Allah]2dont » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 100:2 (p. 599) : texte vide ; délimitation : numéro de verset non lu
+- 100:3 (p. 599) : texte vide ; délimitation : numéro de verset non lu
+- 100:4 (p. 599) : texte vide ; délimitation : numéro de verset non lu
+- 100:5 (p. 599) : texte vide ; délimitation : numéro de verset non lu
+- 100:7 (p. 600) : « en » : mots collés séparés (trois mots ou plus) : à vérifier ; « témoin!, » : deux lectures différentes : « témoin!, » / « enesttémoin!, »
+- 100:8 (p. 600) : « ardemmentlesrichesses. » : mot absent du dictionnaire ; « Nesait-il » : mot absent du dictionnaire ; « pasquelorsque[les » : mot absent du dictionnaire ; autre lecture : « pasquelorsquelles » ; délimitation : numéro de verset non lu
+- 100:9 (p. 600) : texte vide ; délimitation : numéro de verset non lu
+- 100:11 (p. 600) : « lil » : mot absent du dictionnaire ; « s’avèrera], » : mot absent du dictionnaire
+- 101:1 (p. 600) : « d’effroi]l! » : mot absent du dictionnaire ; autre lecture : « d’effroi]! »
+- 101:4 (p. 600) : « nocturnes, » : deux lectures différentes : « nocturnes, » / « nocturnesé#, »
+- 101:6 (p. 600) : délimitation : numéro de verset non lu
+- 101:7 (p. 600) : texte vide ; délimitation : numéro de verset non lu
+- 101:8 (p. 600) : texte vide ; délimitation : numéro de verset non lu
+- 101:10 (p. 600) : « Quitte » : deux lectures différentes : « Quitte » / « Quite »
+- 102:1 (p. 600) : « 2jusqu’àce » : chiffre collé à des lettres ; « 311ne » : chiffre collé à des lettres ; « ainsi,etvousen » : mot absent du dictionnaire ; « Fournaïise. » : mot absent du dictionnaire ; « accordés.'° » : mot absent du dictionnaire ; délimitation : numéro de verset non lu
+- 102:2 (p. 600) : texte vide ; délimitation : numéro de verset non lu
+- 102:3 (p. 600) : texte vide ; délimitation : numéro de verset non lu
+- 102:4 (p. 600) : texte vide ; délimitation : numéro de verset non lu
+- 102:5 (p. 600) : texte vide ; délimitation : numéro de verset non lu
+- 102:6 (p. 600) : texte vide ; délimitation : numéro de verset non lu
+- 102:7 (p. 600) : texte vide ; délimitation : numéro de verset non lu
+- 102:8 (p. 600) : texte vide ; délimitation : numéro de verset non lu
+- 103:1 (p. 601) : « 1Parletemps! » : chiffre collé à des lettres
+- 104:1 (p. 601) : « propos’, » : deux lectures différentes : « propos’, » / « propos?, »
+- 104:2 (p. 601) : « complait » : mot absent du dictionnaire ; « s’imagine » : deux lectures différentes : « s’imagine » / « s’'imagine » ; délimitation : numéro de verset non lu
+- 104:3 (p. 601) : texte vide ; délimitation : numéro de verset non lu
+- 104:4 (p. 601) : texte vide ; délimitation : numéro de verset non lu
+- 106:2 (p. 602) : « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- 106:4 (p. 602) : « anourrisaprès » : mot absent du dictionnaire
+- 107:2 (p. 602) : « droit]3et » : chiffre collé à des lettres ; « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; délimitation : numéro de verset non lu
+- 107:3 (p. 602) : texte vide ; délimitation : numéro de verset non lu
+- 107:4 (p. 602) : texte vide ; délimitation : numéro de verset non lu
+- 107:5 (p. 602) : « prière, » : deux lectures différentes : « prière, » / « priére?, »
+- 109:2 (p. 603) : « Je » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « pas » : mots collés séparés (trois mots ou plus) : à vérifier
+- 111:1 (p. 603) : « Qu’Abû » : mot absent du dictionnaire
+- 111:2 (p. 603) : délimitation : numéro de verset non lu
+- 111:3 (p. 603) : texte vide ; délimitation : numéro de verset non lu
+- 111:4 (p. 603) : texte vide ; délimitation : numéro de verset non lu
+- 111:5 (p. 603) : texte vide ; délimitation : numéro de verset non lu
+- 112:1 (p. 604) : « 21Il » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 112:2 (p. 604) : texte vide ; délimitation : numéro de verset non lu
+- 113:1 (p. 604) : « 2contre » : chiffre collé à des lettres ; « 4contrele » : chiffre collé à des lettres ; « 1Dis » : chiffre collé à des lettres ; « 4contre » : chiffre collé à des lettres ; délimitation : numéro de verset non lu
+- 113:2 (p. 604) : texte vide ; délimitation : numéro de verset non lu
+- 113:3 (p. 604) : texte vide ; délimitation : numéro de verset non lu
+- 113:4 (p. 604) : texte vide ; délimitation : numéro de verset non lu
+- 113:5 (p. 604) : texte vide ; délimitation : numéro de verset non lu
+- 114:1 (p. 604) : texte vide ; délimitation : numéro de verset non lu
+- 114:2 (p. 604) : texte vide ; délimitation : numéro de verset non lu
+- 114:3 (p. 604) : texte vide ; délimitation : numéro de verset non lu
+- 114:4 (p. 604) : texte vide ; délimitation : numéro de verset non lu
+- 114:5 (p. 604) : texte vide ; délimitation : numéro de verset non lu
+- 114:6 (p. 604) : texte vide ; délimitation : numéro de verset non lu
 
 ## Notes
 
-- note 1 (p. 1) : mots inconnus : al-fâtib.ah
-- note 2 (p. 1) : mots inconnus : signifi, e
-- note 4 (p. 1) : mots inconnus : û'.,JI, ar-rabb, eJWI, al-'âlamîn, âlam, J..,t;Ji
-- note 5 (p. 1) : mots inconnus : clll.o, cllll, al-milk, clla, clÜI
-- note 6 (p. 1) : mots inconnus : iyyâka
-- note 7 (p. 1) : mots inconnus : él, idé, s, âmîn, amîn
-- note 1 (p. 2) : mots inconnus : i, al-baqaroh, At-Targhîb
-- note 2 (p. 2) : mots inconnus : Abû, Alî
-- note 3 (p. 2) : mots inconnus : ar-royb, dlli, as-shakk
-- note 5 (p. 2) : mots inconnus : zakat
-- note 6 (p. 2) : mots inconnus : lah
-- note 1 (p. 3) : mots inconnus : l, h
-- note 2 (p. 3) : mots inconnus : l, e, n, u, h, p
-- note 3 (p. 3) : mots inconnus : l, e
-- note 4 (p. 3) : mots inconnus : yakdhibûn, yukaddhibûn
-- note 5 (p. 3) : mots inconnus : al-fasâd
-- note 6 (p. 3) : mots inconnus : i.e, I, bn, d, it, n
-- note 7 (p. 3) : mots inconnus : S, fave, u, r, l, e
-- note 1 (p. 4) : mots inconnus : d, i, t, l, u, mière
-- note 3 (p. 4) : mots inconnus : I, l
-- note 4 (p. 4) : mots inconnus : l, e, u, mière
-- note 5 (p. 4) : mots inconnus : l'i, ntensité
-- note 7 (p. 4) : mots inconnus : ités
-- note 1 (p. 5) : mots inconnus : u, seu
-- note 6 (p. 5) : mots inconnus : al-fâsiqûn
-- note 8 (p. 5) : mots inconnus : d, i, t
-- note 9 (p. 5) : mots inconnus : I, l, e, t, u, n
-- note 10 (p. 5) : mots inconnus : istawâ, n, i, ntransitive, J, ilâ
-- note 1 (p. 6) : mots inconnus : al-khilâfah, d'lbn, khalîfah, As-Shinqîti
-- note 4 (p. 6) : mots inconnus : lah
-- note 6 (p. 6) : mots inconnus : lah
-- note 8 (p. 6) : mots inconnus : azallahumâ, azâlahumâ
-- note 9 (p. 6) : mots inconnus : Hawâ
-- note 10 (p. 6) : mots inconnus : v.23
-- note 3 (p. 7) : mots inconnus : ppelle, lsrâ'îl, Ya'qûb
-- note 5 (p. 7) : mots inconnus : qurayshites
-- note 7 (p. 7) : mots inconnus : Muqâtil, zakat, s, jJI, patiencé, l'accom
-- note 1 (p. 8) : mots inconnus : d, it, balâ, i, m
-- note 2 (p. 8) : mots inconnus : l, e, Méd, ine, Âshûrâ, i
-- note 3 (p. 8) : mots inconnus : l9'.,iJI, al-furqân, q, u, i, distingu
-- note 4 (p. 8) : mots inconnus : at-tawbah
-- note 5 (p. 8) : mots inconnus : unani, r, s'entretuer
-- note 6 (p. 8) : mots inconnus : foud, roya
-- note 7 (p. 8) : mots inconnus : s, uire, lgré
-- note 1 (p. 9) : mots inconnus : AI-Maqdis
-- note 2 (p. 9) : mots inconnus : sujjadan, t,Jj, rukka'an
-- note 3 (p. 9) : mots inconnus : ram, nt
-- note 5 (p. 9) : mots inconnus : d'lbn
-- note 6 (p. 9) : mots inconnus : al-'izyân, al-i'tidâ, s'entrainent, l, u, i
-- note 1 (p. 10) : mots inconnus : l'i, n, tensité, d, e, t
-- note 2 (p. 10) : mots inconnus : al-yahûd, ol-hawâdah, at-tohawwud
-- note 3 (p. 10) : mots inconnus : Îsâ, on-naiârâ, w, tonâiur, i, nstallés
-- note 6 (p. 10) : mots inconnus : J
-- note 7 (p. 10) : mots inconnus : al-a'râf
-- note 11 (p. 10) : mots inconnus : tropjeune
-- note 1 (p. 11) : mots inconnus : m, u, ltipliant, lah
-- note 2 (p. 11) : mots inconnus : i, gieux, n
-- note 3 (p. 11) : mots inconnus : d, u, r, I, bn
-- note 6 (p. 11) : mots inconnus : i, l, e
-- note 2 (p. 12) : mots inconnus : Al-Hasan, AI-Basrî
-- note 3 (p. 12) : mots inconnus : al-wayl, Abû, lyâg
-- note 6 (p. 12) : mots inconnus : u
-- note 7 (p. 12) : mots inconnus : deuxièmequi, s, Qur1ubî
-- note 1 (p. 13) : mots inconnus : Qaynuqâ, Khazraj, Quraydhah, Aws
-- note 4 (p. 13) : mots inconnus : Uibrîl, e:sj, rûb
-- note 7 (p. 13) : mots inconnus : aniâr, ùk, ghuluf, ùli, ghuln
-- note 2 (p. 14) : mots inconnus : d, it, Aws, Khazraj
-- note 2 (p. 15) : mots inconnus : Mikâ'îl, Jlî
-- note 4 (p. 15) : mots inconnus : nges
-- note 6 (p. 15) : mots inconnus : fisq
-- note 2 (p. 16) : mots inconnus : d'lbn, Hârût, Mârût, 3t
-- note 3 (p. 16) : mots inconnus : jij
-- note 5 (p. 16) : mots inconnus : jij, râ'inâ, al-murâ'âh, ar-ru'ûnah
-- note 6 (p. 16) : mots inconnus : légiférées
-- note 1 (p. 17) : mots inconnus : an-naskh, nuskhah
-- note 2 (p. 17) : mots inconnus : t.o,L, nansa, hâ, Lo.L:l, nunsi'hâ, signifi
-- note 4 (p. 17) : mots inconnus : n
-- note 7 (p. 17) : mots inconnus : Abû-1-'Âliyah, d, it
-- note 8 (p. 17) : mots inconnus : al-'afwu, e:L,J1
-- note 9 (p. 17) : mots inconnus : d, it, n, at-tawbah
-- note 10 (p. 17) : mots inconnus : connait
-- note 12 (p. 17) : mots inconnus : nt, t, i, liation
-- note 1 (p. 18) : mots inconnus : Najrân, i, Râfic, J:iuraymalah
-- note 2 (p. 18) : mots inconnus : I, bn
-- note 3 (p. 18) : mots inconnus : i.e, AI-Maqdis, Al-tludaybiyah
-- note 4 (p. 18) : mots inconnus : l
-- note 6 (p. 18) : mots inconnus : lah, BaytAI-Maqdis, n, al-baqarah
-- note 7 (p. 18) : mots inconnus : lah, s, G, badît, E, Abû-1-'Âliyah
-- note 6 (p. 19) : mots inconnus : i, njustes
-- note 7 (p. 19) : mots inconnus : I, nsatiablement
-- note 9 (p. 19) : mots inconnus : ka'bah
-- note 10 (p. 19) : mots inconnus : u, niquement
-- note 1 (p. 20) : mots inconnus : Hajar, Zamzam, J, u
-- note 2 (p. 20) : mots inconnus : apparait, lement, u
-- note 3 (p. 20) : mots inconnus : Al-.t!asan
-- note 4 (p. 20) : mots inconnus : vis-àvis
-- note 2 (p. 22) : mots inconnus : ji, BaytAI-Maqdis, ka'bah, simu, ltanément, AI-Maqdis
-- note 3 (p. 22) : mots inconnus : 6..:3, wasa, meil, ô)LlJI, as-ialât, al-wus!â
-- note 5 (p. 22) : mots inconnus : îmân, AI-Maqdis
-- note 6 (p. 22) : mots inconnus : ka'bah
-- note 7 (p. 22) : mots inconnus : ji
-- note 2 (p. 23) : mots inconnus : ka'bah
-- note 3 (p. 23) : mots inconnus : ka'bah, AI-Maqdis
-- note 5 (p. 23) : mots inconnus : lii
-- note 1 (p. 24) : mots inconnus : lesjabots
-- note 3 (p. 24) : mots inconnus : Zamzam
-- note 4 (p. 24) : mots inconnus : Â2, im, Marwah
-- note 5 (p. 24) : mots inconnus : connait
-- note 2 (p. 25) : mots inconnus : Az-Zajjâj
-- note 4 (p. 25) : mots inconnus : ient, insi, al-an'âm, v.28
-- note 6 (p. 25) : mots inconnus : sha1ana
-- note 1 (p. 26) : mots inconnus : I, ls
-- note 3 (p. 26) : mots inconnus : al-maytah
-- note 4 (p. 26) : mots inconnus : Uthaymînl
-- note 5 (p. 26) : mots inconnus : Masrûq
-- note 6 (p. 26) : mots inconnus : I, ls
-- note 1 (p. 27) : mots inconnus : JI, al-birr
-- note 7 (p. 27) : mots inconnus : al-'afwu, s
-- note 1 (p. 28) : mots inconnus : at-taqwâ
-- note 3 (p. 28) : mots inconnus : Mu'âdh, Salamah, AI-Awka, l
-- note 4 (p. 28) : mots inconnus : I, l, d'al-qadr
-- note 5 (p. 28) : mots inconnus : u
-- note 7 (p. 28) : mots inconnus : M, Uyaynah, d'i, n, voquer, d
-- note 8 (p. 28) : mots inconnus : m, i, l, ieu
-- note 1 (p. 29) : mots inconnus : ishâ
-- note 4 (p. 29) : mots inconnus : Kathir
-- note 5 (p. 29) : mots inconnus : as-sab.ûr
-- note 6 (p. 29) : mots inconnus : ô.,lWI, al-mubâsharah
-- note 1 (p. 30) : mots inconnus : al-fitnah, mécréa, nce
-- note 2 (p. 30) : mots inconnus : l, e, h, lah
-- note 3 (p. 30) : mots inconnus : lah
-- note 4 (p. 30) : mots inconnus : ikrimah, d, it, lah
-- note 5 (p. 30) : mots inconnus : umrah, d, u, dhû-1-qi'dah
-- note 7 (p. 30) : mots inconnus : lah, u, n, d, it, l
-- note 8 (p. 30) : mots inconnus : i.e, umra
-- note 9 (p. 30) : mots inconnus : désacra, lisation
-- note 10 (p. 30) : mots inconnus : dixjours
-- note 1 (p. 31) : mots inconnus : shawwâl, dhû-1-qi'dah, dhû-1-b.ijjah
-- note 5 (p. 31) : mots inconnus : Muzdalifah
-- note 7 (p. 31) : mots inconnus : s, Arafât
-- note 1 (p. 32) : mots inconnus : tashrîq
-- note 3 (p. 32) : mots inconnus : Ji, aladd
-- note 4 (p. 32) : mots inconnus : sa'â
-- note 6 (p. 32) : mots inconnus : Sinân, Ar-Rûmî
-- note 7 (p. 32) : mots inconnus : B, J
-- note 1 (p. 33) : mots inconnus : obl, igations
-- note 5 (p. 34) : mots inconnus : oeuvres
-- note 6 (p. 34) : mots inconnus : oeuvres
-- note 7 (p. 34) : mots inconnus : al-khamr, l, al-maysir, al-qimâr, s, certai
-- note 1 (p. 35) : mots inconnus : U, nèrent
-- note 2 (p. 35) : mots inconnus : légé
-- note 4 (p. 35) : mots inconnus : cel, u, i, q
-- note 6 (p. 35) : mots inconnus : ind, isposée, l, h, d, i
-- note 7 (p. 35) : mots inconnus : l, e
-- note 9 (p. 35) : mots inconnus : Jâbir, j, u, d, i, saient
-- note 1 (p. 36) : mots inconnus : lah, s'i, nterdire
-- note 3 (p. 36) : mots inconnus : al-îlâ
-- note 4 (p. 36) : mots inconnus : l, e, d, Al-Barr, i.JI, al-qur
-- note 5 (p. 36) : mots inconnus : n'i, nforment
-- note 6 (p. 36) : mots inconnus : J,.,,,.1.1, al-ma'rûn, q, u, i, l
-- note 7 (p. 36) : mots inconnus : l, u, i, Al-lrwâ
-- note 1 (p. 37) : mots inconnus : Masrûq
-- note 2 (p. 38) : mots inconnus : Az-Zuhrî, auJour
-- note 3 (p. 38) : mots inconnus : 0,.:,;.11, al-ma'rûf
-- note 4 (p. 38) : mots inconnus : lkrimah
-- note 5 (p. 38) : mots inconnus : jÎ
-- note 7 (p. 38) : mots inconnus : s
-- note 1 (p. 40) : mots inconnus : Lâwy, Shamwîl, U, nicité
-- note 2 (p. 40) : mots inconnus : Yahûdhâ
-- note 5 (p. 40) : mots inconnus : Atâ
-- note 2 (p. 41) : mots inconnus : d, i, t, AI-Barâ
-- note 4 (p. 42) : mots inconnus : Aiâ, Dînâr
-- note 8 (p. 42) : mots inconnus : At-Targhîb
-- note 9 (p. 42) : mots inconnus : at-tâghût, qu'lbn, AI-Qayyim, l'i, nvisible
-- note 1 (p. 43) : mots inconnus : i'ilJll, al-wilâyah
-- note 4 (p. 43) : mots inconnus : Nemrod, Numrûd
-- note 6 (p. 43) : mots inconnus : AI-Maqdis
-- note 7 (p. 43) : mots inconnus : s, 1.o,'.,l.D, nanshuruhâ, donn, e, tla
-- note 2 (p. 44) : mots inconnus : Nemrod, ilm, al-yaqîn, ayn
-- note 3 (p. 44) : mots inconnus : i, sa'yan
-- note 7 (p. 44) : mots inconnus : i, m
-- note 8 (p. 44) : mots inconnus : I, l, s
-- note 10 (p. 44) : mots inconnus : AI-Qayyim, al-b.alîm
-- note 1 (p. 45) : mots inconnus : JI
-- note 2 (p. 45) : mots inconnus : oY.)I, ar-rabwah
-- note 3 (p. 45) : mots inconnus : J.!lyl, jbJ1
-- note 4 (p. 45) : mots inconnus : connait
-- note 5 (p. 45) : mots inconnus : J
-- note 8 (p. 45) : mots inconnus : d, e, q, u, S
-- note 9 (p. 45) : mots inconnus : al-b.ikmah, ab.kama, maitrise
-- note 10 (p. 45) : mots inconnus : uWÎ
-- note 2 (p. 46) : mots inconnus : I, l, dél, ivrer
-- note 3 (p. 46) : mots inconnus : mei, l
-- note 4 (p. 46) : mots inconnus : q, u, I, l, i
-- note 5 (p. 46) : mots inconnus : Atâ, AI-Khurasânî, verset.On, lement, lah
-- note 6 (p. 46) : mots inconnus : ém, igré, s'insta, l, lant, lah
-- note 7 (p. 46) : mots inconnus : vei, llées, s, I, l, lah
-- note 4 (p. 47) : mots inconnus : q, u'Allah
-- note 5 (p. 47) : mots inconnus : fa'dhanû, âdhinû
-- note 6 (p. 47) : mots inconnus : débiteu, r, t'acqu, ittes
-- note 8 (p. 47) : mots inconnus : tarji'ûn
-- note 1 (p. 48) : mots inconnus : ad-dayn, al-'ayn
-- note 2 (p. 48) : mots inconnus : i.e, hon, nêtement
-- note 3 (p. 48) : mots inconnus : qu'll
-- note 4 (p. 48) : mots inconnus : as-safîh
-- note 5 (p. 48) : mots inconnus : ad-da'îf
-- note 7 (p. 48) : mots inconnus : l, S.ab.ih, AI-Jâmi, s
-- note 2 (p. 49) : mots inconnus : a:lL..Î, amânah
-- note 3 (p. 49) : mots inconnus : As-Sha'bî
-- note 5 (p. 49) : mots inconnus : Alî, I, bn, iasan
-- note 6 (p. 49) : mots inconnus : al-îman, iqrâr, impl, iquant, qabûl, idh'ân
-- note 7 (p. 49) : mots inconnus : s
-- note 1 (p. 50) : mots inconnus : âl, imrân, d'lmran
-- note 2 (p. 50) : mots inconnus : i1, r,;1JI, al-qayyûm
-- note 3 (p. 50) : mots inconnus : J";l, nozzalo, J')i, anzolo
-- note 4 (p. 50) : mots inconnus : t, c, e, l, u, i
-- note 5 (p. 50) : mots inconnus : i.:,!u1, al-furqân
-- note 7 (p. 50) : mots inconnus : lshâq, Yasâr, équ, i, voques, al-mutashâbih
-- note 4 (p. 52) : mots inconnus : sab.ar, J6..'..i, asb.âr, Az-Zajjâj
-- note 6 (p. 52) : mots inconnus : l
-- note 11 (p. 52) : mots inconnus : impl, icitement
-- note 7 (p. 53) : mots inconnus : dÜI, al-mulk, l, e, s
-- note 8 (p. 53) : mots inconnus : lah, ls
-- note 9 (p. 53) : mots inconnus : l, e
-- note 10 (p. 53) : mots inconnus : l, iance, ifeste
-- note 11 (p. 53) : mots inconnus : cel, u, i, certa, ins, d'Abûd-Dardâ
-- note 12 (p. 53) : mots inconnus : l, iés
-- note 1 (p. 54) : mots inconnus : l, i, Al-!::!asan, I
-- note 3 (p. 54) : mots inconnus : l, e, Jî, âl, mran, euxmêmes
-- note 4 (p. 54) : mots inconnus : nah, Fâqûdh, lah, d'AI-Quds
-- note 5 (p. 54) : mots inconnus : Seigneur,j'ai, lah
-- note 8 (p. 54) : mots inconnus : al-miflrâb, Lo, flâraba
-- note 2 (p. 55) : mots inconnus : l, h, d, it
-- note 3 (p. 55) : mots inconnus : i, l, mam.ûr, e
-- note 5 (p. 55) : mots inconnus : i, l, u, choi, sissant
-- note 6 (p. 55) : mots inconnus : qunût
-- note 7 (p. 55) : mots inconnus : al-ghayb
-- note 8 (p. 55) : mots inconnus : l, i
-- note 9 (p. 55) : mots inconnus : e:,-:ll, al-masîb, p, l, usieurs, d
-- note 10 (p. 55) : mots inconnus : l, u, i, nspire, q, révèl
-- note 1 (p. 56) : mots inconnus : m, i, l
-- note 2 (p. 56) : mots inconnus : l, e, utre, veu, t
-- note 5 (p. 56) : mots inconnus : o:;91, tawrah, l, umière
-- note 7 (p. 56) : mots inconnus : s, b.awârî, d, e, Az-Zubayr, ï's
-- note 1 (p. 57) : mots inconnus : d'lbn
-- note 2 (p. 57) : mots inconnus : qu'll
-- note 6 (p. 57) : mots inconnus : s
-- note 10 (p. 57) : mots inconnus : l
-- note 2 (p. 58) : mots inconnus : Najrân
-- note 3 (p. 58) : mots inconnus : l, e, d, o, u
-- note 4 (p. 58) : mots inconnus : b.anîf, J, b.anafa
-- note 3 (p. 59) : mots inconnus : l, Iabarîl
-- note 4 (p. 59) : mots inconnus : ogir
-- note 5 (p. 59) : mots inconnus : jlj, p, rête
-- note 2 (p. 61) : mots inconnus : Aniâr, i, lo
-- note 3 (p. 61) : mots inconnus : lo, an-nisâ, v.18
-- note 1 (p. 62) : mots inconnus : JI, al-birr
-- note 2 (p. 62) : mots inconnus : S.ab.ih, Asbâb, An-Nuzûl
-- note 3 (p. 62) : mots inconnus : i1:ill
-- note 5 (p. 62) : mots inconnus : qu'll
-- note 6 (p. 62) : mots inconnus : d, bakka, J, bakâ, n, t
-- note 7 (p. 62) : mots inconnus : L, p, r, s, e, t
-- note 8 (p. 62) : mots inconnus : Alî
-- note 10 (p. 62) : mots inconnus : u, S.ab)'b.AI-Jâmi
-- note 11 (p. 62) : mots inconnus : Luimême
-- note 1 (p. 63) : mots inconnus : i, nterrogative
-- note 3 (p. 63) : mots inconnus : ntérieurement
-- note 5 (p. 63) : mots inconnus : J, b.abl
-- note 6 (p. 63) : mots inconnus : Aws, Khazraj
-- note 7 (p. 63) : mots inconnus : s, kharijites, i, njuste
-- note 1 (p. 64) : mots inconnus : I, l, s, meil, leure, communa
-- note 2 (p. 64) : mots inconnus : al-fâsiqûn, fisq, l
-- note 3 (p. 64) : mots inconnus : l, lement, Shawkâ, nî
-- note 4 (p. 64) : mots inconnus : concl, u, l, i
-- note 2 (p. 65) : mots inconnus : i;lh;JI, al-bitânah
-- note 3 (p. 65) : mots inconnus : nimosité, tra, nsparaît
-- note 4 (p. 65) : mots inconnus : i, ntérieur
-- note 5 (p. 65) : mots inconnus : igion
-- note 6 (p. 65) : mots inconnus : I, b, n
-- note 7 (p. 65) : mots inconnus : d'Uhud, shawwâl, s
-- note 1 (p. 66) : mots inconnus : d'Uhud, J:!ârithah, Salimah, Qur!ubî
-- note 3 (p. 66) : mots inconnus : Alî, Abî
-- note 4 (p. 66) : mots inconnus : n
-- note 5 (p. 66) : mots inconnus : S'Ii
-- note 6 (p. 66) : mots inconnus : d'Uhud, Abû, AI-Hârith, Hishâm, Umayyah, qu'[Allah
-- note 4 (p. 67) : mots inconnus : al-fâ!J.ishah
-- note 7 (p. 67) : mots inconnus : s, shuhadâ, shahîd, mashhûd, ét, shâhid
-- note 1 (p. 68) : mots inconnus : i, l, s, q, u
-- note 2 (p. 68) : mots inconnus : ignement
-- note 3 (p. 68) : mots inconnus : l, e
-- note 4 (p. 68) : mots inconnus : C, e, u
-- note 5 (p. 68) : mots inconnus : i, l, qu'll
-- note 6 (p. 68) : mots inconnus : Jj, qutilo
-- note 7 (p. 68) : mots inconnus : I, l, s, e
-- note 1 (p. 70) : mots inconnus : u, I, l
-- note 2 (p. 70) : mots inconnus : Mu'attab, Qushayr
-- note 2 (p. 71) : mots inconnus : Ad-Qahhâk, munauté, l
-- note 3 (p. 71) : mots inconnus : Jsk)l, al-ghulûl, i, j!i, yughalla
-- note 4 (p. 71) : mots inconnus : anfasihim, hâshim, quraysh
-- note 6 (p. 71) : mots inconnus : d'Uhud
-- note 7 (p. 71) : mots inconnus : Uhud, Asbâb, An-Nuzûl, s
-- note 1 (p. 72) : mots inconnus : d'Uhud
-- note 5 (p. 72) : mots inconnus : nécessai, rement
-- note 8 (p. 72) : mots inconnus : an-ni'am
-- note 9 (p. 72) : mots inconnus : 11.a, mrâ, al-asad, d'Uhud, chemi, n
-- note 1 (p. 73) : mots inconnus : hamrâ'al-asad
-- note 2 (p. 73) : mots inconnus : Al-!:iasan
-- note 3 (p. 73) : mots inconnus : u
-- note 4 (p. 73) : mots inconnus : d'Uhud, I, l
-- note 6 (p. 73) : mots inconnus : zakat
-- note 7 (p. 73) : mots inconnus : connait
-- note 1 (p. 74) : mots inconnus : Aflah, l, i
-- note 3 (p. 74) : mots inconnus : l'offra, nde, lorsqu'e, l, e
-- note 4 (p. 74) : mots inconnus : j, zubur, zabûr, q, u, i
-- note 5 (p. 74) : mots inconnus : l, i, appa, raît
-- note 6 (p. 74) : mots inconnus : an-nafs
-- note 8 (p. 74) : mots inconnus : Méd, ine, i, l, e, l'ind
-- note 1 (p. 76) : mots inconnus : Umm, Salamah, At-Tirmidhî(3023
-- note 3 (p. 76) : mots inconnus : i, m
-- note 5 (p. 76) : mots inconnus : lâkin
-- note 6 (p. 76) : mots inconnus : an-nuzul
-- note 7 (p. 76) : mots inconnus : i, B, As-S.ab.îb.ah, Abû, Mûsâ, ab:i1).1
-- note 2 (p. 79) : mots inconnus : Abû
-- note 1 (p. 80) : mots inconnus : lah, an-nûr
-- note 2 (p. 80) : mots inconnus : l, krimah
-- note 3 (p. 80) : mots inconnus : d, it, l'i, nvective
-- note 4 (p. 80) : mots inconnus : unan, imes
-- note 5 (p. 80) : mots inconnus : d, i, t, llah, I, Jâmi
-- note 6 (p. 80) : mots inconnus : I, l, s
-- note 7 (p. 80) : mots inconnus : d, it, bérer, l, u, i
-- note 1 (p. 81) : mots inconnus : q, u'elles
-- note 4 (p. 81) : mots inconnus : ar-rabîbah, at-tarbiyyah
-- note 5 (p. 81) : mots inconnus : u, n, p, r
-- note 7 (p. 81) : mots inconnus : u, nécessai, rement, Fayrûz, d, e
-- note 6 (p. 82) : mots inconnus : aru.anna, s, uru.inna
-- note 7 (p. 82) : mots inconnus : vilénie
-- note 2 (p. 83) : mots inconnus : Iâwus, WakÎ
-- note 4 (p. 83) : mots inconnus : entretuez
-- note 5 (p. 83) : mots inconnus : al-kabîrah, colè're
-- note 8 (p. 83) : mots inconnus : Umm, Salamah, S.ab.îb, At-Tirmidhî
-- note 1 (p. 84) : mots inconnus : rl;.a.Jl, al-qawwâm
-- note 3 (p. 84) : mots inconnus : an-nushûz
-- note 4 (p. 84) : mots inconnus : i, siwâk
-- note 7 (p. 84) : mots inconnus : s, J, khabîr, kâfir
-- note 1 (p. 85) : mots inconnus : ôJlJI, ad-dharrah, i, nfime
-- note 3 (p. 85) : mots inconnus : d, it, N, assoir
-- note 7 (p. 85) : mots inconnus : i, ndulgence, s
-- note 2 (p. 86) : mots inconnus : l, W;IJ, râ'inâ, lah
-- note 3 (p. 86) : mots inconnus : ltant
-- note 4 (p. 86) : mots inconnus : I, b, n, q, u, i
-- note 5 (p. 86) : mots inconnus : u, n, I, l, e, AI-J
-- note 6 (p. 86) : mots inconnus : u, n, Miqdâd, AI-Aswad
-- note 7 (p. 86) : mots inconnus : fatîl, lon, s, al-jibt, n, e
-- note 1 (p. 87) : mots inconnus : j
-- note 3 (p. 87) : mots inconnus : goutent, obstinatio, n
-- note 1 (p. 88) : mots inconnus : q, u, i, lah
-- note 2 (p. 88) : mots inconnus : I, l, s, u, j, rant
-- note 3 (p. 88) : mots inconnus : i, l, espèrera
-- note 4 (p. 88) : mots inconnus : s, l, u, i
-- note 5 (p. 88) : mots inconnus : l, e, jij, i, tota
-- note 1 (p. 89) : mots inconnus : l, u, i, lah, S.ab.ib, Asbâb
-- note 3 (p. 89) : mots inconnus : l, û, dj, ihad
-- note 4 (p. 89) : mots inconnus : l, sharâ, I, bn, e, d
-- note 3 (p. 90) : mots inconnus : ü;.lhJ1, at-tâghût
-- note 4 (p. 90) : mots inconnus : zakat
-- note 1 (p. 91) : mots inconnus : cel, u, i
-- note 2 (p. 91) : mots inconnus : lgent
-- note 3 (p. 91) : mots inconnus : l, e, i, d, I, t
-- note 4 (p. 91) : mots inconnus : l, u, i
-- note 5 (p. 91) : mots inconnus : q, u, iconque, i, ntercède
-- note 6 (p. 91) : mots inconnus : l, u, i, ière, simi, larité
-- note 1 (p. 92) : mots inconnus : liî, Uhud, l, u, i
-- note 2 (p. 92) : mots inconnus : As-Suddî
-- note 3 (p. 92) : mots inconnus : l, e, u, xquels, i, n
-- note 5 (p. 92) : mots inconnus : Mujâ, hid, q, u, rayshites, l'idol
-- note 1 (p. 93) : mots inconnus : Abî, Rabî'ah, q, u, i, l
-- note 2 (p. 93) : mots inconnus : victi, m, e, affra, nchir, JJ,,i
-- note 3 (p. 93) : mots inconnus : i, l
-- note 5 (p. 93) : mots inconnus : I, bn, Sulaym, u, n, l
-- note 7 (p. 93) : mots inconnus : AI-Miqdâd, AI-Aswad, i, l, AI-Fatb
-- note 1 (p. 95) : mots inconnus : M
-- note 2 (p. 95) : mots inconnus : Aslam
-- note 5 (p. 95) : mots inconnus : AI-Jawzîl
-- note 6 (p. 95) : mots inconnus : Bushayr, d'Ubayriq, An-Nu'mân, M
-- note 1 (p. 96) : mots inconnus : An-Nu'mân
-- note 2 (p. 96) : mots inconnus : c, r, d, u, q, e
-- note 4 (p. 96) : mots inconnus : q, u, i, cha, rgera, fave
-- note 6 (p. 96) : mots inconnus : I, l, d, u, e, t
-- note 7 (p. 96) : mots inconnus : Usayd, Urwah, d'Ubayriq, An-Nu'mân
-- note 3 (p. 97) : mots inconnus : i, As-Shâfi'Î
-- note 6 (p. 97) : mots inconnus : as-sâ'ibah, al-mâ'idah, v.103
-- note 7 (p. 97) : mots inconnus : s
-- note 1 (p. 98) : mots inconnus : t11, u
-- note 3 (p. 98) : mots inconnus : al-b.anîf
-- note 4 (p. 98) : mots inconnus : illJ, I, illJ1
-- note 7 (p. 98) : mots inconnus : J, u, bayr
-- note 1 (p. 99) : mots inconnus : Sawdah, Zam'ah, iab]'b, Abû, Oâwud, i
-- note 3 (p. 99) : mots inconnus : parfa, itement
-- note 6 (p. 99) : mots inconnus : mendez
-- note 2 (p. 100) : mots inconnus : I, l
-- note 7 (p. 100) : mots inconnus : S
-- note 4 (p. 101) : mots inconnus : i, ntérieurs, basmonde
-- note 5 (p. 101) : mots inconnus : s, soleil,jusqu'à, At-Tirmidhî
-- note 6 (p. 101) : mots inconnus : L
-- note 7 (p. 101) : mots inconnus : connait
-- note 2 (p. 102) : mots inconnus : jij, At-Tirmidhî(1981
-- note 3 (p. 102) : mots inconnus : omn, ipotence
-- note 5 (p. 102) : mots inconnus : J, urayj, qurayshites
-- note 6 (p. 102) : mots inconnus : sujjadan, t,,S'j, rukka'an
-- note 7 (p. 102) : mots inconnus : al-a'râf
-- note 1 (p. 103) : mots inconnus : l'i, nexistence, I, l, s
-- note 2 (p. 103) : mots inconnus : d, it
-- note 3 (p. 103) : mots inconnus : i.e
-- note 5 (p. 103) : mots inconnus : j, u, e, n, certa, ins
-- note 8 (p. 103) : mots inconnus : I, l, s
-- note 9 (p. 103) : mots inconnus : I, bn, Tha'labah, Sa'iyah, Asad, Ubayd
-- note 10 (p. 103) : mots inconnus : zakat
-- note 1 (p. 104) : mots inconnus : Sukayn, Adiyy
-- note 2 (p. 104) : mots inconnus : pén, insule, i, l
-- note 3 (p. 104) : mots inconnus : Abû, voca, lisation, N, e, i
-- note 4 (p. 104) : mots inconnus : I, l
-- note 1 (p. 105) : mots inconnus : lah, infaillibil, ité
-- note 3 (p. 105) : mots inconnus : lah, s, I, l, Shâdh
-- note 4 (p. 105) : mots inconnus : l, i, s
-- note 5 (p. 105) : mots inconnus : c, e, lah, d, n, t
-- note 1 (p. 106) : mots inconnus : al-kalâlah
-- note 2 (p. 106) : mots inconnus : al-mâ'idah
-- note 6 (p. 106) : mots inconnus : Dhû-1-qa'dah, rajab
-- note 7 (p. 106) : mots inconnus : Cel, ui, s, Al-!:iutm, H, ind
-- note 1 (p. 107) : mots inconnus : al-maytah, coagu
-- note 2 (p. 107) : mots inconnus : lab.m
-- note 4 (p. 107) : mots inconnus : an-nu,.ub
-- note 5 (p. 107) : mots inconnus : l, N, e, t, S, i
-- note 7 (p. 107) : mots inconnus : 0LJ,)1, at-tayyibât
-- note 8 (p. 107) : mots inconnus : lah
-- note 9 (p. 107) : mots inconnus : rl.,J, ta'Ôm
-- note 10 (p. 107) : mots inconnus : i.e
-- note 1 (p. 108) : mots inconnus : recom, mandation
-- note 2 (p. 108) : mots inconnus : wa, arjulakum, i, ndique, arjulikum, Shaykh
-- note 3 (p. 108) : mots inconnus : term, e, janâbah, at-tabâ'ud, c,:.11, J..'.l
-- note 4 (p. 108) : mots inconnus : AI-Quradhî
-- note 1 (p. 109) : mots inconnus : vou, l, u, i
-- note 2 (p. 109) : mots inconnus : i, l, d'Al-'Aqabah
-- note 6 (p. 109) : mots inconnus : l, e, meil, leure
-- note 3 (p. 110) : mots inconnus : A.llah, s.e
-- note 1 (p. 111) : mots inconnus : I, l
-- note 2 (p. 111) : mots inconnus : pourq, uoi, a-t-on
-- note 3 (p. 111) : mots inconnus : i, l
-- note 5 (p. 111) : mots inconnus : I, l, Qur1ubî
-- note 6 (p. 111) : mots inconnus : AI-Maqdis
-- note 1 (p. 112) : mots inconnus : i, l, s
-- note 2 (p. 112) : mots inconnus : d, it, offra, ndes, I, l
-- note 4 (p. 112) : mots inconnus : i, l, I, b, n, u
-- note 5 (p. 112) : mots inconnus : d, it, n
-- note 1 (p. 113) : mots inconnus : d'I, sraël, i, l, s, m
-- note 2 (p. 113) : mots inconnus : oW, fasâd, mécréa, nts
-- note 3 (p. 113) : mots inconnus : léga, l, i, n, u, e
-- note 4 (p. 113) : mots inconnus : al-mub.ârabah, e, l
-- note 5 (p. 113) : mots inconnus : C, taqwâ, i, l, 4-:,.9, wasîlah
-- note 1 (p. 114) : mots inconnus : bulûgh, al-marâm
-- note 2 (p. 114) : mots inconnus : dhulm
-- note 3 (p. 114) : mots inconnus : m, it
-- note 1 (p. 115) : mots inconnus : suht, sahata
-- note 8 (p. 115) : mots inconnus : AI-Jâmi
-- note 9 (p. 115) : mots inconnus : dhâlim
-- note 2 (p. 116) : mots inconnus : wa, nejugent
-- note 4 (p. 116) : mots inconnus : muhaymin
-- note 8 (p. 116) : mots inconnus : lah, J, uste
-- note 1 (p. 117) : mots inconnus : j, u, l, ient, i, é
-- note 2 (p. 117) : mots inconnus : l, iance, appe, e
-- note 3 (p. 117) : mots inconnus : I, l, s
-- note 4 (p. 117) : mots inconnus : domi, i, l, l'i, mposition, e
-- note 5 (p. 117) : mots inconnus : I, m, particu, l
-- note 6 (p. 117) : mots inconnus : Ubâdah, lorsq, u'il, l, iance, lah
-- note 7 (p. 117) : mots inconnus : s, l
-- note 5 (p. 118) : mots inconnus : Finhâs, Âzûrâ
-- note 4 (p. 119) : mots inconnus : I, l
-- note 1 (p. 120) : mots inconnus : d, i, t, u, l, e
-- note 2 (p. 120) : mots inconnus : l, i
-- note 3 (p. 120) : mots inconnus : éga, lement
-- note 4 (p. 120) : mots inconnus : j, u
-- note 2 (p. 121) : mots inconnus : A1iyyah
-- note 5 (p. 122) : mots inconnus : al-khamr, Ill, al-maysir, J, al-qimâr, d
-- note 1 (p. 123) : mots inconnus : s'ampl, ifier, l'inim, itié, khamr
-- note 2 (p. 123) : mots inconnus : lah, ifester
-- note 3 (p. 123) : mots inconnus : Qur!ubî
-- note 3 (p. 124) : mots inconnus : AI-Jâmi
-- note 4 (p. 124) : mots inconnus : taisezvous
-- note 6 (p. 124) : mots inconnus : Al-bab.îrah, as-sâ'ibah, al-11.âmî, Uthaymînl
-- note 1 (p. 125) : mots inconnus : I, l, s, reconna, issaient, q
-- note 2 (p. 125) : mots inconnus : d, u, l'i, nterdiction, AI-Musayyib
-- note 3 (p. 125) : mots inconnus : d, i
-- note 4 (p. 125) : mots inconnus : d, u
-- note 5 (p. 125) : mots inconnus : l'im, rtubî
-- note 3 (p. 126) : mots inconnus : kahl
-- note 5 (p. 126) : mots inconnus : i, nhumés, l
-- note 7 (p. 126) : mots inconnus : al-mâ, idah
-- note 1 (p. 127) : mots inconnus : As-Suddî
-- note 7 (p. 127) : mots inconnus : Amr, al-mâ'idah, S.ab.îb, At-Tirmidhî
-- note 1 (p. 128) : mots inconnus : al-an'âm
-- note 2 (p. 128) : mots inconnus : al-tlamd
-- note 6 (p. 128) : mots inconnus : reconnait
-- note 7 (p. 128) : mots inconnus : connait
-- note 1 (p. 129) : mots inconnus : nge
-- note 4 (p. 129) : mots inconnus : d'lbn
-- note 5 (p. 129) : mots inconnus : J;JI
-- note 2 (p. 130) : mots inconnus : I, l, s
-- note 1 (p. 131) : mots inconnus : Ji
-- note 2 (p. 131) : mots inconnus : pparaîtra, i, ntérieur
-- note 3 (p. 131) : mots inconnus : o
-- note 5 (p. 131) : mots inconnus : U, n, u, it
-- note 1 (p. 132) : mots inconnus : q, u, i, phy
-- note 2 (p. 132) : mots inconnus : siquement
-- note 3 (p. 132) : mots inconnus : i.e, t;lll, al-lawb
-- note 4 (p. 132) : mots inconnus : ités, n'i, nvoquerez
-- note 5 (p. 132) : mots inconnus : àab.îb.AI-Jâmi
-- note 2 (p. 133) : mots inconnus : l'i, ncapacité
-- note 3 (p. 133) : mots inconnus : r, l, m, ise
-- note 4 (p. 133) : mots inconnus : liser
-- note 7 (p. 133) : mots inconnus : l, e, i, bres, s, qurayshites
-- note 1 (p. 134) : mots inconnus : JI, 0Lot,J1, al-amân
-- note 2 (p. 134) : mots inconnus : lah, jjj
-- note 3 (p. 134) : mots inconnus : Mub.ammad
-- note 4 (p. 134) : mots inconnus : I, l
-- note 6 (p. 134) : mots inconnus : e:;i!I, al-lawb, al-mahfûdh
-- note 1 (p. 135) : mots inconnus : â, m, d, i, stinguez
-- note 2 (p. 135) : mots inconnus : m, l
-- note 3 (p. 135) : mots inconnus : l, e
-- note 5 (p. 135) : mots inconnus : i, l, s, seu, publ, iquement
-- note 7 (p. 135) : mots inconnus : surveil, ler, i, l, e, t
-- note 2 (p. 136) : mots inconnus : l, e
-- note 4 (p. 136) : mots inconnus : lah
-- note 5 (p. 136) : mots inconnus : excl, usive, I, bn
-- note 1 (p. 137) : mots inconnus : Terah, Târah, Âzar
-- note 3 (p. 137) : mots inconnus : clai, rvoyance
-- note 2 (p. 138) : mots inconnus : connait
-- note 4 (p. 138) : mots inconnus : lshâq, Ya'qûb, Nûh, Ayyûb, Yûsuf, Mûsâ
-- note 5 (p. 138) : mots inconnus : al-b.ukm
-- note 6 (p. 138) : mots inconnus : qurayshites, muhâjirîn, aniâr
-- note 1 (p. 139) : mots inconnus : qurayshites
-- note 2 (p. 140) : mots inconnus : mustaqarr, mustawda, mustaqirr, basmonde
-- note 3 (p. 142) : mots inconnus : shayâtîn
-- note 7 (p. 142) : mots inconnus : reconnait
-- note 4 (p. 143) : mots inconnus : Mangeronsnous, Abû
-- note 5 (p. 143) : mots inconnus : lah
-- note 1 (p. 144) : mots inconnus : c:.,.;JI, al-b.araj
-- note 3 (p. 144) : mots inconnus : d'lbn, rijs
-- note 5 (p. 144) : mots inconnus : dâr, I, l
-- note 7 (p. 144) : mots inconnus : s, t:)'.,Jl, al-barzakh, I, l, q
-- note 1 (p. 145) : mots inconnus : n
-- note 9 (p. 145) : mots inconnus : d'lsmaël
-- note 10 (p. 145) : mots inconnus : i, nterrogés
-- note 3 (p. 146) : mots inconnus : ma'rûshât, AI-Jawzîl
-- note 4 (p. 146) : mots inconnus : zakat
-- note 1 (p. 147) : mots inconnus : 72-1
-- note 1 (p. 148) : mots inconnus : prédesti
-- note 3 (p. 148) : mots inconnus : Ad-Qahhâk
-- note 4 (p. 148) : mots inconnus : lement
-- note 4 (p. 149) : mots inconnus : Lol1, tamâman
-- note 2 (p. 150) : mots inconnus : l, Al-lrwâ, cel, u, i
-- note 4 (p. 150) : mots inconnus : I, l, Taymiyya, h
-- note 5 (p. 150) : mots inconnus : d, e
-- note 6 (p. 150) : mots inconnus : i, e
-- note 7 (p. 150) : mots inconnus : i, l
-- note 1 (p. 151) : mots inconnus : al-a'râf, urf, Az-Zajjâj
-- note 3 (p. 151) : mots inconnus : I, l, s
-- note 4 (p. 151) : mots inconnus : d, e, n
-- note 3 (p. 152) : mots inconnus : q, u, i
-- note 7 (p. 152) : mots inconnus : as-saw'ah, t, sâ'a
-- note 1 (p. 153) : mots inconnus : l, blis
-- note 3 (p. 153) : mots inconnus : i;Jl
-- note 5 (p. 153) : mots inconnus : circumambulations, ncêtres
-- note 6 (p. 153) : mots inconnus : Ar-Rahmân
-- note 1 (p. 154) : mots inconnus : l, icite, I
-- note 3 (p. 154) : mots inconnus : al-ithm
-- note 2 (p. 155) : mots inconnus : QurJ;ubî
-- note 4 (p. 155) : mots inconnus : Jurayj
-- note 7 (p. 155) : mots inconnus : étéma
-- note 8 (p. 155) : mots inconnus : u, s, i, m, e, t
-- note 2 (p. 156) : mots inconnus : u, iudhayfah
-- note 3 (p. 156) : mots inconnus : Al-!::iasan, h
-- note 1 (p. 157) : mots inconnus : u, J, o, r, d, e
-- note 2 (p. 157) : mots inconnus : n, i
-- note 3 (p. 157) : mots inconnus : Nu'aym, iammâd
-- note 4 (p. 157) : mots inconnus : W, tabâraka, 45":,;Jl, al-barakah
-- note 6 (p. 157) : mots inconnus : l;-Ll, nushran
-- note 1 (p. 158) : mots inconnus : n
-- note 2 (p. 158) : mots inconnus : Âd, I, l, s, Hadramaout, Ahqâf
-- note 3 (p. 159) : mots inconnus : Âd, Al-1:iijr, j
-- note 4 (p. 159–160) : mots inconnus : pporte, Sâlih, ar-rajfah
-- note 1 (p. 160) : mots inconnus : ls, d'Âzar, iMII, ém, igra
-- note 1 (p. 161) : mots inconnus : i, nformer
-- note 2 (p. 161) : mots inconnus : d'Aqaba, d'AI-Aykah
-- note 4 (p. 161) : mots inconnus : As-Suddî
-- note 3 (p. 162) : mots inconnus : a1.;.:;JI, ar-rajfah, ù,;.jÎ, arjafa, u
-- note 4 (p. 162) : mots inconnus : ncêtres
-- note 1 (p. 163) : mots inconnus : i.e
-- note 4 (p. 163) : mots inconnus : Hasan, Basrî
-- note 7 (p. 163) : mots inconnus : s
-- note 2 (p. 164) : mots inconnus : q, u, i
-- note 3 (p. 164) : mots inconnus : I, ls
-- note 4 (p. 165) : mots inconnus : Az-Zajjâj, asâ
-- note 1 (p. 166) : mots inconnus : tûfân, al-qummal, rJJI
-- note 2 (p. 166) : mots inconnus : signifi, e, s, Nousjurons
-- note 3 (p. 167) : mots inconnus : dhû, 1-qa'dah
-- note 5 (p. 167) : mots inconnus : lah
-- note 3 (p. 168) : mots inconnus : visà-vis
-- note 1 (p. 169) : mots inconnus : Abû-d-Dardâ, al-asaf, d'lbn
-- note 3 (p. 169) : mots inconnus : s'entretuèrent
-- note 4 (p. 169) : mots inconnus : Al-Hasan, Uyaynah
-- note 6 (p. 169) : mots inconnus : i, nvoqua
-- note 8 (p. 169) : mots inconnus : 1µ1, al-ghufrân, JJI, al-ghafr
-- note 2 (p. 170) : mots inconnus : âyât, lah, e, n, i
-- note 3 (p. 170) : mots inconnus : auxquel, i
-- note 4 (p. 170) : mots inconnus : i
-- note 7 (p. 170) : mots inconnus : i, I, l
-- note 2 (p. 172) : mots inconnus : U, n, l, e, d, u
-- note 3 (p. 172) : mots inconnus : l'i, mpôt, l, e, muna, utés
-- note 4 (p. 172) : mots inconnus : l, h, m, iséricorde, châti, s
-- note 5 (p. 172) : mots inconnus : khalf
-- note 6 (p. 172) : mots inconnus : d, it, i, l, icite
-- note 3 (p. 173) : mots inconnus : Bal'am, Bâ'ûrâ, I, bn, Dînâr, ls
-- note 4 (p. 173) : mots inconnus : AI-Qutaybî
-- note 2 (p. 174) : mots inconnus : n
-- note 3 (p. 174) : mots inconnus : al-lât, al-'uzzâ, Al-'Azîz, d'lbn, al-ilb.âd
-- note 2 (p. 175) : mots inconnus : u, i1, J:iârith, Ad-.Qa'îfah
-- note 2 (p. 176) : mots inconnus : i, nertes
-- note 3 (p. 176) : mots inconnus : Ar-Rahmân, Aslam, l
-- note 5 (p. 176) : mots inconnus : Iabari
-- note 6 (p. 176) : mots inconnus : insi, jii
-- note 1 (p. 177) : mots inconnus : al-anfâl, d, e, c, r, l
-- note 2 (p. 177) : mots inconnus : ol:1
-- note 3 (p. 177) : mots inconnus : i.e, ol:1, jii, d'Abû, qurayshites, m
-- note 2 (p. 178) : mots inconnus : qu'll
-- note 3 (p. 178) : mots inconnus : m, usulmans, I, ls, lah, d
-- note 2 (p. 179) : mots inconnus : k, d, e
-- note 4 (p. 179) : mots inconnus : Abû, Jahl
-- note 5 (p. 179) : mots inconnus : nonrespect
-- note 1 (p. 180) : mots inconnus : l, e, q, u
-- note 3 (p. 180) : mots inconnus : I, l
-- note 4 (p. 180) : mots inconnus : d'Abû, Iâ, lib
-- note 5 (p. 180) : mots inconnus : cel, u, i, l, lah
-- note 6 (p. 180) : mots inconnus : lah, l, u, d, q, i
-- note 1 (p. 181) : mots inconnus : Abzâ, ji, Méd, ine, ém, igrer
-- note 2 (p. 181) : mots inconnus : d, it, q, u, rayshites, circu
-- note 3 (p. 181) : mots inconnus : Ad-Qa, hhâk, i, l, e
-- note 4 (p. 181) : mots inconnus : d, u
-- note 6 (p. 181) : mots inconnus : e, t, l, religio, n, h
-- note 2 (p. 182) : mots inconnus : Hâshim, d'AI-Muttalib
-- note 3 (p. 182) : mots inconnus : i.:)J1
-- note 6 (p. 182) : mots inconnus : d, it
-- note 1 (p. 183) : mots inconnus : u'on, Abû, Jahl, i, l, tota
-- note 2 (p. 183) : mots inconnus : l, e
-- note 3 (p. 183) : mots inconnus : itter, qurayshites, i, l, t, Surâqah
-- note 4 (p. 183) : mots inconnus : d, it, l, h, voi, r
-- note 3 (p. 184) : mots inconnus : lii
-- note 1 (p. 185) : mots inconnus : l, e, r, d, u
-- note 2 (p. 185) : mots inconnus : I, l, s, lah, d, u
-- note 3 (p. 185) : mots inconnus : d, it, révé, l, é, S
-- note 4 (p. 185) : mots inconnus : ille, p, l, prisonn
-- note 4 (p. 186) : mots inconnus : uxquels
-- note 6 (p. 186) : mots inconnus : broge, m, usulman, s, u, n
-- note 1 (p. 187) : mots inconnus : tawbah, barâ'ah, al-basmalah, j.'î, al-mumaf, al-imâm
-- note 2 (p. 187) : mots inconnus : accom, circumambulations, Abû, i, nformer, nnée
-- note 3 (p. 187) : mots inconnus : Abû, Hurayrah, al-b.ajj, umra
-- note 2 (p. 188) : mots inconnus : liance
-- note 3 (p. 188) : mots inconnus : d'Al-!::!udaybiyyah
-- note 3 (p. 189) : mots inconnus : al-'umrah
-- note 2 (p. 190) : mots inconnus : unayn, shawwâl, l, Hawâzin, At-Iâ'if, tlunayn
-- note 3 (p. 192) : mots inconnus : n, zakat
-- note 5 (p. 192) : mots inconnus : l'amassement
-- note 6 (p. 192) : mots inconnus : al-mub.arram, rajab, dhû-1-qa'dah, dhû-1-b.ijjah, dhû-1-hijjah, veni
-- note 7 (p. 192) : mots inconnus : s
-- note 1 (p. 193) : mots inconnus : mbitions, al-mub.arram, iafar
-- note 4 (p. 193) : mots inconnus : As-Suhaylî
-- note 5 (p. 193) : mots inconnus : d'Abû, Thawr, Abû, r
-- note 1 (p. 195) : mots inconnus : AI-Jad, Qays
-- note 6 (p. 195) : mots inconnus : lah
-- note 5 (p. 196) : mots inconnus : zakat
-- note 6 (p. 196) : mots inconnus : I, l, e, t, s, i
-- note 2 (p. 197) : mots inconnus : al-fâitillah
-- note 3 (p. 198) : mots inconnus : adn
-- note 4 (p. 198) : mots inconnus : Etes-vous, n
-- note 1 (p. 199) : mots inconnus : j.lj, Arqam
-- note 2 (p. 199) : mots inconnus : j.lj, voul, u, d'Al-'Aqabah, i, ntroniser
-- note 3 (p. 199) : mots inconnus : lah
-- note 5 (p. 199) : mots inconnus : Abû, ayyân
-- note 2 (p. 201) : mots inconnus : mu'dhirûn, 03jl, mu'addhirûn
-- note 3 (p. 201) : mots inconnus : h
-- note 3 (p. 202) : mots inconnus : Qur1ubî
-- note 1 (p. 203) : mots inconnus : al-an,.âr, d'Al-!::!udaybiyah, qibla
-- note 5 (p. 203) : mots inconnus : jij, poulain,jusqu'à
-- note 6 (p. 203) : mots inconnus : I, l, Murârah, Ar-Rabî, Hilâl, Umayyah
-- note 2 (p. 204) : mots inconnus : d'Abû, Âmir, d, u, i, l
-- note 3 (p. 204) : mots inconnus : d, it, Qubâ, S.abJb, At-Tirmidhî
-- note 4 (p. 204) : mots inconnus : Abû-1, Âliyah, AI-A'mâsh
-- note 6 (p. 204) : mots inconnus : lah
-- note 1 (p. 205) : mots inconnus : i, m, ique
-- note 2 (p. 205) : mots inconnus : q, u, i
-- note 3 (p. 205) : mots inconnus : d'im, plorer, i, l, lah, e
-- note 4 (p. 205) : mots inconnus : i, m, p, l, oré
-- note 5 (p. 205) : mots inconnus : ltiplié
-- note 1 (p. 206) : mots inconnus : Murârah, Ar-Rabî, Hilâl, Umayyah, recon, nurent
-- note 2 (p. 206) : mots inconnus : pos, éga, lement, d, e, n
-- note 1 (p. 208) : mots inconnus : Yûnus, lée
-- note 2 (p. 208) : mots inconnus : b.akîm, mub.kam, b.âkim
-- note 4 (p. 208) : mots inconnus : r,:,Jl, al-yawm, r, yawm
-- note 5 (p. 208) : mots inconnus : an-nûr, i1
-- note 1 (p. 209) : mots inconnus : al-amân
-- note 1 (p. 210) : mots inconnus : ji, hon, nêteté
-- note 2 (p. 210) : mots inconnus : n, i
-- note 4 (p. 210) : mots inconnus : u, n, iverselle, l, e, êi
-- note 1 (p. 212) : mots inconnus : s
-- note 1 (p. 215) : mots inconnus : I, l, s
-- note 4 (p. 215) : mots inconnus : lah
-- note 6 (p. 215) : mots inconnus : ojll1, ad-dharrah
-- note 7 (p. 215) : mots inconnus : e;;Ill
-- note 1 (p. 216) : mots inconnus : u, n
-- note 2 (p. 216) : mots inconnus : i, m, muable
-- note 4 (p. 216) : mots inconnus : l, i, s
-- note 1 (p. 218) : mots inconnus : I, bn
-- note 2 (p. 218) : mots inconnus : domi
-- note 3 (p. 218) : mots inconnus : d, i, l, AI-Maqdis
-- note 3 (p. 219) : mots inconnus : ô;;J, najwah, I, bn
-- note 7 (p. 219) : mots inconnus : jii
-- note 1 (p. 220) : mots inconnus : Yûnus, q, uittés, i, m, plorèrent
-- note 2 (p. 220) : mots inconnus : i, l
-- note 3 (p. 220) : mots inconnus : q, u, iconque, l, e, s
-- note 3 (p. 221) : mots inconnus : Hûd
-- note 4 (p. 221) : mots inconnus : ub.kimat
-- note 7 (p. 221) : mots inconnus : lah, ji
-- note 2 (p. 222) : mots inconnus : seu, l, I, vou, u, QurJ;ubî
-- note 3 (p. 222) : mots inconnus : excl, usivité, d, u, n, e
-- note 4 (p. 222) : mots inconnus : u'un, i, l, I, b, n
-- note 5 (p. 222) : mots inconnus : d, it, n
-- note 6 (p. 222) : mots inconnus : i, l, ités
-- note 3 (p. 223) : mots inconnus : i, l
-- note 4 (p. 223) : mots inconnus : j!j
-- note 2 (p. 224) : mots inconnus : i, l
-- note 4 (p. 224) : mots inconnus : l, h
-- note 2 (p. 225) : mots inconnus : meil, leure
-- note 3 (p. 225) : mots inconnus : i, l
-- note 1 (p. 227) : mots inconnus : a-t-il, I, l
-- note 4 (p. 227) : mots inconnus : al-ghayb, i
-- note 4 (p. 228) : mots inconnus : I, l
-- note 5 (p. 228) : mots inconnus : lah
-- note 6 (p. 228) : mots inconnus : Hûd
-- note 7 (p. 228) : mots inconnus : Âd, n, Hûd
-- note 2 (p. 229) : mots inconnus : L,Lc'i11, al-amân
-- note 2 (p. 230) : mots inconnus : Mujâh, Jurayj
-- note 1 (p. 231) : mots inconnus : l, Qur.tubî
-- note 3 (p. 231) : mots inconnus : I, l, s
-- note 2 (p. 233) : mots inconnus : i, n, d, s, l, e
-- note 3 (p. 233) : mots inconnus : Arabés
-- note 4 (p. 233) : mots inconnus : 6:,;.JI, al-barzakh
-- note 1 (p. 234) : mots inconnus : qu'll, I, l
-- note 3 (p. 234) : mots inconnus : meil
-- note 5 (p. 234) : mots inconnus : t, lo, lah, I, l
-- note 2 (p. 235) : mots inconnus : Yûsuf
-- note 5 (p. 235) : mots inconnus : Yûsuf
-- note 1 (p. 236) : mots inconnus : révèreront
-- note 6 (p. 236) : mots inconnus : I, l
-- note 3 (p. 237) : mots inconnus : cel, lah
-- note 5 (p. 237) : mots inconnus : i, nforme, I, l, connait
-- note 6 (p. 237) : mots inconnus : I, ntendant
-- note 1 (p. 238) : mots inconnus : ière
-- note 4 (p. 238) : mots inconnus : Shaykh, Al-lslâm
-- note 4 (p. 239) : mots inconnus : accardée
-- note 5 (p. 239) : mots inconnus : J, taraka
-- note 1 (p. 240) : mots inconnus : lah
-- note 2 (p. 240) : mots inconnus : I, bn
-- note 5 (p. 240) : mots inconnus : sinîn
-- note 2 (p. 241) : mots inconnus : d'aut-res
-- note 2 (p. 243) : mots inconnus : l, u, i, qu'i
-- note 5 (p. 243) : mots inconnus : oeil
-- note 4 (p. 244) : mots inconnus : it
-- note 3 (p. 248) : mots inconnus : coeur, igion
-- note 5 (p. 248) : mots inconnus : kudhibû, qu'lbn, kuddhibû
-- note 1 (p. 249) : mots inconnus : ar-ra'd
-- note 3 (p. 249) : mots inconnus : exempl, e
-- note 6 (p. 249) : mots inconnus : qu'espocés
-- note 7 (p. 249) : mots inconnus : créeer
-- note 6 (p. 250) : mots inconnus : J6:J,I
-- note 3 (p. 252) : mots inconnus : adn, éga, lement
-- note 1 (p. 253) : mots inconnus : tûbâ
-- note 2 (p. 253) : mots inconnus : d'Al!:!udaybiyah, m, iséricorde
-- note 5 (p. 253) : mots inconnus : u, n
-- note 4 (p. 254) : mots inconnus : nges
-- note 5 (p. 254) : mots inconnus : Ad-Qahhâk
-- note 6 (p. 254) : mots inconnus : malheu, r
-- note 7 (p. 254) : mots inconnus : s
-- note 2 (p. 255) : mots inconnus : ibrâhîm
-- note 3 (p. 255) : mots inconnus : lah
-- note 5 (p. 258) : mots inconnus : 0L.'iil, al-amân
-- note 2 (p. 259) : mots inconnus : I, l
-- note 2 (p. 260) : mots inconnus : meil
-- note 5 (p. 260) : mots inconnus : i, l
-- note 6 (p. 260) : mots inconnus : l, e, lah, Maymûn, Mihrân
-- note 6 (p. 261) : mots inconnus : 1):,1, qatirân
-- note 1 (p. 262) : mots inconnus : AI-Hijr
-- note 2 (p. 262) : mots inconnus : p, l, u, lorsq, u'ils, h
-- note 4 (p. 262) : mots inconnus : l, e, i
-- note 5 (p. 262) : mots inconnus : l, e
-- note 7 (p. 262) : mots inconnus : I, l, s
-- note 5 (p. 263) : mots inconnus : Semoum, 6JI, al-jânn, janna
-- note 4 (p. 264) : mots inconnus : I
-- note 3 (p. 265) : mots inconnus : visà-vis, AI-Harawî
-- note 4 (p. 265) : mots inconnus : expéditio, n, s
-- note 1 (p. 266) : mots inconnus : Jurayj
-- note 3 (p. 266) : mots inconnus : al-aykah
-- note 7 (p. 266) : mots inconnus : Caran
-- note 9 (p. 266) : mots inconnus : J, iil, al-muqtasimîn, µ, qasama, aqsama
-- note 1 (p. 267) : mots inconnus : i!J.în, l, e, d, quraysh, nsi
-- note 3 (p. 267) : mots inconnus : i, l
-- note 4 (p. 267) : mots inconnus : l, e, d, u
-- note 7 (p. 267) : mots inconnus : futil, ité, q, u, por
-- note 1 (p. 268) : mots inconnus : utres
-- note 2 (p. 268) : mots inconnus : I, l, s, S'Ii
-- note 3 (p. 268) : mots inconnus : ité, q, u, i
-- note 2 (p. 269) : mots inconnus : I, ls, m, u, ltiples, dénom
-- note 3 (p. 269) : mots inconnus : transpa, raître
-- note 5 (p. 269) : mots inconnus : I, b, n, Nemrod, q, u
-- note 4 (p. 270) : mots inconnus : adn
-- note 5 (p. 270) : mots inconnus : r,L;JI, al-amân
-- note 1 (p. 271) : mots inconnus : donnen, t, s, AI-J
-- note 2 (p. 271) : mots inconnus : Médi, n, e
-- note 3 (p. 271) : mots inconnus : ennem, i, s
-- note 4 (p. 271) : mots inconnus : i, l, ém, igrer, lah, e
-- note 6 (p. 273) : mots inconnus : M
-- note 4 (p. 274) : mots inconnus : u
-- note 5 (p. 274) : mots inconnus : n, i
-- note 4 (p. 275) : mots inconnus : o:4il, 3t
-- note 3 (p. 277) : mots inconnus : i, l, icite, enfi, n
-- note 4 (p. 277) : mots inconnus : l, e, gra, n, d
-- note 5 (p. 277) : mots inconnus : l, u, n, visà-vis, lah, légeance
-- note 6 (p. 277) : mots inconnus : û!SJÎ, ankâth, i, n, s, exe
-- note 4 (p. 278) : mots inconnus : jij
-- note 8 (p. 278) : mots inconnus : At-Thawrî
-- note 1 (p. 279) : mots inconnus : qurayshite
-- note 3 (p. 279) : mots inconnus : Ammâr, Yâsir
-- note 5 (p. 279) : mots inconnus : futinû, fatanû, s, e
-- note 1 (p. 280) : mots inconnus : bre, Mecq, u, e, lah
-- note 3 (p. 280) : mots inconnus : ill, icite
-- note 3 (p. 281) : mots inconnus : a;,t,,1, al-ummah, al-qânit, al-b.anîf
-- note 7 (p. 281) : mots inconnus : uprès
-- note 1 (p. 282) : mots inconnus : al-isrâ, J, d'AI-Quds, banû, isrâ'îl, insi
-- note 2 (p. 282) : mots inconnus : d'AI-Quds
-- note 4 (p. 282) : mots inconnus : capa, ble, I, bn, s, i
-- note 5 (p. 283) : mots inconnus : Al-Hasan
-- note 6 (p. 283) : mots inconnus : amarnâ, w:,.;,i, ammarnâ
-- note 5 (p. 284) : mots inconnus : i.::.11, at-tabdhîr
-- note 1 (p. 285) : mots inconnus : nsi, q, u, i, d, isposer
-- note 2 (p. 285) : mots inconnus : rfa, itement
-- note 3 (p. 285) : mots inconnus : l, e
-- note 4 (p. 285) : mots inconnus : l, ui
-- note 5 (p. 285) : mots inconnus : i, l
-- note 1 (p. 286) : mots inconnus : Jawzâ, d, it, q, u, e
-- note 3 (p. 286) : mots inconnus : qurayshites, d, i, t
-- note 3 (p. 287) : mots inconnus : lli
-- note 1 (p. 288) : mots inconnus : l, h
-- note 3 (p. 288) : mots inconnus : i, ncite, q, u, l
-- note 4 (p. 288) : mots inconnus : d, it, lah
-- note 5 (p. 288) : mots inconnus : i, l, q, u, it
-- note 6 (p. 288) : mots inconnus : l, e, m, usique
-- note 7 (p. 288) : mots inconnus : AI-Qayyim
-- note 1 (p. 290) : mots inconnus : qurayshites
-- note 3 (p. 290) : mots inconnus : bre, llait
-- note 5 (p. 290) : mots inconnus : d, it, q, u'occupera, Muham, mad
-- note 6 (p. 290) : mots inconnus : q, u, e, Mecq, ue
-- note 7 (p. 290) : mots inconnus : s, l, e, i
-- note 2 (p. 291) : mots inconnus : s
-- note 3 (p. 291) : mots inconnus : l, h, s, i, e, t
-- note 5 (p. 292) : mots inconnus : d'Égy, pte
-- note 6 (p. 292) : mots inconnus : n, qurayshites
-- note 5 (p. 293) : mots inconnus : al-kahf, AI-Jâmi
-- note 6 (p. 293) : mots inconnus : Î, ajr
-- note 1 (p. 294) : mots inconnus : d, u, h, di, rigent, l'â
-- note 2 (p. 294) : mots inconnus : ière
-- note 3 (p. 294) : mots inconnus : Ar-Raqîm, marqûm
-- note 8 (p. 294) : mots inconnus : I, l
-- note 1 (p. 295) : mots inconnus : Abû
-- note 5 (p. 295) : mots inconnus : u
-- note 7 (p. 296) : mots inconnus : n, ées, nnées
-- note 2 (p. 297) : mots inconnus : qurayshites, êli
-- note 4 (p. 297) : mots inconnus : al-muhl
-- note 1 (p. 298) : mots inconnus : m
-- note 3 (p. 298) : mots inconnus : n
-- note 6 (p. 298) : mots inconnus : al-wilâyah, s, n
-- note 7 (p. 298) : mots inconnus : s, disparait, basmonde
-- note 1 (p. 299) : mots inconnus : spécifiq, uement, l
-- note 2 (p. 299) : mots inconnus : certa, ins, i, l, lah, e
-- note 4 (p. 299) : mots inconnus : Seu, ls, Qurtûbî
-- note 5 (p. 299) : mots inconnus : i, l, s, m, u, Qurtûbî
-- note 7 (p. 299) : mots inconnus : mawbiq, l, h, ées, divi, nités
-- note 8 (p. 299) : mots inconnus : l, e, certa, i, n, u
-- note 3 (p. 300) : mots inconnus : i, nterrogèrent, n, e, d'AI-Khagir
-- note 3 (p. 301) : mots inconnus : AI-KhadJr
-- note 1 (p. 302) : mots inconnus : AI-Khadir, entrainé
-- note 3 (p. 302) : mots inconnus : lah
-- note 4 (p. 302) : mots inconnus : qarn, as-shams, I, l
-- note 1 (p. 303) : mots inconnus : l, u, i, roya
-- note 2 (p. 303) : mots inconnus : l, e, b.ami'ah, b.âmiyah
-- note 4 (p. 303) : mots inconnus : d, u
-- note 5 (p. 303) : mots inconnus : l, i, n, e
-- note 6 (p. 303) : mots inconnus : thentiques, i, m, mensément, q, u
-- note 3 (p. 304) : mots inconnus : légiférée
-- note 6 (p. 304) : mots inconnus : al-firdaws, i, ndique
-- note 7 (p. 304) : mots inconnus : s, i
-- note 2 (p. 306) : mots inconnus : A!iyah, d, it, i, l, i,MJI
-- note 3 (p. 306) : mots inconnus : simi, larités, omni, I, l
-- note 4 (p. 306) : mots inconnus : AI-Maqdis
-- note 5 (p. 306) : mots inconnus : im
-- note 6 (p. 306) : mots inconnus : considèreraient
-- note 7 (p. 306) : mots inconnus : c'est-àdire
-- note 8 (p. 306) : mots inconnus : d, it, l, e, lmier, ls
-- note 1 (p. 307) : mots inconnus : dévotio, n
-- note 5 (p. 307) : mots inconnus : I, l
-- note 6 (p. 307) : mots inconnus : J.;1, qawla-1-haqq, qawlu-1-haqq, qawlu, al-b.aqq
-- note 3 (p. 308) : mots inconnus : i, l
-- note 7 (p. 308) : mots inconnus : maliyyan
-- note 10 (p. 308) : mots inconnus : i, nvocation
-- note 7 (p. 309) : mots inconnus : i, e, sâlimah, fLJI, b, dâr
-- note 1 (p. 310) : mots inconnus : éga, lement, M, iséricordieux
-- note 2 (p. 310) : mots inconnus : i.e
-- note 3 (p. 310) : mots inconnus : al-wurûd
-- note 1 (p. 311) : mots inconnus : Khabbâb, AI-Aratt, Al-'Ââ, Wâ'il
-- note 3 (p. 311) : mots inconnus : AuJour
-- note 4 (p. 311) : mots inconnus : CT.J3, wafdan
-- note 5 (p. 311) : mots inconnus : lah
-- note 2 (p. 312) : mots inconnus : tâ-hâ
-- note 3 (p. 312) : mots inconnus : Ad-Dahhâk, qurayshites
-- note 5 (p. 312) : mots inconnus : r,ll, as-sirr
-- note 1 (p. 314) : mots inconnus : u, n, ls, l, e, s
-- note 3 (p. 314) : mots inconnus : Mu'âdh, bienveil
-- note 2 (p. 315) : mots inconnus : nuhâ, nuhyah, nahâ
-- note 6 (p. 315) : mots inconnus : muthlâ, tarîqah
-- note 2 (p. 316) : mots inconnus : préféreronsjamais
-- note 5 (p. 317) : mots inconnus : Abû-d-Dardâ, al-asan, d'lbn
-- note 6 (p. 317) : mots inconnus : J, awzâr
-- note 2 (p. 319) : mots inconnus : l.9jj, zurqan
-- note 2 (p. 320) : mots inconnus : M
-- note 3 (p. 320) : mots inconnus : nasiya, J, nussiya
-- note 4 (p. 320) : mots inconnus : usieurs, i, nterprétations, r'.,.é, azm
-- note 5 (p. 320) : mots inconnus : i, nterdit, insi
-- note 6 (p. 320) : mots inconnus : I, l
-- note 1 (p. 321) : mots inconnus : l, h, s, ière, aujourd'h, u
-- note 4 (p. 321) : mots inconnus : accom, At-Targhîb
-- note 1 (p. 322) : mots inconnus : al-anbiyâ, al-an'âm
-- note 6 (p. 322) : mots inconnus : d'lbn, Al-!::!asa, n
-- note 3 (p. 323) : mots inconnus : Al-1:!asan, al-lahw, lkrimah, As-Suddî
-- note 4 (p. 323) : mots inconnus : Nousavions, lbrâhîm
-- note 6 (p. 323) : mots inconnus : simultanémen, t
-- note 5 (p. 325) : mots inconnus : Al-.tiasan, AI-BaârÎ, c, anéa, nti
-- note 1 (p. 326) : mots inconnus : balancesjustes
-- note 2 (p. 326) : mots inconnus : al-furqân
-- note 4 (p. 326) : mots inconnus : i, nforme
-- note 4 (p. 327) : mots inconnus : qurayshites
-- note 5 (p. 327) : mots inconnus : surcroit, nâfilah
-- note 1 (p. 329) : mots inconnus : empriso, n, nait
-- note 4 (p. 329) : mots inconnus : Dhû-1-Kifl
-- note 6 (p. 329) : mots inconnus : jii, At-Targhîb
-- note 8 (p. 329) : mots inconnus : Abû, Sinân, al-khushû
-- note 2 (p. 331) : mots inconnus : JI
-- note 3 (p. 331) : mots inconnus : az-zabûr, amzah, az-zubûr
-- note 4 (p. 331) : mots inconnus : lah, JI
-- note 5 (p. 331) : mots inconnus : I, bn, l
-- note 1 (p. 332) : mots inconnus : al-b.ajj, ppel
-- note 2 (p. 332) : mots inconnus : d, i, t
-- note 4 (p. 332) : mots inconnus : alaqah
-- note 1 (p. 333) : mots inconnus : l'adoratio, n
-- note 4 (p. 333) : mots inconnus : u, tres
-- note 5 (p. 333) : mots inconnus : I, b, n, e, m, d
-- note 6 (p. 333) : mots inconnus : lah
-- note 2 (p. 334) : mots inconnus : al-majûs, l'u, nivers
-- note 4 (p. 334) : mots inconnus : l, u, i, humil, iation
-- note 5 (p. 334) : mots inconnus : l
-- note 6 (p. 334) : mots inconnus : d, it, ière, l, q, u
-- note 2 (p. 335) : mots inconnus : refigion, Qur!;ubî
-- note 6 (p. 335) : mots inconnus : l'audelà
-- note 7 (p. 335) : mots inconnus : circumambulations, al-b.ijr, qurayshites, Ji, ka'ba, atîq
-- note 1 (p. 336) : mots inconnus : d..l.11, sha'â'ir, J, shi'âr, uxquelles
-- note 2 (p. 336) : mots inconnus : fixé,jusqu'à, circumambulations, tawâf
-- note 4 (p. 336) : mots inconnus : budn
-- note 5 (p. 336) : mots inconnus : s
-- note 6 (p. 336) : mots inconnus : 1awâfin, 1awâf, 1awâfi
-- note 7 (p. 336) : mots inconnus : E!i3, qâni, mu'tar, s, k, Az-Zajjâj
-- note 3 (p. 337) : mots inconnus : igion, lah
-- note 4 (p. 337) : mots inconnus : meil, leure, expl, ication
-- note 6 (p. 337) : mots inconnus : qurayshites
-- note 1 (p. 338) : mots inconnus : AI-Quradhî
-- note 2 (p. 338) : mots inconnus : rizqun, karîm, êli, c)J, tamannâ
-- note 1 (p. 339) : mots inconnus : q, u, i, l, e, r
-- note 2 (p. 339) : mots inconnus : AI-Muharra, m
-- note 3 (p. 339) : mots inconnus : réd, uit
-- note 4 (p. 339) : mots inconnus : l, iés
-- note 5 (p. 339) : mots inconnus : takbîr, Allahu, akbar
-- note 6 (p. 339) : mots inconnus : ù..blJI, al-latîf, d, l, h, C
-- note 1 (p. 340) : mots inconnus : d.:J, mansak, cl.;,l, manâsik
-- note 3 (p. 340) : mots inconnus : hypocrisi, e
-- note 5 (p. 340) : mots inconnus : lo
-- note 1 (p. 341) : mots inconnus : i, ncapables, nsignifiantes, d'lbn, As-Suddî
-- note 3 (p. 341) : mots inconnus : succèdera
-- note 4 (p. 341) : mots inconnus : rabe
-- note 5 (p. 341) : mots inconnus : al-jihâd
-- note 8 (p. 341) : mots inconnus : conn, u, An-Nahhâs
-- note 4 (p. 343) : mots inconnus : J, usqu'à
-- note 1 (p. 344) : mots inconnus : Âd
-- note 4 (p. 345) : mots inconnus : Ili
-- note 6 (p. 345) : mots inconnus : n
-- note 7 (p. 345) : mots inconnus : s, Al-!:iasan
-- note 2 (p. 346) : mots inconnus : i, I
-- note 6 (p. 346) : mots inconnus : al-11aqq
-- note 7 (p. 346) : mots inconnus : d'lbn, Al-Hasan, s
-- note 2 (p. 347) : mots inconnus : Ji, qurayshites, I
-- note 1 (p. 349) : mots inconnus : shiqwatunâ
-- note 4 (p. 349) : mots inconnus : Qu'i, l
-- note 6 (p. 349) : mots inconnus : lah, dt
-- note 7 (p. 349) : mots inconnus : JJ1, al-ghafr, dissimu, lation, ar-ratlmah
-- note 1 (p. 350) : mots inconnus : an-nûr
-- note 3 (p. 350) : mots inconnus : s'appl, ique
-- note 4 (p. 350) : mots inconnus : gou, verneur, e, t, L, Atâ
-- note 6 (p. 350) : mots inconnus : Seu, i, l, e::K, nikâbJ
-- note 7 (p. 350) : mots inconnus : s
-- note 1 (p. 351) : mots inconnus : u, AI-Mu'attal
-- note 4 (p. 351) : mots inconnus : Mistah, tlassân, tlam, nah, Jahsh, i
-- note 1 (p. 352) : mots inconnus : lkrimah
-- note 2 (p. 352) : mots inconnus : Abû, besoi, Mis1ah, Uthâthah
-- note 3 (p. 352) : mots inconnus : J;JI, al-b.aqqa, al-b.aqqu
-- note 6 (p. 352) : mots inconnus : jii
-- note 3 (p. 353) : mots inconnus : Asmâ, Abî, S.ab.îb.Abû
-- note 4 (p. 353) : mots inconnus : J, khimâr
-- note 5 (p. 353) : mots inconnus : lement, az-zînah, i, l
-- note 6 (p. 353) : mots inconnus : musul, manes
-- note 7 (p. 353) : mots inconnus : s, éJY'!WI, at-tâbi'ûn
-- note 3 (p. 354) : mots inconnus : zakat, l'affran, chissement
-- note 4 (p. 354) : mots inconnus : ntéislamique
-- note 9 (p. 354) : mots inconnus : i, ntention
-- note 1 (p. 355) : mots inconnus : c, œ, u, r, s, l
-- note 2 (p. 355) : mots inconnus : k, d'i, nciter
-- note 4 (p. 355) : mots inconnus : I, l, i, Résu, rrection, d
-- note 5 (p. 355) : mots inconnus : i, l, s
-- note 6 (p. 355) : mots inconnus : signifi, e
-- note 7 (p. 355) : mots inconnus : AI-J
-- note 10 (p. 355) : mots inconnus : pla, ntations, I, l
-- note 5 (p. 356) : mots inconnus : réprouvable, an-nadhr
-- note 2 (p. 357) : mots inconnus : l
-- note 3 (p. 357) : mots inconnus : zakat, Ji
-- note 1 (p. 358) : mots inconnus : upart, Rabî'ah, Abû, Ubaydah
-- note 2 (p. 358) : mots inconnus : jilbâb, ridâ
-- note 4 (p. 358) : mots inconnus : As-Suddî
-- note 7 (p. 358) : mots inconnus : u
-- note 2 (p. 359) : mots inconnus : n
-- note 3 (p. 359) : mots inconnus : Abû-1-Qâsim
-- note 5 (p. 359) : mots inconnus : Jij
-- note 6 (p. 359) : mots inconnus : al-furqân
-- note 1 (p. 360) : mots inconnus : i, rréfutables, Shanqitî
-- note 2 (p. 360) : mots inconnus : l:li
-- note 3 (p. 360) : mots inconnus : Al-!::!asan
-- note 6 (p. 360) : mots inconnus : as-sâ'ah
-- note 1 (p. 362) : mots inconnus : n
-- note 2 (p. 363) : mots inconnus : Tham, û, d, ya-sîn, al-burûj
-- note 4 (p. 363) : mots inconnus : I, bn, u, n
-- note 1 (p. 365) : mots inconnus : n
-- note 6 (p. 365) : mots inconnus : I.J, sirâj, o,0, munîrah
-- note 7 (p. 365) : mots inconnus : lternance
-- note 9 (p. 365) : mots inconnus : i.:.'.1.1, al-mustaqar, rllll, al-maqâm
-- note 1 (p. 366) : mots inconnus : Al-!::!asan, AI-Baârî
-- note 2 (p. 366) : mots inconnus : oz-zûr
-- note 3 (p. 366) : mots inconnus : al-laghw
-- note 4 (p. 366) : mots inconnus : Al-!::!asan, AI-BaârÎ
-- note 5 (p. 366) : mots inconnus : AI-Quradhî
-- note 1 (p. 369) : mots inconnus : q, uestion, l, e, i, u'il
-- note 2 (p. 369) : mots inconnus : goutèrent, volu, pté
-- note 3 (p. 370) : mots inconnus : Âsiyah, Bithiah
-- note 6 (p. 370) : mots inconnus : al-b.ukm
-- note 2 (p. 371) : mots inconnus : l, e, i
-- note 3 (p. 371) : mots inconnus : lah, d, u, l, e, h
-- note 4 (p. 371) : mots inconnus : q, u, ité, h, d
-- note 5 (p. 371) : mots inconnus : ssi, l'exe, m, p, l, e
-- note 7 (p. 371) : mots inconnus : I, l, s
-- note 9 (p. 371) : mots inconnus : I, l, r, ien, h, d'enq
-- note 10 (p. 371) : mots inconnus : cel, u, i
-- note 4 (p. 372) : mots inconnus : E:e)I, ar-rÎ, l, ieu
-- note 1 (p. 374) : mots inconnus : m, i, l, e, q, u
-- note 2 (p. 374) : mots inconnus : d'AI-Aykah, as:;t,,1, al-aykah, contribule, q, u
-- note 2 (p. 375) : mots inconnus : lah
-- note 3 (p. 375) : mots inconnus : souil
-- note 5 (p. 375) : mots inconnus : Salmân, AI-Fârisî
-- note 7 (p. 375) : mots inconnus : qurayshites, jij
-- note 2 (p. 376) : mots inconnus : M
-- note 6 (p. 376) : mots inconnus : Ili, connait
-- note 8 (p. 376) : mots inconnus : M
-- note 2 (p. 377) : mots inconnus : ut..5, kitâb, qur'ân, mubîn
-- note 4 (p. 377) : mots inconnus : signifi, e, d'lbn
-- note 3 (p. 378) : mots inconnus : himyarites
-- note 1 (p. 379) : mots inconnus : Bilqîs, Sharâhil
-- note 4 (p. 379) : mots inconnus : Prosternezvous
-- note 5 (p. 379) : mots inconnus : l, i
-- note 9 (p. 379) : mots inconnus : Bilqîs
-- note 1 (p. 380) : mots inconnus : cadea, u
-- note 6 (p. 380) : mots inconnus : Balkhiyah, q, u, i
-- note 7 (p. 380) : mots inconnus : s, Bilqîs, disparaitre
-- note 2 (p. 381) : mots inconnus : repoussezvous
-- note 3 (p. 381) : mots inconnus : tâ'ir
-- note 3 (p. 382) : mots inconnus : Jt
-- note 1 (p. 383) : mots inconnus : donnen, t, dispa, raîtra
-- note 2 (p. 383) : mots inconnus : i, m, d, e, l, I
-- note 1 (p. 384) : mots inconnus : q, u, i, l, s, e
-- note 2 (p. 384) : mots inconnus : appa, raîtra, u, n
-- note 3 (p. 384) : mots inconnus : taklimuhum, d'lbn
-- note 4 (p. 384) : mots inconnus : certai
-- note 5 (p. 384) : mots inconnus : i, l
-- note 6 (p. 384) : mots inconnus : orguei, l, I, s
-- note 7 (p. 384) : mots inconnus : I, l, s, seu, e
-- note 5 (p. 386) : mots inconnus : i, nsi, Âsiyah, bint, Muzâb.im
-- note 6 (p. 386) : mots inconnus : q, u'elle, fazi'an
-- note 2 (p. 387) : mots inconnus : al-hukm
-- note 2 (p. 388) : mots inconnus : Madia, n
-- note 3 (p. 390) : mots inconnus : voi, e
-- note 6 (p. 390) : mots inconnus : t..a, baiâ'ir, baiîrah
-- note 1 (p. 391) : mots inconnus : succédées, ti
-- note 6 (p. 391) : mots inconnus : qurayshites
-- note 7 (p. 391) : mots inconnus : LJi, L, sâbJrân
-- note 2 (p. 392) : mots inconnus : JI
-- note 4 (p. 392) : mots inconnus : al-laghw
-- note 5 (p. 392) : mots inconnus : r,t
-- note 6 (p. 392) : mots inconnus : Abû
-- note 7 (p. 392) : mots inconnus : s, A!â
-- note 4 (p. 393) : mots inconnus : certa, ins, l
-- note 1 (p. 394) : mots inconnus : lah
-- note 5 (p. 394) : mots inconnus : 2)il, i, l
-- note 6 (p. 394) : mots inconnus : qu'll
-- note 7 (p. 394) : mots inconnus : person
-- note 7 (p. 395) : mots inconnus : s
-- note 1 (p. 396) : mots inconnus : Caran, nnonçait, i, ntroduit, u, q
-- note 2 (p. 396) : mots inconnus : I, b, n, m, is
-- note 4 (p. 396) : mots inconnus : al-'ankabût
-- note 5 (p. 396) : mots inconnus : L, At-Tirmidhî
-- note 2 (p. 397) : mots inconnus : Sa'd, Abî, Waqqâs, connait
-- note 6 (p. 397) : mots inconnus : Nûh, tt, nâha
-- note 4 (p. 398) : mots inconnus : désespèreront
-- note 1 (p. 399) : mots inconnus : l, i, t, o, mawaddata, mawaddatun
-- note 2 (p. 399) : mots inconnus : d'Âzar, i, l
-- note 3 (p. 399) : mots inconnus : u'il, nnonçant, qu'll, u, n, l
-- note 4 (p. 399) : mots inconnus : d'lsmaël, l, s
-- note 5 (p. 399) : mots inconnus : s'affi
-- note 1 (p. 401) : mots inconnus : Âd
-- note 5 (p. 401) : mots inconnus : émi, nentes
-- note 7 (p. 401) : mots inconnus : s, d'Al.lah
-- note 2 (p. 402) : mots inconnus : u, n, l
-- note 3 (p. 402) : mots inconnus : Salmân, AI-Fârisî, q, u, i
-- note 5 (p. 402) : mots inconnus : S'Ii
-- note 1 (p. 403) : mots inconnus : seu, l, meil, r, c, e
-- note 2 (p. 403) : mots inconnus : fam, i, l, e, lah, n
-- note 3 (p. 403) : mots inconnus : i, ncite, l'ém, igration, l, I
-- note 1 (p. 405) : mots inconnus : uire, lah
-- note 2 (p. 405) : mots inconnus : Al-1:::!asan
-- note 3 (p. 405) : mots inconnus : I, bn
-- note 5 (p. 405) : mots inconnus : mublis, désespèreront
-- note 3 (p. 406) : mots inconnus : form, ules
-- note 4 (p. 406) : mots inconnus : insi
-- note 7 (p. 406) : mots inconnus : s, l, u, li-1-'âlamîn
-- note 1 (p. 407) : mots inconnus : lsrâfîl
-- note 7 (p. 407) : mots inconnus : n, s, donn, e
-- note 5 (p. 408) : mots inconnus : Toutprêt
-- note 6 (p. 408) : mots inconnus : barr, bab.r
-- note 8 (p. 408) : mots inconnus : S'Ii, ies
-- note 1 (p. 409) : mots inconnus : u, ssi
-- note 3 (p. 409) : mots inconnus : l, lah, 1.t, d'hom, cla, I
-- note 5 (p. 409) : mots inconnus : Lo..:S, kisafan, Ad-.Qahhâk
-- note 1 (p. 410) : mots inconnus : lgré, i, l, s, l'i, ngratitude
-- note 9 (p. 410) : mots inconnus : lah
-- note 2 (p. 411) : mots inconnus : b.akîm, F, mub.kam, b.âkim
-- note 3 (p. 411) : mots inconnus : al-hadîth, I, bn, lah
-- note 2 (p. 412) : mots inconnus : µ1, as-shukr
-- note 3 (p. 412) : mots inconnus : l
-- note 4 (p. 412) : mots inconnus : laitement
-- note 5 (p. 412) : mots inconnus : l, Uyaynah, faveu, r, Qurtubîl
-- note 6 (p. 412) : mots inconnus : Qurtubîl
-- note 7 (p. 412) : mots inconnus : s, i, mplique, I, l
-- note 1 (p. 414) : mots inconnus : µi
-- note 2 (p. 414) : mots inconnus : S'Ii
-- note 3 (p. 414) : mots inconnus : deve, n, ir
-- note 4 (p. 414) : mots inconnus : b.11, traitrise
-- note 7 (p. 414) : mots inconnus : alîm, khabîr
-- note 1 (p. 415) : mots inconnus : as-sojdoh
-- note 4 (p. 415) : mots inconnus : S, l, i, s, recon, apparait
-- note 1 (p. 416) : mots inconnus : util, ité
-- note 3 (p. 416) : mots inconnus : n'all, iez
-- note 4 (p. 416) : mots inconnus : q, u, i
-- note 7 (p. 416) : mots inconnus : l'i, mmensité, rétri, bution, s
-- note 3 (p. 417) : mots inconnus : limâ
-- note 7 (p. 417) : mots inconnus : visà-vis, s
-- note 1 (p. 418) : mots inconnus : al-ohzâb, Ghatfân, Quraygah
-- note 2 (p. 418) : mots inconnus : S'Ii
-- note 5 (p. 418) : mots inconnus : ntéislamique, Qur1ubî, iJLoSJI, al-kafâlah
-- note 7 (p. 418) : mots inconnus : s
-- note 1 (p. 419) : mots inconnus : I, l, spécifi, q, uement
-- note 3 (p. 419) : mots inconnus : dign, itaires, j, u, NaQÎr, lah
-- note 4 (p. 419) : mots inconnus : util, isée, r
-- note 6 (p. 419) : mots inconnus : Yathrib
-- note 4 (p. 420) : mots inconnus : i
-- note 1 (p. 421) : mots inconnus : Al-Hasan
-- note 2 (p. 421) : mots inconnus : S'Ii, châ.tie
-- note 4 (p. 421) : mots inconnus : Quraydhah
-- note 7 (p. 421) : mots inconnus : s, fâb.ishah
-- note 7 (p. 422) : mots inconnus : al-îmân
-- note 9 (p. 422) : mots inconnus : nécessai, rement
-- note 10 (p. 422) : mots inconnus : t,..Ll, khushû
-- note 2 (p. 423) : mots inconnus : I, bn, ârithah
-- note 3 (p. 423) : mots inconnus : J, ahsh
-- note 5 (p. 423) : mots inconnus : Ji
-- note 7 (p. 423) : mots inconnus : I, bn, s
-- note 1 (p. 424) : mots inconnus : r)l.;JI, 1.ot,!1, al-amân
-- note 2 (p. 424) : mots inconnus : lah
-- note 3 (p. 424) : mots inconnus : u, n
-- note 8 (p. 424) : mots inconnus : négl, igence
-- note 9 (p. 424) : mots inconnus : i
-- note 1 (p. 425) : mots inconnus : im, i, nsi, e, l
-- note 2 (p. 425) : mots inconnus : l, e, détri
-- note 3 (p. 425) : mots inconnus : t'estpas
-- note 4 (p. 425) : mots inconnus : autru, i, cel, q, u, x
-- note 5 (p. 425) : mots inconnus : l, e, Jahsh
-- note 3 (p. 427) : mots inconnus : d, isant, voi, r
-- note 5 (p. 427) : mots inconnus : lkrimah
-- note 7 (p. 427) : mots inconnus : d.iLi,11, al-amânah, I, bn, amânah
-- note 1 (p. 428) : mots inconnus : saba'car, Marib, l, i
-- note 3 (p. 428) : mots inconnus : o.îlJI, ad-dharrah
-- note 5 (p. 429) : mots inconnus : mab.ârîb
-- note 6 (p. 429) : mots inconnus : Abû, Ar-Rahmân, As-Sulamî
-- note 1 (p. 430) : mots inconnus : Al-'Arim
-- note 2 (p. 430) : mots inconnus : d, i, t, accueilla, ntes
-- note 3 (p. 430) : mots inconnus : ls
-- note 4 (p. 430) : mots inconnus : I, l, i
-- note 6 (p. 430) : mots inconnus : N, i, tlasan, d, it, l
-- note 2 (p. 431) : mots inconnus : u, n, d, e, s, t
-- note 3 (p. 431) : mots inconnus : Jll
-- note 5 (p. 433) : mots inconnus : lement
-- note 2 (p. 434) : mots inconnus : l'audelà, i, l, s
-- note 3 (p. 434) : mots inconnus : I, l, s, i, utres
-- note 4 (p. 434) : mots inconnus : l, e
-- note 5 (p. 434) : mots inconnus : lah, mécréa, ntes
-- note 6 (p. 434) : mots inconnus : fâ!ir, lah
-- note 7 (p. 434) : mots inconnus : fâ!ir, cel, u, i
-- note 8 (p. 434) : mots inconnus : u, n, icité, seu, l
-- note 1 (p. 435) : mots inconnus : l, ieu
-- note 2 (p. 435) : mots inconnus : I, bn, Menteu, r
-- note 2 (p. 436) : mots inconnus : l'incrédu
-- note 4 (p. 436) : mots inconnus : I, l
-- note 5 (p. 437) : mots inconnus : jii, lah
-- note 6 (p. 437) : mots inconnus : al-jâhiliyyah
-- note 7 (p. 437) : mots inconnus : s
-- note 1 (p. 438) : mots inconnus : al-khabîr
-- note 4 (p. 438) : mots inconnus : saufsi
-- note 2 (p. 439) : mots inconnus : Qur1ubî
-- note 4 (p. 439) : mots inconnus : jj
-- note 1 (p. 440) : mots inconnus : yâ-sîn
-- note 2 (p. 440) : mots inconnus : b.akîm, mub.kam, b.âkim
-- note 4 (p. 440) : mots inconnus : i, ncapables, enchainé
-- note 5 (p. 440) : mots inconnus : pacité
-- note 8 (p. 440) : mots inconnus : qu'Allah(1
-- note 1 (p. 441) : mots inconnus : vérita, ble, s'accroit
-- note 2 (p. 441) : mots inconnus : Muqâtil, d, it
-- note 7 (p. 441) : mots inconnus : c'està-d
-- note 1 (p. 442) : mots inconnus : w, I, bn, AI-Jawzîl
-- note 4 (p. 442) : mots inconnus : bsolu
-- note 7 (p. 442) : mots inconnus : Ad-Qahhâk
-- note 1 (p. 443) : mots inconnus : q, u, i, e
-- note 4 (p. 443) : mots inconnus : l, e, h, lsrafîl, d'lbn, d
-- note 6 (p. 443) : mots inconnus : cel, u, i
-- note 7 (p. 443) : mots inconnus : l, e, d, u
-- note 6 (p. 444) : mots inconnus : as-iirât
-- note 7 (p. 444) : mots inconnus : s
-- note 1 (p. 445) : mots inconnus : lah
-- note 2 (p. 445) : mots inconnus : E, l
-- note 3 (p. 445) : mots inconnus : l, e, O, n, accom
-- note 4 (p. 445) : mots inconnus : I, l
-- note 5 (p. 445) : mots inconnus : i, l, pyrotechnica, j, 1,;;J1.9, f;l,11
-- note 1 (p. 446) : mots inconnus : as-iâffât
-- note 2 (p. 446) : mots inconnus : lah
-- note 4 (p. 446) : mots inconnus : I, l, q, u, i, pla
-- note 5 (p. 446) : mots inconnus : l, e
-- note 7 (p. 446) : mots inconnus : lcool
-- note 1 (p. 447) : mots inconnus : al-yamîn
-- note 3 (p. 447) : mots inconnus : lah, q, u'euxmêmes
-- note 4 (p. 447) : mots inconnus : ltipliées, I, l
-- note 2 (p. 448) : mots inconnus : q, u, i, nou, rri, d
-- note 3 (p. 448) : mots inconnus : i, l
-- note 5 (p. 448) : mots inconnus : bouil, lante, s'écou, lant
-- note 4 (p. 449) : mots inconnus : l, i, d, it
-- note 3 (p. 450) : mots inconnus : khalîl, qu'lsmaël
-- note 4 (p. 450) : mots inconnus : d'lsmaël
-- note 1 (p. 451) : mots inconnus : m, u, ltiples
-- note 2 (p. 451) : mots inconnus : m, i, l, e, u, q
-- note 3 (p. 451) : mots inconnus : qurayshites
-- note 4 (p. 451) : mots inconnus : q, uitté, Seigneu, r
-- note 5 (p. 451) : mots inconnus : d, i, isance, it, AI-Jâmi
-- note 6 (p. 451) : mots inconnus : l'om, bre, qual, ité
-- note 7 (p. 451) : mots inconnus : qurayshites, l
-- note 2 (p. 452) : mots inconnus : jinnah, L,b, jinân, i, l, lles
-- note 4 (p. 452) : mots inconnus : d, it, l, lah
-- note 7 (p. 452) : mots inconnus : Sadr
-- note 1 (p. 453) : mots inconnus : util, ise
-- note 2 (p. 453) : mots inconnus : l'audelà
-- note 3 (p. 453) : mots inconnus : I, l, s
-- note 6 (p. 453) : mots inconnus : b3i, awtâd
-- note 8 (p. 453) : mots inconnus : lsrafîl
-- note 3 (p. 454) : mots inconnus : uthentique
-- note 5 (p. 454) : mots inconnus : q, u'il
-- note 10 (p. 454) : mots inconnus : oeuvré
-- note 1 (p. 455) : mots inconnus : i, l, impl, iquent
-- note 2 (p. 455) : mots inconnus : meil, leure, asan, l, i, u
-- note 4 (p. 455) : mots inconnus : as-sâfinât, sim, plement, jiyâd
-- note 5 (p. 455) : mots inconnus : i, l, I, b, n, p
-- note 7 (p. 455) : mots inconnus : s, l, h, e, adm, issibles
-- note 1 (p. 456) : mots inconnus : fam, i, l, e
-- note 2 (p. 456) : mots inconnus : l, u, i, trava, n, bri
-- note 3 (p. 456) : mots inconnus : i, l, s
-- note 6 (p. 456) : mots inconnus : lii
-- note 7 (p. 456) : mots inconnus : s'écou, lant
-- note 8 (p. 456) : mots inconnus : Abû, Ubaydah, disen, t, lâ, marb.aban
-- note 9 (p. 456) : mots inconnus : q, u, i
-- note 1 (p. 457) : mots inconnus : parvien, nent
-- note 4 (p. 457) : mots inconnus : lah
-- note 6 (p. 457) : mots inconnus : l, mojmû, ol-fatâwâ
-- note 1 (p. 458) : mots inconnus : As-Suddî
-- note 5 (p. 458) : mots inconnus : az-zumar
-- note 6 (p. 458) : mots inconnus : J..!)J, tanzîl, al-qur'ân
-- note 7 (p. 458) : mots inconnus : s
-- note 4 (p. 459) : mots inconnus : liyadil
-- note 6 (p. 459) : mots inconnus : u, n
-- note 1 (p. 460) : mots inconnus : u, n, e
-- note 7 (p. 460) : mots inconnus : basmonde
-- note 1 (p. 461) : mots inconnus : mathânî
-- note 2 (p. 461) : mots inconnus : l, iées, I, d, u
-- note 1 (p. 462) : mots inconnus : l, u, i-ci, lah
-- note 2 (p. 462) : mots inconnus : q, u, i, appe, l, h
-- note 3 (p. 462) : mots inconnus : l, h, q, u, i, e
-- note 4 (p. 462) : mots inconnus : l, u, i, ô,t, ibâdahu
-- note 5 (p. 462) : mots inconnus : représail
-- note 4 (p. 463) : mots inconnus : lectuelles
-- note 7 (p. 463) : mots inconnus : k, s
-- note 4 (p. 464) : mots inconnus : isrâf
-- note 6 (p. 464) : mots inconnus : légiférées
-- note 1 (p. 465) : mots inconnus : formê, Üthaymîn
-- note 5 (p. 465) : mots inconnus : I, l
-- note 9 (p. 465) : mots inconnus : sant
-- note 3 (p. 466) : mots inconnus : lorsqu'i, l
-- note 5 (p. 466) : mots inconnus : u, ront
-- note 2 (p. 467) : mots inconnus : ghâfir, ppartenant
-- note 5 (p. 467) : mots inconnus : surement
-- note 3 (p. 469) : mots inconnus : i, ntercesseur
-- note 6 (p. 469) : mots inconnus : n
-- note 7 (p. 469) : mots inconnus : s, tem, poraire, e, t, f
-- note 1 (p. 470) : mots inconnus : J, ugement
-- note 1 (p. 471) : mots inconnus : I, ntendant
-- note 2 (p. 471) : mots inconnus : s::11, al-mutakabbir
-- note 5 (p. 471) : mots inconnus : lusion
-- note 1 (p. 472) : mots inconnus : q, u, i, associen, t
-- note 2 (p. 472) : mots inconnus : n, i, l
-- note 4 (p. 472) : mots inconnus : J, e
-- note 5 (p. 472) : mots inconnus : â, m, u, jusq, u'à, l
-- note 6 (p. 472) : mots inconnus : rétri, bution, lah
-- note 6 (p. 473) : mots inconnus : iMII
-- note 7 (p. 473) : mots inconnus : s, u, q, i, e, t
-- note 1 (p. 474) : mots inconnus : pos, iab.i'b, Mâjah
-- note 2 (p. 474) : mots inconnus : at-tayyibât
-- note 3 (p. 474) : mots inconnus : W, tabâraka, d'im, mensité, l, h
-- note 5 (p. 474) : mots inconnus : l, e, q, u, i, at-takhliyah
-- note 1 (p. 476) : mots inconnus : l, h, q, u, i, e
-- note 2 (p. 476) : mots inconnus : l, e
-- note 3 (p. 476) : mots inconnus : icité, toutepuissance, orguei, l
-- note 4 (p. 476) : mots inconnus : M, ujâhid
-- note 5 (p. 476) : mots inconnus : seu, l, e, déli, bérée, l'i
-- note 6 (p. 476) : mots inconnus : lah, q, u, i, l
-- note 1 (p. 477) : mots inconnus : fuliilat, as-sajdah
-- note 3 (p. 477) : mots inconnus : qur'ân
-- note 7 (p. 477) : mots inconnus : ol5j, zakat, s
-- note 1 (p. 478) : mots inconnus : Dar, ta'ârud, wa-n-naql
-- note 4 (p. 478) : mots inconnus : qu'll
-- note 3 (p. 479) : mots inconnus : Al-)::!asan, AI-BaârÎ, basmonde
-- note 2 (p. 480) : mots inconnus : Aslam
-- note 4 (p. 480) : mots inconnus : J')JJ, an-nuzul, conn, u, meil
-- note 7 (p. 480) : mots inconnus : s, appl, ication
-- note 1 (p. 481) : mots inconnus : 6J;fl, al-ilb.âd
-- note 3 (p. 481) : mots inconnus : o, u, q, i, l, e
-- note 1 (p. 482) : mots inconnus : I, l, m, iséricorde, i, s
-- note 2 (p. 482) : mots inconnus : accom
-- note 4 (p. 482) : mots inconnus : désign, e, Mecq, ue
-- note 5 (p. 482) : mots inconnus : I, l
-- note 1 (p. 483) : mots inconnus : os-shûrâ, b.â-mîm-'ayn-sîn-qâf
-- note 3 (p. 483) : mots inconnus : imperfection:et, at-tab.mîd
-- note 7 (p. 483) : mots inconnus : s
-- note 4 (p. 484) : mots inconnus : i, nterdit, nimitié
-- note 5 (p. 484) : mots inconnus : m, nière
-- note 6 (p. 485) : mots inconnus : i, nterdit
-- note 2 (p. 486) : mots inconnus : Jii, qurayshites
-- note 4 (p. 486) : mots inconnus : vou, l, u, I
-- note 5 (p. 486) : mots inconnus : connait
-- note 7 (p. 486) : mots inconnus : al-ghayth, hi,1
-- note 3 (p. 487) : mots inconnus : al-fawâb.ish, LSJ1, al-kabâ'ir
-- note 1 (p. 488) : mots inconnus : M
-- note 5 (p. 488) : mots inconnus : al-hibah
-- note 3 (p. 489) : mots inconnus : az-zukhruf
-- note 4 (p. 489) : mots inconnus : b.akîm
-- note 5 (p. 489) : mots inconnus : I, bn, n
-- note 6 (p. 489) : mots inconnus : mihâd
-- note 2 (p. 490) : mots inconnus : lusion
-- note 3 (p. 490) : mots inconnus : AI-Qayyim, lles, lusion, Badâ'i, at-tafsîr
-- note 4 (p. 491) : mots inconnus : n'a-t-il, ill, ustre, At-Iâ'if
-- note 7 (p. 491) : mots inconnus : n, AI-Jâmi
-- note 2 (p. 492) : mots inconnus : l, h
-- note 3 (p. 492) : mots inconnus : ashâ, spécifiq, uement, cla, irvoyance
-- note 4 (p. 492) : mots inconnus : p, l, i, cel, ui, q
-- note 5 (p. 492) : mots inconnus : c
-- note 6 (p. 492) : mots inconnus : u, n, l, lement
-- note 7 (p. 492) : mots inconnus : i, l, e, n, s, q
-- note 2 (p. 493) : mots inconnus : d'intell, igence, lah
-- note 4 (p. 493) : mots inconnus : qurayshites
-- note 4 (p. 494) : mots inconnus : n, I, espèreront
-- note 5 (p. 494) : mots inconnus : AI-Jâmi
-- note 1 (p. 495) : mots inconnus : q, u, e, o, n, t
-- note 3 (p. 495) : mots inconnus : I, ls, n, e
-- note 4 (p. 495) : mots inconnus : isse, i, l, o, enfant,je, W
-- note 6 (p. 495) : mots inconnus : r:L
-- note 1 (p. 496) : mots inconnus : ad-dukhân
-- note 2 (p. 496) : mots inconnus : d, e, d'al-qadr, u, n, i
-- note 5 (p. 497) : mots inconnus : IG
-- note 7 (p. 497) : mots inconnus : Tubba
-- note 1 (p. 498) : mots inconnus : I, l
-- note 2 (p. 498) : mots inconnus : seu, l, e, m, iséricorde, ls
-- note 3 (p. 498) : mots inconnus : l, u, i, al-muhl, n, affl
-- note 1 (p. 499) : mots inconnus : al-jâthiyah, agenouil
-- note 2 (p. 499) : mots inconnus : Qur!ubî
-- note 2 (p. 501) : mots inconnus : J, cel
-- note 3 (p. 501) : mots inconnus : I, l, u, i
-- note 4 (p. 501) : mots inconnus : Jl,,Wl, d.J.1:,u, I, l, s
-- note 4 (p. 502) : mots inconnus : al-b.amd
-- note 5 (p. 502) : mots inconnus : AI-Ab.qâf, Âd, al-ab.qâf, l, ieu
-- note 6 (p. 502) : mots inconnus : lah
-- note 2 (p. 503) : mots inconnus : qurayshites
-- note 4 (p. 503) : mots inconnus : Bilâl, Ammâr, Khabâb, I, ls
-- note 1 (p. 505) : mots inconnus : triba, l, Âd, I, s, Hadramaout
-- note 2 (p. 505) : mots inconnus : e, t
-- note 4 (p. 505) : mots inconnus : l, d, u, Âd, Madyan
-- note 5 (p. 505) : mots inconnus : iliJ, ifk, iftirâ, utres
-- note 1 (p. 506) : mots inconnus : I, l, s, p
-- note 2 (p. 506) : mots inconnus : i, l
-- note 4 (p. 506) : mots inconnus : s, m, e, résol, ution, O
-- note 5 (p. 506) : mots inconnus : f,:i, balâgh
-- note 6 (p. 506) : mots inconnus : fâsiqûn, fisq
-- note 1 (p. 507) : mots inconnus : Mub.ammad, lt, al-qitâl
-- note 1 (p. 508) : mots inconnus : n, e, t
-- note 2 (p. 508) : mots inconnus : l'accroit
-- note 3 (p. 508) : mots inconnus : jis
-- note 4 (p. 508) : mots inconnus : lah
-- note 5 (p. 508) : mots inconnus : jli
-- note 6 (p. 509) : mots inconnus : postasié
-- note 7 (p. 509) : mots inconnus : j'j, s, agghân
-- note 1 (p. 510) : mots inconnus : Affân, u, n
-- note 2 (p. 510) : mots inconnus : réprouvable
-- note 3 (p. 510) : mots inconnus : lah, d'Al-!:[udaybiyah
-- note 4 (p. 510) : mots inconnus : dél, ices, u
-- note 5 (p. 510) : mots inconnus : i, m
-- note 2 (p. 511) : mots inconnus : d'AI-Hudaybiyah, Dhû-1-qi'dah, umrah
-- note 4 (p. 511) : mots inconnus : d'Al-.!:iudaybiyah
-- note 6 (p. 511) : mots inconnus : lii
-- note 1 (p. 512) : mots inconnus : m, i, l, e, vou, u
-- note 2 (p. 512) : mots inconnus : u, d, e, l, h, M
-- note 3 (p. 512) : mots inconnus : M, l, e, d, i, ront
-- note 4 (p. 512) : mots inconnus : d'Al-)iudaybiyah, I, l, M
-- note 1 (p. 513) : mots inconnus : Hawâzin, Thaqîf, anîfah, J, arîr
-- note 3 (p. 513) : mots inconnus : d'Al-.!:!udaybiyah, nnonce
-- note 4 (p. 513) : mots inconnus : nnonce, d'Al-.!:!udaybiyah, qurayshites, umrah
-- note 1 (p. 514) : mots inconnus : d'Al-!:[udaybiyah
-- note 4 (p. 514) : mots inconnus : empèchent
-- note 7 (p. 514) : mots inconnus : circumambulations, d'Al-!:[udaybiyah, umrah, s
-- note 2 (p. 515) : mots inconnus : e, n
-- note 5 (p. 515) : mots inconnus : al-hujurât
-- note 1 (p. 516) : mots inconnus : j'j
-- note 2 (p. 516) : mots inconnus : al-fâsiq
-- note 4 (p. 516) : mots inconnus : al-fusûq, al-'izyân, At-Tirmidhî
-- note 9 (p. 516) : mots inconnus : Iabarîl
-- note 1 (p. 517) : mots inconnus : conjectu, m, u, s, l, n
-- note 2 (p. 517) : mots inconnus : nité
-- note 3 (p. 517) : mots inconnus : l, e
-- note 4 (p. 517) : mots inconnus : d, it, S.ahîb, At-Targhîb
-- note 5 (p. 517) : mots inconnus : alîm, khabîr
-- note 6 (p. 517) : mots inconnus : al-îmân, l, al-islâm
-- note 1 (p. 518) : mots inconnus : qâf, jl
-- note 6 (p. 518) : mots inconnus : Aykah, Tubba
-- note 7 (p. 519) : mots inconnus : crai, ndre
-- note 1 (p. 520) : mots inconnus : connait
-- note 3 (p. 520) : mots inconnus : solei
-- note 4 (p. 520) : mots inconnus : maghrib
-- note 5 (p. 520) : mots inconnus : d'AI-Quds
-- note 7 (p. 520) : mots inconnus : ad-dhâriyât, As-Sha'bî, d, it, s, i
-- note 2 (p. 523) : mots inconnus : c
-- note 4 (p. 523) : mots inconnus : at-tûr
-- note 5 (p. 523) : mots inconnus : manshûr
-- note 2 (p. 524) : mots inconnus : d, u, taqwâ
-- note 3 (p. 524) : mots inconnus : J, hûr, hâra, cel, l, e
-- note 7 (p. 524) : mots inconnus : JI, al-barr, s
-- note 1 (p. 525) : mots inconnus : qurayshites
-- note 4 (p. 525) : mots inconnus : qu'ilsjugent
-- note 7 (p. 525) : mots inconnus : s, i, nsi
-- note 3 (p. 527) : mots inconnus : al-kabâ'ir, al-fawâb)sh, al-lamam
-- note 6 (p. 528) : mots inconnus : as-sumûd
-- note 7 (p. 528) : mots inconnus : B, al-qamar, lll, i, nvoqua, mustamirr
-- note 2 (p. 530) : mots inconnus : hashîm
-- note 3 (p. 530) : mots inconnus : Naus, leursyeux
-- note 5 (p. 530) : mots inconnus : saqara
-- note 1 (p. 531) : mots inconnus : d, e, o, u, l
-- note 3 (p. 531) : mots inconnus : ar-rab.mân
-- note 6 (p. 531) : mots inconnus : ar-rayb.ân
-- note 7 (p. 531) : mots inconnus : dji, n, s
-- note 2 (p. 532) : mots inconnus : l, e, YYJI, al-lu'lu, al-marjân, I
-- note 3 (p. 532) : mots inconnus : i, m
-- note 6 (p. 532) : mots inconnus : cel, u, i, L'invoq, ue, dénom
-- note 7 (p. 532) : mots inconnus : qu'll, d, it, sa-afrughu, lak, J
-- note 8 (p. 532) : mots inconnus : l, e, s, u, fu, ir
-- note 10 (p. 532) : mots inconnus : I, l, s
-- note 1 (p. 533) : mots inconnus : l
-- note 2 (p. 533) : mots inconnus : lah
-- note 5 (p. 533) : mots inconnus : i, l
-- note 7 (p. 533) : mots inconnus : s
-- note 4 (p. 534) : mots inconnus : J,L;JI, al-jalâl, i, Nam
-- note 5 (p. 534) : mots inconnus : al-wâqi'ah
-- note 7 (p. 534) : mots inconnus : s
-- note 3 (p. 535) : mots inconnus : qurayshites, Wajj
-- note 5 (p. 535) : mots inconnus : é
-- note 7 (p. 535) : mots inconnus : s, pportaient, As-Sha'bî
-- note 1 (p. 536) : mots inconnus : zaqqama
-- note 2 (p. 536) : mots inconnus : As-Suddî, al-hîm, I, l
-- note 8 (p. 536) : mots inconnus : révèreraient
-- note 1 (p. 539) : mots inconnus : chem, iner
-- note 2 (p. 539) : mots inconnus : u
-- note 6 (p. 539) : mots inconnus : i, nterdit
-- note 1 (p. 540) : mots inconnus : fâtir, ient, i, nterdits
-- note 2 (p. 540) : mots inconnus : l.àS, kuffâr, kafara
-- note 5 (p. 540) : mots inconnus : ikrimah
-- note 1 (p. 542) : mots inconnus : jiî, Aws, ad-dhihâr
-- note 3 (p. 542) : mots inconnus : dhihâr, dhahr, ad-dhihâr
-- note 5 (p. 542) : mots inconnus : accroit
-- note 1 (p. 543) : mots inconnus : q, u'Allah
-- note 3 (p. 543) : mots inconnus : ji, rl..JI, as-sâm, Abû-1-Qâsim, euxmêmes
-- note 4 (p. 543) : mots inconnus : uprès
-- note 1 (p. 544) : mots inconnus : jii, i, n, stitué, d, e
-- note 3 (p. 544) : mots inconnus : I, l, s, e, cel, ls
-- note 2 (p. 545) : mots inconnus : qu'll
-- note 4 (p. 545) : mots inconnus : ol-b.ashr, al-b.ashr
-- note 2 (p. 546) : mots inconnus : fay, fâ'a, al-fay
-- note 3 (p. 546) : mots inconnus : Hâshim, AI-Mu.ttalib
-- note 4 (p. 546) : mots inconnus : Qur1ubî
-- note 6 (p. 546) : mots inconnus : Ani;ârs
-- note 7 (p. 546) : mots inconnus : Ani;ârs
-- note 1 (p. 547) : mots inconnus : i, nvocation, l
-- note 2 (p. 547) : mots inconnus : Sa'di
-- note 3 (p. 547) : mots inconnus : Nadîr
-- note 4 (p. 547) : mots inconnus : Quraydhâh
-- note 6 (p. 547) : mots inconnus : Qaynuqâ, qurayshites
-- note 5 (p. 548) : mots inconnus : al-quddûs
-- note 6 (p. 548) : mots inconnus : al-mu'min, i, njustice
-- note 7 (p. 548) : mots inconnus : al-muhaymin, s, JI, admi, n, istre
-- note 1 (p. 549) : mots inconnus : d'Umm, Kalthûm, Uqbah
-- note 2 (p. 549) : mots inconnus : â1ib, Abî, Balta'ah, Muhâjirîn, qurayshites, jilj
-- note 1 (p. 550) : mots inconnus : qurayshites
-- note 4 (p. 550) : mots inconnus : d'Al-.!::!udaybiyah, qurayshites
-- note 5 (p. 550) : mots inconnus : dt
-- note 1 (p. 551) : mots inconnus : n
-- note 4 (p. 551) : mots inconnus : as-iaff
-- note 6 (p. 551) : mots inconnus : n
-- note 1 (p. 552) : mots inconnus : dénégateurs
-- note 2 (p. 552) : mots inconnus : lah
-- note 5 (p. 552) : mots inconnus : s;IJ, hawârî, hawar, Az-Zubayr, rgé, d
-- note 6 (p. 552) : mots inconnus : l, u, i
-- note 7 (p. 552) : mots inconnus : M
-- note 4 (p. 553) : mots inconnus : Al-)iasan
-- note 6 (p. 553) : mots inconnus : n
-- note 1 (p. 554) : mots inconnus : al-jumu'ah
-- note 2 (p. 554) : mots inconnus : Affân, Al-!:iasan, inten, tion
-- note 4 (p. 554) : mots inconnus : i
-- note 5 (p. 554) : mots inconnus : al-munâfiqûn
-- note 7 (p. 554) : mots inconnus : s, AI-Qayyim
-- note 1 (p. 555) : mots inconnus : Arqam, ll1, jii, Hasan
-- note 2 (p. 555) : mots inconnus : AI-Qayyim
-- note 1 (p. 556) : mots inconnus : ghabana, at-taghâbun
-- note 2 (p. 556) : mots inconnus : vou, l, u, i, lah
-- note 3 (p. 556) : mots inconnus : I, b, n, AI-J
-- note 5 (p. 556) : mots inconnus : I, bn
-- note 1 (p. 558) : mots inconnus : at-talâq
-- note 2 (p. 558) : mots inconnus : al-'iddah, at-tuhr
-- note 3 (p. 558) : mots inconnus : q, uel, i, gieuse, l
-- note 5 (p. 558) : mots inconnus : lah
-- note 2 (p. 559) : mots inconnus : éga, lement, Shanqitîl
-- note 3 (p. 559) : mots inconnus : donn, e
-- note 5 (p. 559) : mots inconnus : l, umière
-- note 1 (p. 560) : mots inconnus : at-tab.rîm, l'i, nterdiction
-- note 2 (p. 560) : mots inconnus : Mâriyah, h, Â'isha, Jahsh, e, l
-- note 3 (p. 560) : mots inconnus : lah
-- note 4 (p. 560) : mots inconnus : imenté
-- note 5 (p. 560) : mots inconnus : l
-- note 1 (p. 561) : mots inconnus : at-tawbah, an-na,.ûb
-- note 3 (p. 561) : mots inconnus : al-b.adîd
-- note 5 (p. 561) : mots inconnus : M
-- note 1 (p. 562) : mots inconnus : ol-mulk
-- note 5 (p. 562) : mots inconnus : i, nterdictions
-- note 7 (p. 562) : mots inconnus : entraine, AI-Qayyim
-- note 1 (p. 563) : mots inconnus : I, bn, AI-Qayyim
-- note 3 (p. 563) : mots inconnus : J, fî, éxemple
-- note 5 (p. 563) : mots inconnus : Qurj;ubî
-- note 2 (p. 564) : mots inconnus : ol-qalam
-- note 4 (p. 564) : mots inconnus : i
-- note 5 (p. 564) : mots inconnus : maftûn
-- note 7 (p. 564) : mots inconnus : zanîm, a13, zanamah, d'AI-Walîd, Mughîrah, qurayshite
-- note 1 (p. 566) : mots inconnus : g
-- note 2 (p. 566) : mots inconnus : g
-- note 3 (p. 566) : mots inconnus : al-b.âqqah, i, l, s
-- note 4 (p. 566) : mots inconnus : 1w1, al-b.âqqah
-- note 5 (p. 566) : mots inconnus : Ji.)All, al-qâri'ah
-- note 1 (p. 567) : mots inconnus : qibalahu
-- note 2 (p. 567) : mots inconnus : I, ls
-- note 5 (p. 567) : mots inconnus : al-wâqi'ah
-- note 7 (p. 567) : mots inconnus : s, b.amîm
-- note 1 (p. 569) : mots inconnus : zakat
-- note 5 (p. 569) : mots inconnus : al-mu'minûn
-- note 7 (p. 569) : mots inconnus : v.22, s, 1t
-- note 2 (p. 570) : mots inconnus : J,ji.JI, pporté, AI-Qayyim
-- note 3 (p. 570) : mots inconnus : nûb
-- note 5 (p. 570) : mots inconnus : partiti, f
-- note 2 (p. 571) : mots inconnus : tl.J, sirâj, nûr
-- note 4 (p. 571) : mots inconnus : I, bn
-- note 2 (p. 572) : mots inconnus : safîhunâ
-- note 3 (p. 572) : mots inconnus : bW, sha1a1, l
-- note 5 (p. 572) : mots inconnus : rahaq
-- note 7 (p. 572) : mots inconnus : I, l, s
-- note 1 (p. 573) : mots inconnus : bondante
-- note 7 (p. 573) : mots inconnus : s, qu'[Allah
-- note 1 (p. 574) : mots inconnus : al-muzzammil, s
-- note 2 (p. 574) : mots inconnus : ji
-- note 4 (p. 574) : mots inconnus : IÜ, wai'an, IÜ.3, wii'an, cœurl
-- note 7 (p. 575) : mots inconnus : al-muddotthir
-- note 8 (p. 575) : mots inconnus : al-'alaq
-- note 10 (p. 575) : mots inconnus : j, rujz
-- note 1 (p. 577) : mots inconnus : I, l, s, lah
-- note 2 (p. 577) : mots inconnus : al-qiyâmah
-- note 3 (p. 577) : mots inconnus : lâ
-- note 4 (p. 577) : mots inconnus : i, m, l, e, tlasan, égalemen
-- note 6 (p. 577) : mots inconnus : i, l
-- note 2 (p. 578) : mots inconnus : ruqyah, a-t-il, nges
-- note 3 (p. 578) : mots inconnus : sâq
-- note 4 (p. 578) : mots inconnus : Abû, Jahl
-- note 7 (p. 578) : mots inconnus : al-insân
-- note 4 (p. 579) : mots inconnus : abûs, qamtarîr
-- note 6 (p. 579) : mots inconnus : l
-- note 7 (p. 579) : mots inconnus : fraicheur
-- note 8 (p. 579) : mots inconnus : µ, L, Salsabîl
-- note 10 (p. 579) : mots inconnus : protègera
-- note 1 (p. 580) : mots inconnus : Jli
-- note 2 (p. 580) : mots inconnus : seu, l
-- note 3 (p. 580) : mots inconnus : al-mursalât
-- note 1 (p. 581) : mots inconnus : As-Sha'bî
-- note 2 (p. 581) : mots inconnus : qa1r, 1ufr, ii, wfrah
-- note 1 (p. 582) : mots inconnus : an-naba, n, d, e, t, l
-- note 3 (p. 582) : mots inconnus : kallâ
-- note 5 (p. 582) : mots inconnus : m, ises
-- note 7 (p. 582) : mots inconnus : d, s, fraicheur
-- note 1 (p. 583) : mots inconnus : jlo.o, mafâz
-- note 4 (p. 583) : mots inconnus : i:,'.,JI, ar-rûb
-- note 7 (p. 583) : mots inconnus : an-nâzi'at, s, nges
-- note 3 (p. 584) : mots inconnus : A1â
-- note 4 (p. 584) : mots inconnus : S, o, n, l, e, t
-- note 5 (p. 584) : mots inconnus : µ, tamma
-- note 6 (p. 584) : mots inconnus : ashiyyah, ç!ub,â
-- note 1 (p. 585) : mots inconnus : abasa
-- note 2 (p. 585) : mots inconnus : lorsqu'lbn, Umm, Maktûm, i, rrita
-- note 4 (p. 585) : mots inconnus : chemi, n
-- note 5 (p. 585) : mots inconnus : n, maisAllah
-- note 1 (p. 586) : mots inconnus : at-takwîr, takwîr
-- note 2 (p. 586) : mots inconnus : révu, lser
-- note 6 (p. 586) : mots inconnus : as'asa
-- note 7 (p. 586) : mots inconnus : s, d, dhanîn, n
-- note 1 (p. 587) : mots inconnus : al-infitâr
-- note 2 (p. 587) : mots inconnus : u
-- note 7 (p. 587) : mots inconnus : al-mutaffifîn
-- note 2 (p. 588) : mots inconnus : as-sijjîn, as-sajn
-- note 5 (p. 588) : mots inconnus : u
-- note 6 (p. 588) : mots inconnus : iA, i;c, uluww
-- note 7 (p. 588) : mots inconnus : rab.îq, qu'icibas
-- note 8 (p. 588) : mots inconnus : tasnîm, sannama
-- note 9 (p. 588) : mots inconnus : fâkihîn, Âu
-- note 1 (p. 589) : mots inconnus : al-inshqâq
-- note 3 (p. 589) : mots inconnus : i, nsi
-- note 4 (p. 589) : mots inconnus : i, nsi
-- note 6 (p. 589) : mots inconnus : tarkabanna
-- note 1 (p. 590) : mots inconnus : al-burûj
-- note 2 (p. 590) : mots inconnus : shâhid
-- note 4 (p. 590) : mots inconnus : i, nterprétations
-- note 6 (p. 590) : mots inconnus : i..,.-;1,1, al-majîdu, al-majîdi, s
-- note 1 (p. 591) : mots inconnus : at-târiq, JJ, târiq, J:;b, taraqa
-- note 2 (p. 591) : mots inconnus : thaqaba
-- note 7 (p. 591) : mots inconnus : s
-- note 1 (p. 592) : mots inconnus : al-ghâshiyah
-- note 2 (p. 592) : mots inconnus : l, i
-- note 3 (p. 592) : mots inconnus : E, d.arî
-- note 1 (p. 593) : mots inconnus : al-fajr
-- note 3 (p. 593) : mots inconnus : Arafah
-- note 5 (p. 593) : mots inconnus : awtâd
-- note 6 (p. 593) : mots inconnus : qu'infl, igeaient
-- note 7 (p. 593) : mots inconnus : I, l, s
-- note 1 (p. 595) : mots inconnus : os-shams
-- note 7 (p. 595) : mots inconnus : al-layl
-- note 4 (p. 596) : mots inconnus : qu'll
-- note 5 (p. 596) : mots inconnus : Ansars, l, i, AI-Farrâ
-- note 7 (p. 596) : mots inconnus : At-Targhîb, s
-- note 2 (p. 598) : mots inconnus : V11J1, al-qadr, n, ges
-- note 3 (p. 598) : mots inconnus : salutjusqu'à
-- note 4 (p. 598) : mots inconnus : i
-- note 1 (p. 599) : mots inconnus : odn
-- note 2 (p. 599) : mots inconnus : qu'll
-- note 4 (p. 599) : mots inconnus : Â, ishah
-- note 5 (p. 599) : mots inconnus : al-'âdiyât, I, l, S,ab.ih, At-Targhîb
-- note 1 (p. 601) : mots inconnus : Jll
-- note 2 (p. 601) : mots inconnus : humazah, ô:;.j, tumazah
-- note 4 (p. 601) : mots inconnus : al-b.utamah, F, b.atama
-- note 6 (p. 601) : mots inconnus : Abraha, qurayshite
-- note 1 (p. 602) : mots inconnus : J, qurayshites
-- note 3 (p. 602) : mots inconnus : lkrimah, al-mâ'ûn, zakat
-- note 4 (p. 602) : mots inconnus : al-kawthar
-- note 1 (p. 604) : mots inconnus : ll
+- note 1 (p. 1) : « al-fâtihah » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 4 (p. 1) : « ar-rabb) » : mot absent du dictionnaire ; « (nafli, » : mot absent du dictionnaire ; autre lecture : « (yailæli, » ; « al-‘âlamfn) » : mot absent du dictionnaire ; « ‘âlam) » : mot absent du dictionnaire ; « al-‘alâmah, » : mot absent du dictionnaire
+- note 5 (p. 1) : « (sUL, » : mot absent du dictionnaire ; autre lecture : « (EU, » ; « mâlik), » : mot absent du dictionnaire ; « (ii, » : mot absent du dictionnaire ; autre lecture : « (eu, » ; « al-milk) » : mot absent du dictionnaire ; « («1Li, » : chiffre collé à des lettres ; « al-mulk) » : mot absent du dictionnaire
+- note 6 (p. 1) : « (4i!, » : chiffre collé à des lettres ; « iyyâka) » : mot absent du dictionnaire
+- note 7 (p. 1) : « quiontencouru » : mot absent du dictionnaire
+- note 8 (p. 1) : « al-fâtihah, » : mot absent du dictionnaire ; « âmfn), » : mot absent du dictionnaire ; autre lecture : « âmin), » ; « amfn) » : mot absent du dictionnaire ; autre lecture : « amin) »
+- note 1 (p. 2) : « al-baqarah » : mot absent du dictionnaire ; « al-baqarah. » : mot absent du dictionnaire ; « [Sahîh » : mot absent du dictionnaire ; autre lecture : « [Sahîn » ; « At-Targhfb, » : mot absent du dictionnaire
+- note 2 (p. 2) : « Abüû » : mot absent du dictionnaire ; autre lecture : « Abü » ; « ‘Umar, » : mot absent du dictionnaire ; « ‘Uthmähn, » : mot absent du dictionnaire ; autre lecture : « Uthmän, » ; « Mas‘üd » : mot absent du dictionnaire
+- note 3 (p. 2) : « ar-rayb) » : mot absent du dictionnaire ; « as-shakk). » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 4 (p. 2) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « Abbas »
+- note 5 (p. 2) : « aumûnes » : mot absent du dictionnaire
+- note 7 (p. 2) : « commesalut » : mot absent du dictionnaire
+- note 4 (p. 3) : « (3:35, » : chiffre collé à des lettres ; « yakdhibün) » : mot absent du dictionnaire ; « yukaddhibün) » : mot absent du dictionnaire
+- note 5 (p. 3) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « (5L.ä)i, » : chiffre collé à des lettres ; « al-fasâd) » : mot absent du dictionnaire ; autre lecture : « al-fasäd) »
+- note 6 (p. 3) : « i.e: » : mot absent du dictionnaire ; « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäâs » ; « C'est-à-dire: » : deux lectures différentes : « C'est-à-dire: » / « C'est-a-dire: » ; « Cesont » : mot absent du dictionnaire
+- note 8 (p. 3) : « chä-timent » : mot absent du dictionnaire ; « Jarîr » : mot absent du dictionnaire ; « reconnait » : mot absent du dictionnaire
+- note 5 (p. 4) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 1 (p. 5) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 2 (p. 5) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 3 (p. 5) : « Abbäs » : mot absent du dictionnaire
+- note 4 (p. 5) : « Mas‘üd » : mot absent du dictionnaire
+- note 5 (p. 5) : « Jarîr » : mot absent du dictionnaire
+- note 6 (p. 5) : « al-fâsiqün). » : mot absent du dictionnaire
+- note 8 (p. 5) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 9 (p. 5) : « ‘Abbäs » : mot absent du dictionnaire
+- note 10 (p. 5) : « istawû) » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 6) : « Jarîr, » : mot absent du dictionnaire ; « al-khilâfah) » : mot absent du dictionnaire ; « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « khalïfah) » : mot absent du dictionnaire ; « Jarîr, » : mot absent du dictionnaire ; « Kathîr, » : mot absent du dictionnaire ; « As-Shinqfîti » : mot absent du dictionnaire
+- note 3 (p. 6) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäàs »
+- note 4 (p. 6) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 5 (p. 6) : « Iblîs » : mot absent du dictionnaire ; autre lecture : « Ibiis »
+- note 6 (p. 6) : « lblis » : mot absent du dictionnaire ; autre lecture : « Iblis » ; « ablasa). » : mot absent du dictionnaire
+- note 7 (p. 6) : « Iblîs, » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 8 (p. 6) : « azallahumä) » : mot absent du dictionnaire ; « (L4j5l6, » : chiffre collé à des lettres ; « azâlahumä) » : mot absent du dictionnaire
+- note 9 (p. 6) : « Êve » : mot absent du dictionnaire
+- note 10 (p. 6) : « SiTune » : mot absent du dictionnaire ; « al-‘arûf, » : mot absent du dictionnaire ; « v.23. » : chiffre collé à des lettres
+- note 1 (p. 7) : « Êve, » : mot absent du dictionnaire
+- note 3 (p. 7) : « Isrâ"îl, » : mot absent du dictionnaire ; autre lecture : « Isra"tl, » ; « (Ya‘qûüb) » : mot absent du dictionnaire ; autre lecture : « (Ya‘qüb) »
+- note 6 (p. 7) : « ‘Abbäs » : mot absent du dictionnaire
+- note 7 (p. 7) : « Muqâtil » : mot absent du dictionnaire
+- note 8 (p. 7) : « (;Jl, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-birr) » : mot absent du dictionnaire
+- note 1 (p. 8) : « || » : mot absent du dictionnaire ; « Jariîr » : mot absent du dictionnaire ; « balô’) » : mot absent du dictionnaire ; autre lecture : « balà’) »
+- note 2 (p. 8) : « ‘Âshüré’, » : mot absent du dictionnaire ; autre lecture : « Âshüré?, » ; « jeüna » : mot absent du dictionnaire ; « [Bukhäri, » : mot absent du dictionnaire
+- note 3 (p. 8) : « al-furqân) » : mot absent du dictionnaire
+- note 4 (p. 8) : « at-tawbah) » : mot absent du dictionnaire
+- note 5 (p. 8) : « s' » : lettre isolée ; « s' » : lettre isolée ; « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 9 (p. 8) : « [‘Uthaymiînl » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 1 (p. 9) : « Al-Maqdis. » : mot absent du dictionnaire
+- note 2 (p. 9) : « sujjadan) » : mot absent du dictionnaire ; « rukka‘an) » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 3 (p. 9) : « hittah) » : mot absent du dictionnaire ; « hintah) » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 5 (p. 9) : « ‘Uthmân » : mot absent du dictionnaire ; « Ka‘b. » : mot absent du dictionnaire ; « Jarîr » : mot absent du dictionnaire ; « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 6 (p. 9) : « al-‘isyân) » : mot absent du dictionnaire ; « Vi, » : mot absent du dictionnaire ; « al-ittidé”) » : mot absent du dictionnaire ; autre lecture : « al-ittidâ”?) » ; « s’entrainent » : mot absent du dictionnaire ; « [Satdi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 2 (p. 10) : « al-yahüd) » : mot absent du dictionnaire ; « al-hawâdah) » : mot absent du dictionnaire ; autre lecture : « al-hawädabh) » ; « at-tahawwud) » : mot absent du dictionnaire
+- note 3 (p. 10) : « ,Laïl, » : mot absent du dictionnaire ; autre lecture : « jlaïl, » ; « an-nasôrû) » : mot absent du dictionnaire ; autre lecture : « an-nasûrà) » ; « ,SL5, » : chiffre collé à des lettres ; « tanâsur) » : mot absent du dictionnaire ; « (à..b, » : mot absent du dictionnaire ; autre lecture : « (ôroti, » ; « nâsirah). » : mot absent du dictionnaire
+- note 6 (p. 10) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 7 (p. 10) : « al-afrôf, » : mot absent du dictionnaire ; autre lecture : « al-atrûf, »
+- note 9 (p. 10) : « ffmes » : mot absent du dictionnaire ; autre lecture : « fimes »
+- note 10 (p. 10) : « n. » : lettre isolée ; « Ni » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 1 (p. 11) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] » ; « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 11) : « Taymiyyah] » : mot absent du dictionnaire
+- note 4 (p. 11) : « [‘Uthaymiîn] » : mot absent du dictionnaire
+- note 6 (p. 11) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « «Abbäs »
+- note 1 (p. 12) : « auxillettrés, » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [CUthaymin] »
+- note 2 (p. 12) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « «lls » : mot absent du dictionnaire ; autre lecture : « dit:«lIIs » ; « Al-Basri » : mot absent du dictionnaire ; « Taymiyyah] » : mot absent du dictionnaire
+- note 3 (p. 12) : « al-wayl) » : mot absent du dictionnaire ; « Abû » : mot absent du dictionnaire ; « ‘lyäd » : mot absent du dictionnaire ; autre lecture : « ‘yad »
+- note 4 (p. 12) : « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 12) : « ‘Abbäs » : mot absent du dictionnaire
+- note 7 (p. 12) : « [Qurtubi] » : mot absent du dictionnaire
+- note 8 (p. 12) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 9 (p. 12) : « (Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 13) : « Nadfr » : mot absent du dictionnaire ; « Khazraij, » : mot absent du dictionnaire ; autre lecture : « Khazra), » ; « Quraydhah » : mot absent du dictionnaire ; « Aws. » : mot absent du dictionnaire
+- note 4 (p. 13) : « (Jibril). » : mot absent du dictionnaire ; « rûh) » : mot absent du dictionnaire ; « (SWL-34)1, » : chiffre collé à des lettres ; « ar-rawhäâniyât). » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 6 (p. 13) : « AI-Bukhärî » : mot absent du dictionnaire ; autre lecture : « Al-Bukhäri »
+- note 7 (p. 13) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbaäs » ; « ansôr, » : mot absent du dictionnaire ; « (Läk, » : mot absent du dictionnaire ; autre lecture : « (, » ; « ghuluf) » : mot absent du dictionnaire ; « ghulf], » : mot absent du dictionnaire
+- note 8 (p. 13) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 9 (p. 13) : « IIs » : mot absent du dictionnaire ; autre lecture : « RES »
+- note 1 (p. 14) : « Thoral] » : mot absent du dictionnaire ; autre lecture : « Thora] » ; « [‘Uthaymin]) » : mot absent du dictionnaire
+- note 2 (p. 14) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäâs » ; « Aws » : mot absent du dictionnaire ; « Khazraj » : mot absent du dictionnaire
+- note 3 (p. 14) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäs »
+- note 2 (p. 15) : « (Mikä"il) » : mot absent du dictionnaire ; autre lecture : « (Mika”tl) »
+- note 5 (p. 15) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « esillettré » : mot absent du dictionnaire
+- note 6 (p. 15) : « WI, » : mot absent du dictionnaire ; « al-fâsiqûn). » : mot absent du dictionnaire ; « fisq) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 1 (p. 16) : « Âsaf » : mot absent du dictionnaire
+- note 2 (p. 16) : « Kathîr. » : mot absent du dictionnaire ; « lesdeuxangesHârût » : mot absent du dictionnaire ; autre lecture : « lesdeuxangesHärüt » ; « Mârût, » : mot absent du dictionnaire
+- note 3 (p. 16) : « l'au-delà. » : deux lectures différentes : « l'au-delà. » / « l’au-dela. »
+- note 4 (p. 16) : « Ô » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 5 (p. 16) : « râinâ) » : mot absent du dictionnaire ; autre lecture : « rdinû) » ; « (a&1,L1, » : chiffre collé à des lettres ; « al-murääh). » : mot absent du dictionnaire ; autre lecture : « al-murâ‘äh) » ; « râiné)» » : mot absent du dictionnaire ; autre lecture : « râ‘inà)» » ; « ar-ru‘ünah) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 6 (p. 16) : « légiférées » : mot absent du dictionnaire
+- note 7 (p. 16) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 1 (p. 17) : « (4:51, » : chiffre collé à des lettres ; « an-naskh) » : mot absent du dictionnaire ; « nuskhah) » : mot absent du dictionnaire
+- note 2 (p. 17) : « (Lal25, » : chiffre collé à des lettres ; « nansa’hâ) » : mot absent du dictionnaire ; autre lecture : « nansa”hô) » ; « (Lots, » : deux lectures différentes : « (Lots, » / « (Lotus, » ; « nunsi’hâ) » : mot absent du dictionnaire ; « nunsihä) » : mot absent du dictionnaire ; autre lecture : « nunsihâ) » ; « Qatädah » : mot absent du dictionnaire
+- note 5 (p. 17) : « ll » : mot absent du dictionnaire
+- note 6 (p. 17) : « |l » : mot absent du dictionnaire ; « commet » : deux lectures différentes : « commet » / « commetle » ; « desoninterrogation. » : mot absent du dictionnaire ; « Al-Bukhäârî » : mot absent du dictionnaire ; autre lecture : « Al-Bukhäri »
+- note 8 (p. 17) : « (sax, » : mot absent du dictionnaire ; « al-‘afwu) » : mot absent du dictionnaire ; « (aa, » : mot absent du dictionnaire ; autre lecture : « (gai, » ; « as-safh) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 9 (p. 17) : « Abbäâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « n°29 » : chiffre collé à des lettres ; « at-tawbah]]. » : mot absent du dictionnaire
+- note 10 (p. 17) : « connait » : mot absent du dictionnaire
+- note 12 (p. 17) : « [Shawkänfî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänî] »
+- note 1 (p. 18) : « Najrän » : mot absent du dictionnaire ; « Râfic » : mot absent du dictionnaire ; « Huraymalah » : mot absent du dictionnaire ; « Najrän » : mot absent du dictionnaire
+- note 2 (p. 18) : « Jarîr » : mot absent du dictionnaire
+- note 3 (p. 18) : « i.e: » : mot absent du dictionnaire ; autre lecture : « |.e: » ; « Al-Maqdis, » : mot absent du dictionnaire ; « Al-Hudaybiyah, » : mot absent du dictionnaire
+- note 5 (p. 18) : « châtiment » : deux lectures différentes : « châtiment » / « chà- »
+- note 6 (p. 18) : « BaytAl-Magdis, » : mot absent du dictionnaire ; autre lecture : « BaytAl-Maqdis, » ; « BaytAl-Maqdis » : mot absent du dictionnaire ; « n°150 » : chiffre collé à des lettres ; « al-bagarah. » : mot absent du dictionnaire
+- note 7 (p. 18) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 8 (p. 18) : « dit:‘Uzayr » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 10 (p. 18) : « (x, » : lettre isolée ; « badf) » : mot absent du dictionnaire
+- note 11 (p. 18) : « Abü-l-‘Âliyah » : mot absent du dictionnaire ; autre lecture : « Abü-I-‘Âliyah »
+- note 12 (p. 18) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 13 (p. 18) : « tas’al) » : mot absent du dictionnaire
+- note 1 (p. 19) : « Jarîr » : mot absent du dictionnaire
+- note 3 (p. 19) : « Mas‘Üd » : mot absent du dictionnaire ; autre lecture : « Mas‘üd »
+- note 6 (p. 19) : « Jarîr, » : mot absent du dictionnaire
+- note 7 (p. 19) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 10 (p. 19) : « Abbäâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs »
+- note 1 (p. 20) : « Hajar » : mot absent du dictionnaire ; « Zamzam, » : mot absent du dictionnaire ; « Jurhum » : mot absent du dictionnaire
+- note 2 (p. 20) : « apparait » : mot absent du dictionnaire
+- note 4 (p. 20) : « (xJlall, » : mot absent du dictionnaire ; autre lecture : « (xzlall, » ; « as-sôlihfn) » : mot absent du dictionnaire ; autre lecture : « as-Sûlihin) » ; « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 5 (p. 20) : « ll » : mot absent du dictionnaire ; « leurenjoignit » : mot absent du dictionnaire
+- note 2 (p. 22) : « BaytAl-Maqdis. » : mot absent du dictionnaire ; « Al-Maqdis » : mot absent du dictionnaire ; « Qibla » : mot absent du dictionnaire
+- note 3 (p. 22) : « (L:3, » : chiffre collé à des lettres ; « wasat) » : mot absent du dictionnaire ; « wasat » : mot absent du dictionnaire ; « Wall, » : deux lectures différentes : « Wall, » / « 5\La)}, » ; « al-wustä) » : mot absent du dictionnaire ; autre lecture : « al-wustà) »
+- note 4 (p. 22) : « suivraïit » : mot absent du dictionnaire ; autre lecture : « |Suivrait »
+- note 5 (p. 22) : « fmân) » : mot absent du dictionnaire ; « Al-Maqdis. » : mot absent du dictionnaire
+- note 1 (p. 23) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 2 (p. 23) : « ‘Abbâs » : mot absent du dictionnaire ; « Al-Qurtubf, » : deux lectures différentes : « Al-Qurtubf, » / « Al-Qurtubi, »
+- note 3 (p. 23) : « Al-Maqdis, » : mot absent du dictionnaire ; autre lecture : « AI-Maqdis, »
+- note 5 (p. 23) : « Sa‘ïd » : mot absent du dictionnaire ; « Al-Bukhäâri » : mot absent du dictionnaire ; autre lecture : « Al-Bukhäri »
+- note 6 (p. 23) : « Siunebonne » : mot absent du dictionnaire
+- note 3 (p. 24) : « jaïllir » : mot absent du dictionnaire ; « Zamzam. » : mot absent du dictionnaire
+- note 4 (p. 24) : « Âsim » : mot absent du dictionnaire ; « Sulaymän » : mot absent du dictionnaire ; « Safä » : mot absent du dictionnaire ; autre lecture : « Safà » ; « Marwah » : mot absent du dictionnaire
+- note 5 (p. 24) : « connait » : mot absent du dictionnaire
+- note 2 (p. 25) : « Az-Zajjàj » : mot absent du dictionnaire ; autre lecture : « Az-Zajjà) » ; « abandonnaïent » : mot absent du dictionnaire ; « [Baghawî] » : mot absent du dictionnaire
+- note 3 (p. 25) : « voirlorsque » : mot absent du dictionnaire
+- note 4 (p. 25) : « (al-an‘âm, » : mot absent du dictionnaire ; « v.28). » : chiffre collé à des lettres
+- note 6 (p. 25) : « (ki, » : mot absent du dictionnaire ; autre lecture : « (hs, » ; « shatana) » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 2 (p. 26) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 26) : « (&ïLi, » : mot absent du dictionnaire ; autre lecture : « (AL), » ; « al-maytah) » : mot absent du dictionnaire
+- note 4 (p. 26) : « [‘Uthaymin]. » : mot absent du dictionnaire ; autre lecture : « [Uthaymin]. »
+- note 5 (p. 26) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « Abbas » ; « :«1l » : chiffre collé à des lettres ; « Masrûq » : mot absent du dictionnaire ; autre lecture : « Masrüq »
+- note 7 (p. 26) : « [Tabari] » : mot absent du dictionnaire
+- note 8 (p. 26) : « AI-Jawzi] » : mot absent du dictionnaire ; autre lecture : « AI-}awzi] »
+- note 1 (p. 27) : « (5yl, » : chiffre collé à des lettres ; « al-birr) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 5 (p. 27) : « Sa‘îd » : mot absent du dictionnaire
+- note 6 (p. 27) : « ‘Abbäs » : mot absent du dictionnaire
+- note 7 (p. 27) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « al-‘afwu) » : mot absent du dictionnaire
+- note 9 (p. 27) : « Qatädah » : mot absent du dictionnaire
+- note 13 (p. 27) : « perdurel'incitation » : mot absent du dictionnaire
+- note 1 (p. 28) : « (554%, » : chiffre collé à des lettres ; « at-taqwä) » : mot absent du dictionnaire ; autre lecture : « at-taqwôû) » ; « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 2 (p. 28) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 3 (p. 28) : « Mu‘âdh » : mot absent du dictionnaire ; autre lecture : « Mu‘ädh » ; « Salamah » : mot absent du dictionnaire ; « AI-Awkaf » : mot absent du dictionnaire ; « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « Abbas »
+- note 4 (p. 28) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « Abbas » ; « d'al-qadr, » : mot absent du dictionnaire
+- note 7 (p. 28) : « [‘Uthaymîn] » : mot absent du dictionnaire ; « Sufyän » : mot absent du dictionnaire ; « ‘Uyaynah » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 1 (p. 29) : « ‘ishé”, » : mot absent du dictionnaire
+- note 2 (p. 29) : « Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 3 (p. 29) : « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 29) : « Kathir » : mot absent du dictionnaire ; « celaenglobetout » : mot absent du dictionnaire
+- note 5 (p. 29) : « as-sahür), » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « [AI-Bukhärî » : mot absent du dictionnaire ; autre lecture : « [AI-Bukhärîi »
+- note 6 (p. 29) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « al-mubâsharah) » : mot absent du dictionnaire
+- note 8 (p. 29) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « estredevable, » : mot absent du dictionnaire ; « s'accapareillicitement » : mot absent du dictionnaire
+- note 10 (p. 29) : « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il »
+- note 11 (p. 29) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 1 (p. 30) : « (&iÿl, » : mot absent du dictionnaire ; autre lecture : « (ii, » ; « al-fitnah) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 4 (p. 30) : « ‘Ikrimah » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire
+- note 5 (p. 30) : « ‘umrah » : mot absent du dictionnaire ; « dhü-l-qi‘dah » : mot absent du dictionnaire ; autre lecture : « dhü-l-qidah »
+- note 7 (p. 30) : « ‘Abbäs » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 8 (p. 30) : « i.e » : mot absent du dictionnaire ; « ‘umra » : mot absent du dictionnaire
+- note 1 (p. 31) : « shawwäl » : mot absent du dictionnaire ; « dhû-l-qi‘dah, » : mot absent du dictionnaire ; « dhü-l-hijjah, » : mot absent du dictionnaire ; autre lecture : « dhû-l-hijjah, » ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 4 (p. 31) : « ‘Abbäs » : mot absent du dictionnaire
+- note 5 (p. 31) : « ‘Umar » : mot absent du dictionnaire ; « Muzdalifah. » : mot absent du dictionnaire ; « Muzdalifah » : mot absent du dictionnaire
+- note 6 (p. 31) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 8 (p. 31) : « ‘Arafât, » : mot absent du dictionnaire
+- note 9 (p. 31) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 10 (p. 31) : « n. » : lettre isolée
+- note 1 (p. 32) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäâs » ; « tashriq, » : mot absent du dictionnaire
+- note 3 (p. 32) : « (5j, » : chiffre collé à des lettres ; « aladd) » : mot absent du dictionnaire
+- note 4 (p. 32) : « (,,x2, » : chiffre collé à des lettres ; « sa‘) » : mot absent du dictionnaire ; autre lecture : « sa) »
+- note 5 (p. 32) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 6 (p. 32) : « ‘Abbäs » : mot absent du dictionnaire ; « Suhayb » : mot absent du dictionnaire ; « Sinän » : mot absent du dictionnaire ; « Ar-Rûmi » : mot absent du dictionnaire
+- note 1 (p. 33) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 33) : « [Qurtubî] » : mot absent du dictionnaire
+- note 4 (p. 33) : « AI-Bukhärî » : mot absent du dictionnaire ; autre lecture : « Al-Bukhaärî »
+- note 5 (p. 33) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 6 (p. 33) : « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 33) : « [‘Uthaymfîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 3 (p. 34) : « [Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 4 (p. 34) : « Mujähid » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 34) : « Jarîr] » : mot absent du dictionnaire
+- note 6 (p. 34) : « [AI-“Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [AI-<Uthaymin] »
+- note 7 (p. 34) : « Al-Bukhärî(5581)]. » : chiffre collé à des lettres ; « (JL » : mot absent du dictionnaire ; autre lecture : « (oil, » ; « al-qimär) » : mot absent du dictionnaire ; autre lecture : « al-qimûr) » ; « [Qurtubi] » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 35) : « CAbbäâs » : mot absent du dictionnaire ; autre lecture : « ‘Abbäs »
+- note 6 (p. 35) : « coît. » : mot absent du dictionnaire
+- note 7 (p. 35) : « coît. » : mot absent du dictionnaire ; autre lecture : « coit. »
+- note 8 (p. 35) : « ‘Abbäs » : mot absent du dictionnaire ; « conçu] » : deux lectures différentes : « conçu] » / « conçul] »
+- note 9 (p. 35) : « Jâbir » : mot absent du dictionnaire ; autre lecture : « Jäbir » ; « Sahfh » : mot absent du dictionnaire ; « Abû » : mot absent du dictionnaire ; « Dâwud » : mot absent du dictionnaire
+- note 1 (p. 36) : « ‘À'ishah » : mot absent du dictionnaire
+- note 2 (p. 36) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 4 (p. 36) : « souhaîitent. » : mot absent du dictionnaire ; autre lecture : « souhaitent. » ; « Al-Barr » : mot absent du dictionnaire ; « terme(. » : deux lectures différentes : « terme(. » / « terme(.il,al-qur!) » ; « al-qur’) » : mot absent du dictionnaire ; autre lecture : « al-qur) » ; « »‘À'ishah » : mot absent du dictionnaire ; autre lecture : « »CÀ'ishah » ; « [Sahfh » : mot absent du dictionnaire ; autre lecture : « [Sahîh » ; « Abû » : mot absent du dictionnaire ; « Dâwud » : mot absent du dictionnaire ; « Kathîr » : mot absent du dictionnaire
+- note 6 (p. 36) : « (&55,-Lt, » : chiffre collé à des lettres ; « al-mafrûf) » : mot absent du dictionnaire ; autre lecture : « al-ma‘rüf) » ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 7 (p. 36) : « (Al-Irwé?, » : mot absent du dictionnaire ; autre lecture : « (AI-Irwû?, »
+- note 1 (p. 37) : « Masrûq » : mot absent du dictionnaire
+- note 3 (p. 37) : « Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 4 (p. 37) : « I » : lettre isolée ; « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 38) : « Az-Zuhridit:« » : mot absent du dictionnaire ; « (Bukhäri » : mot absent du dictionnaire ; autre lecture : « (Bukhärt »
+- note 3 (p. 38) : « (335zLi, » : chiffre collé à des lettres ; « al-matrûf) » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 4 (p. 38) : « ‘Ikrimah » : mot absent du dictionnaire ; autre lecture : « krimah »
+- note 5 (p. 38) : « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 38) : « Jarir » : mot absent du dictionnaire ; autre lecture : « Jarîr » ; « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 8 (p. 38) : « Mujähid » : mot absent du dictionnaire
+- note 1 (p. 39) : « Al-Barr » : mot absent du dictionnaire ; « ‘Alf » : mot absent du dictionnaire ; autre lecture : « AN » ; « AI-Bukhäâri » : mot absent du dictionnaire ; autre lecture : « AI-Bukhäri »
+- note 2 (p. 39) : « ‘Umar » : mot absent du dictionnaire ; « Qibla » : mot absent du dictionnaire
+- note 3 (p. 39) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 4 (p. 39) : « wasiyyatan) » : mot absent du dictionnaire ; « wasiyyatun) » : mot absent du dictionnaire
+- note 8 (p. 39) : « ‘Abbäs » : mot absent du dictionnaire
+- note 9 (p. 39) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 10 (p. 39) : « jà » : mot absent du dictionnaire ; « ‘Umar » : mot absent du dictionnaire
+- note 1 (p. 40) : « qu' » : mots collés séparés (trois mots ou plus) : à vérifier ; « Lâwy » : mot absent du dictionnaire ; « (Shamwil), » : mot absent du dictionnaire
+- note 2 (p. 40) : « Yahüdhä » : mot absent du dictionnaire
+- note 4 (p. 40) : « [Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 5 (p. 40) : « ‘Atà’ » : mot absent du dictionnaire ; autre lecture : « CAtà »
+- note 6 (p. 40) : « ‘Abbäs » : mot absent du dictionnaire ; « «1l » : chiffre collé à des lettres
+- note 1 (p. 41) : « ‘Abbäs » : mot absent du dictionnaire
+- note 2 (p. 41) : « Abbäâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « Al-Barâ’ » : mot absent du dictionnaire ; autre lecture : « Al-Barà’ » ; « AI-Bukhäâri » : mot absent du dictionnaire ; autre lecture : « AI-Bukhari »
+- note 3 (p. 41) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkanîi) » ; « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 4 (p. 41) : « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 42) : « Dînär » : mot absent du dictionnaire ; autre lecture : « Dinar »
+- note 5 (p. 42) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 7 (p. 42) : « qu'Illeur » : mot absent du dictionnaire ; autre lecture : « qu'illeura »
+- note 8 (p. 42) : « (Sahih » : mot absent du dictionnaire ; « At-Targhib: » : mot absent du dictionnaire
+- note 9 (p. 42) : « 1| » : chiffre collé à des lettres
+- note 10 (p. 42) : « (SélLi, » : mot absent du dictionnaire ; autre lecture : « (Soélbui, » ; « at-tâghût) » : mot absent du dictionnaire ; « AI-Qayyim » : mot absent du dictionnaire ; « outrepasseles » : mot absent du dictionnaire
+- note 1 (p. 43) : « (&V41l, » : chiffre collé à des lettres ; « al-wilâyah) » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 4 (p. 43) : « Nemrod » : mot absent du dictionnaire ; « (Numrüd), » : mot absent du dictionnaire
+- note 5 (p. 43) : « Qatädah » : mot absent du dictionnaire
+- note 6 (p. 43) : « (‘Uzayr) » : mot absent du dictionnaire ; « Al-Maqdis » : mot absent du dictionnaire ; autre lecture : « AI-Maqdis »
+- note 9 (p. 43) : « (la/455, » : chiffre collé à des lettres ; « nanshuruhä), » : mot absent du dictionnaire ; autre lecture : « nanshuruhäà), » ; « Nous » : deux lectures différentes : « Nous » / « Nou »
+- note 10 (p. 43) : « (Hamzah » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « AI-Kisâ) » : mot absent du dictionnaire ; autre lecture : « AI-Kisà'i) »
+- note 1 (p. 44) : « [‘Uthaymîn] » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 44) : « Nemrod: » : mot absent du dictionnaire ; « &i, » : mot absent du dictionnaire ; autre lecture : « él, » ; « ‘im » : mot absent du dictionnaire ; autre lecture : « qlm » ; « al-yaqfn) » : mot absent du dictionnaire ; autre lecture : « al-yaqïn)à » ; « (äg1 » : chiffre collé à des lettres ; « ‘ayn » : mot absent du dictionnaire ; « al-yagin), » : mot absent du dictionnaire ; autre lecture : « al-yaqfn), »
+- note 3 (p. 44) : « (Lz2, » : chiffre collé à des lettres ; « sa‘yan) » : mot absent du dictionnaire
+- note 8 (p. 44) : « Is » : mot absent du dictionnaire
+- note 9 (p. 44) : « [Shawkânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkänîi] »
+- note 10 (p. 44) : « 1bn » : chiffre collé à des lettres ; « Al-Qayyim » : mot absent du dictionnaire ; « «ll » : mot absent du dictionnaire ; autre lecture : « dit:«l » ; « al-halfm) » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 1 (p. 45) : « (äJi, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-jannah) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 2 (p. 45) : « (63:51, » : chiffre collé à des lettres ; « ar-rabwah) » : mot absent du dictionnaire
+- note 3 (p. 45) : « (Ji, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-wôbil) » : mot absent du dictionnaire ; autre lecture : « al-wäbil) » ; « (Ji, » : mot absent du dictionnaire ; autre lecture : « (JE, » ; « at-tall) » : mot absent du dictionnaire
+- note 4 (p. 45) : « connait » : mot absent du dictionnaire
+- note 5 (p. 45) : « Vi, » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 45) : « bn » : mot absent du dictionnaire ; « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « l’aumôûne » : mot absent du dictionnaire ; autre lecture : « l'aumône »
+- note 9 (p. 45) : « al-hikmah) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « ahkama) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « maitrise, » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire ; « (Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] »
+- note 10 (p. 45) : « (LL, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « albéb) » : mot absent du dictionnaire ; « (j, » : lettre isolée ; « lubb) » : mot absent du dictionnaire
+- note 3 (p. 46) : « l’aumêne » : mot absent du dictionnaire
+- note 4 (p. 46) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « “Abbäs » ; « l’aumôêne » : mot absent du dictionnaire ; « 629/6]. » : chiffre collé à des lettres ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 5 (p. 46) : « Atà » : mot absent du dictionnaire ; autre lecture : « CAtà » ; « AI-Khurasänî » : mot absent du dictionnaire ; autre lecture : « Al-Khurasanîi » ; « l'aumôêne » : mot absent du dictionnaire ; autre lecture : « l'aumûône » ; « verset.On » : mot absent du dictionnaire ; « (Qurtubi] » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 6 (p. 46) : « [Tabari] » : mot absent du dictionnaire
+- note 7 (p. 46) : « [Tabarî, » : mot absent du dictionnaire ; autre lecture : « [Tabari, » ; « Qurtubi] » : mot absent du dictionnaire
+- note 8 (p. 46) : « [Shawkänî] » : mot absent du dictionnaire
+- note 9 (p. 46) : « AI-Bukhäri » : deux lectures différentes : « AI-Bukhäri » / « Al-Bukhäri »
+- note 1 (p. 47) : « l'usure. » : deux lectures différentes : « l'usure. » / « Pusure. » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 47) : « [del’usure]relève » : mot absent du dictionnaire ; « étécommis] » : mot absent du dictionnaire ; « pratiquée]relève » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 47) : « fa’dhanû) » : mot absent du dictionnaire ; « âdhinû) » : mot absent du dictionnaire ; autre lecture : « âdhinü) » ; « Al-Jawzî] » : mot absent du dictionnaire
+- note 8 (p. 47) : « tarjiün), » : mot absent du dictionnaire
+- note 1 (p. 48) : « ad-dayn) » : mot absent du dictionnaire ; « (x, » : lettre isolée ; « al-‘ayn) » : mot absent du dictionnaire ; « ad-dayn). » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 48) : « i.e » : mot absent du dictionnaire
+- note 4 (p. 48) : « (aa, » : mot absent du dictionnaire ; autre lecture : « (aaol, » ; « as-saffh) » : mot absent du dictionnaire ; « [Shawkäâniî] » : mot absent du dictionnaire ; autre lecture : « [Shawkänî] »
+- note 5 (p. 48) : « ad-da‘f)] » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 7 (p. 48) : « cet » : mots collés séparés (trois mots ou plus) : à vérifier ; « Allah » : mots collés séparés (trois mots ou plus) : à vérifier ; « Sahfh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « Al-Jâmi‘ » : mot absent du dictionnaire
+- note 10 (p. 48) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] » ; « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 1 (p. 49) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbàs »
+- note 2 (p. 49) : « (&li, » : mot absent du dictionnaire ; autre lecture : « (&lol, » ; « amänah) » : mot absent du dictionnaire ; autre lecture : « amânah) »
+- note 3 (p. 49) : « As-Shaïbf » : mot absent du dictionnaire
+- note 4 (p. 49) : « “Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 5 (p. 49) : « ‘Umar, » : mot absent du dictionnaire ; « Bukhärî » : mot absent du dictionnaire ; autre lecture : « Bukhäri » ; « Jarîr » : mot absent du dictionnaire ; « Al-Basrî » : mot absent du dictionnaire ; « Jarîr » : mot absent du dictionnaire
+- note 6 (p. 49) : « (el, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-fman) » : mot absent du dictionnaire ; « igrér) » : mot absent du dictionnaire ; autre lecture : « igrâr) » ; « qabül) » : mot absent du dictionnaire ; « idhcân) » : mot absent du dictionnaire ; autre lecture : « idhcäân) » ; « Abû » : mot absent du dictionnaire ; « Täâlib » : mot absent du dictionnaire ; autre lecture : « Tâlib » ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 7 (p. 49) : « commeles » : mot absent du dictionnaire
+- note 1 (p. 51) : « jahannam) » : mot absent du dictionnaire ; « juhmah) » : mot absent du dictionnaire
+- note 2 (p. 51) : « (5WLI, » : chiffre collé à des lettres ; « al-mihâd) » : mot absent du dictionnaire ; « Mujâhid » : mot absent du dictionnaire ; « mau-Vaisce » : mot absent du dictionnaire ; « (Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 51) : « Kathîr » : mot absent du dictionnaire
+- note 4 (p. 51) : « (1:55, » : chiffre collé à des lettres ; « qintér)]l, » : mot absent du dictionnaire
+- note 5 (p. 51) : « [Shawkänî] » : mot absent du dictionnaire
+- note 6 (p. 51) : « dunyä) » : mot absent du dictionnaire ; autre lecture : « dunyâ) » ; « dunuw) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 7 (p. 51) : « [Sa‘dî] » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 52) : « sahar; » : mot absent du dictionnaire ; « ii, » : mot absent du dictionnaire ; autre lecture : « FEMI » ; « ashôr) » : mot absent du dictionnaire ; « Az-Zajjàj » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 7 (p. 52) : « [Qurtubi] » : mot absent du dictionnaire
+- note 8 (p. 52) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 10 (p. 52) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « (Qurtubi] » ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [eUthaymin] »
+- note 11 (p. 52) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 53) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 3 (p. 53) : « [Tabari] » : mot absent du dictionnaire
+- note 7 (p. 53) : « (&b, » : mot absent du dictionnaire ; autre lecture : « (LI, » ; « al-mulk) » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 8 (p. 53) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 10 (p. 53) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] » ; « son » : mots collés séparés (trois mots ou plus) : à vérifier ; « d'Abü-d-Dardâ’: » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire
+- note 1 (p. 54) : « Al-Basrî » : mot absent du dictionnaire ; autre lecture : « Al-Basri »
+- note 3 (p. 54) : « e » : lettre isolée ; « (Ji, » : mot absent du dictionnaire ; « âl) » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 54) : « Fâqüdh, » : mot absent du dictionnaire ; « d'AI-Quds. » : mot absent du dictionnaire
+- note 5 (p. 54) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänî] »
+- note 8 (p. 54) : « al-mihréb) » : mot absent du dictionnaire ; autre lecture : « al-mihràb) » ; « &;5L, » : chiffre collé à des lettres ; « hôraba) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 1 (p. 55) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 55) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 55) : « mahsür), » : mot absent du dictionnaire
+- note 5 (p. 55) : « [Shawkänî] » : mot absent du dictionnaire
+- note 6 (p. 55) : « («3:3, » : chiffre collé à des lettres ; « qunût) » : mot absent du dictionnaire
+- note 7 (p. 55) : « al-ghayb) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 8 (p. 55) : « H » : lettre isolée
+- note 9 (p. 55) : « al-masfh) » : mot absent du dictionnaire ; « masaha): » : mot absent du dictionnaire ; « (masaha) » : mot absent du dictionnaire ; « (masaha) » : mot absent du dictionnaire ; « (musiha) » : mot absent du dictionnaire ; « (musiha) » : mot absent du dictionnaire ; « (musiha) » : mot absent du dictionnaire ; « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 10 (p. 55) : « || » : mot absent du dictionnaire
+- note 1 (p. 56) : « (J+, » : mot absent du dictionnaire ; autre lecture : « (JS, » ; « kahl) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 2 (p. 56) : « || » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il » ; « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sa‘df] »
+- note 3 (p. 56) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 5 (p. 56) : « at-tawrah) » : mot absent du dictionnaire ; « (Ji, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-injfl) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 56) : « [Tabari] » : mot absent du dictionnaire
+- note 8 (p. 56) : « qui,avecAllah, » : mot absent du dictionnaire
+- note 9 (p. 56) : « hawôri) » : mot absent du dictionnaire ; autre lecture : « hawäri) » ; « hawar) » : mot absent du dictionnaire ; « hawärn, » : mot absent du dictionnaire ; autre lecture : « hawärh, » ; « Az-Zubayr.» » : mot absent du dictionnaire ; « [Bukhärf, » : mot absent du dictionnaire ; autre lecture : « [Bukhäri, » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 57) : « ‘Abbâs. » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 2 (p. 57) : « [Qurtubi] » : mot absent du dictionnaire ; « [Uthaymin] » : mot absent du dictionnaire
+- note 8 (p. 57) : « [homme]! » : deux lectures différentes : « [homme]! » / « [homme]l>et » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 10 (p. 57) : « (Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 58) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « Najrân » : mot absent du dictionnaire
+- note 4 (p. 58) : « hanîf) » : mot absent du dictionnaire ; « hanafa) » : mot absent du dictionnaire
+- note 7 (p. 58) : « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 59) : « Prophèteillettré » : mot absent du dictionnaire
+- note 3 (p. 59) : « [Tabari] » : mot absent du dictionnaire
+- note 4 (p. 59) : « ‘Abbäs: » : mot absent du dictionnaire ; autre lecture : « CAbbäs:« » ; « ainsienverslesillettrés. » : mot absent du dictionnaire
+- note 5 (p. 59) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 60) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 3 (p. 60) : « rabbâniyyün), » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 4 (p. 60) : « talamün) » : mot absent du dictionnaire
+- note 5 (p. 60) : « (‘Uzayr) » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 7 (p. 60) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 9 (p. 60) : « fâsiq) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 10 (p. 60) : « sous » : deux lectures différentes : « sous » / « sou‘ »
+- note 11 (p. 60) : « Désirez-vous...que » : mot absent du dictionnaire
+- note 1 (p. 61) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 61) : « ‘Abbâs » : mot absent du dictionnaire ; « Ansûr » : mot absent du dictionnaire ; autre lecture : « Ansâr » ; « guiderait-ll » : deux lectures différentes : « guiderait-ll » / « guiderait-l! »
+- note 3 (p. 61) : « I! » : lettre isolée ; « (an-nisé’, » : mot absent du dictionnaire ; autre lecture : « (an-nisû”, » ; « v.18) » : chiffre collé à des lettres ; « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 4 (p. 61) : « 3)ceux » : chiffre collé à des lettres ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 1 (p. 62) : « (y, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-birr) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 62) : « tombagravementet » : mot absent du dictionnaire ; « Sahïh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « Asbâb » : mot absent du dictionnaire ; « An-Nuzül » : mot absent du dictionnaire
+- note 3 (p. 62) : « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 62) : « || » : mot absent du dictionnaire ; « qu’ll » : mot absent du dictionnaire
+- note 6 (p. 62) : « bakka] » : mot absent du dictionnaire ; autre lecture : « bakkal] » ; « bakâ] » : mot absent du dictionnaire ; « 4LS, » : chiffre collé à des lettres ; « tabäkkal]. » : mot absent du dictionnaire
+- note 7 (p. 62) : « sareligion » : mot absent du dictionnaire
+- note 10 (p. 62) : « ‘Abbâs » : mot absent du dictionnaire ; « Hôtez-vous » : mot absent du dictionnaire ; autre lecture : « Hâtez-vous » ; « SahfhAl-Jâmi: » : mot absent du dictionnaire ; autre lecture : « SahïihAl-Jämi‘(29 »
+- note 11 (p. 62) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « »‘Umar » : mot absent du dictionnaire
+- note 2 (p. 63) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 63) : « [Uthaymin] » : mot absent du dictionnaire
+- note 4 (p. 63) : « Mas‘üd » : mot absent du dictionnaire ; « «1l » : chiffre collé à des lettres ; « ‘Abbäs » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 63) : « terme(J2, » : chiffre collé à des lettres ; « habl) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 6 (p. 63) : « Aws » : mot absent du dictionnaire ; « Khazraj » : mot absent du dictionnaire
+- note 7 (p. 63) : « (;54J1, » : chiffre collé à des lettres ; « al-khayr) » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 8 (p. 63) : « [Qurtubi] » : mot absent du dictionnaire
+- note 9 (p. 63) : « kharijites. » : mot absent du dictionnaire
+- note 10 (p. 63) : « [Shawkänï] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] » ; « n. » : lettre isolée ; « [‘Uthaymin] » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire
+- note 1 (p. 64) : « Mujähid » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 64) : « (:,.2.u, » : chiffre collé à des lettres ; « al-fâsiqün). » : mot absent du dictionnaire ; « fisq) » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 3 (p. 64) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 5 (p. 64) : « ‘Abbäs, » : mot absent du dictionnaire
+- note 2 (p. 65) : « (älLyI, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-bitânah) » : mot absent du dictionnaire ; autre lecture : « al-bitänah) »
+- note 4 (p. 65) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 6 (p. 65) : « Taymiyyah] » : mot absent du dictionnaire
+- note 7 (p. 65) : « shawwäl » : mot absent du dictionnaire
+- note 1 (p. 66) : « Hârithah » : mot absent du dictionnaire ; « Salimah, » : mot absent du dictionnaire ; « Salûl » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 3 (p. 66) : « Abî » : mot absent du dictionnaire ; « Tälib » : mot absent du dictionnaire
+- note 4 (p. 66) : « s’l » : lettre isolée
+- note 6 (p. 66) : « l'au-delà » : deux lectures différentes : « l'au-delà » / « l'au-dela » ; « «Ü » : lettre isolée ; « Abû » : mot absent du dictionnaire ; « Sufyân » : mot absent du dictionnaire ; « AI-Härith » : mot absent du dictionnaire ; autre lecture : « Al-Härith » ; « Hishâm! » : mot absent du dictionnaire ; autre lecture : « Hishâm/!ÔAllah, » ; « Safwân » : mot absent du dictionnaire ; « Umayyah! » : mot absent du dictionnaire ; « qu’[Allah] » : mot absent du dictionnaire ; « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il » ; « Sahfh » : mot absent du dictionnaire ; « At-Tirmidhf(3004). » : chiffre collé à des lettres
+- note 2 (p. 67) : « Sahfh » : mot absent du dictionnaire ; « At-Targhib » : mot absent du dictionnaire
+- note 3 (p. 67) : « [Qurtubî] » : mot absent du dictionnaire
+- note 4 (p. 67) : « (ä:-Wi, » : mot absent du dictionnaire ; autre lecture : « (di, » ; « al-fâhishah) » : mot absent du dictionnaire
+- note 5 (p. 67) : « [Qurtubi] » : mot absent du dictionnaire
+- note 8 (p. 67) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 9 (p. 67) : « (-1:4, » : chiffre collé à des lettres ; « shuhadë’) » : mot absent du dictionnaire ; autre lecture : « shuhadô)) » ; « shahïd), » : mot absent du dictionnaire ; autre lecture : « shahid), » ; « mashhüd) » : mot absent du dictionnaire ; « shâhid). » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 10 (p. 67) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 5 (p. 68) : « || » : mot absent du dictionnaire
+- note 6 (p. 68) : « (J, » : lettre isolée ; « qutila) » : mot absent du dictionnaire
+- note 7 (p. 68) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 8 (p. 68) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 69) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 69) : « Ar-Rahmän » : mot absent du dictionnaire ; « ‘Awf » : mot absent du dictionnaire
+- note 1 (p. 70) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 2 (p. 70) : « Mu‘attab » : mot absent du dictionnaire ; « Qushayr » : mot absent du dictionnaire
+- note 3 (p. 70) : « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 71) : « Ad-Dahhäk » : mot absent du dictionnaire ; « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « [Qurtubî] » : mot absent du dictionnaire
+- note 3 (p. 71) : « al-ghull) » : mot absent du dictionnaire ; autre lecture : « al-ghulûl) » ; « (j4, » : chiffre collé à des lettres ; « yughalla) » : mot absent du dictionnaire ; « I! » : lettre isolée
+- note 4 (p. 71) : « anfasihim) » : mot absent du dictionnaire ; « (häshim), » : mot absent du dictionnaire ; autre lecture : « (hâshim), » ; « (quraysh), » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 5 (p. 71) : « [Sa‘di] » : mot absent du dictionnaire
+- note 7 (p. 71) : « Umar » : mot absent du dictionnaire ; autre lecture : « CUmar » ; « Sahfh » : mot absent du dictionnaire ; « Asbâb » : mot absent du dictionnaire ; « An-Nuzûl » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 8 (p. 71) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 72) : « 3/140. » : chiffre collé à des lettres
+- note 3 (p. 72) : « Salûl » : mot absent du dictionnaire
+- note 8 (p. 72) : « an-ni‘am) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 9 (p. 72) : « hamré’ » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-asad, » : mot absent du dictionnaire
+- note 1 (p. 73) : « hamrô’al-asad, » : mot absent du dictionnaire ; autre lecture : « hamré”al-asad, » ; « [(Tabarî] » : mot absent du dictionnaire ; autre lecture : « [Tabari] »
+- note 2 (p. 73) : « ceci » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « Al-Basrî » : mot absent du dictionnaire
+- note 3 (p. 73) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi} »
+- note 4 (p. 73) : « I! » : lettre isolée ; « Mujähid, » : mot absent du dictionnaire ; « Qatädah, » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire
+- note 6 (p. 73) : « iln’acquitte » : mot absent du dictionnaire ; « ayant » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « [AI-Bukhärî, » : mot absent du dictionnaire ; autre lecture : « [AI-Bukhäri, »
+- note 7 (p. 73) : « connait » : mot absent du dictionnaire
+- note 1 (p. 74) : « ‘Abbäs » : mot absent du dictionnaire
+- note 2 (p. 74) : « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 74) : « zubur) » : mot absent du dictionnaire ; « zabür) » : mot absent du dictionnaire
+- note 5 (p. 74) : « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 74) : « an-nafs) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 7 (p. 74) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkanî] »
+- note 2 (p. 75) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « Abû » : mot absent du dictionnaire ; « Sa‘îd » : mot absent du dictionnaire ; « AI-Khudri » : mot absent du dictionnaire ; autre lecture : « AlI-Khudri »
+- note 3 (p. 75) : « exemnption » : mot absent du dictionnaire ; autre lecture : « exemption »
+- note 4 (p. 75) : « protègera » : mot absent du dictionnaire
+- note 6 (p. 75) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 7 (p. 75) : « barr) » : mot absent du dictionnaire ; « bârr) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 76) : « Umm » : mot absent du dictionnaire ; « Salamah » : mot absent du dictionnaire ; « SahfhAt-Tirmidhf(3023). » : chiffre collé à des lettres
+- note 4 (p. 76) : « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 76) : « (;SY, » : mot absent du dictionnaire ; autre lecture : « (354, » ; « lâkin) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 76) : « (Ji, » : mot absent du dictionnaire ; autre lecture : « (JE, » ; « an-nuzul) » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 8 (p. 76) : « Mâlik » : mot absent du dictionnaire ; « «1l » : chiffre collé à des lettres ; « d’Abyssiniel» » : mot absent du dictionnaire ; « As-Sahîhah(7/94). » : chiffre collé à des lettres ; « Abû » : mot absent du dictionnaire ; « Müsà » : mot absent du dictionnaire ; « en » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 9 (p. 76) : « (äb51;l1, » : chiffre collé à des lettres ; « al-muräbatah) » : mot absent du dictionnaire
+- note 1 (p. 77) : « an-nisé” » : mot absent du dictionnaire ; autre lecture : « an-nisà’ »
+- note 2 (p. 77) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 4 (p. 77) : « lu:(e15Vls, » : chiffre collé à des lettres ; « wa-l-arhâmi) » : mot absent du dictionnaire
+- note 5 (p. 77) : « As-Suddf » : mot absent du dictionnaire
+- note 7 (p. 77) : « saduqah) » : mot absent du dictionnaire ; « sidq) » : mot absent du dictionnaire
+- note 8 (p. 77) : « as-sufahé’) » : mot absent du dictionnaire
+- note 9 (p. 77) : « parvenaïient » : mot absent du dictionnaire ; autre lecture : « parvenaient »
+- note 1 (p. 78) : « agrabün) » : mot absent du dictionnaire ; « (L,äi, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « aqôrib) » : mot absent du dictionnaire ; autre lecture : « aqûrib) » ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 2 (p. 78) : « Qatâdah » : mot absent du dictionnaire ; autre lecture : « Qatädah »
+- note 3 (p. 78) : « “Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäâs » ; « l'aumôûône » : mot absent du dictionnaire ; autre lecture : « l'aumône »
+- note 4 (p. 78) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs:« »
+- note 8 (p. 78) : « “Alf » : mot absent du dictionnaire ; autre lecture : « CAT » ; « AbîTälib » : mot absent du dictionnaire ; « SahfhAt-Tirmidhf(2094). » : chiffre collé à des lettres
+- note 2 (p. 79) : « Abû » : mot absent du dictionnaire ; « al-kalâlah) » : mot absent du dictionnaire ; autre lecture : « al-kalälah) »
+- note 3 (p. 79) : « [Tabari] » : mot absent du dictionnaire
+- note 4 (p. 79) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin) »
+- note 5 (p. 79) : « AI-Jawzi] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 6 (p. 80) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « ‘Abbäs »
+- note 7 (p. 80) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 8 (p. 80) : « Sahïh » : mot absent du dictionnaire ; « Al-Jâmi: » : mot absent du dictionnaire
+- note 9 (p. 80) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « ‘Abbäs »
+- note 4 (p. 81) : « ar-rabîbah) » : mot absent du dictionnaire ; « at-tarbiyyah) » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 7 (p. 81) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] » ; « Fayrüz » : mot absent du dictionnaire ; « Sahfh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « At-Tirmidhf(1129). » : chiffre collé à des lettres
+- note 1 (p. 82) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 82) : « qu' » : mots collés séparés (trois mots ou plus) : à vérifier ; « [Shawkäni] » : mot absent du dictionnaire
+- note 5 (p. 82) : « [Shawkäânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] »
+- note 6 (p. 82) : « ahsanna), » : mot absent du dictionnaire ; « Jariîr, » : mot absent du dictionnaire ; autre lecture : « Jarir, » ; « uhsinna) » : mot absent du dictionnaire ; « ahsanna) » : mot absent du dictionnaire
+- note 7 (p. 82) : « vilénie » : mot absent du dictionnaire
+- note 2 (p. 83) : « Täwus » : mot absent du dictionnaire ; autre lecture : « Tawus » ; « a » : mots collés séparés (trois mots ou plus) : à vérifier ; « Wakf° » : mot absent du dictionnaire ; autre lecture : « WakTc »
+- note 4 (p. 83) : « «Celuiqui » : mot absent du dictionnaire ; autre lecture : « «Celuiq » ; « Bukhärî » : mot absent du dictionnaire ; « entretuez » : mot absent du dictionnaire
+- note 5 (p. 83) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « al-kabfrah) » : mot absent du dictionnaire ; « [Qurtubfî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 8 (p. 83) : « Umm » : mot absent du dictionnaire ; « Salamah » : mot absent du dictionnaire ; « Sahfh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 12 (p. 83) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « Abbas » ; « muhâjirân » : mot absent du dictionnaire ; autre lecture : « muhdjirün » ; « ansér, » : mot absent du dictionnaire ; autre lecture : « ansûr, »
+- note 1 (p. 84) : « [Shawkänî] » : mot absent du dictionnaire ; « al-qawwôâm) » : mot absent du dictionnaire
+- note 2 (p. 84) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 3 (p. 84) : « an-nushüz) » : mot absent du dictionnaire
+- note 4 (p. 84) : « car » : mots collés séparés (trois mots ou plus) : à vérifier ; « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « siwâk » : mot absent du dictionnaire ; autre lecture : « sIwäk » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 84) : « || » : mot absent du dictionnaire
+- note 7 (p. 84) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 8 (p. 84) : « (,.1s, » : chiffre collé à des lettres ; « ‘alfm) » : mot absent du dictionnaire ; « (x%, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « khabfr) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 9 (p. 84) : « ‘Abbäs » : mot absent du dictionnaire
+- note 10 (p. 84) : « n. » : lettre isolée ; « (,ät, » : mot absent du dictionnaire ; autre lecture : « ts, » ; « kôfir) » : mot absent du dictionnaire ; autre lecture : « kâfir) »
+- note 1 (p. 85) : « ad-dharrah) » : mot absent du dictionnaire
+- note 2 (p. 85) : « Bukhäri » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 3 (p. 85) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « assoir. » : mot absent du dictionnaire
+- note 4 (p. 85) : « (..4bi, » : chiffre collé à des lettres ; « al-lams) » : mot absent du dictionnaire ; « coît, » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 5 (p. 85) : « as-safd) » : mot absent du dictionnaire
+- note 2 (p. 86) : « ka) » : mot absent du dictionnaire ; autre lecture : « 74) » ; « (Lsl,, » : mot absent du dictionnaire ; autre lecture : « (Bel, » ; « râ‘iné) » : mot absent du dictionnaire ; autre lecture : « râ‘inà) » ; « 2/104. » : chiffre collé à des lettres
+- note 4 (p. 86) : « ‘Abbäs, » : mot absent du dictionnaire ; « Mujähid » : mot absent du dictionnaire
+- note 5 (p. 86) : « I! » : lettre isolée ; « Al-Jawzî] » : mot absent du dictionnaire ; autre lecture : « At-Jawzi] »
+- note 6 (p. 86) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « Al-Miqdäd » : mot absent du dictionnaire ; « Al-Aswad » : mot absent du dictionnaire
+- note 7 (p. 86) : « (J.5, » : chiffre collé à des lettres ; « fatfl) » : mot absent du dictionnaire
+- note 8 (p. 86) : « ‘Umar » : mot absent du dictionnaire ; « (Li, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-jibt) » : mot absent du dictionnaire ; « at-tâghût), » : mot absent du dictionnaire ; « 2/256. » : chiffre collé à des lettres
+- note 9 (p. 86) : « :«Vous » : deux lectures différentes : « :«Vous » / « vous »
+- note 3 (p. 87) : « goutent » : mot absent du dictionnaire ; « [Sa‘df] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 1 (p. 88) : « [Sa‘dîi] » : mot absent du dictionnaire
+- note 2 (p. 88) : « ls » : mot absent du dictionnaire
+- note 3 (p. 88) : « espèrera » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 89) : « ansôr » : mot absent du dictionnaire ; autre lecture : « ansûâr » ; « Sahfh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « Asbâb » : mot absent du dictionnaire ; « An-Nuzül » : mot absent du dictionnaire
+- note 3 (p. 89) : « Salûl » : mot absent du dictionnaire
+- note 4 (p. 89) : « sharû) » : mot absent du dictionnaire ; « Kathîr, » : mot absent du dictionnaire ; « l'au-delà. » : deux lectures différentes : « l'au-delà. » / « l’au-dela. » ; « Kathîr » : mot absent du dictionnaire ; « Kathîr » : mot absent du dictionnaire ; « Shäkir] » : mot absent du dictionnaire
+- note 2 (p. 90) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 90) : « (Ssé1Ll, » : chiffre collé à des lettres ; « at-tâghût) » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 3 (p. 91) : « ‘Umar » : mot absent du dictionnaire ; autre lecture : « cÜUmar » ; « ‘Umnar » : mot absent du dictionnaire ; autre lecture : « Umar »
+- note 2 (p. 92) : « ‘Abbäâs: » : mot absent du dictionnaire ; autre lecture : « cAbbäâs: » ; « As-Suddf: » : mot absent du dictionnaire ; autre lecture : « As-Suddi: »
+- note 3 (p. 92) : « Hâshim, » : mot absent du dictionnaire ; « Al-‘Abbäs » : mot absent du dictionnaire
+- note 4 (p. 92) : « ls » : mot absent du dictionnaire
+- note 5 (p. 92) : « Mujähid » : mot absent du dictionnaire
+- note 1 (p. 93) : « ‘Ayyäâsh » : mot absent du dictionnaire ; autre lecture : « CAyyàsh » ; « Abî » : mot absent du dictionnaire ; « Rabîcah » : mot absent du dictionnaire ; autre lecture : « Rabï<ah » ; « ‘Ayyäsh » : mot absent du dictionnaire ; autre lecture : « ‘Ayyàsh » ; « ‘Ayyâsh » : mot absent du dictionnaire
+- note 2 (p. 93) : « Jai, » : mot absent du dictionnaire ; « dhimmah) » : mot absent du dictionnaire
+- note 4 (p. 93) : « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 93) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäâs » ; « Sulaym » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « dirent: » : deux lectures différentes : « dirent: » / « dirent:«ll » ; « «1ll » : chiffre collé à des lettres
+- note 7 (p. 93) : « Al-Miqdäd » : mot absent du dictionnaire ; « Al-Aswad » : mot absent du dictionnaire ; « Al-Miqdäd: » : mot absent du dictionnaire ; « dissimulaïis » : mot absent du dictionnaire ; « Al-Fath » : mot absent du dictionnaire ; « (12/168). » : chiffre collé à des lettres
+- note 2 (p. 94) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 3 (p. 94) : « «I! » : lettre isolée ; « Bukhâri » : mot absent du dictionnaire ; autre lecture : « Bukhäri »
+- note 4 (p. 94) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 6 (p. 94) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « Damrah » : mot absent du dictionnaire ; « Jundub » : mot absent du dictionnaire
+- note 2 (p. 95) : « Aslam » : mot absent du dictionnaire
+- note 5 (p. 95) : « Al-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 6 (p. 95) : « Bushayr » : mot absent du dictionnaire ; « d'Ubayriq » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire ; « An-Nu‘män » : mot absent du dictionnaire ; autre lecture : « An-Numan » ; « d'Ubayriq » : mot absent du dictionnaire ; « Qatädah:« » : mot absent du dictionnaire ; « Sahfh » : mot absent du dictionnaire ; autre lecture : « Sahih » ; « At-Tirmidhf(3036). » : chiffre collé à des lettres
+- note 1 (p. 96) : « Qatädah » : mot absent du dictionnaire ; « An-Nu‘män. » : mot absent du dictionnaire
+- note 2 (p. 96) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 96) : « Sahîh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « Abû » : mot absent du dictionnaire ; « Dâwud » : mot absent du dictionnaire
+- note 6 (p. 96) : « résipiscent » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 7 (p. 96) : « Usayd » : mot absent du dictionnaire ; « 1bn » : chiffre collé à des lettres ; « ‘Urwah » : mot absent du dictionnaire ; « d'Ubayriq » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire ; autre lecture : « Qataädah » ; « An-Nufmän » : mot absent du dictionnaire ; autre lecture : « An-Numan »
+- note 1 (p. 97) : « M » : lettre isolée ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 97) : « As-Shäfif » : mot absent du dictionnaire ; autre lecture : « As-Shäfic »
+- note 5 (p. 97) : « lblfs. » : mot absent du dictionnaire ; autre lecture : « Ibis. »
+- note 6 (p. 97) : « d'al-bahfrah » : mot absent du dictionnaire ; « as-sé’ibah. » : mot absent du dictionnaire ; autre lecture : « as-sà’ibah. » ; « al-mû’idah, » : mot absent du dictionnaire ; autre lecture : « al-md’idah, » ; « v.103. » : chiffre collé à des lettres
+- note 8 (p. 97) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 1 (p. 98) : « Qatädah » : mot absent du dictionnaire ; « vous.»Les » : mot absent du dictionnaire
+- note 2 (p. 98) : « conformitéest » : mot absent du dictionnaire
+- note 3 (p. 98) : « (Là:2J1, » : chiffre collé à des lettres ; « al-hanîf) » : mot absent du dictionnaire
+- note 4 (p. 98) : « (&äui, » : mot absent du dictionnaire ; autre lecture : « CEIR » ; « al-khullah) » : mot absent du dictionnaire ; « al-khullah) » : mot absent du dictionnaire
+- note 6 (p. 98) : « [AI-‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [AI-<Uthaymin] »
+- note 7 (p. 98) : « Sa‘îd » : mot absent du dictionnaire
+- note 1 (p. 99) : « Sawdah » : mot absent du dictionnaire ; « Zam‘ah » : mot absent du dictionnaire ; « ‘À’ishah. » : mot absent du dictionnaire ; autre lecture : « À’ishah. » ; « [Sahïh » : mot absent du dictionnaire ; « Abû » : mot absent du dictionnaire ; « Dâwud » : mot absent du dictionnaire ; autre lecture : « Dâwuc »
+- note 2 (p. 100) : « || » : mot absent du dictionnaire
+- note 6 (p. 100) : « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 101) : « flattaientles » : mot absent du dictionnaire
+- note 4 (p. 101) : « I » : lettre isolée
+- note 5 (p. 101) : « Sahfh » : mot absent du dictionnaire ; autre lecture : « Sahin »
+- note 7 (p. 101) : « connait » : mot absent du dictionnaire
+- note 1 (p. 102) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 102) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « Sahîh » : mot absent du dictionnaire ; « At-Tirmidhf(1981). » : chiffre collé à des lettres
+- note 3 (p. 102) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 5 (p. 102) : « Jurayj » : mot absent du dictionnaire
+- note 6 (p. 102) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « sujjadan) » : mot absent du dictionnaire ; « rukka‘an) » : mot absent du dictionnaire ; « [Uthaymin] » : mot absent du dictionnaire
+- note 7 (p. 102) : « al-atrûf. » : mot absent du dictionnaire
+- note 2 (p. 103) : « ‘Abbäs » : mot absent du dictionnaire
+- note 3 (p. 103) : « i.e: » : mot absent du dictionnaire
+- note 5 (p. 103) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « ‘Abbäs »
+- note 8 (p. 103) : « Is » : mot absent du dictionnaire
+- note 9 (p. 103) : « ‘Abbäs » : mot absent du dictionnaire ; « Salâm, » : mot absent du dictionnaire ; « Tha‘labah » : mot absent du dictionnaire ; « Sa‘iyah, » : mot absent du dictionnaire ; « Sa‘iyah, » : mot absent du dictionnaire ; « Asad » : mot absent du dictionnaire ; « 1bn » : chiffre collé à des lettres ; « ‘Ubayd » : mot absent du dictionnaire
+- note 1 (p. 104) : « ‘Abbäs » : mot absent du dictionnaire ; « Sukayn » : mot absent du dictionnaire ; « ‘Adiyy » : mot absent du dictionnaire
+- note 2 (p. 104) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 3 (p. 104) : « Abû » : mot absent du dictionnaire ; « ‘Ayyäsh » : mot absent du dictionnaire ; « Abû » : mot absent du dictionnaire ; autre lecture : « Abü » ; « mutazilites » : mot absent du dictionnaire
+- note 4 (p. 104) : « I » : lettre isolée
+- note 3 (p. 105) : « Il'est » : mot absent du dictionnaire ; « «Sois!»et » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « Shâdh » : mot absent du dictionnaire ; « Yahyä » : mot absent du dictionnaire ; autre lecture : « Yahyà »
+- note 5 (p. 105) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 106) : « al-kalâlah » : mot absent du dictionnaire
+- note 2 (p. 106) : « al-mé’idah » : mot absent du dictionnaire ; autre lecture : « al-md’idah »
+- note 3 (p. 106) : « ‘Abbäâs: » : mot absent du dictionnaire ; autre lecture : « “Abbäâs: » ; « qu’ll » : mot absent du dictionnaire
+- note 6 (p. 106) : « Dhü-l-qa‘dah, » : mot absent du dictionnaire ; « dhû-l-hijjah, » : mot absent du dictionnaire ; autre lecture : « dhô-I-hijjah, » ; « muharram, » : mot absent du dictionnaire ; « rajab. » : mot absent du dictionnaire
+- note 7 (p. 106) : « Ka‘ba. » : mot absent du dictionnaire
+- note 8 (p. 106) : « Al-Hutm » : mot absent du dictionnaire ; « Hind » : mot absent du dictionnaire ; « Al-Bakrî » : mot absent du dictionnaire ; autre lecture : « Al-Bakri » ; « ‘umra » : mot absent du dictionnaire
+- note 9 (p. 106) : « Jarîr, » : mot absent du dictionnaire ; « (sy, » : mot absent du dictionnaire ; autre lecture : « (6591, » ; « al-ithm) » : mot absent du dictionnaire ; « (4x, » : chiffre collé à des lettres ; « al-‘udwân) » : mot absent du dictionnaire
+- note 1 (p. 107) : « al-maytah) » : mot absent du dictionnaire
+- note 2 (p. 107) : « (2j, » : chiffre collé à des lettres ; « lahm) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 3 (p. 107) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « Abbas »
+- note 4 (p. 107) : « an-nusub) » : mot absent du dictionnaire ; « Ka‘ba. » : mot absent du dictionnaire ; « Ka‘ba » : mot absent du dictionnaire
+- note 6 (p. 107) : « [Shawkänî] » : mot absent du dictionnaire
+- note 7 (p. 107) : « (GLS), » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « at-tayyibât) » : mot absent du dictionnaire ; « est » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 9 (p. 107) : « (elzb, » : mot absent du dictionnaire ; autre lecture : « (etzb, » ; « taâm) » : mot absent du dictionnaire
+- note 10 (p. 107) : « i.e: » : mot absent du dictionnaire
+- note 11 (p. 107) : « (Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 108) : « (eZ » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « wa » : mot absent du dictionnaire ; « arjulakum) » : mot absent du dictionnaire ; « wa » : mot absent du dictionnaire ; « arjulikum) » : mot absent du dictionnaire ; « Shaykh » : mot absent du dictionnaire ; « Al-Islâm » : mot absent du dictionnaire ; « Taymiyyah » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 3 (p. 108) : « (&lz, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « janäbah) » : mot absent du dictionnaire ; « (aLYI, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « at-tabéud) » : mot absent du dictionnaire ; autre lecture : « at-tabäud) » ; « (|;:ki, » : mot absent du dictionnaire ; autre lecture : « (bi, » ; « al-manf). » : mot absent du dictionnaire ; « janäbah » : mot absent du dictionnaire ; « coïît » : mot absent du dictionnaire ; « (L:é, » : mot absent du dictionnaire ; autre lecture : « (Je, » ; « ghusl). » : mot absent du dictionnaire
+- note 4 (p. 108) : « Ka‘b » : mot absent du dictionnaire ; « Al-Quradhî » : mot absent du dictionnaire ; autre lecture : « Al-Quradhi » ; « :«1l » : chiffre collé à des lettres ; « (Baghawi] » : mot absent du dictionnaire
+- note 6 (p. 108) : « I » : lettre isolée ; « [Satdî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 1 (p. 109) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « ([Uthaymin] »
+- note 2 (p. 109) : « Ansärs » : mot absent du dictionnaire ; « d’Al-‘Aqabah. » : mot absent du dictionnaire
+- note 4 (p. 109) : « 2/245. » : chiffre collé à des lettres ; « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 5 (p. 109) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 1 (p. 110) : « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 110) : « quiestillicite. » : mot absent du dictionnaire ; « Taymiyyah] » : mot absent du dictionnaire
+- note 3 (p. 110) : « suf » : mot absent du dictionnaire ; « Allah. » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 4 (p. 110) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 110) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Satdi] »
+- note 6 (p. 110) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 7 (p. 110) : « [Safdî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 3 (p. 111) : « car » : mots collés séparés (trois mots ou plus) : à vérifier ; « n’ » : lettre isolée ; « AI-Bukhôäri » : mot absent du dictionnaire ; autre lecture : « AI-Bukhäri »
+- note 5 (p. 111) : « || » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 111) : « Al-Maqdis. » : mot absent du dictionnaire
+- note 7 (p. 111) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 2 (p. 112) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « moil » : mot absent du dictionnaire
+- note 4 (p. 112) : « ‘Abbäs » : mot absent du dictionnaire ; « ne » : mots collés séparés (trois mots ou plus) : à vérifier ; « l’ » : lettre isolée
+- note 1 (p. 113) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 113) : « (LS, » : mot absent du dictionnaire ; « fasâd) » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 4 (p. 113) : « (&5lki, » : chiffre collé à des lettres ; « al-muhârabah) » : mot absent du dictionnaire
+- note 5 (p. 113) : « taqwû) » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire ; « qu’ll » : mot absent du dictionnaire ; « (à1.3, » : chiffre collé à des lettres ; « wasflah) » : mot absent du dictionnaire
+- note 1 (p. 114) : « sharh » : mot absent du dictionnaire ; « bulügh » : mot absent du dictionnaire ; « al-maräm] » : mot absent du dictionnaire
+- note 2 (p. 114) : « [Shawkänî] » : mot absent du dictionnaire ; « dhulm) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « (Uthaymin] »
+- note 3 (p. 114) : « Is » : mot absent du dictionnaire ; « Salâm » : mot absent du dictionnaire ; « Salâm » : mot absent du dictionnaire ; autre lecture : « Saläm » ; « »1l » : chiffre collé à des lettres ; « AI-Bukhäâri » : mot absent du dictionnaire ; autre lecture : « AI-Bukhäri »
+- note 1 (p. 115) : « (22°, » : chiffre collé à des lettres ; « suht) » : mot absent du dictionnaire ; « LS, » : mot absent du dictionnaire ; autre lecture : « CARS » ; « sahata] » : mot absent du dictionnaire ; « [Qurtubil » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 4 (p. 115) : « Is » : mot absent du dictionnaire
+- note 6 (p. 115) : « CAbbäâs » : mot absent du dictionnaire ; autre lecture : « ‘Abbäs »
+- note 8 (p. 115) : « «Allaheffacera, » : mot absent du dictionnaire ; « [Sahfh » : mot absent du dictionnaire ; « Al-Jämi‘, » : mot absent du dictionnaire ; « [As-Satdîi] » : mot absent du dictionnaire ; autre lecture : « [As-Sa‘di] » ; « || » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 9 (p. 115) : « (1h, » : chiffre collé à des lettres ; « dhâlim) » : mot absent du dictionnaire
+- note 1 (p. 116) : « I » : lettre isolée ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 2 (p. 116) : « (Rs, » : mot absent du dictionnaire ; autre lecture : « (KxTs, » ; « wa » : mot absent du dictionnaire ; « yahkuma) » : mot absent du dictionnaire ; « nejugent » : mot absent du dictionnaire
+- note 4 (p. 116) : « muhaymin) » : mot absent du dictionnaire
+- note 5 (p. 116) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 7 (p. 116) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 117) : « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 117) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 117) : « Is » : mot absent du dictionnaire
+- note 4 (p. 117) : « Al-Jawzîi] » : mot absent du dictionnaire
+- note 5 (p. 117) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 6 (p. 117) : « ‘Ubâdah » : mot absent du dictionnaire ; autre lecture : « “Ubädah » ; « As-Sâmit » : mot absent du dictionnaire
+- note 7 (p. 117) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 1 (p. 118) : « 2/256. » : chiffre collé à des lettres
+- note 3 (p. 118) : « suht) » : mot absent du dictionnaire ; « sahatal] » : mot absent du dictionnaire ; autre lecture : « sahata] » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 118) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbaäs »
+- note 5 (p. 118) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il » ; « Finhâs » : mot absent du dictionnaire ; « ‘Âzûrâ’ » : mot absent du dictionnaire ; autre lecture : « cÂzûr3 » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 118) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 1 (p. 119) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 3 (p. 119) : « (sLaïs » : mot absent du dictionnaire ; autre lecture : « (sLaï » ; « al-iqtisäd) » : mot absent du dictionnaire
+- note 4 (p. 119) : « |l » : mot absent du dictionnaire ; « [Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 1 (p. 120) : « As-Suddi » : mot absent du dictionnaire
+- note 3 (p. 120) : « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkänîi] »
+- note 4 (p. 120) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 121) : « «1ls » : chiffre collé à des lettres
+- note 2 (p. 121) : « ‘Atiyyah » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 121) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 4 (p. 121) : « Taymiyyah] » : mot absent du dictionnaire
+- note 6 (p. 121) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 2 (p. 122) : « déclarerillicite » : mot absent du dictionnaire
+- note 3 (p. 122) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « ['Uthaymin] »
+- note 4 (p. 122) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 5 (p. 122) : « (,L » : lettre isolée ; « al-gimôr) » : mot absent du dictionnaire ; autre lecture : « al-qimâr) » ; « [Qurtubi] » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 123) : « khamnr. » : mot absent du dictionnaire ; autre lecture : « khamr. » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 123) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] » ; « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 123) : « [Qurtubî] » : mot absent du dictionnaire
+- note 1 (p. 124) : « 5/2. » : chiffre collé à des lettres
+- note 2 (p. 124) : « Sahfh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « Al-Jämi » : mot absent du dictionnaire
+- note 3 (p. 124) : « pasillicite » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 6 (p. 124) : « A/-bahîrah » : mot absent du dictionnaire ; autre lecture : « Al-bahîfrah » ; « as-sâ’ibah » : mot absent du dictionnaire ; « al-wasflah » : mot absent du dictionnaire ; « al-hâmî » : mot absent du dictionnaire ; autre lecture : « al-hâmi » ; « [cUthaymin] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 1 (p. 125) : « IS » : mot absent du dictionnaire
+- note 2 (p. 125) : « Sa‘îd » : mot absent du dictionnaire ; « Al-Musayyib » : mot absent du dictionnaire
+- note 5 (p. 125) : « [Qurtubî] » : mot absent du dictionnaire
+- note 1 (p. 126) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 126) : « kahl) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 5 (p. 126) : « [AI-‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [AI-Uthaymin] »
+- note 7 (p. 126) : « (8%, » : chiffre collé à des lettres ; « al-mâ’idah) » : mot absent du dictionnaire
+- note 1 (p. 127) : « As-Suddf » : mot absent du dictionnaire
+- note 5 (p. 127) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 6 (p. 127) : « [Shawkânî] » : mot absent du dictionnaire
+- note 7 (p. 127) : « ‘Arr » : mot absent du dictionnaire ; autre lecture : « CAmr » ; « al-mâ’idah. » : mot absent du dictionnaire ; autre lecture : « al-mâ'’idah. » ; « Sahfh » : mot absent du dictionnaire ; « At-Tirmidhi » : mot absent du dictionnaire
+- note 1 (p. 128) : « al-an‘âm » : mot absent du dictionnaire
+- note 2 (p. 128) : « (Ji, » : mot absent du dictionnaire ; autre lecture : « (as, » ; « al-hamd) » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 3 (p. 128) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 6 (p. 128) : « reconnait » : mot absent du dictionnaire
+- note 7 (p. 128) : « connait » : mot absent du dictionnaire
+- note 3 (p. 129) : « I! » : lettre isolée
+- note 4 (p. 129) : « Kathîr, » : mot absent du dictionnaire ; autre lecture : « Kathir, »
+- note 5 (p. 129) : « al-walf) » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 129) : « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 130) : « IIS » : mot absent du dictionnaire
+- note 3 (p. 131) : « [Shawkânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 5 (p. 131) : « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 131) : « bas-mondeet » : mot absent du dictionnaire
+- note 1 (p. 132) : « [Qurtubîl » : mot absent du dictionnaire
+- note 3 (p. 132) : « ie: » : mot absent du dictionnaire ; autre lecture : « l.e: » ; « ei, » : mot absent du dictionnaire ; autre lecture : « ea, » ; « al-lawh » : mot absent du dictionnaire ; « al-mahfüd) » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 5 (p. 132) : « Si » : mots collés séparés (trois mots ou plus) : à vérifier ; « SahfhAl- » : mot absent du dictionnaire ; autre lecture : « SahihAI- » ; « Jâmi‘ » : mot absent du dictionnaire
+- note 1 (p. 133) : « I! » : lettre isolée ; « [(Baghawi] » : mot absent du dictionnaire
+- note 3 (p. 133) : « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 133) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 7 (p. 133) : « [Qurtubiî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 8 (p. 133) : « Mas‘üd » : mot absent du dictionnaire ; « Suhayb, » : mot absent du dictionnaire ; « Bilâl, » : mot absent du dictionnaire ; « Ammär, » : mot absent du dictionnaire ; autre lecture : « cAmméär, » ; « suivrons-nousl! » : mot absent du dictionnaire ; autre lecture : « suivrons-nous! »
+- note 1 (p. 134) : « Al-Jawzi] » : mot absent du dictionnaire ; « (eLLJ, » : mot absent du dictionnaire ; autre lecture : « (eu, » ; « (ll, » : mot absent du dictionnaire ; autre lecture : « (le, » ; « al-amûn), » : mot absent du dictionnaire ; autre lecture : « al-amäân), »
+- note 2 (p. 134) : « Qatädah » : mot absent du dictionnaire
+- note 4 (p. 134) : « Il'existe » : mot absent du dictionnaire ; autre lecture : « [|existe » ; « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 5 (p. 134) : « Lugmäân. » : mot absent du dictionnaire ; autre lecture : « Lugmän. »
+- note 6 (p. 134) : « al-lawh » : mot absent du dictionnaire ; « al-mahfüdh). » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 135) : « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 135) : « ‘Abbäs » : mot absent du dictionnaire ; « | » : lettre isolée
+- note 3 (p. 136) : « [Tabari] » : mot absent du dictionnaire
+- note 4 (p. 136) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 5 (p. 136) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 1 (p. 137) : « Terah » : mot absent du dictionnaire ; « (Târah), » : mot absent du dictionnaire
+- note 3 (p. 137) : « al-hanif) » : mot absent du dictionnaire ; autre lecture : « al-hanîf) »
+- note 2 (p. 138) : « connait » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 138) : « Ishâq, » : mot absent du dictionnaire ; autre lecture : « Ishäq, » ; « Ya‘qüb, » : mot absent du dictionnaire ; « Nûh, » : mot absent du dictionnaire ; « Dâäwud, » : mot absent du dictionnaire ; autre lecture : « Däwud, » ; « Sulaymân, » : mot absent du dictionnaire ; autre lecture : « Sulaymän, » ; « Ayyüb, » : mot absent du dictionnaire ; « Yüsuf, » : mot absent du dictionnaire ; « Müsä, » : mot absent du dictionnaire ; « Hârûn, » : mot absent du dictionnaire ; « Zakariyyä, » : mot absent du dictionnaire ; autre lecture : « Zakariyyà, » ; « Yahyä, » : mot absent du dictionnaire ; « Âsä, » : mot absent du dictionnaire ; autre lecture : « sä, » ; « Ilyäâs, » : mot absent du dictionnaire ; autre lecture : « Ilyàs, » ; « Ismäâcil, » : mot absent du dictionnaire ; autre lecture : « Ismäcil, » ; « Al-Yasat, » : mot absent du dictionnaire ; autre lecture : « Al-Yasa', » ; « Yünus, » : mot absent du dictionnaire
+- note 6 (p. 138) : « mubhäjirîn » : mot absent du dictionnaire ; autre lecture : « muhdäyjirin » ; « ansôr » : mot absent du dictionnaire ; autre lecture : « ansâr »
+- note 6 (p. 139) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 140) : « mustaqarr) » : mot absent du dictionnaire ; « mustawdar) » : mot absent du dictionnaire ; autre lecture : « mustawda‘) » ; « mustaqarr) » : mot absent du dictionnaire ; « mustawda) » : mot absent du dictionnaire ; « ll » : mot absent du dictionnaire ; « mustaqirr) » : mot absent du dictionnaire
+- note 6 (p. 140) : « 1l » : chiffre collé à des lettres
+- note 1 (p. 141) : « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 141) : « (LADUI, » : mot absent du dictionnaire ; autre lecture : « (ab, » ; « al-latff) » : mot absent du dictionnaire ; « (ki, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-khabir) » : mot absent du dictionnaire ; « | » : lettre isolée
+- note 5 (p. 141) : « Il'existe » : mot absent du dictionnaire ; autre lecture : « Ilexiste » ; « darasta) » : mot absent du dictionnaire ; « dârasta) » : mot absent du dictionnaire ; « darasat) » : mot absent du dictionnaire ; « durisat) » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 142) : « (LL, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « shayâtfn) » : mot absent du dictionnaire ; « Mujähid » : mot absent du dictionnaire
+- note 5 (p. 142) : « Taymiyyah] » : mot absent du dictionnaire
+- note 6 (p. 142) : « [Sacdîi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] »
+- note 7 (p. 142) : « reconnait » : mot absent du dictionnaire ; « leur » : mots collés séparés (trois mots ou plus) : à vérifier ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 143) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 143) : « Said » : mot absent du dictionnaire ; autre lecture : « Sa‘ïd » ; « Sahfh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « Abû » : mot absent du dictionnaire ; « Dâwud » : mot absent du dictionnaire
+- note 7 (p. 143) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 144) : « (z5591, » : chiffre collé à des lettres ; « al-haraj) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 2 (p. 144) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 3 (p. 144) : « Kathîr. » : mot absent du dictionnaire ; « rijs) » : mot absent du dictionnaire ; « AI-Jawzi] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 4 (p. 144) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 144) : « (e51.J! » : chiffre collé à des lettres ; « ,ls, » : mot absent du dictionnaire ; autre lecture : « ob, » ; « dâr » : mot absent du dictionnaire ; « as-salm) » : mot absent du dictionnaire ; autre lecture : « as-salâm) » ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 8 (p. 144) : « (;-;'xi, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 9 (p. 144) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 10 (p. 144) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 2 (p. 145) : « || » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire
+- note 7 (p. 145) : « [Qurtubi] » : mot absent du dictionnaire
+- note 9 (p. 145) : « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 146) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 146) : « terme(ilésizs, » : mot absent du dictionnaire ; autre lecture : « terme(Slés,ss, » ; « marûshât): » : mot absent du dictionnaire ; autre lecture : « ma‘rüshât) » ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 4 (p. 146) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 147) : « Voirnotes » : mot absent du dictionnaire ; « 2/172-173. » : chiffre collé à des lettres
+- note 1 (p. 148) : « Taymiyyah] » : mot absent du dictionnaire
+- note 3 (p. 148) : « Ad-Dahhäk » : mot absent du dictionnaire
+- note 1 (p. 149) : « [Shawkäni] » : mot absent du dictionnaire
+- note 3 (p. 149) : « Jarîr » : mot absent du dictionnaire
+- note 4 (p. 149) : « (Î:L4, » : chiffre collé à des lettres ; « tamäâman) » : mot absent du dictionnaire ; autre lecture : « tamäman) » ; « toutcomme » : mot absent du dictionnaire ; « est » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 5 (p. 149) : « [Sacdî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] »
+- note 2 (p. 150) : « scellésur » : mot absent du dictionnaire ; « Al-Irwû » : mot absent du dictionnaire ; autre lecture : « Al-Irwûâ » ; « [Satdî] » : mot absent du dictionnaire
+- note 3 (p. 150) : « ceux » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 4 (p. 150) : « Mujähid » : mot absent du dictionnaire ; « Taymiyyah] » : mot absent du dictionnaire
+- note 5 (p. 150) : « [Qurtubî] » : mot absent du dictionnaire
+- note 6 (p. 150) : « i.e: » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 150) : « souris, » : deux lectures différentes : « souris, » / « soumis, » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 151) : « al-a‘räf, » : mot absent du dictionnaire ; autre lecture : « al-a‘rûf, » ; « (3°, » : chiffre collé à des lettres ; « ‘urf), » : mot absent du dictionnaire ; « 0% » : chiffre collé à des lettres ; « Az-Zajjàj » : mot absent du dictionnaire ; « al-atrâf » : mot absent du dictionnaire
+- note 2 (p. 151) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 151) : « IIS » : mot absent du dictionnaire ; autre lecture : « Ils »
+- note 1 (p. 152) : « Taymiyyah] » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « {Sacdi] »
+- note 3 (p. 152) : « || » : mot absent du dictionnaire
+- note 4 (p. 152) : « Jarir » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire
+- note 5 (p. 152) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 7 (p. 152) : « as-saw’ah) » : mot absent du dictionnaire ; « al-‘awrah), » : mot absent du dictionnaire ; « (:L,, » : lettre isolée ; « sâ’a)] » : mot absent du dictionnaire ; autre lecture : « sû’a)] » ; « (Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 153) : « Iblis, » : mot absent du dictionnaire ; « [Sa‘dîi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 3 (p. 153) : « al-waraï), » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 5 (p. 153) : « Ka‘ba, » : mot absent du dictionnaire ; « circu-mambulations » : mot absent du dictionnaire
+- note 6 (p. 153) : « Ar-Rahmän » : mot absent du dictionnaire ; « ll » : mot absent du dictionnaire ; « ‘Abbäs » : mot absent du dictionnaire
+- note 1 (p. 154) : « Jarîr » : mot absent du dictionnaire
+- note 3 (p. 154) : « al-ithm) » : mot absent du dictionnaire ; « (ui, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-baghy) » : mot absent du dictionnaire
+- note 1 (p. 155) : « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 155) : « (Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 155) : « Jurayj » : mot absent du dictionnaire ; autre lecture : « Juravy) »
+- note 5 (p. 155) : « (J4J!, » : chiffre collé à des lettres ; « al-jummal) » : mot absent du dictionnaire
+- note 6 (p. 155) : « AI-Jawzi] » : mot absent du dictionnaire
+- note 7 (p. 155) : « étéma » : mot absent du dictionnaire
+- note 8 (p. 155) : « ques » : mot absent du dictionnaire ; « iAllah » : mot absent du dictionnaire ; « e » : lettre isolée ; « t » : lettre isolée ; « émanant » : deux lectures différentes : « émanant » / « émanantd »
+- note 1 (p. 156) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 2 (p. 156) : « llest, » : mot absent du dictionnaire ; autre lecture : « l'est, » ; « Hudhayfah » : mot absent du dictionnaire
+- note 3 (p. 156) : « Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 5 (p. 156) : « (Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 156) : « || » : mot absent du dictionnaire
+- note 2 (p. 157) : « adoraïient » : mot absent du dictionnaire
+- note 3 (p. 157) : « Nu‘aym » : mot absent du dictionnaire ; « Hammäd » : mot absent du dictionnaire ; « AI-Khuzâf, » : mot absent du dictionnaire ; autre lecture : « AI-Khuzä‘, » ; « d'Al-Bukhärf: » : mot absent du dictionnaire ; autre lecture : « d'AI-Bukhäri »
+- note 4 (p. 157) : « tabôraka) » : mot absent du dictionnaire ; « al-barakah, » : mot absent du dictionnaire
+- note 5 (p. 157) : « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 157) : « nushran): » : mot absent du dictionnaire
+- note 1 (p. 158) : « envoyé. » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 2 (p. 158) : « ‘Âd » : mot absent du dictionnaire ; « Hadramaout, » : mot absent du dictionnaire ; « AI-Ahqäf » : mot absent du dictionnaire ; autre lecture : « Al-Ahqaäâf » ; « lram, » : mot absent du dictionnaire
+- note 2 (p. 159) : « |! » : lettre isolée ; « [Sad] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 3 (p. 159) : « Thamüd » : mot absent du dictionnaire ; « Thamüd » : mot absent du dictionnaire ; « ‘Âd » : mot absent du dictionnaire ; « Tabük, » : mot absent du dictionnaire
+- note 4 (p. 159) : « Sälih » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 2 (p. 160) : « (äi7 » : chiffre collé à des lettres ; « Ji, » : mot absent du dictionnaire ; « ar-rajfah) » : mot absent du dictionnaire ; « Kathîr » : mot absent du dictionnaire
+- note 4 (p. 160) : « Shôm. » : mot absent du dictionnaire
+- note 2 (p. 161) : « d'Aqaba. » : mot absent du dictionnaire ; « d'AI-Aykah. » : mot absent du dictionnaire
+- note 4 (p. 161) : « As-Suddf » : mot absent du dictionnaire ; « ‘Abbâs, » : mot absent du dictionnaire ; « Mujähid » : mot absent du dictionnaire
+- note 5 (p. 161) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 2 (p. 162) : « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 162) : « Ji, » : mot absent du dictionnaire ; autre lecture : « », » ; « ar-rajfah) » : mot absent du dictionnaire ; « arjafal » : mot absent du dictionnaire
+- note 4 (p. 162) : « Is » : mot absent du dictionnaire
+- note 1 (p. 163) : « Î.e: » : mot absent du dictionnaire ; autre lecture : « l.e: » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 163) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 163) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 163) : « [Sa‘dî] » : mot absent du dictionnaire ; « Al-Basri » : mot absent du dictionnaire ; autre lecture : « AI-Basri »
+- note 8 (p. 163) : « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 165) : « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 4 (p. 165) : « Az-Zajjàj » : mot absent du dictionnaire ; « :«(e, » : lettre isolée ; « ‘asé) » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 1 (p. 166) : « (69h, » : chiffre collé à des lettres ; « tûfän) » : mot absent du dictionnaire ; autre lecture : « tûfân) » ; « al-qummal) » : mot absent du dictionnaire
+- note 2 (p. 166) : « Al-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 3 (p. 166) : « Shâm. » : mot absent du dictionnaire ; « [Shawkânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänî] »
+- note 3 (p. 167) : « dhü-f-qa‘dah, » : mot absent du dictionnaire ; « dhû-l-hijjah. » : mot absent du dictionnaire ; autre lecture : « dhû-I-hijjah. »
+- note 4 (p. 167) : « [Tabarî] » : mot absent du dictionnaire
+- note 6 (p. 167) : « Résurrection. » : deux lectures différentes : « Résurrection. » / « Résurrectioni. »
+- note 1 (p. 168) : « Al-Jawzî] » : mot absent du dictionnaire
+- note 2 (p. 168) : « Jarîr » : mot absent du dictionnaire
+- note 1 (p. 169) : « Abü-d-Dardä'dit: » : mot absent du dictionnaire ; autre lecture : « Abü-d-Dardä'dit:«(tal » ; « «(cà:Ni, » : mot absent du dictionnaire ; autre lecture : « Abü-d-Dardä'dit:«(tal » ; « al-asaf) » : mot absent du dictionnaire ; « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs »
+- note 2 (p. 169) : « hôâter » : mot absent du dictionnaire ; autre lecture : « hâter » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 169) : « ()consista » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « s'entretuèrent. » : mot absent du dictionnaire
+- note 4 (p. 169) : « Al-Basri » : mot absent du dictionnaire ; « Sufyän » : mot absent du dictionnaire ; « ‘Uyaynah » : mot absent du dictionnaire
+- note 5 (p. 169) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 8 (p. 169) : « al-ghufrân) » : mot absent du dictionnaire ; « duterme(,âÿ, » : mot absent du dictionnaire ; autre lecture : « duterme(à, » ; « al-ghafr) » : mot absent du dictionnaire
+- note 1 (p. 170) : « Qatädah » : mot absent du dictionnaire ; « »[Baghawi] » : mot absent du dictionnaire
+- note 2 (p. 170) : « (&;üi, » : mot absent du dictionnaire ; autre lecture : « (bi, » ; « âyât) » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Satdi] »
+- note 3 (p. 170) : « isr) » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 6 (p. 170) : « [Shawkänî] » : mot absent du dictionnaire
+- note 7 (p. 170) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 2 (p. 171) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 172) : « [Tabari] » : mot absent du dictionnaire
+- note 5 (p. 172) : « ((äi3, » : chiffre collé à des lettres ; « khalf) » : mot absent du dictionnaire ; « [Tabarî] » : mot absent du dictionnaire ; autre lecture : « [Tabari]) »
+- note 6 (p. 172) : « Mujähid » : mot absent du dictionnaire
+- note 2 (p. 173) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 173) : « Bal‘am » : mot absent du dictionnaire ; « Bâ‘ürà’. » : mot absent du dictionnaire ; autre lecture : « Baüraà’. » ; « Mâlik » : mot absent du dictionnaire ; « Dînâr » : mot absent du dictionnaire ; autre lecture : « Dinar »
+- note 4 (p. 173) : « AI-Qutaybî » : mot absent du dictionnaire ; autre lecture : « Al-Qutaybi » ; « »[Qurtubî] » : mot absent du dictionnaire ; autre lecture : « »[Qurtubi] »
+- note 3 (p. 174) : « Mujähid » : mot absent du dictionnaire ; « al-lât » : mot absent du dictionnaire ; « al-‘uzzä » : mot absent du dictionnaire ; autre lecture : « al-‘uzzâ » ; « Al-Azfz. » : mot absent du dictionnaire ; autre lecture : « Al-CAzfz. » ; « ‘Abbäs » : mot absent du dictionnaire ; « (sLivi, » : mot absent du dictionnaire ; autre lecture : « (si, » ; « al-ilhâd) » : mot absent du dictionnaire
+- note 2 (p. 175) : « d'AI-Hârith, » : mot absent du dictionnaire ; autre lecture : « d'AI-Härith, » ; « Ad-Da‘fah » : mot absent du dictionnaire
+- note 3 (p. 175) : « Vous » : deux lectures différentes : « Vous » / « vous » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 176) : « Ar-Rahmän » : mot absent du dictionnaire ; « Aslam » : mot absent du dictionnaire ; « l’aumôûne; » : mot absent du dictionnaire
+- note 4 (p. 176) : « Jarîr » : mot absent du dictionnaire
+- note 5 (p. 176) : « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 176) : « [Sacdi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 1 (p. 177) : « al-anfâl » : mot absent du dictionnaire
+- note 2 (p. 177) : « (JB, » : mot absent du dictionnaire ; autre lecture : « (Jai, » ; « al-anfâl) » : mot absent du dictionnaire ; « (Jai, » : mot absent du dictionnaire ; autre lecture : « (JLaiVt, » ; « al-anfâl) » : mot absent du dictionnaire
+- note 3 (p. 177) : « i.e: » : mot absent du dictionnaire ; autre lecture : « l.e: » ; « d'Abü » : mot absent du dictionnaire ; « Sufyân » : mot absent du dictionnaire ; autre lecture : « Sufyän » ; « Shâm, » : mot absent du dictionnaire
+- note 4 (p. 178) : « Taymiyyah] » : mot absent du dictionnaire
+- note 4 (p. 179) : « Abû » : mot absent du dictionnaire
+- note 5 (p. 179) : « [Sa‘di] » : mot absent du dictionnaire
+- note 8 (p. 179) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « :«1l » : chiffre collé à des lettres
+- note 9 (p. 179) : « ‘Abbäs » : mot absent du dictionnaire
+- note 2 (p. 180) : « Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 3 (p. 180) : « || » : mot absent du dictionnaire
+- note 4 (p. 180) : « d'Abü » : mot absent du dictionnaire ; « Tälib » : mot absent du dictionnaire
+- note 5 (p. 180) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 6 (p. 180) : « Al-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] » ; « qu'Ilne » : mot absent du dictionnaire ; « Taymiyyah] » : mot absent du dictionnaire
+- note 1 (p. 181) : « Abzâ » : mot absent du dictionnaire ; autre lecture : « Abzä » ; « || » : mot absent du dictionnaire
+- note 2 (p. 181) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « ‘Abbäs » ; « circumambulations » : mot absent du dictionnaire
+- note 3 (p. 181) : « Ad-Dahhäk » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 5 (p. 181) : « 2/191. » : chiffre collé à des lettres
+- note 6 (p. 181) : « || » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 182) : « Ka‘ba. » : mot absent du dictionnaire
+- note 2 (p. 182) : « Häshim » : mot absent du dictionnaire ; « d'Al-Muttalib. » : mot absent du dictionnaire ; « Mujähid » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire
+- note 3 (p. 182) : « al-furqân), » : mot absent du dictionnaire ; autre lecture : « al-furqûn), »
+- note 6 (p. 182) : « Mujähid » : mot absent du dictionnaire
+- note 1 (p. 183) : « Abü » : mot absent du dictionnaire
+- note 2 (p. 183) : « Taymiyyah] » : mot absent du dictionnaire ; autre lecture : « Taymiyyah)} »
+- note 3 (p. 183) : « Surâqah » : mot absent du dictionnaire ; « bn » : mot absent du dictionnaire ; « Mälik, » : mot absent du dictionnaire ; « Kinänah, » : mot absent du dictionnaire ; « Surâqah, » : mot absent du dictionnaire ; autre lecture : « Surâäqah, » ; « HN » : mot absent du dictionnaire
+- note 4 (p. 183) : « Abbäs » : mot absent du dictionnaire
+- note 1 (p. 184) : « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu’il » ; « [Baghawi] » : mot absent du dictionnaire
+- note 1 (p. 185) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 185) : « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] »
+- note 3 (p. 185) : « ‘Abbäs » : mot absent du dictionnaire ; « Allahallègevotrecharge.… » : mot absent du dictionnaire ; autre lecture : « Allahallègevotrecharge... » ; « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il »
+- note 4 (p. 185) : « [Shawkäni] » : mot absent du dictionnaire
+- note 3 (p. 186) : « al-muhäjirün » : mot absent du dictionnaire ; autre lecture : « al-muhädjirün » ; « al-ansôr, » : mot absent du dictionnaire ; autre lecture : « al-ansûr, » ; « muhâjirûn » : mot absent du dictionnaire ; autre lecture : « muhdjirün » ; « ansûr. » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire
+- note 1 (p. 187) : « cettesourate » : mot absent du dictionnaire ; « tawbah » : mot absent du dictionnaire ; « y » : mots collés séparés (trois mots ou plus) : à vérifier ; « barâ’ah » : mot absent du dictionnaire ; autre lecture : « barä’ah » ; « al-basmalah » : mot absent du dictionnaire ; « (el:yl » : mot absent du dictionnaire ; autre lecture : « (els » ; « al-mushaf » : mot absent du dictionnaire ; « al-imâm). » : mot absent du dictionnaire
+- note 2 (p. 187) : « Tabük, » : mot absent du dictionnaire ; « circumambulations » : mot absent du dictionnaire ; « Abû » : mot absent du dictionnaire
+- note 3 (p. 187) : « Abû » : mot absent du dictionnaire ; « Hurayrah » : mot absent du dictionnaire ; « ‘umral] » : mot absent du dictionnaire
+- note 1 (p. 188) : « exégètes:ils » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 2 (p. 188) : « [Sadî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 3 (p. 188) : « d’Al-Hudaybiyyah. » : mot absent du dictionnaire
+- note 2 (p. 189) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 189) : « ;&:,‘amaral » : mot absent du dictionnaire ; autre lecture : « x,‘amaral » ; « al-‘umrah] » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 189) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbaäs »
+- note 1 (p. 190) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 2 (p. 190) : « Hunayn » : mot absent du dictionnaire ; « shawwäl » : mot absent du dictionnaire ; autre lecture : « shawwäâl » ; « Hawäzin » : mot absent du dictionnaire ; autre lecture : « Hawaäzin » ; « At-Tâ'if, » : mot absent du dictionnaire ; « Hunayn. » : mot absent du dictionnaire ; « suis » : deux lectures différentes : « suis » / « SUIS » ; « AÏ-Muttalib » : mot absent du dictionnaire
+- note 2 (p. 191) : « ll » : mot absent du dictionnaire
+- note 3 (p. 191) : « || » : mot absent du dictionnaire ; « (Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di) »
+- note 5 (p. 191) : « ‘uzayr), » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 191) : « ‘Adiyy » : mot absent du dictionnaire ; autre lecture : « Adiyy » ; « Hâtim » : mot absent du dictionnaire ; autre lecture : « Häâtim » ; « et » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 5 (p. 192) : « l'amassement » : mot absent du dictionnaire
+- note 6 (p. 192) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « al-muharram, » : mot absent du dictionnaire ; « rajab, » : mot absent du dictionnaire ; « dhû-l-qa‘dah, » : mot absent du dictionnaire ; autre lecture : « dhü-l-qa‘dah, » ; « dhüû-l-hijjah. » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « dhû-l-qa‘dah, » : mot absent du dictionnaire ; « dhü-l-hijjah, » : mot absent du dictionnaire ; « al-muharram. » : mot absent du dictionnaire ; « rajab, » : mot absent du dictionnaire ; « ‘umra. » : mot absent du dictionnaire
+- note 7 (p. 192) : « Qatädah » : mot absent du dictionnaire
+- note 1 (p. 194) : « Tabük, » : mot absent du dictionnaire
+- note 2 (p. 194) : « Taymiyyah] » : mot absent du dictionnaire
+- note 4 (p. 194) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 194) : « Taymiyyah] » : mot absent du dictionnaire
+- note 1 (p. 195) : « Al-Jad » : mot absent du dictionnaire ; « Qays » : mot absent du dictionnaire ; « Tabük » : mot absent du dictionnaire
+- note 5 (p. 195) : « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 195) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 2 (p. 196) : « [Sad] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] »
+- note 4 (p. 196) : « [Tabarî] » : mot absent du dictionnaire
+- note 6 (p. 196) : « écoutetoutcequ'onlui » : mot absent du dictionnaire ; « parle,etsi » : mot absent du dictionnaire
+- note 1 (p. 197) : « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 197) : « Qatädah » : mot absent du dictionnaire ; « al-fâdihah), » : mot absent du dictionnaire
+- note 3 (p. 197) : « Tabük, » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 197) : « I » : lettre isolée ; « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 197) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 198) : « AI-Bukhäâri » : mot absent du dictionnaire ; autre lecture : « Al-Bukhäri »
+- note 3 (p. 198) : « (x, » : lettre isolée ; « ‘adn) » : mot absent du dictionnaire ; « AÏl-Jawzîi] » : mot absent du dictionnaire ; autre lecture : « Ai-Jawzi] »
+- note 4 (p. 198) : « «Etes-vous » : mot absent du dictionnaire
+- note 1 (p. 199) : « Arqam » : mot absent du dictionnaire ; « AI-Bukhärî » : mot absent du dictionnaire ; autre lecture : « Al-Bukhäri »
+- note 2 (p. 199) : « d'Al-‘Aqabah; » : mot absent du dictionnaire ; « tbn » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 3 (p. 199) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 4 (p. 199) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 5 (p. 199) : « [Abü » : mot absent du dictionnaire ; autre lecture : « [Abû » ; « Hayyän] » : mot absent du dictionnaire
+- note 2 (p. 200) : « [Qurtubî] » : mot absent du dictionnaire
+- note 3 (p. 200) : « fâsiqûn). » : mot absent du dictionnaire ; « fisq) » : mot absent du dictionnaire ; « [Uthaymin] » : mot absent du dictionnaire
+- note 4 (p. 200) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 201) : « mu‘dhirün) » : mot absent du dictionnaire ; « mu‘addhirän) » : mot absent du dictionnaire ; autre lecture : « mu‘addhirün) »
+- note 1 (p. 202) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 2 (p. 202) : « [Sacdî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] »
+- note 3 (p. 202) : « [Qurtubîl » : mot absent du dictionnaire ; autre lecture : « [Qurtubil] »
+- note 1 (p. 203) : « (al-muhäâjirün) » : mot absent du dictionnaire ; autre lecture : « (al-muhäjirün) » ; « (al-ansër) » : mot absent du dictionnaire ; autre lecture : « (al-ansûr) » ; « d'Al-Hudaybiyah, » : mot absent du dictionnaire ; « qjibla. » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire
+- note 3 (p. 203) : « ‘Abbäs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, » ; « Tabük. » : mot absent du dictionnaire
+- note 4 (p. 203) : « accroïs » : mot absent du dictionnaire ; « [Baghawil » : mot absent du dictionnaire ; autre lecture : « [Baghawi] »
+- note 6 (p. 203) : « Murârah » : mot absent du dictionnaire ; autre lecture : « Murärah » ; « Ar-Rabfî°, » : mot absent du dictionnaire ; autre lecture : « Ar-Rabi°, » ; « Ka‘b » : mot absent du dictionnaire ; « Mälik » : mot absent du dictionnaire ; « Hilâl » : mot absent du dictionnaire ; « Umayyah » : mot absent du dictionnaire ; « Tabük, » : mot absent du dictionnaire
+- note 1 (p. 204) : « [Baghawîl » : mot absent du dictionnaire ; autre lecture : « [Baghawi] »
+- note 2 (p. 204) : « d'Abû » : mot absent du dictionnaire ; « ‘Âmir » : mot absent du dictionnaire ; « Héraclius » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « Qubä', » : mot absent du dictionnaire ; autre lecture : « Qubà' » ; « ls » : mot absent du dictionnaire ; « Tabük, » : mot absent du dictionnaire
+- note 3 (p. 204) : « Qub&’. » : mot absent du dictionnaire ; « Sahfh » : mot absent du dictionnaire
+- note 4 (p. 204) : « Abû-l-‘Âliyah » : mot absent du dictionnaire ; autre lecture : « Abü-l-‘Âliyah » ; « AI-A‘mäâsh » : mot absent du dictionnaire ; autre lecture : « AI-Amäash »
+- note 1 (p. 205) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 205) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 5 (p. 205) : « Tabük, » : mot absent du dictionnaire ; « difficuité, » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 206) : « Ka‘b » : mot absent du dictionnaire ; « Mâlik, » : mot absent du dictionnaire ; autre lecture : « Mälik, » ; « Murärah » : mot absent du dictionnaire ; autre lecture : « Muràrah » ; « Ar-Rabfî° » : mot absent du dictionnaire ; autre lecture : « Ar-Rabi: » ; « Hilâl » : mot absent du dictionnaire ; « Umayyah » : mot absent du dictionnaire
+- note 2 (p. 206) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 207) : « [Qurtubî] » : mot absent du dictionnaire
+- note 1 (p. 208) : « Yünus » : mot absent du dictionnaire
+- note 2 (p. 208) : « hakîm) » : mot absent du dictionnaire ; autre lecture : « hakïm) » ; « (xs, » : mot absent du dictionnaire ; autre lecture : « (SR, » ; « muhkam), » : mot absent du dictionnaire ; « (SL, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « hâkim), » : mot absent du dictionnaire
+- note 4 (p. 208) : « (e4J1, » : chiffre collé à des lettres ; « alyawm) » : mot absent du dictionnaire ; « 22/47). » : chiffre collé à des lettres ; « [Baghawi] » : mot absent du dictionnaire ; « yawm) » : mot absent du dictionnaire
+- note 5 (p. 208) : « ad-di » : mot absent du dictionnaire ; « (:Laii, » : mot absent du dictionnaire ; autre lecture : « (Lai, » ; « ad-diyé”) » : mot absent du dictionnaire ; autre lecture : « ad-diy’) » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 209) : « al-amân), » : mot absent du dictionnaire ; autre lecture : « al-amän), » ; « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 209) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 3 (p. 209) : « Mujähid » : mot absent du dictionnaire ; « :«1l » : chiffre collé à des lettres ; « ll » : mot absent du dictionnaire
+- note 1 (p. 210) : « (Vi, » : mot absent du dictionnaire ; autre lecture : « (eV, » ; « al-amin). » : mot absent du dictionnaire
+- note 2 (p. 210) : « Taymiyyah] » : mot absent du dictionnaire
+- note 2 (p. 211) : « alorsqu'ils » : mot absent du dictionnaire
+- note 3 (p. 211) : « [Qurtubî] » : mot absent du dictionnaire
+- note 4 (p. 211) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 213) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 213) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Satdi] »
+- note 3 (p. 213) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 214) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 214) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubf] »
+- note 1 (p. 215) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 215) : « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 215) : « ad-dharrah) » : mot absent du dictionnaire
+- note 7 (p. 215) : « =, » : lettre isolée ; « al-lawh » : mot absent du dictionnaire ; « al-mahfüdh). » : mot absent du dictionnaire ; « connais-sance,pour » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 4 (p. 216) : « I1s » : chiffre collé à des lettres
+- note 1 (p. 218) : « Kathir. » : mot absent du dictionnaire
+- note 2 (p. 218) : « Mujähid » : mot absent du dictionnaire
+- note 3 (p. 218) : « ‘Abbäs, » : mot absent du dictionnaire ; autre lecture : « cAbbäs, » ; « Ka‘ba. » : mot absent du dictionnaire ; « Al-Maqdis. » : mot absent du dictionnaire
+- note 2 (p. 219) : « (Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 3 (p. 219) : « najwah) » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire ; « Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 5 (p. 219) : « Shâm. » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 6 (p. 219) : « [Tabari] » : mot absent du dictionnaire
+- note 1 (p. 220) : « (Yünus), » : mot absent du dictionnaire
+- note 2 (p. 220) : « commeil » : mot absent du dictionnaire
+- note 3 (p. 221) : « Hüd, » : mot absent du dictionnaire
+- note 4 (p. 221) : « uhkimat) » : mot absent du dictionnaire ; « At-Jawzi] » : mot absent du dictionnaire
+- note 1 (p. 222) : « 6/98. » : chiffre collé à des lettres
+- note 2 (p. 222) : « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 222) : « [Qurtubî] » : mot absent du dictionnaire ; « Taymiyyah] » : mot absent du dictionnaire
+- note 6 (p. 222) : « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 223) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 223) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 3 (p. 223) : « Qatâdah » : mot absent du dictionnaire ; autre lecture : « Qatädah »
+- note 4 (p. 223) : « I » : lettre isolée ; « Kathfîr, » : mot absent du dictionnaire ; autre lecture : « Kathir, »
+- note 3 (p. 225) : « Kathîr, » : mot absent du dictionnaire ; autre lecture : « Kathir, »
+- note 1 (p. 226) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 1 (p. 227) : « I » : lettre isolée
+- note 4 (p. 227) : « al-ghayb) » : mot absent du dictionnaire
+- note 6 (p. 228) : « Hüd » : mot absent du dictionnaire
+- note 7 (p. 228) : « ‘Âdn’a » : mot absent du dictionnaire ; « ‘Âd, » : mot absent du dictionnaire ; « Hüd! » : mot absent du dictionnaire
+- note 2 (p. 229) : « (eLLI, » : mot absent du dictionnaire ; autre lecture : « (eHE, » ; « (AVI, » : mot absent du dictionnaire ; autre lecture : « RAR » ; « al-amân), » : mot absent du dictionnaire ; autre lecture : « al-amûn), » ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 229) : « [Qurtubî] » : mot absent du dictionnaire
+- note 2 (p. 230) : « Mujähid » : mot absent du dictionnaire ; « ll » : mot absent du dictionnaire ; « Jurayj » : mot absent du dictionnaire ; « :«ll » : mot absent du dictionnaire ; autre lecture : « «| »
+- note 1 (p. 231) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 231) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 232) : « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « {Sacdî] »
+- note 1 (p. 233) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 233) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « “Abbäs » ; « zaffr) » : mot absent du dictionnaire ; « (3:44, » : chiffre collé à des lettres ; « shahfq) » : mot absent du dictionnaire ; « braiement » : mot absent du dictionnaire
+- note 1 (p. 234) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 2 (p. 235) : « Yüsuf » : mot absent du dictionnaire
+- note 3 (p. 235) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 235) : « Yüsuf » : mot absent du dictionnaire ; « Bukhäri » : mot absent du dictionnaire
+- note 1 (p. 236) : « révèreront. » : mot absent du dictionnaire
+- note 3 (p. 236) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 5 (p. 236) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 237) : « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 237) : « connait » : mot absent du dictionnaire
+- note 1 (p. 238) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 238) : « viens » : deux lectures différentes : « viens » / « viensà »
+- note 4 (p. 238) : « Shaykh » : mot absent du dictionnaire ; « Al-Islâäm » : mot absent du dictionnaire ; autre lecture : « Al-Istäm » ; « Taymiyyahil » : mot absent du dictionnaire
+- note 5 (p. 238) : « mukhlisîn): » : mot absent du dictionnaire ; autre lecture : « mukhlisin) »
+- note 1 (p. 239) : « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 239) : « taraka, » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 240) : « Taymiyyah] » : mot absent du dictionnaire
+- note 4 (p. 240) : « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sacdf] »
+- note 5 (p. 240) : « (u » : lettre isolée ; « à, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « bid° » : mot absent du dictionnaire ; autre lecture : « bid' » ; « sinîn) » : mot absent du dictionnaire ; autre lecture : « sinin) »
+- note 1 (p. 241) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 242) : « Taymiyyah] » : mot absent du dictionnaire
+- note 2 (p. 242) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 243) : « [Sad] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 2 (p. 243) : « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 243) : « c’ » : lettre isolée
+- note 4 (p. 244) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « «1Il » : chiffre collé à des lettres
+- note 3 (p. 245) : « Taymiyyahl] » : mot absent du dictionnaire ; autre lecture : « Taymiyyah] »
+- note 5 (p. 245) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 6 (p. 245) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 1 (p. 246) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 246) : « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 246) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 248) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « “Abbas »
+- note 2 (p. 248) : « al-basfrah) » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 248) : « Mas‘üd » : mot absent du dictionnaire ; « [Baghawi] » : mot absent du dictionnaire
+- note 5 (p. 248) : « (1,5%, » : chiffre collé à des lettres ; « kudhibä) » : mot absent du dictionnaire ; autre lecture : « kudhibü) » ; « ‘Abbâs » : mot absent du dictionnaire ; « kuddhibü) » : mot absent du dictionnaire ; « ‘À'ishah » : mot absent du dictionnaire ; autre lecture : « À'ishah »
+- note 1 (p. 249) : « ar-ra‘d » : mot absent du dictionnaire ; « Kathîr, » : mot absent du dictionnaire ; autre lecture : « Kathir, »
+- note 2 (p. 249) : « 7/54. » : chiffre collé à des lettres
+- note 3 (p. 249) : « [Shawkänî] » : mot absent du dictionnaire
+- note 7 (p. 249) : « créeer » : mot absent du dictionnaire
+- note 2 (p. 250) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 4 (p. 250) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 5 (p. 250) : « [Qurtubî] » : mot absent du dictionnaire
+- note 6 (p. 250) : « (JL, » : mot absent du dictionnaire ; « al-mihâl) » : mot absent du dictionnaire ; autre lecture : « al-mihôl) » ; « Al-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 2 (p. 251) : « 3/83 » : chiffre collé à des lettres
+- note 4 (p. 251) : « [Shawkäni] » : mot absent du dictionnaire
+- note 6 (p. 251) : « || » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 1 (p. 252) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 252) : « (5%, » : chiffre collé à des lettres ; « ‘adn) » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 5 (p. 252) : « Salâm: » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 1 (p. 253) : « (Gsb, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « tübô, » : mot absent du dictionnaire ; autre lecture : « tûbé, » ; « [Leshabits » : mot absent du dictionnaire ; « Al-Bukhärî » : mot absent du dictionnaire ; autre lecture : « Al-Bukhäri »
+- note 2 (p. 253) : « nom]le » : mot absent du dictionnaire ; autre lecture : « noml]le » ; « d’AI-Hudaybiyah, » : mot absent du dictionnaire
+- note 4 (p. 253) : « l'au-delà. » : deux lectures différentes : « l'au-delà. » / « l’au-dela. »
+- note 5 (p. 253) : « [Shawkänf]. » : mot absent du dictionnaire
+- note 6 (p. 253) : « Mujähid » : mot absent du dictionnaire
+- note 2 (p. 254) : « Mujähid » : mot absent du dictionnaire
+- note 5 (p. 254) : « Ad-Dahhäk: » : mot absent du dictionnaire ; autre lecture : « Ad-Dahhâk:« »
+- note 6 (p. 254) : « 4)11 » : chiffre collé à des lettres ; « le » : mots collés séparés (trois mots ou plus) : à vérifier ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 8 (p. 254) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 255) : « ibrâhfm » : mot absent du dictionnaire ; autre lecture : « ibrähîm »
+- note 3 (p. 255) : « | » : lettre isolée ; « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] »
+- note 4 (p. 255) : « [Qurtubî] » : mot absent du dictionnaire
+- note 1 (p. 256) : « Jarîr » : mot absent du dictionnaire ; « balâ”) » : mot absent du dictionnaire ; autre lecture : « balä?) »
+- note 3 (p. 257) : « I » : lettre isolée
+- note 1 (p. 258) : « AI-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 2 (p. 258) : « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 258) : « [Tabarî] » : mot absent du dictionnaire
+- note 5 (p. 258) : « (eLJI, » : mot absent du dictionnaire ; autre lecture : « (eu, » ; « (SLI, » : mot absent du dictionnaire ; « al-amûn), » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 258) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 1 (p. 259) : « [Baghawi] » : mot absent du dictionnaire
+- note 3 (p. 259) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 260) : « | » : lettre isolée
+- note 2 (p. 260) : « [Sa‘dîi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 4 (p. 260) : « [Shawkäâni] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 5 (p. 260) : « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 260) : « Maymün » : mot absent du dictionnaire ; « Mihrän » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 3 (p. 261) : « chà-timent » : mot absent du dictionnaire
+- note 5 (p. 261) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 6 (p. 261) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « qatirân) » : mot absent du dictionnaire ; autre lecture : « qatirän) »
+- note 1 (p. 262) : « Shâm » : mot absent du dictionnaire ; « Sälih » : mot absent du dictionnaire
+- note 4 (p. 262) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 263) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 3 (p. 263) : « Abbâs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, »
+- note 4 (p. 263) : « ‘Abbäâs » : mot absent du dictionnaire
+- note 5 (p. 263) : « Semoum » : mot absent du dictionnaire ; « (lui, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-jânn), » : mot absent du dictionnaire ; « janna) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 263) : « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 263) : « Iblis, » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 2 (p. 264) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 264) : « [Sa‘di] » : mot absent du dictionnaire
+- note 7 (p. 264) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 8 (p. 264) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 265) : « Al-Harawi. » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 266) : « Mujähid » : mot absent du dictionnaire ; « ll » : mot absent du dictionnaire ; « Jurayj » : mot absent du dictionnaire
+- note 3 (p. 266) : « (Vi, » : mot absent du dictionnaire ; autre lecture : « (a, » ; « al-aykah) » : mot absent du dictionnaire
+- note 4 (p. 266) : « Thamüd » : mot absent du dictionnaire ; « Sälih » : mot absent du dictionnaire
+- note 5 (p. 266) : « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkänî] »
+- note 6 (p. 266) : « Mujähid, » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire
+- note 7 (p. 266) : « al-fâtihah, » : mot absent du dictionnaire ; « AI-Bukhâri » : mot absent du dictionnaire ; autre lecture : « AI-Bukhäri »
+- note 8 (p. 266) : « (Qurtubi] » : mot absent du dictionnaire
+- note 9 (p. 266) : « (comte, » : deux lectures différentes : « (comte, » / « (Gyvontbi, » ; « al-mugtasimfn) » : mot absent du dictionnaire ; « qasama, » : mot absent du dictionnaire ; « aqsama, » : mot absent du dictionnaire
+- note 1 (p. 268) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 2 (p. 268) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dfî] »
+- note 4 (p. 268) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 1 (p. 269) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 269) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 269) : « Mujähid » : mot absent du dictionnaire
+- note 5 (p. 269) : « ‘Abbäs, » : mot absent du dictionnaire ; autre lecture : « cAbbâs, » ; « Nemrod » : mot absent du dictionnaire
+- note 1 (p. 270) : « [Satdî] » : mot absent du dictionnaire
+- note 4 (p. 270) : « ‘adn) » : mot absent du dictionnaire ; « AI-Jawzi] » : mot absent du dictionnaire
+- note 5 (p. 270) : « (SLI, » : mot absent du dictionnaire ; autre lecture : « (olsbi, » ; « al-amân), » : mot absent du dictionnaire ; « [Tabarî] » : mot absent du dictionnaire
+- note 6 (p. 270) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 271) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 2 (p. 271) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 271) : « Abbäs, » : mot absent du dictionnaire ; autre lecture : « cAbbäs, »
+- note 3 (p. 272) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 272) : « Mujähid » : mot absent du dictionnaire
+- note 2 (p. 273) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 273) : « oùils » : mot absent du dictionnaire
+- note 6 (p. 273) : « [Baghawil » : mot absent du dictionnaire ; autre lecture : « [Baghawi] »
+- note 5 (p. 274) : « Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 6 (p. 274) : « I! » : lettre isolée
+- note 1 (p. 275) : « [AI-Jawzi] » : mot absent du dictionnaire
+- note 3 (p. 275) : « Mujähid » : mot absent du dictionnaire
+- note 4 (p. 275) : « (sixôi) » : mot absent du dictionnaire ; autre lecture : « CE) » ; « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 277) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 6 (p. 277) : « ankâth) » : mot absent du dictionnaire
+- note 7 (p. 277) : « Mujähid » : mot absent du dictionnaire
+- note 3 (p. 278) : « [Sacdi] » : mot absent du dictionnaire
+- note 5 (p. 278) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 6 (p. 278) : « contentementici-bas » : mot absent du dictionnaire
+- note 8 (p. 278) : « At-Thawri » : mot absent du dictionnaire ; « «1l » : chiffre collé à des lettres
+- note 10 (p. 278) : « AI-Jawzi] » : mot absent du dictionnaire
+- note 1 (p. 279) : « qurayshite. » : mot absent du dictionnaire
+- note 3 (p. 279) : « Ammär » : mot absent du dictionnaire ; « Yâsir » : mot absent du dictionnaire ; autre lecture : « Yäsir »
+- note 4 (p. 279) : « Taymiyyah] » : mot absent du dictionnaire
+- note 5 (p. 279) : « (19:56, » : chiffre collé à des lettres ; « futinû) » : mot absent du dictionnaire ; autre lecture : « futinü) » ; « (14:55, » : chiffre collé à des lettres ; « fatanû): » : mot absent du dictionnaire ; « aprèsavoir » : mot absent du dictionnaire ; autre lecture : « aprésavoi » ; « Il'est » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 280) : « 2/173. » : chiffre collé à des lettres
+- note 4 (p. 280) : « 6/146. » : chiffre collé à des lettres
+- note 1 (p. 281) : « [Baghawi] » : mot absent du dictionnaire
+- note 2 (p. 281) : « Qatädah » : mot absent du dictionnaire
+- note 3 (p. 281) : « (ä3Vi, » : chiffre collé à des lettres ; « al-ummah) » : mot absent du dictionnaire ; « al-qnit) » : mot absent du dictionnaire ; autre lecture : « al-qânit) » ; « (a:7Ji, » : chiffre collé à des lettres ; « al-hanff) » : mot absent du dictionnaire ; autre lecture : « al-hanif) »
+- note 5 (p. 281) : « ll » : mot absent du dictionnaire
+- note 6 (p. 281) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 282) : « al-isrâ’ » : mot absent du dictionnaire ; « d’Al-Quds, » : mot absent du dictionnaire ; « banüisrô’fl(Les » : mot absent du dictionnaire ; autre lecture : « banûisrâ’il(Les » ; « comme » : mots collés séparés (trois mots ou plus) : à vérifier ; « subhân » : mot absent du dictionnaire ; autre lecture : « subhän » ; « Glorification)carelledébute » : mot absent du dictionnaire
+- note 2 (p. 282) : « [Tabarî] » : mot absent du dictionnaire ; « prochaineest » : mot absent du dictionnaire ; « qu'unemosquéeseraplusproche » : mot absent du dictionnaire ; « d'Al-Quds. » : mot absent du dictionnaire ; autre lecture : « d'AI-Quds. »
+- note 4 (p. 282) : « (JS » : mot absent du dictionnaire ; « al-wakil) » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire ; « untiers » : mot absent du dictionnaire ; « serviteur » : mots collés séparés (trois mots ou plus) : à vérifier ; « Taymiyyah] » : mot absent du dictionnaire ; « 5.Ilfutnomméainsi » : chiffre collé à des lettres ; « il » : mots collés séparés (trois mots ou plus) : à vérifier ; « prophètes:Zacharieet » : mot absent du dictionnaire ; « Sha‘yà, » : mot absent du dictionnaire ; « Sennachérib. » : mot absent du dictionnaire
+- note 1 (p. 283) : « Qatädah » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 283) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 5 (p. 283) : « AI-Hasan » : mot absent du dictionnaire
+- note 6 (p. 283) : « (L;i, » : mot absent du dictionnaire ; autre lecture : « (L5si, » ; « amarnä), » : mot absent du dictionnaire ; autre lecture : « amarnû), » ; « (L;5i, » : chiffre collé à des lettres ; « ammarnä) » : mot absent du dictionnaire ; autre lecture : « ammarnû) » ; « Nousdonnons » : mot absent du dictionnaire
+- note 4 (p. 284) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 284) : « Qatädah » : mot absent du dictionnaire ; « at-tabdhir) » : mot absent du dictionnaire
+- note 1 (p. 285) : « || » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] »
+- note 2 (p. 285) : « || » : mot absent du dictionnaire
+- note 1 (p. 286) : « Abü-l-Jawzà’ » : mot absent du dictionnaire ; autre lecture : « Abü-I-Jawzà » ; « [Qurtubî] » : mot absent du dictionnaire
+- note 2 (p. 286) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 286) : « quoï » : mot absent du dictionnaire
+- note 1 (p. 287) : « Mujähid » : mot absent du dictionnaire
+- note 2 (p. 287) : « [Baghawî] » : mot absent du dictionnaire ; autre lecture : « [Baghawi] »
+- note 5 (p. 287) : « :«1l » : chiffre collé à des lettres
+- note 4 (p. 288) : « ‘Abbäs » : mot absent du dictionnaire
+- note 5 (p. 288) : « Zaqqüm » : mot absent du dictionnaire ; « brûlé. » : deux lectures différentes : « brûlé. » / « brülé. » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 6 (p. 288) : « Mujâhid, » : mot absent du dictionnaire ; autre lecture : « Mujähid, » ; « ‘Abbäs, » : mot absent du dictionnaire
+- note 7 (p. 288) : « [bn » : mot absent du dictionnaire ; autre lecture : « [Ibn » ; « AI-Qayyim] » : mot absent du dictionnaire
+- note 2 (p. 289) : « fatfl) » : mot absent du dictionnaire
+- note 3 (p. 289) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 5 (p. 290) : « Jariîr » : mot absent du dictionnaire
+- note 1 (p. 291) : « [Baghawi] » : mot absent du dictionnaire
+- note 2 (p. 292) : « [Shawkänî] » : mot absent du dictionnaire
+- note 6 (p. 292) : « Shâm » : mot absent du dictionnaire ; « Moïse. » : deux lectures différentes : « Moïse. » / « Moise. »
+- note 5 (p. 293) : « al-kahf(La » : mot absent du dictionnaire ; « al-kahf » : mot absent du dictionnaire ; « al-kahf » : mot absent du dictionnaire ; « Sahfh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « Al-Jâmi° » : mot absent du dictionnaire ; autre lecture : « AI-Jâmi® »
+- note 6 (p. 293) : « ajr) » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 1 (p. 294) : « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sad] »
+- note 2 (p. 294) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 294) : « (63H, » : chiffre collé à des lettres ; « Ar-Ragfm) » : mot absent du dictionnaire ; autre lecture : « Ar-Ragîfm) » ; « marqüm) » : mot absent du dictionnaire
+- note 6 (p. 294) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 1 (p. 295) : « Abû » : mot absent du dictionnaire
+- note 4 (p. 295) : « ‘Atiyyah » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 1 (p. 297) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa<di] »
+- note 3 (p. 297) : « [Qurtubf] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 4 (p. 297) : « (J4li, » : chiffre collé à des lettres ; « al-muhl) » : mot absent du dictionnaire ; « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « «(Ja » : mot absent du dictionnaire ; autre lecture : « e(Jall, » ; « al-muhl) » : mot absent du dictionnaire
+- note 5 (p. 297) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di) »
+- note 2 (p. 298) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 298) : « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 298) : « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 298) : « al-waläyah) » : mot absent du dictionnaire ; autre lecture : « al-walâyah) » ; « (V4, » : chiffre collé à des lettres ; « al-wilâyah) » : mot absent du dictionnaire
+- note 8 (p. 298) : « dis » : mots collés séparés (trois mots ou plus) : à vérifier ; « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 299) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 2 (p. 299) : « Jarir. » : mot absent du dictionnaire
+- note 4 (p. 299) : « [Qurtübi] » : mot absent du dictionnaire
+- note 5 (p. 299) : « Qatädah » : mot absent du dictionnaire ; « [Qurtübi] » : mot absent du dictionnaire
+- note 7 (p. 299) : « mawbiq) » : mot absent du dictionnaire
+- note 1 (p. 301) : « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 301) : « Ja » : mot absent du dictionnaire ; « “Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « :«1Il » : chiffre collé à des lettres
+- note 3 (p. 301) : « AI-Khadir » : mot absent du dictionnaire
+- note 1 (p. 302) : « AI-Khadir » : mot absent du dictionnaire ; « entrainé » : mot absent du dictionnaire
+- note 4 (p. 302) : « qarn » : mot absent du dictionnaire ; « as-shams). » : mot absent du dictionnaire
+- note 2 (p. 303) : « hami’ah, » : mot absent du dictionnaire ; « hämiyah, » : mot absent du dictionnaire
+- note 5 (p. 303) : « || » : mot absent du dictionnaire
+- note 6 (p. 303) : « [‘Uthaymin] » : mot absent du dictionnaire ; « Dhü-l-Qarnayn, » : mot absent du dictionnaire ; autre lecture : « Dhü-t-Qarnayn, »
+- note 2 (p. 304) : « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 304) : « légiférée » : mot absent du dictionnaire
+- note 6 (p. 304) : « al-firdaws) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 8 (p. 304) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 305) : « mar » : mot absent du dictionnaire ; autre lecture : « nar » ; « yam » : mot absent du dictionnaire ; autre lecture : « van »
+- note 3 (p. 305) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘df] »
+- note 4 (p. 305) : « || » : mot absent du dictionnaire
+- note 7 (p. 305) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 306) : « ia » : mot absent du dictionnaire
+- note 2 (p. 306) : « ‘Atiyah » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 3 (p. 306) : « || » : mot absent du dictionnaire ; « qu’ll » : mot absent du dictionnaire
+- note 4 (p. 306) : « Al-Maqdis, » : mot absent du dictionnaire
+- note 6 (p. 306) : « considèreraient » : mot absent du dictionnaire
+- note 7 (p. 306) : « Il'est » : mot absent du dictionnaire ; autre lecture : « Ilest »
+- note 8 (p. 306) : « ‘Abbäs » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 1 (p. 307) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 307) : « [Sad] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 4 (p. 307) : « Mâlik » : mot absent du dictionnaire ; « J35, » : chiffre collé à des lettres ; « qawla-l-hagq) » : mot absent du dictionnaire ; autre lecture : « qawla-l-haqq) » ; « (34/1 » : chiffre collé à des lettres ; « J56, » : chiffre collé à des lettres ; « qawlu-l-haqq) » : mot absent du dictionnaire ; « (J55, » : chiffre collé à des lettres ; « qawlu) » : mot absent du dictionnaire ; « al-haqq) » : mot absent du dictionnaire
+- note 1 (p. 308) : « QU'Allah » : deux lectures différentes : « QU'Allah » / « Qu'Allah » ; « [Qurtubfî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 2 (p. 308) : « Al-Bukhâri » : mot absent du dictionnaire ; autre lecture : « AI-Bukhärî »
+- note 5 (p. 308) : « qu'Iblîfs » : mot absent du dictionnaire ; autre lecture : « qu'iblis »
+- note 6 (p. 308) : « lapideraïi » : mot absent du dictionnaire ; autre lecture : « lapiderai » ; « d'autres:avec » : mot absent du dictionnaire
+- note 7 (p. 308) : « (ti, » : mot absent du dictionnaire ; autre lecture : « (Es, » ; « maliyyan) » : mot absent du dictionnaire
+- note 11 (p. 308) : « Jarîr » : mot absent du dictionnaire
+- note 12 (p. 308) : « | » : lettre isolée ; « mukhlis) » : mot absent du dictionnaire ; « mukhlas) » : mot absent du dictionnaire
+- note 2 (p. 309) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 7 (p. 309) : « ls » : mot absent du dictionnaire ; « salâm, » : mot absent du dictionnaire ; « i.e: » : mot absent du dictionnaire ; « (äL., » : mot absent du dictionnaire ; autre lecture : « (dal, » ; « sôlimah) » : mot absent du dictionnaire ; autre lecture : « sâlimah) » ; « ,is, » : mot absent du dictionnaire ; autre lecture : « oh, » ; « dâr » : mot absent du dictionnaire ; « [Sadi] » : mot absent du dictionnaire ; autre lecture : « [Satdi] »
+- note 8 (p. 309) : « AI-Basri » : mot absent du dictionnaire ; autre lecture : « Al-Basri »
+- note 10 (p. 309) : « qui » : mots collés séparés (trois mots ou plus) : à vérifier ; « t’ » : lettre isolée ; « AI-Bukhâri » : mot absent du dictionnaire ; autre lecture : « AI-Bukhäri »
+- note 1 (p. 310) : « ‘Abbäs » : mot absent du dictionnaire
+- note 2 (p. 310) : « i.e: » : mot absent du dictionnaire
+- note 3 (p. 310) : « al-wurüd). » : mot absent du dictionnaire
+- note 4 (p. 310) : « (s141, » : chiffre collé à des lettres ; « al-hudâ) » : mot absent du dictionnaire
+- note 5 (p. 310) : « Jarir. » : mot absent du dictionnaire
+- note 1 (p. 311) : « Khabbäb » : mot absent du dictionnaire ; « Al-Aratt » : mot absent du dictionnaire ; « Al-‘Âs » : mot absent du dictionnaire ; autre lecture : « AI-<Âs » ; « Wäâ'il » : mot absent du dictionnaire ; autre lecture : « Waà'il »
+- note 2 (p. 311) : « ‘Abbäs, » : mot absent du dictionnaire ; « al-‘ahd) » : mot absent du dictionnaire
+- note 4 (p. 311) : « wafdan) » : mot absent du dictionnaire ; « ‘Abbäâs, » : mot absent du dictionnaire ; autre lecture : « cAbbäs, »
+- note 5 (p. 311) : « Cet » : mots collés séparés (trois mots ou plus) : à vérifier ; « ‘Abbäs. » : mot absent du dictionnaire
+- note 1 (p. 312) : « Abbäâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs »
+- note 2 (p. 312) : « tâ-hà » : mot absent du dictionnaire ; autre lecture : « tä-hà »
+- note 3 (p. 312) : « Ad-Dahhäk » : mot absent du dictionnaire
+- note 5 (p. 312) : « as-sirr) » : mot absent du dictionnaire
+- note 5 (p. 313) : « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 313) : « || » : mot absent du dictionnaire
+- note 3 (p. 314) : « Yahyà » : mot absent du dictionnaire ; « Mucâdh » : mot absent du dictionnaire ; autre lecture : « Mu‘ädh » ; « [Qurtubî] » : mot absent du dictionnaire
+- note 4 (p. 314) : « Al-Jawzi] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzî] »
+- note 5 (p. 314) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 2 (p. 315) : « nuhâ) » : mot absent du dictionnaire ; « (ä45, » : chiffre collé à des lettres ; « nuhyah). » : mot absent du dictionnaire ; « L&, » : mot absent du dictionnaire ; autre lecture : « D) » ; « nahô) » : mot absent du dictionnaire ; « [Baghawi] » : mot absent du dictionnaire
+- note 6 (p. 315) : « muthlé) » : mot absent du dictionnaire ; autre lecture : « muthlà) » ; « tarfqah) » : mot absent du dictionnaire
+- note 1 (p. 316) : « I » : lettre isolée
+- note 3 (p. 316) : « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 316) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 317) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 317) : « [Tabari] » : mot absent du dictionnaire
+- note 5 (p. 317) : « Abû-d-Dardâ' » : mot absent du dictionnaire ; « «(La:Wi, » : mot absent du dictionnaire ; autre lecture : « dit:«(Lac, » ; « al-asaf) » : mot absent du dictionnaire ; « ‘Abbâs » : mot absent du dictionnaire
+- note 6 (p. 317) : « (1:31, » : chiffre collé à des lettres ; « awzér) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 318) : « [Qurtubî] » : mot absent du dictionnaire
+- note 2 (p. 319) : « (â,;, » : lettre isolée ; « zurqan). » : mot absent du dictionnaire
+- note 2 (p. 320) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sacdi] »
+- note 3 (p. 320) : « nasi » : mot absent du dictionnaire ; « ya) » : mot absent du dictionnaire ; « (zii, » : mot absent du dictionnaire ; autre lecture : « (Si, » ; « nussiya), » : mot absent du dictionnaire ; « [Shawkänfî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänïi] » ; « | » : lettre isolée
+- note 4 (p. 320) : « ‘azm) » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire ; autre lecture : « AI-Jawzi] »
+- note 5 (p. 320) : « [Baghawi] » : mot absent du dictionnaire
+- note 4 (p. 321) : « combleraïi » : mot absent du dictionnaire ; « combler » : deux lectures différentes : « combler » / « comblerai » ; « Sahïh » : mot absent du dictionnaire ; « At-Targhfb » : mot absent du dictionnaire ; autre lecture : « At-Targhib »
+- note 1 (p. 322) : « al-anbiyà’ » : mot absent du dictionnaire ; « al-an‘âm, » : mot absent du dictionnaire
+- note 4 (p. 322) : « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sacdi] »
+- note 5 (p. 322) : « C'est-à-dire » : deux lectures différentes : « C'est-à-dire » / « C'est-a-dire »
+- note 6 (p. 322) : « ‘Abbäs. » : mot absent du dictionnaire ; « Mujähid » : mot absent du dictionnaire
+- note 3 (p. 323) : « Qatädah » : mot absent du dictionnaire ; « al-lahw) » : mot absent du dictionnaire ; « ‘lkrimah » : mot absent du dictionnaire ; autre lecture : « krimah » ; « As-Suddf, » : mot absent du dictionnaire
+- note 4 (p. 323) : « siNousavions » : mot absent du dictionnaire ; « voulu » : deux lectures différentes : « voulu » / « voululefaire » ; « Qatädah » : mot absent du dictionnaire ; « Ibrähîm » : mot absent du dictionnaire ; autre lecture : « Ibrähim » ; « An-Nakhaî » : mot absent du dictionnaire ; autre lecture : « An-Nakha » ; « Mujähid » : mot absent du dictionnaire
+- note 6 (p. 323) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 324) : « Al-Jawzî] » : mot absent du dictionnaire ; « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs »
+- note 1 (p. 325) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] »
+- note 4 (p. 325) : « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 325) : « Al-Basri, » : mot absent du dictionnaire ; autre lecture : « AI-Basri, »
+- note 2 (p. 326) : « ÜI, » : mot absent du dictionnaire ; autre lecture : « à), » ; « al-furqän) » : mot absent du dictionnaire ; autre lecture : « al-furqân) »
+- note 3 (p. 326) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 327) : « || » : mot absent du dictionnaire
+- note 4 (p. 327) : « Shâm » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 5 (p. 327) : « ‘Abbäs » : mot absent du dictionnaire ; « (äëb, » : mot absent du dictionnaire ; autre lecture : « (ab, » ; « néfilah) » : mot absent du dictionnaire
+- note 1 (p. 328) : « (bixl, » : mot absent du dictionnaire ; autre lecture : « (plz » ; « al-‘ilm) » : mot absent du dictionnaire ; « (Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 328) : « Mas‘üd, » : mot absent du dictionnaire ; « «ll » : mot absent du dictionnaire ; autre lecture : « dit:«ll » ; « d’Allah!—Et » : mot absent du dictionnaire ; autre lecture : « d'Allah!-Et » ; « || » : mot absent du dictionnaire
+- note 7 (p. 328) : « Qatädah » : mot absent du dictionnaire
+- note 8 (p. 328) : « [Shanqiti] » : mot absent du dictionnaire ; autre lecture : « [Shanaiti] »
+- note 4 (p. 329) : « Mujähid, » : mot absent du dictionnaire ; « Dhü-I-Kifl » : mot absent du dictionnaire
+- note 6 (p. 329) : « Sahfh » : mot absent du dictionnaire ; « At-Targhfb » : mot absent du dictionnaire
+- note 7 (p. 329) : « [Qurtubî] » : mot absent du dictionnaire
+- note 8 (p. 329) : « Abû » : mot absent du dictionnaire ; « Sinän » : mot absent du dictionnaire ; « al-khushü‘) » : mot absent du dictionnaire ; autre lecture : « al-khushü°) »
+- note 4 (p. 330) : « ieur » : mot absent du dictionnaire ; « [bn » : mot absent du dictionnaire ; autre lecture : « [ibn » ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 6 (p. 330) : « [Sa‘di] » : mot absent du dictionnaire
+- note 7 (p. 330) : « ls » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 2 (p. 331) : « Bukhäri » : mot absent du dictionnaire
+- note 3 (p. 331) : « Leterme(,35l, » : chiffre collé à des lettres ; « az-zabür) » : mot absent du dictionnaire ; « Hamzah » : mot absent du dictionnaire ; « az-zubür) » : mot absent du dictionnaire ; « [Shawkânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 4 (p. 331) : « ‘Abbäs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, »
+- note 5 (p. 331) : « ‘Abbäs » : mot absent du dictionnaire
+- note 1 (p. 332) : « a/-hajj » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 332) : « (äk, » : mot absent du dictionnaire ; « ‘alaqah) » : mot absent du dictionnaire ; « (äzäs, » : mot absent du dictionnaire ; autre lecture : « (sas, » ; « mudghah) » : mot absent du dictionnaire
+- note 6 (p. 332) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 333) : « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 333) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 333) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « Bukhäâri » : mot absent du dictionnaire ; autre lecture : « Bukhäri » ; « s’ » : lettre isolée
+- note 6 (p. 333) : « élèvel, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 2 (p. 334) : « al-majûs) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 334) : « [Shawkänî] » : mot absent du dictionnaire
+- note 6 (p. 334) : « Sa‘ïd » : mot absent du dictionnaire ; autre lecture : « Sa‘id » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 335) : « [Shawkäânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkänî] »
+- note 2 (p. 335) : « retigion; » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 335) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 7 (p. 335) : « circumambulations » : mot absent du dictionnaire ; « circumambulations » : mot absent du dictionnaire ; « circumambulations » : mot absent du dictionnaire ; « ka‘ba, » : mot absent du dictionnaire ; « ‘atfq) » : mot absent du dictionnaire ; autre lecture : « ‘atiq) »
+- note 10 (p. 335) : « J55, » : chiffre collé à des lettres ; « qawl » : mot absent du dictionnaire ; « az-zûr) » : mot absent du dictionnaire ; autre lecture : « az-zür) » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 336) : « shiôr) » : mot absent du dictionnaire ; « ‘Abbâs. » : mot absent du dictionnaire ; autre lecture : « cAbbäs. » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 336) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « circumambulations » : mot absent du dictionnaire ; « tawäf » : mot absent du dictionnaire ; « al-ifädah) » : mot absent du dictionnaire
+- note 4 (p. 336) : « budn) » : mot absent du dictionnaire
+- note 6 (p. 336) : « Mujähid » : mot absent du dictionnaire ; « sawäfin) » : mot absent du dictionnaire ; « (ls, » : mot absent du dictionnaire ; autre lecture : « (L3lo, » ; « sawäf) » : mot absent du dictionnaire ; autre lecture : « sawûf) » ; « (âlss, » : mot absent du dictionnaire ; autre lecture : « (le, » ; « sawäff) » : mot absent du dictionnaire ; « | » : lettre isolée
+- note 7 (p. 336) : « (3:13, » : chiffre collé à des lettres ; « qâni‘) » : mot absent du dictionnaire ; « (xs, » : mot absent du dictionnaire ; « muftar). » : mot absent du dictionnaire ; autre lecture : « mu‘tar). »
+- note 9 (p. 336) : « I » : lettre isolée ; « Az-Zajjàj » : mot absent du dictionnaire ; autre lecture : « Az-Zajjà) »
+- note 1 (p. 337) : « Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 3 (p. 337) : « [Satdî] » : mot absent du dictionnaire ; autre lecture : « [(Sa‘dfî] »
+- note 4 (p. 337) : « ‘Atiyyah » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 337) : « Taymiyyah] » : mot absent du dictionnaire
+- note 6 (p. 337) : « [Shawkänî] » : mot absent du dictionnaire
+- note 7 (p. 337) : « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 338) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 3 (p. 338) : « Ka‘b » : mot absent du dictionnaire ; « Al-Quradhf » : mot absent du dictionnaire ; « Sj » : mot absent du dictionnaire ; « rizqun » : mot absent du dictionnaire ; « karîm) » : mot absent du dictionnaire
+- note 5 (p. 338) : « (Xé, » : mot absent du dictionnaire ; autre lecture : « (CHE, » ; « tamannä, » : mot absent du dictionnaire
+- note 6 (p. 338) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 2 (p. 339) : « AI-Muharram. » : mot absent du dictionnaire
+- note 4 (p. 339) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 5 (p. 339) : « takbîr » : mot absent du dictionnaire ; « Allahu » : mot absent du dictionnaire ; « akbar] » : mot absent du dictionnaire
+- note 6 (p. 339) : « (L&BDI, » : mot absent du dictionnaire ; autre lecture : « CAAUR » ; « al-latif) » : mot absent du dictionnaire ; « al-khabfr) » : mot absent du dictionnaire
+- note 1 (p. 340) : « mansak) » : mot absent du dictionnaire ; « (:1.Ls, » : chiffre collé à des lettres ; « manâsik), » : mot absent du dictionnaire ; autre lecture : « manûsik), » ; « [Tabarî] » : mot absent du dictionnaire ; autre lecture : « [Tabari] »
+- note 2 (p. 340) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 340) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 1 (p. 341) : « ‘Abbäâs, » : mot absent du dictionnaire ; autre lecture : « Abbäs, » ; « Jarîr » : mot absent du dictionnaire ; « As-Suddfi » : mot absent du dictionnaire ; autre lecture : « As-Suddîi »
+- note 3 (p. 341) : « succèdera. » : mot absent du dictionnaire ; « [Tabarî] » : mot absent du dictionnaire ; autre lecture : « [Tabari] »
+- note 5 (p. 341) : « (sWzul, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-jihâd) » : mot absent du dictionnaire ; « [Sa‘df] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] » ; « al-jihâd) » : mot absent du dictionnaire ; « Al-Jawzîi] » : mot absent du dictionnaire ; autre lecture : « AI-Jawzi] »
+- note 7 (p. 341) : « Mne » : mot absent du dictionnaire ; autre lecture : « Ilne » ; « Taymiyyah] » : mot absent du dictionnaire
+- note 8 (p. 341) : « Jarîr » : mot absent du dictionnaire ; « Communauté«les » : mot absent du dictionnaire ; « An-Nahhäs » : mot absent du dictionnaire
+- note 1 (p. 342) : « al-mu’minûn » : mot absent du dictionnaire
+- note 2 (p. 342) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 342) : « ‘Abbâs, » : mot absent du dictionnaire ; autre lecture : « CAbbäs, » ; « (s » : lettre isolée ; « +äui, » : mot absent du dictionnaire ; autre lecture : « UT » ; « al-khushü:) » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 342) : « (älS5, » : chiffre collé à des lettres ; « zakâh) » : mot absent du dictionnaire
+- note 7 (p. 342) : « Sahïh » : mot absent du dictionnaire ; « Mäâjah » : mot absent du dictionnaire ; autre lecture : « Mäjah »
+- note 1 (p. 344) : « ‘Âd. » : mot absent du dictionnaire ; autre lecture : « cÂd. »
+- note 2 (p. 344) : « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Satdi] »
+- note 3 (p. 345) : « ‘Abbäâs: » : mot absent du dictionnaire
+- note 4 (p. 345) : « [Shawkänî] » : mot absent du dictionnaire ; « s. » : lettre isolée ; « Al-Basri » : mot absent du dictionnaire ; autre lecture : « AI-Basri »
+- note 1 (p. 346) : « l'existe » : deux lectures différentes : « l'existe » / « Ilexiste »
+- note 2 (p. 346) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 346) : « Is » : mot absent du dictionnaire
+- note 6 (p. 346) : « al-haqq) » : mot absent du dictionnaire
+- note 7 (p. 346) : « ‘Abbäâs. » : mot absent du dictionnaire ; « Mujähid » : mot absent du dictionnaire
+- note 2 (p. 347) : « Assiste-moicontreeux » : mot absent du dictionnaire ; « AI-Bukhäâri » : mot absent du dictionnaire ; autre lecture : « Al-Bukhäri »
+- note 4 (p. 347) : « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 348) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 348) : « Qatâdah » : mot absent du dictionnaire ; autre lecture : « Qatädah »
+- note 4 (p. 348) : « ln’enestrien! » : mot absent du dictionnaire ; autre lecture : « n'enestrien! » ; « Is » : mot absent du dictionnaire
+- note 6 (p. 348) : « Mujähid, » : mot absent du dictionnaire
+- note 8 (p. 348) : « [Shawkânî] » : mot absent du dictionnaire
+- note 9 (p. 348) : « kulüh) » : mot absent du dictionnaire
+- note 1 (p. 349) : « shigwatunâ). » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 349) : « [Tabari] » : mot absent du dictionnaire
+- note 4 (p. 349) : « Qu'I! » : lettre isolée
+- note 7 (p. 349) : « ii, » : mot absent du dictionnaire ; autre lecture : « AS, » ; « al-ghafr) » : mot absent du dictionnaire ; « ar-rahmah), » : mot absent du dictionnaire
+- note 2 (p. 350) : « cecin'exclut » : mot absent du dictionnaire
+- note 3 (p. 350) : « (Ki, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-bikr). » : mot absent du dictionnaire ; « (4x4, » : chiffre collé à des lettres ; « al-muhsan) » : mot absent du dictionnaire ; « ‘Umar » : mot absent du dictionnaire
+- note 4 (p. 350) : « ‘Atä. » : mot absent du dictionnaire ; autre lecture : « CAtà »
+- note 6 (p. 350) : « (Z1S, » : chiffre collé à des lettres ; « nikâh) » : mot absent du dictionnaire
+- note 1 (p. 351) : « ‘À'ishah » : mot absent du dictionnaire ; « Safwän » : mot absent du dictionnaire ; « AI-Mu‘attal, » : mot absent du dictionnaire ; autre lecture : « AI-Mucattal, »
+- note 2 (p. 351) : « ‘À'ishah. » : mot absent du dictionnaire ; « [Shawkânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkänî] »
+- note 4 (p. 351) : « Hassän, » : mot absent du dictionnaire ; « Hamnah » : mot absent du dictionnaire ; « Salûlet » : mot absent du dictionnaire
+- note 6 (p. 351) : « [Sadî] » : mot absent du dictionnaire ; autre lecture : « [Sacdi] »
+- note 1 (p. 352) : « ‘Abbäâs, » : mot absent du dictionnaire ; autre lecture : « cAbbäs, » ; « ‘Ikrimah » : mot absent du dictionnaire ; autre lecture : « krimah » ; « Qatädah, » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 2 (p. 352) : « Abû » : mot absent du dictionnaire ; « Uthâthah » : mot absent du dictionnaire ; « ‘À'ishah. » : mot absent du dictionnaire ; autre lecture : « À'ishah. » ; « Abû » : mot absent du dictionnaire ; « Abüû » : mot absent du dictionnaire ; autre lecture : « Abü »
+- note 3 (p. 352) : « al-haqqa) » : mot absent du dictionnaire ; « Mujähid » : mot absent du dictionnaire ; « al-haqqu) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 4 (p. 352) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 5 (p. 352) : « ‘À'ishah » : mot absent du dictionnaire ; « ‘À'ishah, » : mot absent du dictionnaire ; autre lecture : « 'ishah, »
+- note 6 (p. 352) : « ‘À'ishah » : mot absent du dictionnaire ; autre lecture : « cÀ'ishah »
+- note 1 (p. 353) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 353) : « ‘À'ishah » : mot absent du dictionnaire ; « Asmäâ’ » : mot absent du dictionnaire ; « Abî » : mot absent du dictionnaire ; « Asmä » : mot absent du dictionnaire ; autre lecture : « Asmô’! » ; « SahfhAbü » : mot absent du dictionnaire ; autre lecture : « SahihAbü » ; « Dâwud » : mot absent du dictionnaire
+- note 4 (p. 353) : « khimär) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 353) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbàs » ; « az-zinah) » : mot absent du dictionnaire
+- note 7 (p. 353) : « [Qurtubî] » : mot absent du dictionnaire
+- note 8 (p. 353) : « (sx, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « at-tâbi‘ün) » : mot absent du dictionnaire ; autre lecture : « at-täbi‘ün) » ; « ‘Abbâs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, »
+- note 1 (p. 354) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 354) : « C'est-à-dire » : deux lectures différentes : « C'est-à-dire » / « C'est-a-dire » ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 5 (p. 354) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 6 (p. 354) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 9 (p. 354) : « [Sa‘di] » : mot absent du dictionnaire
+- note 10 (p. 354) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 1 (p. 355) : « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 355) : « [Qurtubi] » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 3 (p. 355) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 6 (p. 355) : « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] »
+- note 7 (p. 355) : « [bn » : mot absent du dictionnaire ; autre lecture : « [Ibn » ; « AI-Jawzi] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 10 (p. 355) : « |! » : lettre isolée ; « I! » : lettre isolée
+- note 1 (p. 356) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 356) : « Qatädah » : mot absent du dictionnaire ; « «lls » : mot absent du dictionnaire ; autre lecture : « dit:«lls »
+- note 5 (p. 356) : « réprouvable, » : mot absent du dictionnaire ; « an-nadhr) » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 2 (p. 357) : « (Ga, » : mot absent du dictionnaire ; autre lecture : « (ga » ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] » ; « || » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « [Sa‘df] » : mot absent du dictionnaire
+- note 3 (p. 357) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sacdf] »
+- note 5 (p. 357) : « Ilestexigé » : mot absent du dictionnaire
+- note 1 (p. 358) : « al-qawd‘id) » : mot absent du dictionnaire ; autre lecture : « al-qawdä‘id) » ; « Rabfah » : mot absent du dictionnaire ; autre lecture : « Rabïicah » ; « Abüû » : mot absent du dictionnaire ; « ‘Ubaydah » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 2 (p. 358) : « (Li, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « jilbéb) » : mot absent du dictionnaire ; autre lecture : « jilbäb) » ; « rid’) » : mot absent du dictionnaire ; autre lecture : « ridâ?) » ; « [Baghawî] » : mot absent du dictionnaire ; autre lecture : « [Baghawi] »
+- note 4 (p. 358) : « As-Suddî, » : mot absent du dictionnaire
+- note 7 (p. 358) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 2 (p. 359) : « [Shawkäânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 3 (p. 359) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « Abüû-I-Qâsim! » : mot absent du dictionnaire ; autre lecture : « Abü-l-Qäsim!» »
+- note 4 (p. 359) : « Il'est » : mot absent du dictionnaire ; autre lecture : « Ilest »
+- note 5 (p. 359) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 6 (p. 359) : « al-furqûn » : mot absent du dictionnaire ; autre lecture : « al-furqän »
+- note 1 (p. 360) : « [Shanaïiti] » : mot absent du dictionnaire
+- note 2 (p. 360) : « enseignaïient » : mot absent du dictionnaire ; autre lecture : « enseignaient » ; « [Tabarî] » : mot absent du dictionnaire ; autre lecture : « [Tabari] »
+- note 3 (p. 360) : « Al-Basri » : mot absent du dictionnaire ; autre lecture : « AI-Basri » ; « munificencel » : mot absent du dictionnaire
+- note 4 (p. 360) : « [Baghawî] » : mot absent du dictionnaire
+- note 5 (p. 360) : « [saprophétie]. » : mot absent du dictionnaire ; « [Shawkäânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 6 (p. 360) : « (&LJI, » : mot absent du dictionnaire ; autre lecture : « (àLI, » ; « as-sâ‘ah) » : mot absent du dictionnaire ; « [Shawkäânfî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 1 (p. 361) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 5 (p. 361) : « [Qurtubf] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 2 (p. 362) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 362) : « || » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 5 (p. 364) : « traductionrend » : mot absent du dictionnaire ; « qu'll » : mot absent du dictionnaire ; autre lecture : « qu'il »
+- note 8 (p. 364) : « [Shawkäni] » : mot absent du dictionnaire
+- note 1 (p. 365) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 365) : « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dîi] »
+- note 4 (p. 365) : « Is » : mot absent du dictionnaire
+- note 6 (p. 365) : « (z1.., » : chiffre collé à des lettres ; « sirâj) » : mot absent du dictionnaire ; « (&%, » : mot absent du dictionnaire ; autre lecture : « Oyua,72» » ; « munîrah) » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 7 (p. 365) : « [Shawkänî] » : mot absent du dictionnaire
+- note 9 (p. 365) : « al-mustaqar) » : mot absent du dictionnaire ; « (släll, » : mot absent du dictionnaire ; autre lecture : « (elAL, » ; « al-maqâm) » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 1 (p. 366) : « Al-Basrf: » : mot absent du dictionnaire ; autre lecture : « Al-Basri: »
+- note 2 (p. 366) : « (,.)l, » : lettre isolée ; « az-zûr) » : mot absent du dictionnaire
+- note 3 (p. 366) : « (bi, » : mot absent du dictionnaire ; autre lecture : « (s*bi, » ; « al-laghw) » : mot absent du dictionnaire ; « [Qurtubf] » : mot absent du dictionnaire
+- note 4 (p. 366) : « AI-Hasan » : mot absent du dictionnaire ; autre lecture : « Al-Hasan » ; « Al-Basrî » : mot absent du dictionnaire
+- note 5 (p. 366) : « Kathfr] » : mot absent du dictionnaire ; autre lecture : « Kathîr] » ; « [Sa‘df] » : mot absent du dictionnaire ; « Al-Quradhfî » : mot absent du dictionnaire ; autre lecture : « Al-Quradhi » ; « [Baghawi] » : mot absent du dictionnaire
+- note 1 (p. 367) : « as-shu‘arë’ » : mot absent du dictionnaire ; autre lecture : « as-shu‘arû? »
+- note 2 (p. 367) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni)] »
+- note 5 (p. 367) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 4 (p. 368) : « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 369) : « goutèrent » : mot absent du dictionnaire ; « [Sacdi] » : mot absent du dictionnaire ; autre lecture : « [Satdi] »
+- note 2 (p. 370) : « ‘Abbäâs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, »
+- note 3 (p. 370) : « Âsiyah » : mot absent du dictionnaire ; « (Bithiah), » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 370) : « || » : mot absent du dictionnaire
+- note 6 (p. 370) : « (KZ, » : mot absent du dictionnaire ; autre lecture : « (Ru, »
+- note 2 (p. 371) : « ‘Abbäs » : mot absent du dictionnaire
+- note 3 (p. 371) : « al-banûn) » : mot absent du dictionnaire ; autre lecture : « al-banün) » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 371) : « d’ » : lettre isolée
+- note 5 (p. 371) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 6 (p. 371) : « Al-Jawzî] » : mot absent du dictionnaire
+- note 7 (p. 371) : « Qatädah » : mot absent du dictionnaire
+- note 8 (p. 371) : « I » : lettre isolée
+- note 9 (p. 371) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 10 (p. 371) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 1 (p. 372) : « M » : lettre isolée
+- note 2 (p. 372) : « I » : lettre isolée ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 3 (p. 372) : « [Qurtubî] » : mot absent du dictionnaire
+- note 4 (p. 372) : « Ji, » : mot absent du dictionnaire ; autre lecture : « pi » ; « ar-rf°) » : mot absent du dictionnaire ; autre lecture : « ar-ri°) »
+- note 3 (p. 373) : « ls » : mot absent du dictionnaire ; « taillafent » : mot absent du dictionnaire ; autre lecture : « taillatent »
+- note 2 (p. 374) : « d'AI-Aykah, » : mot absent du dictionnaire ; « al-aykah). » : mot absent du dictionnaire ; « contribule, » : mot absent du dictionnaire ; « d’AI-Aykah » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 5 (p. 375) : « Salâm, » : mot absent du dictionnaire ; « Salmän » : mot absent du dictionnaire ; « Al-Fârisi » : mot absent du dictionnaire
+- note 2 (p. 376) : « [Shawkânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 6 (p. 376) : « I| » : mot absent du dictionnaire ; « connait » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 7 (p. 376) : « [Sa‘di] » : mot absent du dictionnaire
+- note 8 (p. 376) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 9 (p. 376) : « ‘Abbäs » : mot absent du dictionnaire
+- note 1 (p. 377) : « an-naml(Les » : mot absent du dictionnaire
+- note 2 (p. 377) : « (LLS, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « kitäb) » : mot absent du dictionnaire ; « qur’ân) » : mot absent du dictionnaire ; autre lecture : « qur’'ân) » ; « («e, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « mubfn) » : mot absent du dictionnaire ; autre lecture : « mubin) » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 377) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 4 (p. 377) : « désigné:1) » : chiffre collé à des lettres ; « ‘Abbäâs. » : mot absent du dictionnaire ; autre lecture : « «Abbäs. » ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 1 (p. 378) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 378) : « himyarites, » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 379) : « Bilqïs » : mot absent du dictionnaire ; « Sharähil, » : mot absent du dictionnaire
+- note 4 (p. 379) : « I » : lettre isolée ; « 'existe » : deux lectures différentes : « 'existe » / « existe » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 7 (p. 379) : « ‘Abbäs, » : mot absent du dictionnaire
+- note 8 (p. 379) : « ‘Abbäs » : mot absent du dictionnaire
+- note 9 (p. 379) : « ‘Abbäs, » : mot absent du dictionnaire ; « Bilqfîs. » : mot absent du dictionnaire ; autre lecture : « Bilqts. »
+- note 10 (p. 379) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « ‘Abbäâs » ; « combattez-lel » : mot absent du dictionnaire ; autre lecture : « combattez-le! »
+- note 4 (p. 380) : « (Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 380) : « Âsaf » : mot absent du dictionnaire ; « Balkhiyah, » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 9 (p. 380) : « Bilqîs, » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkanîi] »
+- note 10 (p. 380) : « disparaitre » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 381) : « (ik, » : mot absent du dictionnaire ; autre lecture : « Gi, » ; « té'ir) » : mot absent du dictionnaire
+- note 4 (p. 381) : « Sälih » : mot absent du dictionnaire
+- note 5 (p. 381) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 6 (p. 381) : « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 1 (p. 382) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 382) : « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 382) : « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni) »
+- note 2 (p. 383) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 383) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkani] »
+- note 1 (p. 384) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 384) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 384) : « taklimuhum) » : mot absent du dictionnaire ; « ‘Abbäs » : mot absent du dictionnaire
+- note 6 (p. 384) : « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 384) : « [Qurtubî] » : mot absent du dictionnaire
+- note 9 (p. 384) : « || » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 10 (p. 384) : « [Tabari] » : mot absent du dictionnaire
+- note 1 (p. 385) : « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 385) : « || » : mot absent du dictionnaire ; « [Sadî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 4 (p. 385) : « al-qasas » : mot absent du dictionnaire ; « ennemis » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 6 (p. 385) : « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 385) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 8 (p. 385) : « |! » : lettre isolée ; « Az-Zajjäj » : mot absent du dictionnaire ; « I! » : lettre isolée ; « »[Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 386) : « Hämän » : mot absent du dictionnaire
+- note 3 (p. 386) : « Taymiyyah] » : mot absent du dictionnaire
+- note 5 (p. 386) : « «1l » : chiffre collé à des lettres ; « Âsiyah » : mot absent du dictionnaire ; « Muzâhim, » : mot absent du dictionnaire ; autre lecture : « Muzähim, »
+- note 6 (p. 386) : « fazi‘an) » : mot absent du dictionnaire ; « AI-Jawzi] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 7 (p. 386) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 389) : « vertet » : mot absent du dictionnaire
+- note 3 (p. 389) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 4 (p. 389) : « «1l » : chiffre collé à des lettres
+- note 1 (p. 390) : « [Satdi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 6 (p. 390) : « (,5L«5, » : chiffre collé à des lettres ; « basô’ir) » : mot absent du dictionnaire ; autre lecture : « basâ'ir) » ; « basfrah) » : mot absent du dictionnaire
+- note 1 (p. 391) : « succédées, » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 391) : « séhirân), » : mot absent du dictionnaire ; « c'est-à-dire » : deux lectures différentes : « c'est-à-dire » / « c'est-a-dire » ; « [‘Uthaymfîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 8 (p. 391) : « [Tabari] » : mot absent du dictionnaire
+- note 10 (p. 392) : « Mère » : deux lectures différentes : « Mère » / « Mere »
+- note 1 (p. 393) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 393) : « seraensuite » : mot absent du dictionnaire
+- note 6 (p. 393) : « [Tabari] » : mot absent du dictionnaire
+- note 7 (p. 393) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 1 (p. 394) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 2 (p. 394) : « blâämer. » : mot absent du dictionnaire
+- note 5 (p. 394) : « transgression:1)il » : chiffre collé à des lettres ; « elle;2)il » : chiffre collé à des lettres ; « 4)il » : chiffre collé à des lettres ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 2 (p. 395) : « [Qurtubî] » : mot absent du dictionnaire
+- note 3 (p. 395) : « Al-Jawzî] » : mot absent du dictionnaire
+- note 4 (p. 395) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 396) : « ‘Abbâs » : mot absent du dictionnaire ; « ets » : mot absent du dictionnaire
+- note 2 (p. 396) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « »[Baghawil] » : mot absent du dictionnaire ; autre lecture : « »[Baghawi] »
+- note 4 (p. 396) : « al-‘ankabût » : mot absent du dictionnaire
+- note 5 (p. 396) : « [As-Shawkäânî] » : deux lectures différentes : « [As-Shawkäânî] » / « [As-Shawkäni] » ; « Lesétresles » : mot absent du dictionnaire ; « At-Tirmidhi » : mot absent du dictionnaire
+- note 2 (p. 397) : « Sa‘d » : mot absent du dictionnaire ; « Abî » : mot absent du dictionnaire ; « Waqqâs » : mot absent du dictionnaire ; « connait » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkani] »
+- note 3 (p. 397) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 4 (p. 397) : « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il »
+- note 6 (p. 397) : « (Nüh) » : mot absent du dictionnaire ; « nâha)- » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 398) : « [Sadi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 4 (p. 398) : « [Sa‘dî] » : mot absent du dictionnaire ; « désespèreront » : mot absent du dictionnaire
+- note 1 (p. 399) : « mawaddata) » : mot absent du dictionnaire ; « mawaddatun), » : mot absent du dictionnaire
+- note 2 (p. 399) : « Shâm. » : mot absent du dictionnaire
+- note 3 (p. 399) : « qu'll » : mot absent du dictionnaire ; autre lecture : « qu'il »
+- note 6 (p. 399) : « son » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 5 (p. 400) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 1 (p. 401) : « ‘Âd. » : mot absent du dictionnaire ; « Thamüd. » : mot absent du dictionnaire
+- note 2 (p. 401) : « ll » : mot absent du dictionnaire
+- note 3 (p. 401) : « [Shawkäni] » : mot absent du dictionnaire
+- note 4 (p. 401) : « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 401) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 6 (p. 401) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 9 (p. 401) : « Al-Jawzi] » : mot absent du dictionnaire ; autre lecture : « AI-Jawzi] »
+- note 1 (p. 402) : « [Shawkänî] » : mot absent du dictionnaire
+- note 2 (p. 402) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 402) : « Salâm, » : mot absent du dictionnaire ; autre lecture : « Saläm, » ; « Salmän » : mot absent du dictionnaire ; « Al-Fârisi » : mot absent du dictionnaire
+- note 5 (p. 402) : « || » : mot absent du dictionnaire
+- note 3 (p. 403) : « || » : mot absent du dictionnaire ; « pour » : deux lectures différentes : « pour » / « pou » ; « voit, » : deux lectures différentes : « voit, » / « ‘voit » ; « || » : mot absent du dictionnaire
+- note 1 (p. 404) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 404) : « s’ » : lettre isolée
+- note 4 (p. 404) : « Abû » : mot absent du dictionnaire ; « Sulaymän » : mot absent du dictionnaire ; « Ad-Darränfî » : mot absent du dictionnaire ; autre lecture : « Ad-Darräni » ; « dénégateurs, » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 5 (p. 404) : « ar-rûm » : mot absent du dictionnaire
+- note 6 (p. 404) : « Shâm, » : mot absent du dictionnaire
+- note 7 (p. 404) : « (x, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « bid‘) » : mot absent du dictionnaire
+- note 2 (p. 405) : « Al-Basrî » : mot absent du dictionnaire ; autre lecture : « AI-Basri » ; « ‘Abbäs » : mot absent du dictionnaire
+- note 3 (p. 405) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 4 (p. 405) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 405) : « (1%, » : chiffre collé à des lettres ; « mublis) » : mot absent du dictionnaire ; « désespèreront » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 406) : « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 406) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 8 (p. 406) : « (:xailkb), » : mot absent du dictionnaire ; « li-l-‘âlamin) » : mot absent du dictionnaire ; autre lecture : « li-l-älamin) »
+- note 9 (p. 406) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 407) : « Isrâfil » : mot absent du dictionnaire ; autre lecture : « Israfil »
+- note 2 (p. 407) : « Qatädah » : mot absent du dictionnaire
+- note 5 (p. 407) : « [Sa‘di] » : mot absent du dictionnaire
+- note 7 (p. 407) : « aveccelle-ci, » : mot absent du dictionnaire ; « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs »
+- note 2 (p. 408) : « Ilexulte » : mot absent du dictionnaire
+- note 5 (p. 408) : « 1)Toutprêtusuraire » : chiffre collé à des lettres ; « 2)Tout » : chiffre collé à des lettres ; « AI-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 6 (p. 408) : « barr) » : mot absent du dictionnaire ; « bahr) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 8 (p. 408) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 409) : « [Sa‘dîi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 2 (p. 409) : « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 409) : « Mujähid, » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire ; « (ä2S, » : chiffre collé à des lettres ; « kisafan) » : mot absent du dictionnaire ; « Ad-Dahhäk » : mot absent du dictionnaire
+- note 1 (p. 410) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Satdi] »
+- note 1 (p. 411) : « Lugmân » : mot absent du dictionnaire
+- note 2 (p. 411) : « hakîm) » : mot absent du dictionnaire ; autre lecture : « hakim) » ; « muhkam). » : mot absent du dictionnaire ; « hâkim) » : mot absent du dictionnaire
+- note 3 (p. 411) : « (44j, » : chiffre collé à des lettres ; « lahw) » : mot absent du dictionnaire ; « (Esasul » : mot absent du dictionnaire ; autre lecture : « (sas » ; « 4j, » : chiffre collé à des lettres ; « lahw » : mot absent du dictionnaire ; « al-hadfth) » : mot absent du dictionnaire ; autre lecture : « al-hadîth) » ; « Al-Qurtubi, » : deux lectures différentes : « Al-Qurtubi, » / « Al-Qurtubr, » ; « [Shawkänî] » : mot absent du dictionnaire ; « Jarîr, » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire
+- note 2 (p. 412) : « as-shukr) » : mot absent du dictionnaire ; « [Shawkâäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 3 (p. 412) : « [Qurtubi] » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] »
+- note 4 (p. 412) : « [Sa‘df] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 5 (p. 412) : « Sufyän » : mot absent du dictionnaire ; « ‘Uyaynah » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 6 (p. 412) : « [Qurtubi] » : mot absent du dictionnaire
+- note 10 (p. 412) : « blämable » : mot absent du dictionnaire
+- note 1 (p. 413) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 4 (p. 413) : « [Shawkänî] » : mot absent du dictionnaire
+- note 7 (p. 413) : « ll » : mot absent du dictionnaire
+- note 3 (p. 414) : « aiñs, » : mot absent du dictionnaire ; autre lecture : « Aûn, » ; « mugtasid) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « (xafäs, » : mot absent du dictionnaire ; « mugtasid) » : mot absent du dictionnaire ; autre lecture : « muqatasid) »
+- note 4 (p. 414) : « al-khattär) » : mot absent du dictionnaire ; « avectraitrise » : mot absent du dictionnaire ; « (,54I, » : chiffre collé à des lettres ; « al-kafür) » : mot absent du dictionnaire
+- note 5 (p. 414) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 6 (p. 414) : « || » : mot absent du dictionnaire
+- note 7 (p. 414) : « ‘alfm) » : mot absent du dictionnaire ; « khabir) » : mot absent du dictionnaire ; autre lecture : « khabîr) »
+- note 1 (p. 415) : « as-sajdah » : mot absent du dictionnaire ; « Leglorifiantlorsqu'ilsentendent » : mot absent du dictionnaire ; « 2.Les » : chiffre collé à des lettres ; « 4.L'âme » : chiffre collé à des lettres ; « ensouligner » : mot absent du dictionnaire ; « lanoblesse, » : mot absent du dictionnaire ; « commell » : mot absent du dictionnaire ; autre lecture : « comme|| » ; « [Qurtubi] » : mot absent du dictionnaire ; « 5.11s » : chiffre collé à des lettres ; « chose,n'aqu'a » : mot absent du dictionnaire ; autre lecture : « chose,n'aqu'à » ; « »et » : mots collés séparés (trois mots ou plus) : à vérifier ; « 6.11s » : chiffre collé à des lettres ; « [Qurtubî] » : mot absent du dictionnaire ; « 7.1l » : chiffre collé à des lettres ; « apparait » : mot absent du dictionnaire ; « anges » : deux lectures différentes : « anges » / « angesqui » ; « corpsentier, » : mot absent du dictionnaire ; « unefoisarrivée » : mot absent du dictionnaire ; « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 1 (p. 416) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 416) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 416) : « [Satdî] » : mot absent du dictionnaire ; autre lecture : « [Sacdî] »
+- note 3 (p. 417) : « lim), » : mot absent du dictionnaire ; autre lecture : « limû), »
+- note 4 (p. 417) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 6 (p. 417) : « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 418) : « al-ahzôb » : mot absent du dictionnaire ; autre lecture : « al-ahzât » ; « Ghatfän, » : mot absent du dictionnaire ; « Quraydah » : mot absent du dictionnaire
+- note 5 (p. 418) : « [Qurtubfî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi) » ; « al-kafälah) » : mot absent du dictionnaire
+- note 7 (p. 418) : « Ileest » : mot absent du dictionnaire ; autre lecture : « Ilest »
+- note 1 (p. 419) : « [| » : lettre isolée
+- note 2 (p. 419) : « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dfî] »
+- note 3 (p. 419) : « d’An-Nadfîr » : mot absent du dictionnaire ; autre lecture : « d'An-Nadîr » ; « Salmän » : mot absent du dictionnaire ; « Al-Fârisi. » : mot absent du dictionnaire ; « Quraydah, » : mot absent du dictionnaire
+- note 4 (p. 419) : « [Baghawil » : mot absent du dictionnaire ; autre lecture : « [Baghawi] »
+- note 6 (p. 419) : « Yathrib » : mot absent du dictionnaire
+- note 1 (p. 420) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 420) : « Qatädah » : mot absent du dictionnaire
+- note 1 (p. 421) : « Mujähid, » : mot absent du dictionnaire
+- note 2 (p. 421) : « qu'll » : mot absent du dictionnaire ; autre lecture : « qu'il » ; « la » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 4 (p. 421) : « Quraydhah » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 8 (p. 421) : « ‘Abbäs, » : mot absent du dictionnaire ; « (2i-1, » : chiffre collé à des lettres ; « fâhishah) » : mot absent du dictionnaire
+- note 2 (p. 422) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 422) : « [Sa‘di] » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire ; « (e.yI, » : mot absent du dictionnaire ; « al-islâm) » : mot absent du dictionnaire ; « (5lel, » : chiffre collé à des lettres ; « al-fmân), » : mot absent du dictionnaire ; « a/-qunût), » : mot absent du dictionnaire ; « khushü:) » : mot absent du dictionnaire
+- note 2 (p. 423) : « Häârithah » : mot absent du dictionnaire ; autre lecture : « Härithah »
+- note 7 (p. 423) : « Al-Jawzî] » : mot absent du dictionnaire
+- note 1 (p. 424) : « (AJ, » : mot absent du dictionnaire ; autre lecture : « (Lui, » ; « (Vi, » : mot absent du dictionnaire ; autre lecture : « (al, » ; « al-amän), » : mot absent du dictionnaire
+- note 7 (p. 424) : « Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 9 (p. 424) : « Qatâdah » : mot absent du dictionnaire ; autre lecture : « Qatädah »
+- note 3 (p. 425) : « ilnet’estpas » : mot absent du dictionnaire
+- note 2 (p. 426) : « (ëU2, » : chiffre collé à des lettres ; « salâh) » : mot absent du dictionnaire ; autre lecture : « saläh) » ; « (.1-1, » : chiffre collé à des lettres ; « ad-du‘é’). » : mot absent du dictionnaire ; autre lecture : « ad-du‘à’). » ; « as-saläh) » : mot absent du dictionnaire ; « Al-Bukhärî » : mot absent du dictionnaire ; « ‘Abbäâs, » : mot absent du dictionnaire ; autre lecture : « cAbbäs, » ; « at-tashahhud. » : mot absent du dictionnaire
+- note 5 (p. 426) : « (Li, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « jilbâb) » : mot absent du dictionnaire ; autre lecture : « jilbdb) » ; « khimôr) » : mot absent du dictionnaire ; « (äéiui, » : mot absent du dictionnaire ; autre lecture : « CFESTR » ; « al-milhafah). » : mot absent du dictionnaire ; « ‘Abbäâs » : mot absent du dictionnaire
+- note 1 (p. 427) : « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 427) : « ‘Ikrimah, » : mot absent du dictionnaire
+- note 7 (p. 427) : « al-amânah) » : mot absent du dictionnaire ; « Kathîr] » : mot absent du dictionnaire ; « amânah » : mot absent du dictionnaire ; autre lecture : « amâänah »
+- note 1 (p. 428) : « saba'car » : mot absent du dictionnaire ; « Marib. » : mot absent du dictionnaire
+- note 2 (p. 428) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sacdi] »
+- note 3 (p. 428) : « ad-dharrah) » : mot absent du dictionnaire
+- note 2 (p. 429) : « [Satdi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 5 (p. 429) : « (L,Lx4, » : chiffre collé à des lettres ; « mahôrib) » : mot absent du dictionnaire
+- note 6 (p. 429) : « Abû » : mot absent du dictionnaire ; « Ar-Rahmän » : mot absent du dictionnaire ; « As-Sulami » : mot absent du dictionnaire
+- note 1 (p. 430) : « Al-“Arim » : mot absent du dictionnaire ; autre lecture : « Al-‘Arim »
+- note 2 (p. 430) : « Shôm. » : mot absent du dictionnaire
+- note 5 (p. 430) : « [Shawkänî] » : mot absent du dictionnaire
+- note 6 (p. 430) : « Al-Basrî » : mot absent du dictionnaire
+- note 1 (p. 431) : « (Tabarî] » : mot absent du dictionnaire ; autre lecture : « [Tabari] »
+- note 3 (p. 431) : « ‘Atiyyah] » : mot absent du dictionnaire
+- note 1 (p. 432) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di) »
+- note 3 (p. 432) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 433) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkänïi] »
+- note 2 (p. 434) : « ‘Abbäs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, »
+- note 6 (p. 434) : « fâtir » : mot absent du dictionnaire
+- note 7 (p. 434) : « (LG, » : mot absent du dictionnaire ; autre lecture : « (bb, » ; « fâtir) » : mot absent du dictionnaire
+- note 2 (p. 435) : « Al-Fudayl » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « ‘lyâd » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 435) : « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 435) : « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 435) : « Mujähid » : mot absent du dictionnaire ; « ‘Abbäs, » : mot absent du dictionnaire ; « seul » : mots collés séparés (trois mots ou plus) : à vérifier ; « labonne » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 2 (p. 436) : « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 436) : « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 436) : « || » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 437) : « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 437) : « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 437) : « al-jâhiliyyah). » : mot absent du dictionnaire
+- note 7 (p. 437) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 9 (p. 437) : « [Qurtubî] » : mot absent du dictionnaire
+- note 1 (p. 438) : « (xI, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-khabir) » : mot absent du dictionnaire ; « al-basfr) » : mot absent du dictionnaire
+- note 4 (p. 438) : « œuvres.-Pas » : mot absent du dictionnaire
+- note 5 (p. 438) : « an-nasab) » : mot absent du dictionnaire ; « (äl, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-lughüb) » : mot absent du dictionnaire
+- note 2 (p. 439) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 439) : « || » : mot absent du dictionnaire
+- note 5 (p. 439) : « ls » : mot absent du dictionnaire ; « Kathîr] » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 440) : « yâ-sîn » : mot absent du dictionnaire ; autre lecture : « yäâ-sin »
+- note 2 (p. 440) : « hakîm) » : mot absent du dictionnaire ; « muhkam). » : mot absent du dictionnaire ; « (,SL-, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « hâkim), » : mot absent du dictionnaire
+- note 4 (p. 440) : « enchainé » : mot absent du dictionnaire ; « Al-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 7 (p. 440) : « dans » : deux lectures différentes : « dans » / « dansle »
+- note 8 (p. 440) : « qu'Allah(æ) » : mot absent du dictionnaire ; autre lecture : « qu'Allah(ss) » ; « || » : mot absent du dictionnaire
+- note 9 (p. 440) : « Qatädah » : mot absent du dictionnaire
+- note 10 (p. 440) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 441) : « s'accroit » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sacdi] »
+- note 2 (p. 441) : « Muqgâtil » : mot absent du dictionnaire ; autre lecture : « Muqaäûtil » ; « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] » ; « Mujähid, » : mot absent du dictionnaire
+- note 3 (p. 441) : « [Sa‘df] » : mot absent du dictionnaire
+- note 1 (p. 442) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 7 (p. 442) : « Mujähid » : mot absent du dictionnaire ; « Ad-Dahhäk » : mot absent du dictionnaire
+- note 1 (p. 443) : « ‘Abbäs, » : mot absent du dictionnaire
+- note 4 (p. 443) : « Israfîl » : mot absent du dictionnaire ; « Kathir. » : mot absent du dictionnaire
+- note 5 (p. 443) : « IIS » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 444) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 4 (p. 444) : « [Sa‘dîi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 6 (p. 444) : « all, » : mot absent du dictionnaire ; autre lecture : « ral, » ; « as-sirât) » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 1 (p. 445) : « K) » : lettre isolée ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 3 (p. 445) : « leptadenia » : mot absent du dictionnaire ; « pyrotechnica » : mot absent du dictionnaire ; « &511l) » : chiffre collé à des lettres
+- note 1 (p. 446) : « as-sâffât » : mot absent du dictionnaire ; autre lecture : « as-sûffât »
+- note 7 (p. 446) : « ‘Umar, » : mot absent du dictionnaire
+- note 1 (p. 447) : « (xu)l, » : mot absent du dictionnaire ; autre lecture : « (ed, » ; « al-yamfn) » : mot absent du dictionnaire
+- note 4 (p. 447) : « (L414s, » : chiffre collé à des lettres ; « mulhlisin): » : mot absent du dictionnaire ; autre lecture : « mulchlisin): »
+- note 7 (p. 447) : « ‘Abbäs, » : mot absent du dictionnaire
+- note 1 (p. 448) : « [Baghawî] » : mot absent du dictionnaire
+- note 2 (p. 448) : « Qatädah » : mot absent du dictionnaire ; « Zaqqüm » : mot absent du dictionnaire ; « Zaqqüm » : mot absent du dictionnaire
+- note 3 (p. 448) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 2 (p. 449) : « ‘Abbäs: » : mot absent du dictionnaire ; autre lecture : « CAbbäs: » ; « Mujähid: » : mot absent du dictionnaire
+- note 4 (p. 449) : « || » : mot absent du dictionnaire ; « Qatädah, » : mot absent du dictionnaire
+- note 6 (p. 449) : « lavoir » : deux lectures différentes : « lavoir » / « l'avoir » ; « [Qurtubi] » : mot absent du dictionnaire ; « Shâm, » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 450) : « (al-khullah) » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 450) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 451) : « Il'existe » : mot absent du dictionnaire ; autre lecture : « Ilexiste » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 3 (p. 451) : « Shâm. » : mot absent du dictionnaire
+- note 5 (p. 451) : « Sahfh » : mot absent du dictionnaire ; autre lecture : « Sahïh » ; « AI-Jâmic » : mot absent du dictionnaire ; autre lecture : « Al-Jâmi: »
+- note 2 (p. 452) : « jinnah) » : mot absent du dictionnaire ; « jinân) » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 452) : « ‘Abbäs » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « »[Baghawil. » : mot absent du dictionnaire ; autre lecture : « »[Baghawi]. »
+- note 6 (p. 452) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 453) : « sâd » : mot absent du dictionnaire
+- note 5 (p. 453) : « ‘Abbäâs, » : mot absent du dictionnaire ; autre lecture : « cAbbàs, »
+- note 6 (p. 453) : « (s53i, » : chiffre collé à des lettres ; « awtâd) » : mot absent du dictionnaire
+- note 8 (p. 453) : « Israfîl » : mot absent du dictionnaire
+- note 1 (p. 454) : « (Vi, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-ayd) » : mot absent du dictionnaire
+- note 2 (p. 454) : « Mujähid. » : mot absent du dictionnaire
+- note 4 (p. 454) : « [Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 5 (p. 454) : « || » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 9 (p. 454) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 1 (p. 455) : « l'au-delà. » : deux lectures différentes : « l'au-delà. » / « l’au-dela. »
+- note 2 (p. 455) : « [Sa‘dî] » : mot absent du dictionnaire ; « Al-Basri » : mot absent du dictionnaire
+- note 4 (p. 455) : « (Slélal, » : mot absent du dictionnaire ; autre lecture : « (lélal, » ; « as-séfinât) » : mot absent du dictionnaire ; « étantrapides » : mot absent du dictionnaire ; « jiyäd). » : mot absent du dictionnaire
+- note 5 (p. 455) : « Kathîr, » : mot absent du dictionnaire
+- note 8 (p. 455) : « (‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 9 (p. 455) : « [‘Uthaymiîn] » : mot absent du dictionnaire
+- note 1 (p. 456) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 5 (p. 456) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 8 (p. 456) : « Abû » : mot absent du dictionnaire ; « ‘Ubaydah » : mot absent du dictionnaire ; « (& » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « V, » : lettre isolée ; « marhaban » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « bik) » : mot absent du dictionnaire ; « Al-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 1 (p. 457) : « (7/44-49). » : chiffre collé à des lettres
+- note 4 (p. 457) : « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 457) : « majmü: » : mot absent du dictionnaire ; autre lecture : « majmÜ° » ; « al-fatäwä » : mot absent du dictionnaire ; autre lecture : « al-fatäwc »
+- note 7 (p. 457) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 1 (p. 458) : « As-Suddi » : mot absent du dictionnaire
+- note 3 (p. 458) : « az-zumar » : mot absent du dictionnaire ; « tanzfl » : mot absent du dictionnaire ; « al-qur’ân) » : mot absent du dictionnaire ; « AI-Jawzi] » : mot absent du dictionnaire
+- note 1 (p. 459) : « (6/143-144). » : chiffre collé à des lettres
+- note 3 (p. 459) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 4 (p. 459) : « Il'est » : mot absent du dictionnaire ; autre lecture : « Ilest » ; « (J:4, » : chiffre collé à des lettres ; « liyadil) » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 5 (p. 459) : « (Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 459) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « {Sa‘di] » ; « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 2 (p. 460) : « [Shawkäni] » : mot absent du dictionnaire
+- note 4 (p. 460) : « [Tabari] » : mot absent du dictionnaire
+- note 5 (p. 460) : « estsimplement » : mot absent du dictionnaire ; « AI-Jawzî] » : mot absent du dictionnaire ; autre lecture : « AI-Jawzi] »
+- note 6 (p. 460) : « [Shawkänî] » : mot absent du dictionnaire
+- note 7 (p. 460) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 461) : « (GÉx, » : mot absent du dictionnaire ; autre lecture : « (Gb, » ; « mathônî) » : mot absent du dictionnaire ; autre lecture : « mathäâni) »
+- note 3 (p. 461) : « [(Tabari] » : mot absent du dictionnaire
+- note 2 (p. 462) : « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 462) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] »
+- note 4 (p. 462) : « || » : mot absent du dictionnaire ; « ‘bâdahu) » : mot absent du dictionnaire ; autre lecture : « ‘jbâdahu) »
+- note 5 (p. 462) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 3 (p. 463) : « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il » ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 4 (p. 463) : « preuvesintel-lectuelles » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 5 (p. 463) : « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il »
+- note 7 (p. 463) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 1 (p. 464) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 3 (p. 464) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 464) : « isréf) » : mot absent du dictionnaire ; autre lecture : « isrâf) »
+- note 5 (p. 464) : « [Sa‘dîi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 6 (p. 464) : « légiférées » : mot absent du dictionnaire ; « [Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 7 (p. 464) : « [Tabari] » : mot absent du dictionnaire
+- note 1 (p. 465) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 2 (p. 465) : « Al-Jawzî] » : mot absent du dictionnaire
+- note 4 (p. 465) : « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 465) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 7 (p. 465) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di) »
+- note 8 (p. 465) : « ‘Abbäs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, » ; « Allahcommell » : mot absent du dictionnaire
+- note 9 (p. 465) : « AI-Bukhäârî » : mot absent du dictionnaire ; autre lecture : « AlI-Bukhäri »
+- note 1 (p. 466) : « || » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 3 (p. 466) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 5 (p. 466) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 11 (p. 466) : « Sahfh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « AlJâmic » : mot absent du dictionnaire ; autre lecture : « AlJâmi" »
+- note 1 (p. 467) : « I! » : lettre isolée
+- note 2 (p. 467) : « ghôfir » : mot absent du dictionnaire ; « al-mu’min » : mot absent du dictionnaire ; autre lecture : « al-mu’'min »
+- note 5 (p. 467) : « surement » : mot absent du dictionnaire
+- note 7 (p. 467) : « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il » ; « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 1 (p. 468) : « [Shawkänî] » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire
+- note 2 (p. 468) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « || » : mot absent du dictionnaire
+- note 4 (p. 468) : « (%)est » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 468) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 469) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 2 (p. 469) : « Qatädah » : mot absent du dictionnaire
+- note 4 (p. 469) : « estillicite; » : mot absent du dictionnaire ; « estillicite. » : mot absent du dictionnaire ; « Al-Jawzîi] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 5 (p. 469) : « [Tabari] » : mot absent du dictionnaire
+- note 8 (p. 469) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 1 (p. 470) : « [Tabarî] » : mot absent du dictionnaire
+- note 2 (p. 470) : « avéréest » : mot absent du dictionnaire
+- note 3 (p. 470) : « ba‘d). » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 2 (p. 471) : « (XS2U, » : chiffre collé à des lettres ; « al-mutakabbir) » : mot absent du dictionnaire ; « al-jabbôr) » : mot absent du dictionnaire
+- note 5 (p. 471) : « teur » : mot absent du dictionnaire
+- note 1 (p. 472) : « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] »
+- note 2 (p. 472) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 5 (p. 472) : « (&5'At, » : chiffre collé à des lettres
+- note 6 (p. 472) : « [Sadi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] »
+- note 7 (p. 472) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 5 (p. 473) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sacdi] »
+- note 7 (p. 473) : « pour » : deux lectures différentes : « pour » / « pourles » ; « déja » : mot absent du dictionnaire
+- note 1 (p. 474) : « Sahfh » : mot absent du dictionnaire ; « Mâjah » : mot absent du dictionnaire
+- note 2 (p. 474) : « (SUD, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « at-tayyibât) » : mot absent du dictionnaire
+- note 3 (p. 474) : « (SL, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « tabâraka) » : mot absent du dictionnaire ; « (&i, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-barakah, » : mot absent du dictionnaire
+- note 5 (p. 474) : « at-takhliyah) » : mot absent du dictionnaire ; « (ä1H!, » : chiffre collé à des lettres ; « at-tahliyah). » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin) »
+- note 2 (p. 475) : « (ol, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-hamîm) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 3 (p. 475) : « [Shawkäniî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänî] »
+- note 4 (p. 475) : « [(Tabari] » : mot absent du dictionnaire
+- note 1 (p. 476) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 4 (p. 476) : « Mujähid, » : mot absent du dictionnaire
+- note 5 (p. 476) : « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 476) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 1 (p. 477) : « fussilat » : mot absent du dictionnaire ; « hâ-mîm » : mot absent du dictionnaire ; autre lecture : « hâ-mim » ; « as-sajdah » : mot absent du dictionnaire
+- note 2 (p. 477) : « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 3 (p. 477) : « qur’än) » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 5 (p. 477) : « [Sacdi] » : mot absent du dictionnaire
+- note 6 (p. 477) : « [Sa‘di] » : mot absent du dictionnaire
+- note 8 (p. 477) : « ‘Atiyyah] » : mot absent du dictionnaire
+- note 1 (p. 478) : « Taymiyyah » : mot absent du dictionnaire ; « ta‘ärud » : mot absent du dictionnaire ; autre lecture : « taàärud » ; « al-‘aql » : mot absent du dictionnaire ; « wa-n-naql, » : mot absent du dictionnaire ; « 1/69] » : chiffre collé à des lettres
+- note 2 (p. 478) : « || » : mot absent du dictionnaire
+- note 3 (p. 478) : « || » : mot absent du dictionnaire
+- note 4 (p. 478) : « Thamüd » : mot absent du dictionnaire ; « (Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sacdi] »
+- note 5 (p. 478) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 479) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 479) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 3 (p. 479) : « Al-Basrî » : mot absent du dictionnaire
+- note 1 (p. 480) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäàs » ; « (‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « (Uthaymin] »
+- note 2 (p. 480) : « Aslam, » : mot absent du dictionnaire
+- note 3 (p. 480) : « [Satdî] » : mot absent du dictionnaire ; autre lecture : « [Sa:di] »
+- note 4 (p. 480) : « an-nuzul) » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 6 (p. 480) : « [Tabari] » : mot absent du dictionnaire
+- note 7 (p. 480) : « ‘Umar » : mot absent du dictionnaire ; autre lecture : « cUmar »
+- note 8 (p. 480) : « ‘Abbäs, » : mot absent du dictionnaire
+- note 9 (p. 480) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 481) : « (sLyVI, » : mot absent du dictionnaire ; autre lecture : « CENR » ; « al-ilhâd) » : mot absent du dictionnaire ; autre lecture : « al-ilhäd) » ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 2 (p. 481) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 481) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkani] » ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 6 (p. 481) : « [Sadi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 7 (p. 481) : « [Tabari] » : mot absent du dictionnaire
+- note 1 (p. 482) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 483) : « as-shûrû » : mot absent du dictionnaire ; « hâ-mîm-‘ayn-sîn-qûf. » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 2 (p. 483) : « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 483) : « at-tasbih) » : mot absent du dictionnaire ; « at-tahmfd) » : mot absent du dictionnaire ; « qu'll » : mot absent du dictionnaire ; autre lecture : « qu'il » ; « [‘Uthaymïn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin) »
+- note 6 (p. 483) : « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänî) »
+- note 7 (p. 483) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 1 (p. 484) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 484) : « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 484) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin]) »
+- note 6 (p. 484) : « IIS » : mot absent du dictionnaire
+- note 7 (p. 484) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 485) : « [Shawkäni] » : mot absent du dictionnaire
+- note 4 (p. 485) : « [Sa‘dfi] » : mot absent du dictionnaire ; autre lecture : « [Sadi] »
+- note 5 (p. 485) : « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 485) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « ([Uthaymin] »
+- note 3 (p. 486) : « [Qurtubi] » : mot absent du dictionnaire
+- note 4 (p. 486) : « || » : mot absent du dictionnaire ; « [Tabarî] » : mot absent du dictionnaire ; autre lecture : « [Tabari] »
+- note 5 (p. 486) : « connait » : mot absent du dictionnaire
+- note 6 (p. 486) : « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 486) : « al-ghayth) » : mot absent du dictionnaire ; « al-matar) » : mot absent du dictionnaire ; « [Qurtubf] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 3 (p. 487) : « al-fawâhish) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-kabô’ir), » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 487) : « 11s » : chiffre collé à des lettres ; « ‘À’ishah » : mot absent du dictionnaire
+- note 1 (p. 489) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 489) : « [Shawkäânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 3 (p. 489) : « az-zukhruf » : mot absent du dictionnaire
+- note 4 (p. 489) : « hakîm) » : mot absent du dictionnaire
+- note 5 (p. 489) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « Nousallons » : mot absent du dictionnaire ; « Qatäâdah, » : mot absent du dictionnaire ; autre lecture : « Qatädah, »
+- note 6 (p. 489) : « mihâd) » : mot absent du dictionnaire ; autre lecture : « mihäd) »
+- note 1 (p. 490) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 3 (p. 490) : « Al-Qayyim » : mot absent du dictionnaire ; « Badô’i‘ » : mot absent du dictionnaire ; autre lecture : « Badâ’i‘ » ; « at-tafsîr » : mot absent du dictionnaire
+- note 1 (p. 491) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 491) : « At-Tâ'if? » : mot absent du dictionnaire
+- note 5 (p. 491) : « || » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] » ; « || » : mot absent du dictionnaire ; « l' » : lettre isolée
+- note 6 (p. 491) : « || » : mot absent du dictionnaire ; « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 7 (p. 491) : « bas-mondepesait » : mot absent du dictionnaire ; « I » : lettre isolée ; « Sahîh » : mot absent du dictionnaire ; autre lecture : « Sahih » ; « Al-Jâmi‘ » : mot absent du dictionnaire ; autre lecture : « AI-Jämic »
+- note 3 (p. 492) : « ‘ashô) » : mot absent du dictionnaire ; autre lecture : « ‘ashâ) »
+- note 4 (p. 492) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 6 (p. 492) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘df} »
+- note 7 (p. 492) : « || » : mot absent du dictionnaire
+- note 3 (p. 493) : « Mujähid » : mot absent du dictionnaire ; « »[Shawkänî] » : mot absent du dictionnaire ; autre lecture : « »[Shawkaänî] »
+- note 1 (p. 494) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 4 (p. 494) : « espèreront » : mot absent du dictionnaire
+- note 5 (p. 494) : « Sahfh » : mot absent du dictionnaire ; « Al-Jâmi: » : mot absent du dictionnaire ; autre lecture : « AI-Jâmi‘ »
+- note 2 (p. 495) : « Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « «1l » : chiffre collé à des lettres
+- note 3 (p. 495) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 495) : « [Sa‘di] » : mot absent du dictionnaire ; « premier » : deux lectures différentes : « premier » / « premierà » ; « ‘abida) » : mot absent du dictionnaire ; « Qatädah, » : mot absent du dictionnaire ; « (5j, » : chiffre collé à des lettres ; « [Tabari] » : mot absent du dictionnaire
+- note 5 (p. 495) : « [Tabarî] » : mot absent du dictionnaire
+- note 6 (p. 495) : « (eWL2, » : chiffre collé à des lettres ; « salâm) » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 1 (p. 496) : « ad-dukhân » : mot absent du dictionnaire ; autre lecture : « ad-dukhän »
+- note 2 (p. 496) : « CAbbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « d'al-qadr, » : mot absent du dictionnaire
+- note 3 (p. 496) : « d'al-qadr, » : mot absent du dictionnaire
+- note 4 (p. 496) : « 11s » : chiffre collé à des lettres ; « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 497) : « balô') » : mot absent du dictionnaire ; autre lecture : « balâ') » ; « (Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 497) : « Tubba‘ » : mot absent du dictionnaire
+- note 8 (p. 497) : « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 498) : « Voir » : deux lectures différentes : « Voir » / « Voirnote » ; « note » : deux lectures différentes : « note » / « Voirnote »
+- note 4 (p. 498) : « (J4li, » : chiffre collé à des lettres ; « al-muhl) » : mot absent du dictionnaire ; « ‘Abbäs » : mot absent du dictionnaire ; « (J4li, » : chiffre collé à des lettres ; « al-muhl) » : mot absent du dictionnaire
+- note 7 (p. 498) : « (xs » : mot absent du dictionnaire ; autre lecture : « (ca » ; « 35%, » : chiffre collé à des lettres ; « hûral-fn) » : mot absent du dictionnaire ; autre lecture : « hüral-fn) » ; « || » : mot absent du dictionnaire ; « 5l, » : chiffre collé à des lettres ; « hôra) » : mot absent du dictionnaire ; « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] »
+- note 8 (p. 498) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 9 (p. 498) : « recherchaïent » : mot absent du dictionnaire
+- note 10 (p. 498) : « [Qurtubfî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 1 (p. 499) : « al-jâthiyah » : mot absent du dictionnaire
+- note 2 (p. 499) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 499) : « IIS » : mot absent du dictionnaire
+- note 5 (p. 499) : « [Sacdî] » : mot absent du dictionnaire
+- note 3 (p. 500) : « (Kai, » : mot absent du dictionnaire ; autre lecture : « (KA, »
+- note 4 (p. 500) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 5 (p. 500) : « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 500) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 8 (p. 500) : « [Tabari] » : mot absent du dictionnaire
+- note 1 (p. 501) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 2 (p. 501) : « (ele » : mot absent du dictionnaire ; « dv, » : mot absent du dictionnaire ; autre lecture : « de, » ; « ‘ilm) » : mot absent du dictionnaire
+- note 3 (p. 501) : « [Sa‘df] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 4 (p. 501) : « (JLUI, » : mot absent du dictionnaire ; « al-bâtil) » : mot absent du dictionnaire ; « (äLu, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « bâtilah) » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 501) : « Al-Jawzî] » : mot absent du dictionnaire
+- note 7 (p. 501) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 8 (p. 501) : « AI-Bukhärîi » : mot absent du dictionnaire ; autre lecture : « Al-Bukhäri »
+- note 3 (p. 502) : « [Tabari] » : mot absent du dictionnaire
+- note 4 (p. 502) : « al-hamd) » : mot absent du dictionnaire ; « (:L » : lettre isolée ; « ;S1, » : chiffre collé à des lettres ; « al-kibriy4”) » : chiffre collé à des lettres ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 5 (p. 502) : « Al-Ahqâf » : mot absent du dictionnaire ; autre lecture : « AI-Ahqüûf » ; « ‘Âd. » : mot absent du dictionnaire ; « Vi, » : mot absent du dictionnaire ; autre lecture : « NIR » ; « al-ahqäf) » : mot absent du dictionnaire ; autre lecture : « al-ahqûf) »
+- note 2 (p. 503) : « Jarîr » : mot absent du dictionnaire
+- note 3 (p. 503) : « Salâm. » : mot absent du dictionnaire
+- note 4 (p. 503) : « Bilâl, » : mot absent du dictionnaire ; « ‘Ammär, » : mot absent du dictionnaire ; « Suhayb, » : mot absent du dictionnaire ; « Khabäb » : mot absent du dictionnaire
+- note 5 (p. 503) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 6 (p. 503) : « Taymiyyah] » : mot absent du dictionnaire
+- note 2 (p. 504) : « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 504) : « [Satdî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dfi] »
+- note 5 (p. 504) : « (,,22i, » : chiffre collé à des lettres ; « ahsan, » : mot absent du dictionnaire ; « [Shawkänfî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 6 (p. 504) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 505) : « ‘Âd » : mot absent du dictionnaire ; « Hadramaout, » : mot absent du dictionnaire ; « Al-Ahqaäf. » : mot absent du dictionnaire ; autre lecture : « Al-Ahaëf. »
+- note 4 (p. 505) : « ‘Âd » : mot absent du dictionnaire ; « Thamûd, » : mot absent du dictionnaire ; autre lecture : « Thamüd, » ; « Madyan » : mot absent du dictionnaire
+- note 5 (p. 505) : « («l, » : lettre isolée ; « ifk) » : mot absent du dictionnaire ; « ;ä|, » : mot absent du dictionnaire ; autre lecture : « |, » ; « iftird”) » : mot absent du dictionnaire ; autre lecture : « iftirà’) » ; « rapprochaïent » : mot absent du dictionnaire ; « [Tabarî] » : mot absent du dictionnaire
+- note 2 (p. 506) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 4 (p. 506) : « Is » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 5 (p. 506) : « Jarir, » : mot absent du dictionnaire ; « (&5, » : chiffre collé à des lettres ; « balâgh) » : mot absent du dictionnaire
+- note 6 (p. 506) : « (594.WI, » : chiffre collé à des lettres ; « al-fâsiqûn). » : mot absent du dictionnaire ; « (3°5, » : chiffre collé à des lettres ; « fisq) » : mot absent du dictionnaire
+- note 1 (p. 507) : « al-qitâl » : mot absent du dictionnaire ; autre lecture : « al-qaitâl »
+- note 4 (p. 507) : « [Sa‘di] » : mot absent du dictionnaire
+- note 7 (p. 507) : « [Shawkänî] » : mot absent du dictionnaire
+- note 8 (p. 507) : « [Tabarî] » : mot absent du dictionnaire
+- note 9 (p. 507) : « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 508) : « l'accroit » : mot absent du dictionnaire
+- note 4 (p. 509) : « [Shawkänî] » : mot absent du dictionnaire
+- note 6 (p. 509) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 7 (p. 509) : « [Sa‘df] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] » ; « Al-Jawzî] » : mot absent du dictionnaire
+- note 9 (p. 509) : « (:;l.51, » : chiffre collé à des lettres ; « adghôn) » : mot absent du dictionnaire
+- note 1 (p. 510) : « Uthmän » : mot absent du dictionnaire ; autre lecture : « ‘Uthmaän »
+- note 2 (p. 510) : « || » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « réprouvable » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 510) : « d’Al-Hudaybiyah. » : mot absent du dictionnaire
+- note 4 (p. 510) : « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 510) : « aumôûnes » : mot absent du dictionnaire ; autre lecture : « aumônes »
+- note 6 (p. 510) : « Qatädah » : mot absent du dictionnaire
+- note 1 (p. 511) : « al-fath » : mot absent du dictionnaire
+- note 2 (p. 511) : « d’Al-Hudaybiyah, » : mot absent du dictionnaire ; « Dhû-l-qidah, » : mot absent du dictionnaire ; autre lecture : « Dhü-l-qidah, » ; « ‘umrah. » : mot absent du dictionnaire
+- note 4 (p. 511) : « d’Al-Hudaybiyah » : mot absent du dictionnaire ; « Al-Bukhäâri » : mot absent du dictionnaire ; autre lecture : « Al-Bukhaäri »
+- note 1 (p. 512) : « ‘umrah. » : mot absent du dictionnaire ; « Al-Hudaybiyah. » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « ‘Uthmän » : mot absent du dictionnaire ; « ‘Affân » : mot absent du dictionnaire ; « ‘Uthmäân » : mot absent du dictionnaire ; autre lecture : « ‘Uthmän » ; « l'agrément, » : deux lectures différentes : « l'agrément, » / « el'agrément, » ; « Sahfh » : mot absent du dictionnaire ; autre lecture : « Sahïfh » ; « d'Al-Hudaybiyah. » : mot absent du dictionnaire
+- note 2 (p. 512) : « [‘Uthaymînl] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 4 (p. 512) : « d'Al-Hudaybiyah, » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « diraïent » : mot absent du dictionnaire ; autre lecture : « diraient »
+- note 1 (p. 513) : « Hawäâzin, » : mot absent du dictionnaire ; autre lecture : « Hawäzin, » ; « Thaqîf » : mot absent du dictionnaire ; « Hanîfah. » : mot absent du dictionnaire ; « Jarîr, » : mot absent du dictionnaire
+- note 3 (p. 513) : « d'Al-Hudaybiyah » : mot absent du dictionnaire
+- note 4 (p. 513) : « d'Al-Hudaybiyah. » : mot absent du dictionnaire ; « ‘umrah » : mot absent du dictionnaire
+- note 1 (p. 514) : « d'Al-Hudaybiyah, » : mot absent du dictionnaire
+- note 4 (p. 514) : « empèchent » : mot absent du dictionnaire
+- note 7 (p. 514) : « circumambulations » : mot absent du dictionnaire ; « d'Al-Hudaybiyah, » : mot absent du dictionnaire ; « ‘umrah, » : mot absent du dictionnaire
+- note 9 (p. 514) : « || » : mot absent du dictionnaire ; « d'Al-Hudaybiyah » : mot absent du dictionnaire
+- note 2 (p. 515) : « Al-Jawzî] » : mot absent du dictionnaire
+- note 3 (p. 515) : « [Sa‘di] » : mot absent du dictionnaire ; « [Qurtubî] » : mot absent du dictionnaire
+- note 5 (p. 515) : « al-hujurût » : mot absent du dictionnaire
+- note 6 (p. 515) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs »
+- note 1 (p. 516) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 2 (p. 516) : « al-fâsiq) » : mot absent du dictionnaire ; « [Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 4 (p. 516) : « al-fusûq) » : mot absent du dictionnaire ; « (oasl, » : mot absent du dictionnaire ; autre lecture : « (os, » ; « al-‘isyân) » : mot absent du dictionnaire ; « sabonne » : mot absent du dictionnaire ; « Sahh » : mot absent du dictionnaire ; autre lecture : « Sahih » ; « At-Tirmidhi » : mot absent du dictionnaire
+- note 6 (p. 516) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 7 (p. 516) : « [Sa‘df] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 8 (p. 516) : « [Qurtubf] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 9 (p. 516) : « [Tabari] » : mot absent du dictionnaire
+- note 10 (p. 516) : « Combienest » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 1 (p. 517) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 3 (p. 517) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 517) : « Sahfh » : mot absent du dictionnaire ; « At-Targhfb » : mot absent du dictionnaire ; autre lecture : « At-Targhib »
+- note 5 (p. 517) : « ‘alfm) » : mot absent du dictionnaire ; « khabfr) » : mot absent du dictionnaire
+- note 6 (p. 517) : « (Gleyl, » : mot absent du dictionnaire ; autre lecture : « (lei, » ; « al-fmân), » : mot absent du dictionnaire ; « (LeVi, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-fmân) » : mot absent du dictionnaire ; « al-islâm). » : mot absent du dictionnaire
+- note 1 (p. 518) : « qôf, » : mot absent du dictionnaire ; autre lecture : « qûf, »
+- note 3 (p. 518) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 4 (p. 518) : « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 518) : « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 518) : « AI-Aykah » : mot absent du dictionnaire ; « Tubba, » : mot absent du dictionnaire
+- note 3 (p. 519) : « Mujähid, » : mot absent du dictionnaire ; « Jarîr, » : mot absent du dictionnaire
+- note 7 (p. 519) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 1 (p. 520) : « connait » : mot absent du dictionnaire ; « [Shawkänf] » : mot absent du dictionnaire ; autre lecture : « [Shawkani] »
+- note 3 (p. 520) : « ‘asr » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 4 (p. 520) : « maghrib. » : mot absent du dictionnaire
+- note 5 (p. 520) : « d'Al-Quds » : mot absent du dictionnaire
+- note 7 (p. 520) : « ad-dhâriyät, » : mot absent du dictionnaire ; autre lecture : « ad-dhôriyât, » ; « As-Shabf » : mot absent du dictionnaire
+- note 1 (p. 521) : « (:L2, » : chiffre collé à des lettres ; « hubuk), » : mot absent du dictionnaire ; « hibâk) » : mot absent du dictionnaire ; « Al-Basri » : mot absent du dictionnaire
+- note 3 (p. 521) : « (JÿLUI, » : mot absent du dictionnaire ; autre lecture : « (JL » ; « as-sé’il) » : mot absent du dictionnaire ; autre lecture : « as-sû’il) » ; « l’aumôêne. » : mot absent du dictionnaire ; autre lecture : « l'aumône. » ; « (e5,xll, » : chiffre collé à des lettres ; « al-mahrüm), » : mot absent du dictionnaire ; « d'aumûnes » : mot absent du dictionnaire ; autre lecture : « d'aumûônes » ; « [Shawkânî] » : mot absent du dictionnaire
+- note 4 (p. 521) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 5 (p. 521) : « déja » : mot absent du dictionnaire
+- note 6 (p. 521) : « salâmun) » : mot absent du dictionnaire ; « (eL2, » : chiffre collé à des lettres ; « salâman) » : mot absent du dictionnaire
+- note 2 (p. 523) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 5 (p. 523) : « (,9::3, » : chiffre collé à des lettres ; « manshür) » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire
+- note 6 (p. 523) : « Ka‘ba, » : mot absent du dictionnaire
+- note 2 (p. 524) : « a/-muttaqün) » : mot absent du dictionnaire ; autre lecture : « al-muttaqün) » ; « taqw). » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire
+- note 3 (p. 524) : « hûr » : mot absent du dictionnaire ; « al-‘n) » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « hâra) » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 7 (p. 524) : « (OI, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-barr) » : mot absent du dictionnaire
+- note 1 (p. 525) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni) »
+- note 4 (p. 525) : « Qatädah, » : mot absent du dictionnaire
+- note 1 (p. 526) : « an-najm » : mot absent du dictionnaire
+- note 2 (p. 526) : « Coranlorsqu'il » : mot absent du dictionnaire ; « (xs, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « munajjam) » : mot absent du dictionnaire
+- note 3 (p. 526) : « (JL1)1, » : chiffre collé à des lettres ; « ad-dâl) » : mot absent du dictionnaire ; « (ssl, » : mot absent du dictionnaire ; « al-ghâwf) » : mot absent du dictionnaire
+- note 6 (p. 526) : « [Shawkänî] » : mot absent du dictionnaire
+- note 7 (p. 526) : « Al-Jawzi] » : mot absent du dictionnaire
+- note 2 (p. 527) : « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 3 (p. 527) : « (,5LSi, » : chiffre collé à des lettres ; « al-kabd’ir) » : mot absent du dictionnaire ; autre lecture : « al-kabâ’ir) » ; « al-fawähish) » : mot absent du dictionnaire ; « (4h, » : chiffre collé à des lettres ; « al-lamam) » : mot absent du dictionnaire
+- note 5 (p. 527) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 3 (p. 528) : « [‘Uthaymiîn] » : mot absent du dictionnaire
+- note 5 (p. 528) : « dehorsd’Allah » : mot absent du dictionnaire
+- note 6 (p. 528) : « ‘Abbäs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, » ; « as-sumüd) » : mot absent du dictionnaire
+- note 8 (p. 528) : « al-qamar » : mot absent du dictionnaire
+- note 10 (p. 528) : « mustamirr). » : mot absent du dictionnaire
+- note 3 (p. 529) : « [Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin] »
+- note 1 (p. 530) : « Mujähid » : mot absent du dictionnaire
+- note 2 (p. 530) : « hashîm » : mot absent du dictionnaire ; « al-muhtadhir) » : mot absent du dictionnaire
+- note 3 (p. 530) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 4 (p. 530) : « [Tabari] » : mot absent du dictionnaire
+- note 5 (p. 530) : « Sagar » : mot absent du dictionnaire ; autre lecture : « Saqar » ; « sagara) » : mot absent du dictionnaire
+- note 6 (p. 530) : « survenueet » : mot absent du dictionnaire
+- note 2 (p. 531) : « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 531) : « ar-rahmän » : mot absent du dictionnaire ; autre lecture : « ar-rahmûn »
+- note 4 (p. 531) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 531) : « [Baghawi] » : mot absent du dictionnaire
+- note 6 (p. 531) : « ar-rayhân) » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 7 (p. 531) : « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « ‘Abbäs »
+- note 8 (p. 531) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 9 (p. 531) : « ‘Abbäs, » : mot absent du dictionnaire
+- note 2 (p. 532) : « (ÿslil, » : mot absent du dictionnaire ; autre lecture : « (SI » ; « al-lu’lu’) » : mot absent du dictionnaire ; « (3% » : chiffre collé à des lettres ; « 5k, » : chiffre collé à des lettres ; « a/-marjân) » : mot absent du dictionnaire ; autre lecture : « al-marjân) » ; « al-marjân » : mot absent du dictionnaire
+- note 3 (p. 532) : « [Sa‘di] » : mot absent du dictionnaire ; « [‘Uthaymiîn] » : mot absent du dictionnaire ; autre lecture : « [cUthaymin] » ; « sa-afrughulak! » : mot absent du dictionnaire ; « AI-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi] »
+- note 2 (p. 533) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] » ; « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 533) : « Mas‘üd » : mot absent du dictionnaire
+- note 2 (p. 534) : « Paradisune » : mot absent du dictionnaire ; « AI-Bukhäâri » : mot absent du dictionnaire
+- note 4 (p. 534) : « (JW, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-jall) » : mot absent du dictionnaire ; autre lecture : « al-jaläl) » ; « Sy, » : mot absent du dictionnaire ; « al-ikrâm): » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 5 (p. 534) : « al-wäqi‘ah » : mot absent du dictionnaire ; autre lecture : « al-wâqi‘ah »
+- note 3 (p. 535) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « CAbbäs » ; « As-Sahïhah » : mot absent du dictionnaire ; « Mujähid » : mot absent du dictionnaire ; « Wajj » : mot absent du dictionnaire ; autre lecture : « Wa) »
+- note 4 (p. 535) : « 11s » : chiffre collé à des lettres
+- note 5 (p. 535) : « ‘Abbäâs » : mot absent du dictionnaire ; autre lecture : « CAbbäs »
+- note 7 (p. 535) : « [Qurtubi] » : mot absent du dictionnaire
+- note 9 (p. 535) : « As-Sha‘bi, » : mot absent du dictionnaire
+- note 1 (p. 537) : « karîm) » : mot absent du dictionnaire ; autre lecture : « karim) » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 537) : « [Sa‘di] » : mot absent du dictionnaire ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] » ; « [(Tabari] » : mot absent du dictionnaire
+- note 5 (p. 537) : « Mujähid » : mot absent du dictionnaire ; « astrel!» » : mot absent du dictionnaire ; autre lecture : « astre!» »
+- note 6 (p. 537) : « al-hadfd » : mot absent du dictionnaire ; « Fer)car, » : mot absent du dictionnaire
+- note 7 (p. 537) : « connait » : mot absent du dictionnaire ; « [‘Uthaymin]. » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 2 (p. 538) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [‘Uthaymin) »
+- note 4 (p. 538) : « Kathîr, » : mot absent du dictionnaire
+- note 6 (p. 538) : « Kathîr, » : mot absent du dictionnaire ; autre lecture : « Kathir, »
+- note 8 (p. 538) : « [Shawkänfî] » : mot absent du dictionnaire ; autre lecture : « [Shawkanî] »
+- note 1 (p. 539) : « Jarîr, » : mot absent du dictionnaire
+- note 1 (p. 540) : « l'aumôûne » : mot absent du dictionnaire ; autre lecture : « l'aumûône » ; « fâtir: » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 2 (p. 540) : « kuffär) » : mot absent du dictionnaire ; « kafara) » : mot absent du dictionnaire
+- note 5 (p. 540) : « krimah » : mot absent du dictionnaire
+- note 6 (p. 540) : « l’aumôûne » : mot absent du dictionnaire ; autre lecture : « l'aumône » ; « [‘Uthaymin] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 2 (p. 541) : « I » : lettre isolée
+- note 6 (p. 541) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 7 (p. 541) : « Üvousquiavezcrulenles » : mot absent du dictionnaire
+- note 8 (p. 541) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 542) : « a/-mujâdalah » : mot absent du dictionnaire ; « Aws » : mot absent du dictionnaire ; « As-Sâmit. » : mot absent du dictionnaire ; « ad-dhihôr. » : mot absent du dictionnaire
+- note 2 (p. 542) : « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il » ; « [Satdi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 3 (p. 542) : « (;kb, » : mot absent du dictionnaire ; « dhihôr) » : mot absent du dictionnaire ; « (,4b, » : chiffre collé à des lettres ; « dhahr) » : mot absent du dictionnaire ; « mère!» » : deux lectures différentes : « mère!» » / « mere| » ; « ad-dhihôr » : mot absent du dictionnaire
+- note 5 (p. 542) : « accroit, » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 2 (p. 543) : « [Baghawi] » : mot absent du dictionnaire
+- note 3 (p. 543) : « À'ishah » : mot absent du dictionnaire ; autre lecture : « cÀ'ishah » ; « (el.JI, » : mot absent du dictionnaire ; autre lecture : « (el, » ; « as-sâm) » : mot absent du dictionnaire ; « Abü-l-Qâsim!» » : mot absent du dictionnaire ; « (WI, » : mot absent du dictionnaire ; autre lecture : « (ei, » ; « AI-Bukhäri » : deux lectures différentes : « AI-Bukhäri » / « Al-Bukhäri » ; « l'au-delà. » : deux lectures différentes : « l'au-delà. » / « l’au-dela. »
+- note 4 (p. 543) : « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 1 (p. 544) : « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 544) : « gensici-bas, » : mot absent du dictionnaire
+- note 1 (p. 545) : « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 545) : « al-hashr » : mot absent du dictionnaire ; « Shâm. » : mot absent du dictionnaire ; autre lecture : « Shäm. » ; « al-hashr » : mot absent du dictionnaire ; « ‘Umar. » : mot absent du dictionnaire
+- note 5 (p. 545) : « traitéavec » : mot absent du dictionnaire ; « Nadîr » : mot absent du dictionnaire
+- note 6 (p. 545) : « [Baghawi] » : mot absent du dictionnaire
+- note 1 (p. 546) : « Nadîr » : mot absent du dictionnaire
+- note 2 (p. 546) : « fay”) » : mot absent du dictionnaire ; « fâ’a) » : mot absent du dictionnaire ; « al-fay”) » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 3 (p. 546) : « commeil » : mot absent du dictionnaire ; « Häshim » : mot absent du dictionnaire ; « Al-Muttalib » : mot absent du dictionnaire ; autre lecture : « AÏ-Muttalib » ; « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 546) : « [Qurtubî] » : mot absent du dictionnaire
+- note 5 (p. 546) : « Muhäjirün » : mot absent du dictionnaire
+- note 6 (p. 546) : « Ansärs » : mot absent du dictionnaire ; « Muhäjirûün » : mot absent du dictionnaire ; autre lecture : « Muhäjirün »
+- note 7 (p. 546) : « Muhäjirün » : mot absent du dictionnaire ; « Ansärs, » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 547) : « invoquerles » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire
+- note 2 (p. 547) : « Mâlik » : mot absent du dictionnaire ; autre lecture : « Mälik » ; « [Sa‘di] » : mot absent du dictionnaire
+- note 3 (p. 547) : « Ubayyetses » : mot absent du dictionnaire
+- note 4 (p. 547) : « Nadîr, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « Quraydhäh » : mot absent du dictionnaire ; « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkanî)] »
+- note 5 (p. 547) : « Is » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 547) : « ‘Abbäs, » : mot absent du dictionnaire ; autre lecture : « Abbäs, » ; « Qaynuqä » : mot absent du dictionnaire
+- note 4 (p. 548) : « [Tabari] » : mot absent du dictionnaire
+- note 5 (p. 548) : « (woaël, » : mot absent du dictionnaire ; autre lecture : « (uoaël, » ; « al-quddüs) » : mot absent du dictionnaire
+- note 6 (p. 548) : « al-mu’min) » : mot absent du dictionnaire ; « ‘Abbäs, » : mot absent du dictionnaire
+- note 7 (p. 548) : « (Gaigul, » : mot absent du dictionnaire ; autre lecture : « (ag, » ; « al-muha » : mot absent du dictionnaire ; « ymin) » : mot absent du dictionnaire
+- note 8 (p. 548) : « Qatädah, » : mot absent du dictionnaire ; « (Li, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-jabbär) » : mot absent du dictionnaire ; « Jarîr, » : mot absent du dictionnaire
+- note 9 (p. 548) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 549) : « al-mumtahanah » : mot absent du dictionnaire ; « d'Umm » : mot absent du dictionnaire ; « Kalthûüm » : mot absent du dictionnaire ; « ‘Uqbah » : mot absent du dictionnaire ; « al-mumtahinah » : mot absent du dictionnaire
+- note 2 (p. 549) : « Hâtib » : mot absent du dictionnaire ; « Abî » : mot absent du dictionnaire ; « Balta‘ah » : mot absent du dictionnaire ; « Muhäjirin » : mot absent du dictionnaire ; « qurayshite, » : mot absent du dictionnaire
+- note 3 (p. 549) : « (9/113-114). » : chiffre collé à des lettres
+- note 1 (p. 550) : « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 550) : « I| » : mot absent du dictionnaire
+- note 4 (p. 550) : « d’Al-Hudaybiyah » : mot absent du dictionnaire
+- note 1 (p. 551) : « [Baghawi] » : mot absent du dictionnaire
+- note 4 (p. 551) : « as-saff(Le » : mot absent du dictionnaire
+- note 5 (p. 551) : « ‘Abbäâs, » : mot absent du dictionnaire ; autre lecture : « cAbbäs, »
+- note 6 (p. 551) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 1 (p. 552) : « dénégateurs » : mot absent du dictionnaire
+- note 3 (p. 552) : « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Satdi] »
+- note 5 (p. 552) : « hawôrf) » : mot absent du dictionnaire ; autre lecture : « hawôri) » ; « hawar) » : mot absent du dictionnaire ; « hawäârf), » : mot absent du dictionnaire ; « Az-Zubayr.» » : mot absent du dictionnaire ; « [Bukhäâri, » : mot absent du dictionnaire ; autre lecture : « [Bukhäri, » ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkänï] »
+- note 1 (p. 553) : « al-jumutah » : mot absent du dictionnaire ; autre lecture : « al-jumu‘ah »
+- note 2 (p. 553) : « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 3 (p. 553) : « [Sa‘di] » : mot absent du dictionnaire
+- note 6 (p. 553) : « [Sa‘di] » : mot absent du dictionnaire
+- note 7 (p. 553) : « || » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 1 (p. 554) : « jumu‘ah) » : mot absent du dictionnaire ; « (43J, » : chiffre collé à des lettres ; « al-jam‘). » : mot absent du dictionnaire ; autre lecture : « al-jam). »
+- note 2 (p. 554) : « ‘Uthmän » : mot absent du dictionnaire ; « ‘Affäân, » : mot absent du dictionnaire ; autre lecture : « cAffän, »
+- note 4 (p. 554) : « [Baghawi] » : mot absent du dictionnaire
+- note 5 (p. 554) : « al-munäfiqün » : mot absent du dictionnaire
+- note 6 (p. 554) : « [Shawkäni] » : mot absent du dictionnaire ; autre lecture : « [Shawkaäni] »
+- note 7 (p. 554) : « [Tabari] » : mot absent du dictionnaire
+- note 8 (p. 554) : « Al-Qayyim] » : mot absent du dictionnaire
+- note 1 (p. 555) : « Salül, » : mot absent du dictionnaire ; « Arqam » : mot absent du dictionnaire ; « ‘Umar » : mot absent du dictionnaire ; « Taymiyyah] » : mot absent du dictionnaire
+- note 2 (p. 555) : « AI-Qayyim] » : mot absent du dictionnaire
+- note 1 (p. 556) : « (é, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « ghabana) » : mot absent du dictionnaire ; « at-taghäbun » : mot absent du dictionnaire
+- note 2 (p. 556) : « [Qurtubi] » : mot absent du dictionnaire
+- note 3 (p. 556) : « AI-Jawzîi] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzî] »
+- note 5 (p. 556) : « Al-jawzi] » : mot absent du dictionnaire ; autre lecture : « Al-jawzi]} »
+- note 2 (p. 557) : « [Qurtubî] » : mot absent du dictionnaire
+- note 3 (p. 557) : « Az-Zuhri » : mot absent du dictionnaire ; « AI-Qayyim] » : mot absent du dictionnaire ; « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäâs » ; « AI-Qâdf » : mot absent du dictionnaire ; autre lecture : « AI-Qâdi » ; « Abû » : mot absent du dictionnaire ; « Al-‘Arabf » : mot absent du dictionnaire ; autre lecture : « Al-Arabi » ; « [Qurtubi] » : mot absent du dictionnaire ; « [Sa‘dîi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] » ; « [Sa‘dî] » : mot absent du dictionnaire ; « [‘Uthaymînl] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] » ; « l’aumûne, » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dîi] » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 558) : « at-talâq » : mot absent du dictionnaire
+- note 2 (p. 558) : « Mas‘d » : mot absent du dictionnaire ; « (3izl, » : chiffre collé à des lettres ; « al-‘iddah) » : mot absent du dictionnaire ; « Cebii, » : mot absent du dictionnaire ; autre lecture : « (abi, » ; « at-tuhr), » : mot absent du dictionnaire ; « coît. » : mot absent du dictionnaire
+- note 3 (p. 558) : « al-‘iddah » : mot absent du dictionnaire ; « al-‘adad » : mot absent du dictionnaire
+- note 2 (p. 559) : « [Shangiti] » : mot absent du dictionnaire
+- note 3 (p. 559) : « [Tabari] » : mot absent du dictionnaire
+- note 6 (p. 559) : « ‘Abbäs » : mot absent du dictionnaire ; « Taymiyyah] » : mot absent du dictionnaire ; autre lecture : « Taymiyyah)} »
+- note 7 (p. 559) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 560) : « at-tahrîm » : mot absent du dictionnaire
+- note 2 (p. 560) : « Mâriyah » : mot absent du dictionnaire ; « ‘ÂÀ'ishah; » : mot absent du dictionnaire ; autre lecture : « À'ishah: » ; « ‘À'ishah » : mot absent du dictionnaire ; « d'accordavec » : mot absent du dictionnaire ; « mielchez » : mot absent du dictionnaire ; « [Shawkäniî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 3 (p. 560) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 1 (p. 561) : « at-tawbah » : mot absent du dictionnaire ; « an-nasûh) » : mot absent du dictionnaire ; autre lecture : « an-nasüh) »
+- note 3 (p. 561) : « al-hadid, » : mot absent du dictionnaire ; autre lecture : « al-hadïd, »
+- note 4 (p. 561) : « [Sa‘di] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] » ; « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 561) : « Qatâdah » : mot absent du dictionnaire
+- note 9 (p. 561) : « [Sa‘di] » : mot absent du dictionnaire
+- note 10 (p. 561) : « ‘À'ishah » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 1 (p. 562) : « al-mulk » : mot absent du dictionnaire
+- note 4 (p. 562) : « [Qurtubi]l » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 5 (p. 562) : « [Sa‘di] » : mot absent du dictionnaire
+- note 7 (p. 562) : « entraine » : mot absent du dictionnaire ; « haïit » : mot absent du dictionnaire ; autre lecture : « hait » ; « Al-Qayyim] » : mot absent du dictionnaire
+- note 8 (p. 562) : « [Shawkänî] » : mot absent du dictionnaire
+- note 1 (p. 563) : « || » : mot absent du dictionnaire ; « AI-Qayyim] » : mot absent du dictionnaire
+- note 3 (p. 563) : « ff) » : mot absent du dictionnaire ; « Taymiyyah] » : mot absent du dictionnaire
+- note 4 (p. 563) : « [Sa‘di] » : mot absent du dictionnaire
+- note 5 (p. 563) : « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 2 (p. 564) : « al-qalam » : mot absent du dictionnaire
+- note 4 (p. 564) : « À'ishah » : mot absent du dictionnaire
+- note 5 (p. 564) : « (:;%à3, » : chiffre collé à des lettres ; « maftün) » : mot absent du dictionnaire ; « s' » : lettre isolée
+- note 6 (p. 564) : « Il'est » : mot absent du dictionnaire ; autre lecture : « l'est » ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 7 (p. 564) : « ‘utull) » : mot absent du dictionnaire ; « zanîm) » : mot absent du dictionnaire ; « (äé;, » : mot absent du dictionnaire ; « zanamah) » : mot absent du dictionnaire ; « zanîm) » : mot absent du dictionnaire ; « d’AI-Walid » : deux lectures différentes : « d’AI-Walid » / « d'AI-Walïd » ; « Al-Mughfîrah » : mot absent du dictionnaire ; autre lecture : « AI-Mughirah » ; « qurayshite.] » : mot absent du dictionnaire
+- note 1 (p. 565) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 565) : « (Baghawi] » : mot absent du dictionnaire
+- note 3 (p. 565) : « dos » : mots collés séparés (trois mots ou plus) : à vérifier ; « ‘Abbâs » : mot absent du dictionnaire ; autre lecture : « cAbbäs » ; « ‘Abbäs. » : mot absent du dictionnaire ; autre lecture : « CAbDDäs. » ; « [Shawkänfî] » : mot absent du dictionnaire ; autre lecture : « [Shawkänî] »
+- note 1 (p. 566) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 566) : « ‘Abbâs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, »
+- note 3 (p. 566) : « al-hâqqah » : mot absent du dictionnaire
+- note 4 (p. 566) : « al-hâqqah) » : mot absent du dictionnaire ; autre lecture : « al-häqqah) »
+- note 5 (p. 566) : « al-qôriah) » : mot absent du dictionnaire ; autre lecture : « al-qûri‘ah) »
+- note 1 (p. 567) : « (4f3 » : chiffre collé à des lettres ; « qibalahu) » : mot absent du dictionnaire
+- note 2 (p. 567) : « ls » : mot absent du dictionnaire
+- note 5 (p. 567) : « (äxsi » : mot absent du dictionnaire ; autre lecture : « CEX)_ » ; « al-wâqi‘ah) » : mot absent du dictionnaire
+- note 6 (p. 567) : « [Qurtubi] » : mot absent du dictionnaire
+- note 9 (p. 567) : « [Baghawi] » : mot absent du dictionnaire
+- note 10 (p. 567) : « [Sa‘dî] » : mot absent du dictionnaire ; « hamfm) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 1 (p. 568) : « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 568) : « [Baghawi] » : mot absent du dictionnaire
+- note 4 (p. 568) : « [Tabari] » : mot absent du dictionnaire
+- note 5 (p. 568) : « al-ma‘rij » : mot absent du dictionnaire ; autre lecture : « al-ma‘ôri} »
+- note 6 (p. 568) : « ‘Abbäâs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, » ; « d'An-Nadr » : mot absent du dictionnaire ; « Al-Härith » : mot absent du dictionnaire
+- note 7 (p. 568) : « ‘Abbäs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, » ; « tel, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-maärij) » : mot absent du dictionnaire ; autre lecture : « al-ma‘ûri|) » ; « Mujähid, » : mot absent du dictionnaire
+- note 8 (p. 568) : « rûh) » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier
+- note 10 (p. 568) : « [Qurtubi] » : mot absent du dictionnaire
+- note 12 (p. 568) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 569) : « halü‘) » : mot absent du dictionnaire ; autre lecture : « halü°) »
+- note 3 (p. 569) : « note(51/19). » : chiffre collé à des lettres
+- note 5 (p. 569) : « al-mu’minûn » : mot absent du dictionnaire ; autre lecture : « al-mu’minün »
+- note 8 (p. 569) : « (Baghawi] » : mot absent du dictionnaire
+- note 9 (p. 569) : « »IIs » : mot absent du dictionnaire ; autre lecture : « »IIS » ; « [Qurtubf] » : mot absent du dictionnaire
+- note 10 (p. 569) : « [Shawkäniî] » : mot absent du dictionnaire ; autre lecture : « [Shawkani] »
+- note 2 (p. 570) : « (sal, » : mot absent du dictionnaire ; autre lecture : « (Dsl, » ; « al-khawd) » : mot absent du dictionnaire ; « cecis’oppose » : mot absent du dictionnaire ; autre lecture : « cecisoppose » ; « AI-Qayyim] » : mot absent du dictionnaire
+- note 3 (p. 570) : « nûh » : mot absent du dictionnaire ; autre lecture : « nüh »
+- note 4 (p. 570) : « Taymiyyah] » : mot absent du dictionnaire
+- note 5 (p. 570) : « || » : mot absent du dictionnaire
+- note 1 (p. 571) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 2 (p. 571) : « sirâj) » : mot absent du dictionnaire ; « (,,i, » : lettre isolée ; « nûr) » : mot absent du dictionnaire ; « [Sacdî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] »
+- note 4 (p. 571) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 5 (p. 571) : « ls » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 6 (p. 571) : « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 572) : « (L4.42, » : chiffre collé à des lettres ; « saffhunâ) » : mot absent du dictionnaire
+- note 3 (p. 572) : « shatat) » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 5 (p. 572) : « rahaq) » : mot absent du dictionnaire
+- note 8 (p. 572) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « Abbas »
+- note 1 (p. 573) : « [Qurtubi] » : mot absent du dictionnaire
+- note 2 (p. 573) : « [Tabarî] » : mot absent du dictionnaire
+- note 3 (p. 573) : « [Qurtubi] » : mot absent du dictionnaire
+- note 7 (p. 573) : « [Qurtubi] » : mot absent du dictionnaire
+- note 8 (p. 573) : « Sad » : mot absent du dictionnaire ; autre lecture : « Sa‘ïd » ; « encore » : deux lectures différentes : « encore » / « encore:<« » ; « qu’[Allah » : mot absent du dictionnaire
+- note 1 (p. 574) : « al-muzzammil » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 4 (p. 574) : « wat’an) » : mot absent du dictionnaire ; « (lbs, » : mot absent du dictionnaire ; autre lecture : « (Es, » ; « wit’an) » : mot absent du dictionnaire
+- note 6 (p. 574) : « (JSy1, » : chiffre collé à des lettres ; « al-wakfl) » : mot absent du dictionnaire ; autre lecture : « al-wakil) » ; « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 2 (p. 575) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sacdi] »
+- note 5 (p. 575) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] » ; « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « ['Uthaymin] »
+- note 7 (p. 575) : « al-muddatthir » : mot absent du dictionnaire ; « mêmes » : deux lectures différentes : « mêmes » / « lesmêmes »
+- note 8 (p. 575) : « al-‘alaq » : mot absent du dictionnaire
+- note 9 (p. 575) : « »1l » : chiffre collé à des lettres
+- note 10 (p. 575) : « rujz) » : mot absent du dictionnaire ; « désigne » : mots collés séparés (trois mots ou plus) : à vérifier ; « [Baghawî] » : mot absent du dictionnaire ; autre lecture : « [Baghawi] »
+- note 1 (p. 576) : « | » : lettre isolée ; « d’AI-Walîid » : mot absent du dictionnaire ; autre lecture : « d'AI-Walid » ; « Al-Mughîrah » : mot absent du dictionnaire ; « [Shawkäânî] » : mot absent du dictionnaire ; autre lecture : « {[Shawkani)] »
+- note 2 (p. 576) : « saqgara) » : mot absent du dictionnaire ; autre lecture : « saqara) » ; « [Qurtubî] » : mot absent du dictionnaire ; autre lecture : « [Qurtubi] »
+- note 4 (p. 576) : « qu’ll » : mot absent du dictionnaire ; autre lecture : « qu'il » ; « (Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 576) : « estotage » : mot absent du dictionnaire ; « [Baghawi] » : mot absent du dictionnaire
+- note 7 (p. 576) : « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 577) : « al-qiyämah » : mot absent du dictionnaire ; autre lecture : « al-qiyâmah »
+- note 4 (p. 577) : « Al-Basrîi » : mot absent du dictionnaire ; autre lecture : « Al-Basri » ; « «| » : lettre isolée
+- note 7 (p. 577) : « le » : mots collés séparés (trois mots ou plus) : à vérifier ; « [danscette » : mot absent du dictionnaire
+- note 1 (p. 578) : « (A1-Bukhäârî, » : chiffre collé à des lettres
+- note 2 (p. 578) : « rugyah » : mot absent du dictionnaire ; « [Sa‘dï] » : mot absent du dictionnaire ; autre lecture : « [Sa‘di] » ; « ya-t-ilun » : mot absent du dictionnaire ; « Quiélèvera » : mot absent du dictionnaire
+- note 3 (p. 578) : « (3L., » : chiffre collé à des lettres ; « sâq) » : mot absent du dictionnaire ; « [Shawkänî] » : mot absent du dictionnaire
+- note 4 (p. 578) : « Abû » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 578) : « SahfhAbü » : mot absent du dictionnaire ; « Dâwud » : mot absent du dictionnaire ; autre lecture : « Däwud »
+- note 7 (p. 578) : « al-insân » : mot absent du dictionnaire
+- note 4 (p. 579) : « ‘abûs) » : mot absent du dictionnaire ; « gamtarir) » : mot absent du dictionnaire
+- note 5 (p. 579) : « Mujähid » : mot absent du dictionnaire
+- note 6 (p. 579) : « lIne » : deux lectures différentes : « lIne » / « IIne » ; « Abbâs » : mot absent du dictionnaire ; autre lecture : « “Abbäs »
+- note 7 (p. 579) : « fraicheur » : mot absent du dictionnaire
+- note 8 (p. 579) : « salsabfl) » : mot absent du dictionnaire ; « || » : mot absent du dictionnaire ; « salisa) » : mot absent du dictionnaire ; « Salsabîl » : mot absent du dictionnaire ; « [Qurtubi] » : mot absent du dictionnaire
+- note 12 (p. 579) : « protègera » : mot absent du dictionnaire
+- note 1 (p. 580) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 3 (p. 580) : « al-mursalât » : mot absent du dictionnaire
+- note 5 (p. 580) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkani] »
+- note 6 (p. 580) : « [Sad] » : mot absent du dictionnaire ; autre lecture : « [Sadi] »
+- note 1 (p. 581) : « As-Shabî » : mot absent du dictionnaire ; autre lecture : « As-Sha‘bi »
+- note 2 (p. 581) : « qasr) » : mot absent du dictionnaire ; « (,ä2, » : chiffre collé à des lettres ; « sufr) » : mot absent du dictionnaire ; « (5:42, » : chiffre collé à des lettres ; « sufrah). » : mot absent du dictionnaire ; « [Tabarî] » : mot absent du dictionnaire
+- note 1 (p. 582) : « an-naba' » : mot absent du dictionnaire
+- note 3 (p. 582) : « kallä). » : mot absent du dictionnaire
+- note 9 (p. 582) : « fraicheur » : mot absent du dictionnaire
+- note 1 (p. 583) : « ‘Abbäâs, » : mot absent du dictionnaire ; autre lecture : « “Abbäs, » ; « mafz) » : mot absent du dictionnaire ; autre lecture : « mafàz) »
+- note 4 (p. 583) : « ar-rûh): » : mot absent du dictionnaire
+- note 6 (p. 583) : « »1Ils » : chiffre collé à des lettres
+- note 7 (p. 583) : « an-nâzi‘at » : mot absent du dictionnaire
+- note 2 (p. 584) : « [Qurtubîl » : mot absent du dictionnaire
+- note 3 (p. 584) : « || » : mot absent du dictionnaire
+- note 5 (p. 584) : « (&b, » : mot absent du dictionnaire ; « tamma)] » : mot absent du dictionnaire
+- note 6 (p. 584) : « ‘Abbäs, » : mot absent du dictionnaire ; « (&2e, » : chiffre collé à des lettres ; « ‘ashiyyah) » : mot absent du dictionnaire ; « duhô) » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire
+- note 1 (p. 585) : « ‘a » : mots collés séparés (trois mots ou plus) : à vérifier
+- note 2 (p. 585) : « Umm » : mot absent du dictionnaire ; « Maktüm, » : mot absent du dictionnaire ; « Umm » : mot absent du dictionnaire ; « Maktüm » : mot absent du dictionnaire ; « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 5 (p. 585) : « Mujähid » : mot absent du dictionnaire ; « maisAllah » : mot absent du dictionnaire
+- note 1 (p. 586) : « at-takwir » : mot absent du dictionnaire ; « takwfr) » : mot absent du dictionnaire ; autre lecture : « takwir) »
+- note 2 (p. 586) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 4 (p. 586) : « [Baghawi] » : mot absent du dictionnaire
+- note 5 (p. 586) : « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 586) : « Ja » : mot absent du dictionnaire ; « ‘as‘asa) » : mot absent du dictionnaire
+- note 9 (p. 586) : « danfn). » : mot absent du dictionnaire ; « (b, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « dhanfn) » : mot absent du dictionnaire ; « Qatädah » : mot absent du dictionnaire
+- note 1 (p. 587) : « al-infitär » : mot absent du dictionnaire ; autre lecture : « al-infitàr »
+- note 2 (p. 587) : « (Shawkânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] »
+- note 3 (p. 587) : « [Qurtubi] » : mot absent du dictionnaire ; autre lecture : « [Qurtubî] »
+- note 4 (p. 587) : « || » : mot absent du dictionnaire
+- note 6 (p. 587) : « Qatädah » : mot absent du dictionnaire ; « jà » : mot absent du dictionnaire
+- note 7 (p. 587) : « al-mutaffiffn » : mot absent du dictionnaire
+- note 1 (p. 588) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 2 (p. 588) : « (xxl, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « as-sijjin) » : mot absent du dictionnaire ; autre lecture : « as-SijJin) » ; « as-sajn) » : mot absent du dictionnaire
+- note 6 (p. 588) : « cilliyyün) » : mot absent du dictionnaire ; autre lecture : « illiyyün) » ; « (ste, » : mot absent du dictionnaire ; « ‘uluww) » : mot absent du dictionnaire
+- note 7 (p. 588) : « rahfq) » : mot absent du dictionnaire ; « I! » : lettre isolée
+- note 8 (p. 588) : « tasnfm) » : mot absent du dictionnaire ; autre lecture : « tasnim) » ; « sannama) » : mot absent du dictionnaire
+- note 9 (p. 588) : « Il'est » : mot absent du dictionnaire ; autre lecture : « l'est » ; « fâkihîn) » : mot absent du dictionnaire
+- note 1 (p. 589) : « al-inshqäq » : mot absent du dictionnaire
+- note 4 (p. 589) : « [Uthaymin] » : mot absent du dictionnaire
+- note 5 (p. 589) : « [Shawkänî] » : mot absent du dictionnaire ; autre lecture : « [Shawkäni] »
+- note 6 (p. 589) : « tarkabanna) » : mot absent du dictionnaire
+- note 7 (p. 589) : « Il'est » : mot absent du dictionnaire
+- note 1 (p. 590) : « al-burûj » : mot absent du dictionnaire
+- note 2 (p. 590) : « (24Li, » : chiffre collé à des lettres ; « shôhid) » : mot absent du dictionnaire ; « [Sa‘di] » : mot absent du dictionnaire
+- note 4 (p. 590) : « [Shawkäânî] » : mot absent du dictionnaire ; autre lecture : « [Shawkaänîi] »
+- note 5 (p. 590) : « [Sa‘dî] » : mot absent du dictionnaire
+- note 6 (p. 590) : « (LL, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-majfdu) » : mot absent du dictionnaire ; « (ati, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-majfdi) » : mot absent du dictionnaire
+- note 7 (p. 590) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 8 (p. 590) : « [Sa‘di] » : mot absent du dictionnaire
+- note 1 (p. 591) : « at-târiq » : mot absent du dictionnaire ; « [Sa‘dî] » : mot absent du dictionnaire ; « térig) » : mot absent du dictionnaire ; « (Gb, » : mot absent du dictionnaire ; autre lecture : « (65, » ; « taraqa) » : mot absent du dictionnaire
+- note 2 (p. 591) : « thaqaba)] » : mot absent du dictionnaire
+- note 3 (p. 591) : « Al-Jawzî] » : mot absent du dictionnaire ; autre lecture : « Al-Jawzi) »
+- note 5 (p. 591) : « [‘Uthaymîn] » : mot absent du dictionnaire ; autre lecture : « [Uthaymin] »
+- note 6 (p. 591) : « permet » : deux lectures différentes : « permet » / « perme »
+- note 7 (p. 591) : « [Tabari] » : mot absent du dictionnaire
+- note 8 (p. 591) : « al-a‘lä » : mot absent du dictionnaire ; autre lecture : « al-alà »
+- note 9 (p. 591) : « [(Tabari] » : mot absent du dictionnaire
+- note 1 (p. 592) : « al-ghâshiyah » : mot absent du dictionnaire
+- note 2 (p. 592) : « Qatädah » : mot absent du dictionnaire
+- note 3 (p. 592) : « darf‘). » : mot absent du dictionnaire ; autre lecture : « darf:). » ; « Zaqqüm, » : mot absent du dictionnaire
+- note 5 (p. 592) : « [Tabarî] » : mot absent du dictionnaire ; autre lecture : « [Tabari] »
+- note 1 (p. 593) : « al-fajr » : mot absent du dictionnaire
+- note 2 (p. 593) : « Dhô-l-hijjah. » : mot absent du dictionnaire ; autre lecture : « Dhü-t-hijjah. »
+- note 3 (p. 593) : « ‘Arafah » : mot absent du dictionnaire ; « (9° » : chiffre collé à des lettres
+- note 4 (p. 593) : « hijr, » : mot absent du dictionnaire
+- note 5 (p. 593) : « (s53i, » : chiffre collé à des lettres ; « awtâd) » : mot absent du dictionnaire
+- note 6 (p. 593) : « [Tabari] » : mot absent du dictionnaire
+- note 8 (p. 593) : « lerichedoit » : mot absent du dictionnaire
+- note 2 (p. 594) : « [Uthaymin] » : mot absent du dictionnaire
+- note 4 (p. 594) : « a/-balad » : mot absent du dictionnaire ; autre lecture : « al-balad »
+- note 6 (p. 594) : « hill) » : mot absent du dictionnaire ; « turésides, » : mot absent du dictionnaire ; « Al-Jawzî] » : mot absent du dictionnaire
+- note 7 (p. 594) : « kabad). » : mot absent du dictionnaire
+- note 8 (p. 594) : « ihlâk) » : mot absent du dictionnaire ; « [Sa‘dîi] » : mot absent du dictionnaire ; autre lecture : « [Sa‘dî] »
+- note 9 (p. 594) : « (&äu)l, » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « al-‘agabah) » : mot absent du dictionnaire ; autre lecture : « al-‘aqabah) »
+- note 1 (p. 595) : « as-shams » : mot absent du dictionnaire
+- note 2 (p. 595) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 4 (p. 595) : « || » : mot absent du dictionnaire
+- note 6 (p. 595) : « ‘Abbäs » : mot absent du dictionnaire ; autre lecture : « cAbbäs »
+- note 7 (p. 595) : « al-layl » : mot absent du dictionnaire
+- note 4 (p. 596) : « [Uthaymin]. » : mot absent du dictionnaire
+- note 5 (p. 596) : « Ansars. » : mot absent du dictionnaire ; « Al-Farrâ’ » : mot absent du dictionnaire ; autre lecture : « Al-Farrà’ »
+- note 7 (p. 596) : « Sahfh » : mot absent du dictionnaire ; « At-Targhib » : mot absent du dictionnaire
+- note 8 (p. 596) : « |! » : lettre isolée ; « [Tabari] » : mot absent du dictionnaire
+- note 2 (p. 597) : « [Sa‘dfi] » : mot absent du dictionnaire
+- note 4 (p. 597) : « Shäm » : mot absent du dictionnaire
+- note 7 (p. 597) : « (&, » : lettre isolée ; « lisen » : mot absent du dictionnaire
+- note 9 (p. 597) : « Abû » : mot absent du dictionnaire
+- note 2 (p. 598) : « al-qadr) » : mot absent du dictionnaire
+- note 4 (p. 598) : « [Baghawi] » : mot absent du dictionnaire
+- note 1 (p. 599) : « ‘adn) » : mot absent du dictionnaire ; « [bn » : mot absent du dictionnaire ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 4 (p. 599) : « AI-Bukhäârî » : mot absent du dictionnaire ; autre lecture : « Al-Bukhäri » ; « ‘À’ishah! » : mot absent du dictionnaire ; « Prendsgarde » : mot absent du dictionnaire ; « Sahfh » : point souscrit (ḥ ṭ ṣ ḍ ẓ) à vérifier ; « At-Targhib » : mot absent du dictionnaire
+- note 5 (p. 599) : « (SL5i, » : chiffre collé à des lettres ; « al-‘âdiyât) » : mot absent du dictionnaire ; autre lecture : « al-‘ädiyât) » ; « al-‘adwu) » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 3 (p. 600) : « (&e » : mot absent du dictionnaire ; autre lecture : « (de » ; « Ki, » : mot absent du dictionnaire ; autre lecture : « I, » ; « al-qéri‘ah) » : mot absent du dictionnaire ; « (& » : lettre isolée ; « qara‘a, » : mot absent du dictionnaire
+- note 4 (p. 600) : « faräsh) » : mot absent du dictionnaire ; autre lecture : « faräâsh) » ; « [Baghawi] » : mot absent du dictionnaire
+- note 5 (p. 600) : « [Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 600) : « (&slyl, » : mot absent du dictionnaire ; autre lecture : « (Golyl, » ; « al-hâwiyah) » : mot absent du dictionnaire ; « [Tabari] » : mot absent du dictionnaire
+- note 7 (p. 600) : « at-takâthur) » : mot absent du dictionnaire
+- note 8 (p. 600) : « [Sa‘di] » : mot absent du dictionnaire
+- note 10 (p. 600) : « fraiche: » : mot absent du dictionnaire
+- note 1 (p. 601) : « Al-Jawzi/Uthaymin] » : mot absent du dictionnaire
+- note 2 (p. 601) : « (3:42, » : chiffre collé à des lettres ; « humazah) » : mot absent du dictionnaire ; « (5::j, » : chiffre collé à des lettres ; « lumazah) » : mot absent du dictionnaire
+- note 3 (p. 601) : « [‘Uthaymin] » : mot absent du dictionnaire
+- note 4 (p. 601) : « (äbi, » : mot absent du dictionnaire ; autre lecture : « (äsi,Ji, » ; « al-hutamah) » : mot absent du dictionnaire ; « (6bz, » : chiffre collé à des lettres ; « hatama) » : mot absent du dictionnaire
+- note 6 (p. 601) : « Abraha, » : mot absent du dictionnaire ; « qurayshite » : mot absent du dictionnaire ; « Abraha » : mot absent du dictionnaire
+- note 1 (p. 602) : « Ka‘ba]. » : mot absent du dictionnaire ; « Shâm » : mot absent du dictionnaire
+- note 3 (p. 602) : « Ikrimah » : mot absent du dictionnaire ; autre lecture : « krimah » ; « al-mâ‘ün) » : mot absent du dictionnaire
+- note 4 (p. 602) : « al-kawthar) » : mot absent du dictionnaire
+- note 5 (p. 602) : « 1l » : chiffre collé à des lettres
+- note 4 (p. 603) : « d’Abû » : mot absent du dictionnaire ; « [Baghawî] » : mot absent du dictionnaire ; « d’Abû » : mot absent du dictionnaire ; « Abû » : mot absent du dictionnaire
+- note 5 (p. 603) : « Il'existe » : mot absent du dictionnaire ; autre lecture : « Ilexiste » ; « 3)elle » : chiffre collé à des lettres ; « Al-Jawzi] » : mot absent du dictionnaire
+- note 6 (p. 603) : « masad) » : mot absent du dictionnaire
+- note 1 (p. 604) : « (al-ikhlâs, » : mot absent du dictionnaire ; autre lecture : « (al-ikhläs, »
+- note 2 (p. 604) : « [Sa‘dî] » : mot absent du dictionnaire ; autre lecture : « [Sacdi] »
+- note 3 (p. 604) : « As-Samad) » : mot absent du dictionnaire
+- note 4 (p. 604) : « [Shawkänî] » : mot absent du dictionnaire
+- note 5 (p. 604) : « [(Qurtubi] » : mot absent du dictionnaire
+- note 6 (p. 604) : « [‘Uthaymîn] » : mot absent du dictionnaire
+- note 7 (p. 604) : « [Shawkänî] » : mot absent du dictionnaire
+- note 8 (p. 604) : « ‘Abbäâs » : mot absent du dictionnaire ; « «llest » : mot absent du dictionnaire

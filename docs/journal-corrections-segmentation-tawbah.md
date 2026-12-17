@@ -1,0 +1,2645 @@
+# Journal des corrections mécaniques de segmentation (Tawbah)
+
+Quatre opérations, toutes mécaniques et sans effet sur le sens, produites par `scripts/extraire-tawbah.mjs` :
+
+1. **Mots collés** : la lecture a parfois collé deux ou trois mots (« plutôtentrer »). Le mot est séparé seulement s'il n'existe pas dans le dictionnaire français ET se décompose en mots du dictionnaire (1939 cas).
+2. **Apostrophes** (218 cas) : l'apostrophe de « d’Iblîs » a parfois été lue comme un renvoi de note « 1 », hors de la suite des numéros de la page ; elle est restituée entre les deux mots.
+3. **Mots coupés en fin de ligne** (« musul- / mans ») : recollés seulement si le mot obtenu est dans le dictionnaire ; sinon le trait d'union est conservé (472 recollages).
+
+## Mots séparés
+
+- note 2:1 (p. 2) : « Coranest » → « Coran est »
+- note 6:7 (p. 6) : « ilétait » → « il était »
+- note 6:7 (p. 6) : « ilest » → « il est »
+- note 8:5 (p. 8) : « s'entretuer. » → « s' entre tuer »
+- note 8:5 (p. 8) : « s'entretuer » → « s' entre tuer »
+- note 10:2 (p. 10) : « Lesjuifs » → « Les juifs »
+- note 10:10 (p. 10) : « Nitropjeune » → « Ni trop je une »
+- note 12:2 (p. 12) : « dit:«lls » → « dit: «lls »
+- note 13:9 (p. 13) : « ilssont » → « ils sont »
+- note 16:4 (p. 16) : « Ôvousqui » → « Ô vous qui »
+- note 17:6 (p. 17) : « hadith:«Le » → « hadith: «Le »
+- note 17:6 (p. 17) : « enraison » → « en raison »
+- note 17:12 (p. 17) : « Allahson » → « Allah son »
+- note 23:4 (p. 23) : « encoreles » → « encore les »
+- note 23:6 (p. 23) : « carpour » → « car pour »
+- note 23:6 (p. 23) : « luitout » → « lui tout »
+- note 28:3 (p. 28) : « jusqu'a » → « jusqu' a »
+- note 30:7 (p. 30) : « dit:«Allah » → « dit: «Allah »
+- note 30:10 (p. 30) : « dixjours » → « dix jours »
+- note 31:4 (p. 31) : « dit:«Les » → « dit: «Les »
+- note 32:8 (p. 32) : « Ilest » → « Il est »
+- note 38:2 (p. 38) : « mortplus » → « mort plus »
+- note 40:1 (p. 40) : « qu'unroine » → « qu' un roi ne »
+- note 40:6 (p. 40) : « dit:«1l » → « dit: «1l »
+- note 42:4 (p. 42) : « dit:«Louange » → « dit: «Louange »
+- note 44:10 (p. 44) : « dit:«ll » → « dit: «ll »
+- note 45:8 (p. 45) : « Ilest » → « Il est »
+- note 47:2 (p. 47) : « cequi » → « ce qui »
+- note 48:7 (p. 48) : « cetordreest » → « cet ordre est »
+- note 48:7 (p. 48) : « Allahmaisne » → « Allah mais ne »
+- note 48:7 (p. 48) : « sontpas » → « sont pas »
+- note 49:1 (p. 49) : « maispas » → « mais pas »
+- note 49:4 (p. 49) : « parmiles » → « parmi les »
+- note 52:4 (p. 52) : « jusqu'a » → « jusqu' a »
+- note 53:10 (p. 53) : « sonforintérieur » → « son for intérieur »
+- note 55:2 (p. 55) : « dit:«Sois! » → « dit: «Sois! »
+- note 56:2 (p. 56) : « veutest, » → « veut est »
+- note 57:6 (p. 57) : « {dela » → « de la »
+- note 63:4 (p. 63) : « dit:«1l » → « dit: «1l »
+- note 64:5 (p. 64) : « ilsne » → « ils ne »
+- note 67:4 (p. 67) : « tortfait » → « tort fait »
+- note 72:7 (p. 72) : « :«Lesâmes » → « Les âmes »
+- note 72:9 (p. 72) : « avecles » → « avec les »
+- note 73:2 (p. 73) : « cecin’est » → « ceci n’ est »
+- note 73:6 (p. 73) : « pasla » → « pas la »
+- note 74:1 (p. 74) : « dirent:«Ô » → « dirent: «Ô »
+- note 75:2 (p. 75) : « dit:«Le » → « dit: «Le »
+- note 76:8 (p. 76) : « dirent:«1l » → « dirent: «1l »
+- note 76:8 (p. 76) : « hommedes » → « homme des »
+- note 76:8 (p. 76) : « ensonprophète » → « en son prophète »
+- note 80:8 (p. 80) : « quiest » → « qui est »
+- note 81:3 (p. 81) : « parentéinterdit. » → « parenté interdit »
+- note 82:4 (p. 82) : « qu'ilest » → « qu' il est »
+- note 83:2 (p. 83) : « aétécrééfaible » → « a été créé faible »
+- note 83:5 (p. 83) : « dit:«Le » → « dit: «Le »
+- note 83:7 (p. 83) : « feronsentrer » → « ferons entrer »
+- note 84:4 (p. 84) : « carvousles » → « car vous les »
+- note 84:4 (p. 84) : « etvous » → « et vous »
+- note 84:7 (p. 84) : « Leurintention » → « Leur intention »
+- note 85:3 (p. 85) : « elleest » → « elle est »
+- note 90:7 (p. 90) : « quite » → « qui te »
+- note 91:3 (p. 91) : « explications:«Les » → « explications: «Les »
+- note 93:5 (p. 93) : « dirent:«1ll » → « dirent: «1ll »
+- note 96:6 (p. 96) : « parson » → « par son »
+- note 98:1 (p. 98) : « dit:«Les » → « dit: «Les »
+- note 99:9 (p. 99) : « malheurentre » → « malheur entre »
+- note 101:5 (p. 101) : « latête » → « la tête »
+- note 101:6 (p. 101) : « avecles » → « avec les »
+- note 102:3 (p. 102) : « fauteset » → « fautes et »
+- note 103:5 (p. 103) : « dit:«Le » → « dit: «Le »
+- note 103:5 (p. 103) : « dit:«Le » → « dit: «Le »
+- note 105:3 (p. 105) : « dit:«Sois!»et » → « dit: «Sois!»et »
+- note 107:3 (p. 107) : « dit:«La » → « dit: «La »
+- note 107:7 (p. 107) : « estbonet » → « est bon et »
+- note 110:4 (p. 110) : « Selonles » → « Selon les »
+- note 111:3 (p. 111) : « cariln’est » → « car il n’ est »
+- note 112:2 (p. 112) : « étéfaite » → « été faite »
+- note 112:4 (p. 112) : « nel’apas » → « ne l’ a pas »
+- note 114:3 (p. 114) : « dit:«Enlève » → « dit: «Enlève »
+- note 121:1 (p. 121) : « dit:«1ls » → « dit: «1ls »
+- note 122:5 (p. 122) : « tousles » → « tous les »
+- note 123:2 (p. 123) : « sanspour » → « sans pour »
+- note 124:2 (p. 124) : « dit:«Ce » → « dit: «Ce »
+- note 124:2 (p. 124) : « quiest » → « qui est »
+- note 125:2 (p. 125) : « dit:«Si » → « dit: «Si »
+- note 126:4 (p. 126) : « Ilest » → « Il est »
+- note 131:5 (p. 131) : « etne » → « et ne »
+- note 132:5 (p. 132) : « Situvois » → « Si tu vois »
+- note 142:7 (p. 142) : « leurranget » → « leur rang et »
+- note 149:4 (p. 149) : « estbienfaisant. » → « est bien faisant »
+- note 150:2 (p. 150) : « soleilse » → « soleil se »
+- note 150:3 (p. 150) : « ceuxquiont » → « ceux qui ont »
+- note 156:2 (p. 156) : « sontceux » → « sont ceux »
+- note 156:2 (p. 156) : « etles » → « et les »
+- note 169:1 (p. 169) : « Abü-d-Dardä'dit:«(cà:Ni, » → « Abü-d-Dardä'dit: «(cà:Ni, »
+- note 176:3 (p. 176) : « queles » → « que les »
+- note 187:1 (p. 187) : « yesttrès » → « y est très »
+- note 187:3 (p. 187) : « grandpèlerinage » → « grand pèlerinage »
+- note 191:6 (p. 191) : « etinterditle » → « et interdit le »
+- note 198:2 (p. 198) : « croyantest, » → « croyant est »
+- note 200:4 (p. 200) : « Allahles » → « Allah les »
+- note 201:3 (p. 201) : « carils » → « car ils »
+- note 204:3 (p. 204) : « futrévélé » → « fut révélé »
+- note 209:2 (p. 209) : « dit:«On » → « dit: «On »
+- note 222:3 (p. 222) : « Siune » → « Si une »
+- note 238:1 (p. 238) : « dansle » → « dans le »
+- note 238:1 (p. 238) : « elleétait » → « elle était »
+- note 243:4 (p. 243) : « c’estune » → « c’ est une »
+- note 244:4 (p. 244) : « dit:«1Il » → « dit: «1Il »
+- note 253:2 (p. 253) : « ilsrenient » → « ils renient »
+- note 254:6 (p. 254) : « letermeest » → « le terme est »
+- note 255:2 (p. 255) : « sonfils, » → « son fils »
+- note 266:1 (p. 266) : « Prophèteest » → « Prophète est »
+- note 278:8 (p. 278) : « dit:«1l » → « dit: «1l »
+- note 282:1 (p. 282) : « carelle » → « car elle »
+- note 282:1 (p. 282) : « commeelleestnommée » → « comme elle est nommée »
+- note 282:2 (p. 282) : « dela » → « de la »
+- note 282:2 (p. 282) : « quecelle » → « que celle »
+- note 282:4 (p. 282) : « serviteurtoutce » → « serviteur tout ce »
+- note 282:4 (p. 282) : « ilestquestion » → « il est question »
+- note 282:4 (p. 282) : « Selonles » → « Selon les »
+- note 282:4 (p. 282) : « ilest » → « il est »
+- note 284:3 (p. 284) : « »quiest » → « qui est »
+- note 285:6 (p. 285) : « quiest » → « qui est »
+- note 290:3 (p. 290) : « lanuit » → « la nuit »
+- note 293:2 (p. 293) : « sontrestés » → « sont restés »
+- note 298:7 (p. 298) : « Ilest » → « Il est »
+- note 298:8 (p. 298) : « disparait, » → « dis par ait »
+- note 299:5 (p. 299) : « dit:«Les » → « dit: «Les »
+- note 304:3 (p. 304) : « œuvreest » → « œuvre est »
+- note 309:6 (p. 309) : « autresobligations, » → « autres obligations »
+- note 309:10 (p. 309) : « quit’empêche » → « qui t’ empêche »
+- note 311:5 (p. 311) : « Cetengagementest » → « Cet engagement est »
+- note 317:5 (p. 317) : « dit:«(La:Wi, » → « dit: «(La:Wi, »
+- note 322:6 (p. 322) : « Nousvous » → « Nous vous »
+- note 327:5 (p. 327) : « surcroit, » → « sur croit »
+- note 328:5 (p. 328) : « dit:«ll » → « dit: «ll »
+- note 332:3 (p. 332) : « hommeset » → « hommes et »
+- note 333:5 (p. 333) : « s’ilest » → « s’ il est »
+- note 336:2 (p. 336) : « unterme » → « un terme »
+- note 336:6 (p. 336) : « Ilexiste » → « Il existe »
+- note 340:1 (p. 340) : « lesrites » → « les rites »
+- note 341:3 (p. 341) : « quiles » → « qui les »
+- note 341:4 (p. 341) : « Ilest » → « Il est »
+- note 350:4 (p. 350) : « estinterdit » → « est interdit »
+- note 352:5 (p. 352) : « avaitété » → « avait été »
+- note 356:4 (p. 356) : « dit:«lls » → « dit: «lls »
+- note 359:3 (p. 359) : « dirent:«Ô » → « dirent: «Ô »
+- note 359:6 (p. 359) : « nomest » → « nom est »
+- note 361:3 (p. 361) : « Ilest » → « Il est »
+- note 365:3 (p. 365) : « parmiles » → « parmi les »
+- note 371:3 (p. 371) : « celien » → « ce lien »
+- note 371:4 (p. 371) : « d’autresencore, » → « d’ autres encore »
+- note 376:3 (p. 376) : « poureux » → « pour eux »
+- note 376:3 (p. 376) : « etque » → « et que »
+- note 376:4 (p. 376) : « [entoute » → « en toute »
+- note 376:4 (p. 376) : « voittes » → « voit tes »
+- note 377:2 (p. 377) : « ilest » → « il est »
+- note 377:2 (p. 377) : « ilest » → « il est »
+- note 381:6 (p. 381) : « cetacte. » → « cet acte »
+- note 381:6 (p. 381) : « lavuede » → « la vue de »
+- note 385:4 (p. 385) : « ennemispourcelle » → « ennemis pour celle »
+- note 386:5 (p. 386) : « dit:«1l » → « dit: «1l »
+- note 389:4 (p. 389) : « dit:«1l » → « dit: «1l »
+- note 396:2 (p. 396) : « dit:«Les » → « dit: «Les »
+- note 396:3 (p. 396) : « aété » → « a été »
+- note 399:6 (p. 399) : « {Nousavons » → « Nous avons »
+- note 399:6 (p. 399) : « sonpeupleet » → « son peuple et »
+- note 403:2 (p. 403) : « foien » → « foi en »
+- note 404:3 (p. 404) : « s’entretuaient. » → « s’ entre tu aient »
+- note 406:3 (p. 406) : « carces » → « car ces »
+- note 414:2 (p. 414) : « Ilest » → « Il est »
+- note 415:1 (p. 415) : « »etelleest. » → « et elle est »
+- note 415:1 (p. 415) : « angesqui » → « anges qui »
+- note 415:1 (p. 415) : « lamortla » → « la mort la »
+- note 421:2 (p. 421) : « lafoiet » → « la foi et »
+- note 421:6 (p. 421) : « Selonles » → « Selon les »
+- note 421:6 (p. 421) : « encoreles » → « encore les »
+- note 430:4 (p. 430) : « etil » → « et il »
+- note 435:6 (p. 435) : « seulmonte » → « seul mon te »
+- note 436:3 (p. 436) : « dansle » → « dans le »
+- note 438:4 (p. 438) : « -Pasmême » → « Pas même »
+- note 439:2 (p. 439) : « fontles » → « font les »
+- note 449:4 (p. 449) : « dit:«Les » → « dit: «Les »
+- note 449:6 (p. 449) : « faitest » → « fait est »
+- note 463:3 (p. 463) : « etceux » → « et ceux »
+- note 464:6 (p. 464) : « aété » → « a été »
+- note 473:7 (p. 473) : « pourles » → « pour les »
+- note 481:3 (p. 481) : « quile » → « qui le »
+- note 487:1 (p. 487) : « Ilest » → « Il est »
+- note 489:4 (p. 489) : « Coranest » → « Coran est »
+- note 491:5 (p. 491) : « l'âmeet » → « l' âme et »
+- note 495:1 (p. 495) : « euxet » → « eux et »
+- note 495:2 (p. 495) : « dit:«1l » → « dit: «1l »
+- note 498:3 (p. 498) : « Voirnote » → « Voir note »
+- note 499:5 (p. 499) : « yincite; » → « y incite »
+- note 500:4 (p. 500) : « exposeles » → « expose les »
+- note 504:4 (p. 504) : « Ceciest » → « Ceci est »
+- note 504:5 (p. 504) : « lesbonnes » → « les bonnes »
+- note 504:7 (p. 504) : « Allahles » → « Allah les »
+- note 508:1 (p. 508) : « etne » → « et ne »
+- note 515:3 (p. 515) : « œuvresest » → « œuvres est »
+- note 516:3 (p. 516) : « caril » → « car il »
+- note 523:2 (p. 523) : « Sitel » → « Si tel »
+- note 525:4 (p. 525) : « sibien » → « si bien »
+- note 531:1 (p. 531) : « oula » → « ou la »
+- note 534:2 (p. 534) : « dit:«Ilest » → « dit: «Ilest »
+- note 534:2 (p. 534) : « «Ilest » → « Il est »
+- note 535:3 (p. 535) : « parun » → « par un »
+- note 535:7 (p. 535) : « maisils » → « mais ils »
+- note 548:4 (p. 548) : « chargéles » → « chargé les »
+- note 551:3 (p. 551) : « Ilexiste » → « Il existe »
+- note 555:1 (p. 555) : « illes » → « il les »
+- note 562:5 (p. 562) : « avecbienfaisance, » → « avec bienfaisance »
+- note 562:8 (p. 562) : « lesecret, » → « le secret »
+- note 564:5 (p. 564) : « s'enest » → « s' en est »
+- note 565:3 (p. 565) : « dosrestera » → « dos rester a »
+- note 575:7 (p. 575) : « lesmêmes » → « les mêmes »
+- note 575:9 (p. 575) : « dit:«Les » → « dit: «Les »
+- note 575:10 (p. 575) : « désignelesidoles » → « désigne les idoles »
+- note 577:7 (p. 577) : « lesoleilet » → « le soleil et »
+- note 578:3 (p. 578) : « dit:«Les » → « dit: «Les »
+- note 581:3 (p. 581) : « Ilest » → « Il est »
+- note 582:1 (p. 582) : « dela » → « de la »
+- note 584:1 (p. 584) : « cœuret » → « cœur et »
+- note 585:1 (p. 585) : « ‘abasa » → « a bas a »
+- note 588:2 (p. 588) : « mécréantsest » → « mécréants est »
+- note 588:4 (p. 588) : « Ilest » → « Il est »
+- note 588:6 (p. 588) : « Leterme » → « Le terme »
+- note 588:8 (p. 588) : « yest » → « y est »
+- note 594:6 (p. 594) : « paston » → « pas ton »
+- note 597:7 (p. 597) : « lenom » → « le nom »
+- note 601:5 (p. 601) : « yseront » → « y seront »
+- note 602:3 (p. 602) : « dit:«Le » → « dit: «Le »
+- note 603:5 (p. 603) : « entreles » → « entre les »
+- verset 2:2 (p. 2) : « quicroienten » → « qui croient en »
+- verset 2:4 (p. 2) : « quit’a » → « qui t’ a »
+- verset 2:9 (p. 3) : « sansen » → « sans en »
+- verset 2:10 (p. 3) : « Ilest » → « Il est »
+- verset 2:13 (p. 3) : « Maisils » → « Mais ils »
+- verset 2:17 (p. 4) : « lesténèbres » → « les ténèbres »
+- verset 2:17 (p. 4) : « nevoientplusrien. » → « ne voient plus rien »
+- verset 2:22 (p. 4) : « laterreunlit, » → « la terre un lit »
+- verset 2:23 (p. 4) : « vostémoins » → « vos témoins »
+- verset 2:23 (p. 4) : « sivous » → « si vous »
+- verset 2:28 (p. 5) : « serezramenés. » → « serez ramenés »
+- verset 2:30 (p. 6) : « savezpas.» » → « savez pas »
+- verset 2:43 (p. 7) : « avecceux » → « avec ceux »
+- verset 2:44 (p. 7) : « deraison? » → « de raison »
+- verset 2:48 (p. 7) : « Craignezle » → « Craignez le »
+- verset 2:51 (p. 8) : « Nousavonsdonné » → « Nous avons donné »
+- verset 2:56 (p. 8) : « Nousvousavonsressuscités » → « Nous vous avons ressuscités »
+- verset 2:56 (p. 8) : « quevoussoyezreconnaissants. » → « que vous soyez reconnaissants »
+- verset 2:63 (p. 10) : « alapiété.» » → « a la piété »
+- verset 2:73 (p. 11) : « victimeavecunepartie » → « victime avec une partie »
+- verset 2:73 (p. 11) : « dela » → « de la »
+- verset 2:74 (p. 11) : « Allahn’estnullement » → « Allah n’ est nullement »
+- verset 2:76 (p. 11) : « Quandils » → « Quand ils »
+- verset 2:78 (p. 12) : « Ilest » → « Il est »
+- verset 2:79 (p. 12) : « entirent! » → « en tirent »
+- verset 2:83 (p. 12) : « auxgens » → « aux gens »
+- verset 2:84 (p. 13) : « dene » → « de ne »
+- verset 2:84 (p. 13) : « entretuer » → « entre tuer »
+- verset 2:85 (p. 13) : « enune » → « en une »
+- verset 2:94 (p. 15) : « :«Sila » → « Si la »
+- verset 2:101 (p. 15) : « Etquandleur » → « Et quand leur »
+- verset 2:104 (p. 16) : « vousordonne]! » → « vous ordonne »
+- verset 2:105 (p. 16) : « Niles » → « Ni les »
+- verset 2:105 (p. 16) : « parmiles » → « parmi les »
+- verset 2:105 (p. 16) : « niles » → « ni les »
+- verset 2:106 (p. 17) : « parunautre, » → « par un autre »
+- verset 2:109 (p. 17) : « Allahestomnipotent. » → « Allah est omnipotent »
+- verset 2:110 (p. 17) : « Observezlaprièreet » → « Observez la prière et »
+- verset 2:110 (p. 17) : « ceuxqui » → « ceux qui »
+- verset 2:110 (p. 17) : « ettoutbien » → « et tout bien »
+- verset 2:110 (p. 17) : « quevous » → « que vous »
+- verset 2:111 (p. 17) : « vousêtes » → « vous êtes »
+- verset 2:114 (p. 18) : « Neles » → « Ne les »
+- verset 2:115 (p. 18) : « etomniscient. » → « et omniscient »
+- verset 2:119 (p. 18) : « etonnete » → « et on ne te »
+- verset 2:122 (p. 19) : « Ôfils » → « Ô fils »
+- verset 2:122 (p. 19) : « laterre » → « la terre »
+- verset 2:126 (p. 19) : « quicroient » → « qui croient »
+- verset 2:126 (p. 19) : « toutessortes » → « toutes sortes »
+- verset 2:127 (p. 20) : « dela » → « de la »
+- verset 2:138 (p. 21) : « lareligion » → « la religion »
+- verset 2:141 (p. 21) : « lareligion » → « la religion »
+- verset 2:142 (p. 22) : « dela » → « de la »
+- verset 2:146 (p. 23) : « propresenfants. » → « propres enfants »
+- verset 2:150 (p. 23) : « quetu » → « que tu »
+- verset 2:156 (p. 24) : « lorsqu’unmalheurles » → « lorsqu’ un malheur les »
+- verset 2:167 (p. 25) : « nousles » → « nous les »
+- verset 2:173 (p. 26) : « Ilvous » → « Il vous »
+- verset 2:177 (p. 27) : « Lebien » → « Le bien »
+- verset 2:177 (p. 27) : « versle » → « vers le »
+- verset 2:177 (p. 27) : « Levantoule » → « Levant ou le »
+- verset 2:177 (p. 27) : « quelqu’amour » → « quel qu’ amour »
+- verset 2:179 (p. 27) : « ôvous » → « ô vous »
+- verset 2:180 (p. 27) : « qu’illaisse » → « qu’ il laisse »
+- verset 2:182 (p. 28) : « Allahest » → « Allah est »
+- verset 2:187 (p. 29) : « uneretraite » → « une retraite »
+- verset 2:187 (p. 29) : « leslimites » → « les limites »
+- verset 2:189 (p. 29) : « leshommesde » → « les hommes de »
+- verset 2:194 (p. 30) : « votreencontre, » → « votre en contre »
+- verset 2:196 (p. 30) : « S’ilne » → « S’ il ne »
+- verset 2:200 (p. 31) : « etavec » → « et avec »
+- verset 2:201 (p. 31) : « Etilen » → « Et il en »
+- verset 2:201 (p. 31) : « duchâtiment » → « du châtiment »
+- verset 2:203 (p. 32) : « nombrede » → « nombre de »
+- verset 2:204 (p. 32) : « àtémoin » → « à témoin »
+- verset 2:204 (p. 32) : « grandmenteur » → « grand menteur »
+- verset 2:205 (p. 32) : « pasle » → « pas le »
+- verset 2:207 (p. 32) : « parmiles » → « parmi les »
+- verset 2:208 (p. 32) : « carilest » → « car il est »
+- verset 2:208 (p. 32) : « unennemi » → « un ennemi »
+- verset 2:220 (p. 35) : « unbien, » → « un bien »
+- verset 2:220 (p. 35) : « sivous » → « si vous »
+- verset 2:220 (p. 35) : « [leursbiens » → « leurs biens »
+- verset 2:222 (p. 35) : « Quandelles » → « Quand elles »
+- verset 2:226 (p. 36) : « pardonneuret » → « pardonneur et »
+- verset 2:228 (p. 36) : « siellescroient » → « si elles croient »
+- verset 2:229 (p. 36) : « craignezquetous » → « craignez que tous »
+- verset 2:229 (p. 36) : « deuxne » → « deux ne »
+- verset 2:230 (p. 36) : « pluslicite » → « plus licite »
+- verset 2:233 (p. 37) : « auxhéritiers. » → « aux héritiers »
+- verset 2:233 (p. 37) : « Etsi, » → « Et si »
+- verset 2:233 (p. 37) : « Etsi » → « Et si »
+- verset 2:235 (p. 38) : « nid’en » → « ni d’ en »
+- verset 2:237 (p. 38) : « plusproche » → « plus proche »
+- verset 2:239 (p. 39) : « sivouscraignez » → « si vous craignez »
+- verset 2:240 (p. 39) : « chezelles. » → « chez elles »
+- verset 2:246 (p. 40) : « deleurs » → « de leurs »
+- verset 2:252 (p. 41) : « Nouste » → « Nous te »
+- verset 2:253 (p. 42) : « qu’auxautres. » → « qu’ aux autres »
+- verset 2:253 (p. 42) : « entretués, » → « entre tués »
+- verset 2:253 (p. 42) : « entretués, » → « entre tués »
+- verset 2:256 (p. 42) : « Ladroitures’est » → « La droiture s’ est »
+- verset 2:257 (p. 43) : « lalumière. » → « la lumière »
+- verset 2:262 (p. 44) : « nid’untort, » → « ni d’ un tort »
+- verset 2:267 (p. 45) : « laterre. » → « la terre »
+- verset 2:269 (p. 45) : « Ilaccordela » → « Il accorde la »
+- verset 2:269 (p. 45) : « areçuun » → « a reçu un »
+- verset 2:272 (p. 46) : « neserez » → « ne serez »
+- verset 2:273 (p. 46) : « laterre. » → « la terre »
+- verset 2:274 (p. 46) : « Ceuxquidépensent » → « Ceux qui dépensent »
+- verset 2:280 (p. 47) : « maisilest » → « mais il est »
+- verset 2:282 (p. 48) : « destémoins » → « des témoins »
+- verset 2:282 (p. 48) : « Nile » → « Ni le »
+- verset 2:286 (p. 49) : « nouschâtie » → « nous châtie »
+- verset 3:2 (p. 50) : « iln’est » → « il n’ est »
+- verset 3:3 (p. 50) : « Ilt’a » → « Il t’ a »
+- verset 3:8 (p. 50) : « accordetout! » → « accorde tout »
+- verset 3:9 (p. 50) : « dit:«Les » → « dit: «Les »
+- verset 3:9 (p. 50) : « entoute » → « en toute »
+- verset 3:10 (p. 51) : « etils » → « et ils »
+- verset 3:13 (p. 51) : « Ilyeut » → « Il y eut »
+- verset 3:19 (p. 52) : « auxquelsle » → « auxquels le »
+- verset 3:20 (p. 52) : « mesuivent.» » → « me suivent »
+- verset 3:27 (p. 53) : « faissortirle » → « fais sortir le »
+- verset 3:30 (p. 54) : « entreelle » → « entre elle »
+- verset 3:31 (p. 54) : « Dis:«Sivousaimez{réellement]Allah,suivez-moi » → « Dis: «Sivousaimez{réellement]Allah,suivez-moi »
+- verset 3:39 (p. 55) : « qu’ilse » → « qu’ il se »
+- verset 3:39 (p. 55) : « parmiles » → « parmi les »
+- verset 3:40 (p. 55) : « Ildit:« » → « Il dit »
+- verset 3:41 (p. 55) : « seraque » → « sera que »
+- verset 3:41 (p. 55) : « pendanttroisjourstu » → « pendant trois jours tu »
+- verset 3:45 (p. 55) : « dunombre » → « du nombre »
+- verset 3:47 (p. 56) : « Illuidit:«Sois!»etelleest. » → « Illuidit: «Sois!»etelleest. »
+- verset 3:47 (p. 56) : « hommene » → « homme ne »
+- verset 3:47 (p. 56) : « Illuidit: » → « Il lui dit »
+- verset 3:49 (p. 56) : « Ilesten » → « Il est en »
+- verset 3:49 (p. 56) : « sivous » → « si vous »
+- verset 3:53 (p. 57) : « ceque » → « ce que »
+- verset 3:59 (p. 57) : « dit:«Sois!»etil » → « dit: «Sois!»etil »
+- verset 3:59 (p. 57) : « deterre, » → « de terre »
+- verset 3:70 (p. 58) : « {deleur » → « de leur »
+- verset 3:75 (p. 59) : « netelerend » → « ne te le rend »
+- verset 3:84 (p. 61) : « Allahetence » → « Allah et en ce »
+- verset 3:101 (p. 63) : « [lafoi], » → « la foi »
+- verset 3:104 (p. 63) : « cequiest » → « ce qui est »
+- verset 3:113 (p. 64) : « .Ilest, » → « Il est »
+- verset 3:114 (p. 64) : « debonnes » → « de bonnes »
+- verset 3:116 (p. 65) : « Voilàceuxquisont » → « Voilà ceux qui sont »
+- verset 3:117 (p. 65) : « surun » → « sur un »
+- verset 3:120 (p. 65) : « vousatteint, » → « vous atteint »
+- verset 3:120 (p. 65) : « Maissivousêtes » → « Mais si vous êtes »
+- verset 3:120 (p. 65) : « Allahcerne » → « Allah cerne »
+- verset 3:123 (p. 66) : « vousétiez » → « vous étiez »
+- verset 3:127 (p. 66) : « vousordonnele » → « vous ordonne le »
+- verset 3:140 (p. 67) : « Siune » → « Si une »
+- verset 3:144 (p. 68) : « s’ilétait » → « s’ il était »
+- verset 3:145 (p. 68) : « àuntermefixé. » → « à un terme fixé »
+- verset 3:162 (p. 71) : « cequi » → « ce qui »
+- verset 3:170 (p. 72) : « surterre]. » → « sur terre »
+- verset 3:183 (p. 74) : « vousont » → « vous ont »
+- verset 3:190 (p. 75) : « ilest » → « il est »
+- verset 3:193 (p. 75) : « debien. » → « de bien »
+- verset 3:195 (p. 76) : « nelaisse » → « ne laisse »
+- verset 3:195 (p. 76) : « [larécompense] » → « la récompense »
+- verset 3:197 (p. 76) : « poureux]! » → « pour eux »
+- verset 3:199 (p. 76) : « quileura » → « qui leur a »
+- verset 3:199 (p. 76) : « pointles » → « point les »
+- verset 4:7 (p. 78) : « revientune » → « revient une »
+- verset 4:8 (p. 78) : « ettiennent » → « et tiennent »
+- verset 4:17 (p. 80) : « Allahn’acceptele » → « Allah n’ accepte le »
+- verset 4:17 (p. 80) : « quicommettent » → « qui commettent »
+- verset 4:17 (p. 80) : « omniscientet » → « omniscient et »
+- verset 4:18 (p. 80) : « Iln’est » → « Il n’ est »
+- verset 4:18 (p. 80) : « ceuxqui » → « ceux qui »
+- verset 4:19 (p. 80) : « carilse » → « car il se »
+- verset 4:19 (p. 80) : « «Allahacceptele » → « Allah accepte le »
+- verset 4:20 (p. 81) : « Sivous » → « Si vous »
+- verset 4:20 (p. 81) : « c’estune » → « c’ est une »
+- verset 4:23 (p. 81) : « sile » → « si le »
+- verset 4:27 (p. 83) : « quisuivent » → « qui suivent »
+- verset 4:35 (p. 84) : « Sivous » → « Si vous »
+- verset 4:35 (p. 84) : « Siles » → « Si les »
+- verset 4:36 (p. 84) : « debienfaisance » → « de bienfaisance »
+- verset 4:36 (p. 84) : « Allahn’aime » → « Allah n’ aime »
+- verset 4:37 (p. 84) : « Ceuxquise » → « Ceux qui se »
+- verset 4:39 (p. 85) : « Queltort » → « Quel tort »
+- verset 4:40 (p. 85) : « uneimmense » → « une immense »
+- verset 4:44 (p. 85) : « etcherche » → « et cherche »
+- verset 4:46 (p. 86) : « Écouteet » → « Écoute et »
+- verset 4:59 (p. 87) : « Siun » → « Si un »
+- verset 4:60 (p. 88) : « croireence » → « croire en ce »
+- verset 4:60 (p. 88) : « révéléetence » → « révélé et en ce »
+- verset 4:61 (p. 88) : « detoi. » → « de toi »
+- verset 4:65 (p. 88) : « l’ils » → « l’ ils »
+- verset 4:66 (p. 89) : « s’entretuer » → « s’ entre tuer »
+- verset 4:68 (p. 89) : « etles » → « et les »
+- verset 4:68 (p. 89) : « versunevoie » → « vers une voie »
+- verset 4:69 (p. 89) : « Ceuxqui » → « Ceux qui »
+- verset 4:70 (p. 89) : « Cettegrâcen’émane » → « Cette grâce n’ émane »
+- verset 4:71 (p. 89) : « ouen » → « ou en »
+- verset 4:72 (p. 89) : « Ilest » → « Il est »
+- verset 4:76 (p. 90) : « Ceuxquicroient » → « Ceux qui croient »
+- verset 4:77 (p. 90) : « unepartie » → « une partie »
+- verset 4:77 (p. 90) : « euxse » → « eux se »
+- verset 4:77 (p. 90) : « lecombat » → « le combat »
+- verset 4:79 (p. 90) : « Toutbien » → « Tout bien »
+- verset 4:81 (p. 91) : « decheztoi, » → « de chez toi »
+- verset 4:89 (p. 92) : « vousvoir » → « vous voir »
+- verset 4:90 (p. 92) : « etqu’ilsvous » → « et qu’ ils vous »
+- verset 4:90 (p. 92) : « nevous » → « ne vous »
+- verset 4:90 (p. 92) : « deles » → « de les »
+- verset 4:92 (p. 93) : « croyantne » → « croyant ne »
+- verset 4:95 (p. 94) : « chezeux » → « chez eux »
+- verset 4:95 (p. 94) : « ceuxqui » → « ceux qui »
+- verset 4:101 (p. 94) : « dutort?, » → « du tort »
+- verset 4:102 (p. 95) : « dansla » → « dans la »
+- verset 4:108 (p. 96) : « cequ'ilsfont. » → « ce qu' ils font »
+- verset 4:109 (p. 96) : « quiles » → « qui les »
+- verset 4:109 (p. 96) : « dela » → « de la »
+- verset 4:109 (p. 96) : « Etquisera » → « Et qui sera »
+- verset 4:110 (p. 96) : « Quiconqueagiten » → « Quiconque agit en »
+- verset 4:110 (p. 96) : « ouse » → « ou se »
+- verset 4:113 (p. 96) : « riente » → « rien te »
+- verset 4:113 (p. 96) : « estimmense. » → « est immense »
+- verset 4:114 (p. 97) : « deleurs » → « de leurs »
+- verset 4:125 (p. 98) : « ?Allaha » → « Allah a »
+- verset 4:128 (p. 99) : « Siune » → « Si une »
+- verset 4:128 (p. 99) : « queson » → « que son »
+- verset 4:128 (p. 99) : « debienfaisance » → « de bienfaisance »
+- verset 4:129 (p. 99) : « versl’une » → « vers l’ une »
+- verset 4:129 (p. 99) : « pointde » → « point de »
+- verset 4:135 (p. 100) : « justiceet » → « justice et »
+- verset 4:140 (p. 100) : « qu’onrenieles » → « qu’ on renie les »
+- verset 4:140 (p. 100) : « dene » → « de ne »
+- verset 4:143 (p. 101) : « niauxuns » → « ni aux uns »
+- verset 4:143 (p. 101) : « niauxautres. » → « ni aux autres »
+- verset 4:146 (p. 101) : « avecles » → « avec les »
+- verset 4:151 (p. 102) : « sontles » → « sont les »
+- verset 4:153 (p. 102) : « plusencore, » → « plus encore »
+- verset 4:154 (p. 102) : « etleuravons » → « et leur avons »
+- verset 4:155 (p. 103) : « sansdroit » → « sans droit »
+- verset 4:157 (p. 103) : « êtrecertains » → « être certains »
+- verset 4:157 (p. 103) : « del’avoirtué. » → « de l’ avoir tué »
+- verset 4:163 (p. 104) : « Noéet » → « Noé et »
+- verset 4:165 (p. 104) : « lavenue » → « la venue »
+- verset 4:166 (p. 104) : « .Lesangesen » → « Les anges en »
+- verset 4:166 (p. 104) : « Allahsuffitcommetémoin. » → « Allah suffit comme témoin »
+- verset 4:168 (p. 104) : « necroient » → « ne croient »
+- verset 4:168 (p. 104) : « Ilneles » → « Il ne les »
+- verset 4:170 (p. 104) : « surterre. » → « sur terre »
+- verset 4:171 (p. 105) : « quiest » → « qui est »
+- verset 4:171 (p. 105) : « etsurterre. » → « et sur terre »
+- verset 4:172 (p. 105) : « Messiene » → « Messie ne »
+- verset 4:173 (p. 105) : « Ceuxquiauront » → « Ceux qui auront »
+- verset 4:173 (p. 105) : « surcroit » → « sur croit »
+- verset 5:1 (p. 106) : « siun » → « si un »
+- verset 5:1 (p. 106) : « vousexpose » → « vous expose »
+- verset 5:2 (p. 106) : « latransgression. » → « la transgression »
+- verset 5:3 (p. 107) : « afait » → « a fait »
+- verset 5:3 (p. 107) : « Cecin’est » → « Ceci n’ est »
+- verset 5:3 (p. 107) : « quetransgression. » → « que transgression »
+- verset 5:5 (p. 107) : « voussont » → « vous sont »
+- verset 5:5 (p. 107) : « Gensdu » → « Gens du »
+- verset 5:5 (p. 107) : « parmiles » → « parmi les »
+- verset 5:8 (p. 108) : « Ôvousquicroyez » → « Ô vous qui croyez »
+- verset 5:17 (p. 110) : « surterre?» » → « sur terre »
+- verset 5:21 (p. 111) : « laterre » → « la terre »
+- verset 5:25 (p. 112) : « peupletransgresseur!» » → « peuple transgresseur »
+- verset 5:27 (p. 112) : « uneoffrande, » → « une offrande »
+- verset 5:28 (p. 112) : « pourte » → « pour te »
+- verset 5:32 (p. 113) : « preuvesmanifestes. » → « preuves manifestes »
+- verset 5:32 (p. 113) : « surterre. » → « sur terre »
+- verset 5:36 (p. 113) : « Siles » → « Si les »
+- verset 5:39 (p. 114) : « Quiconquese » → « Quiconque se »
+- verset 5:42 (p. 115) : « biensillicites. » → « biens il licites »
+- verset 5:46 (p. 116) : « àlasuite » → « à la suite »
+- verset 5:48 (p. 116) : « Jugeentre » → « Juge entre »
+- verset 5:48 (p. 116) : « pasleurs » → « pas leurs »
+- verset 5:48 (p. 116) : « quit’est » → « qui t’ est »
+- verset 5:49 (p. 116) : « net’écartent » → « ne t’ écartent »
+- verset 5:51 (p. 117) : « pasles » → « pas les »
+- verset 5:52 (p. 117) : « lavictoire » → « la victoire »
+- verset 5:52 (p. 117) : « ordreémanant » → « ordre émanant »
+- verset 5:54 (p. 117) : « estimmense » → « est immense »
+- verset 5:54 (p. 117) : « etomniscient. » → « et omniscient »
+- verset 5:56 (p. 117) : « etlescroyants » → « et les croyants »
+- verset 5:60 (p. 118) : « Dis:«Vous » → « Dis: «Vous »
+- verset 5:65 (p. 119) : « lafélicité. » → « la félicité »
+- verset 5:66 (p. 119) : « Ilest » → « Il est »
+- verset 5:66 (p. 119) : « quiagitavec » → « qui agit avec »
+- verset 5:72 (p. 120) : « lestransgresseurs, » → « les transgresseurs »
+- verset 5:80 (p. 121) : « seraéternel. » → « sera éternel »
+- verset 5:81 (p. 121) : « neles » → « ne les »
+- verset 5:84 (p. 122) : « dela » → « de la »
+- verset 5:87 (p. 122) : « pasillicites » → « pas il licites »
+- verset 5:89 (p. 122) : « dixpauvres, » → « dix pauvres »
+- verset 5:94 (p. 123) : « annoncesubiraun » → « annonce subir a un »
+- verset 5:95 (p. 123) : « Ôvousqui » → « Ô vous qui »
+- verset 5:96 (p. 124) : « serezrassemblés. » → « serez rassemblés »
+- verset 5:104 (p. 125) : « Lavoie » → « La voie »
+- verset 5:104 (p. 125) : « trouvénos » → « trouvé nos »
+- verset 5:106 (p. 125) : « deuxhommes » → « deux hommes »
+- verset 5:107 (p. 125) : « deuxtémoins » → « deux témoins »
+- verset 5:107 (p. 125) : « d’entreles » → « d’ entre les »
+- verset 5:107 (p. 125) : « autresparmiles » → « autres parmi les »
+- verset 5:109 (p. 126) : « demandera:«Que » → « demandera: «Que »
+- verset 5:110 (p. 126) : « àton » → « à ton »
+- verset 5:112 (p. 126) : « unetable » → « une table »
+- verset 5:114 (p. 127) : « unetable » → « une table »
+- verset 5:116 (p. 127) : « dedire » → « de dire »
+- verset 5:116 (p. 127) : « Sije » → « Si je »
+- verset 5:116 (p. 127) : « l’avaisdit, » → « l’ avais dit »
+- verset 6:2 (p. 128) : « chaqueexistence] » → « chaque existence »
+- verset 6:3 (p. 128) : « Ilest » → « Il est »
+- verset 6:5 (p. 128) : « maisils » → « mais ils »
+- verset 6:7 (p. 128) : « «Cecin’estque » → « Ceci n’ est que »
+- verset 6:8 (p. 128) : « Etils » → « Et ils »
+- verset 6:9 (p. 129) : « envoyéun » → « envoyé un »
+- verset 6:10 (p. 129) : « quiles » → « qui les »
+- verset 6:12 (p. 129) : « laterre » → « la terre »
+- verset 6:12 (p. 129) : « n’aurontpascru. » → « n’ auront pas cru »
+- verset 6:13 (p. 129) : « quiexiste » → « qui existe »
+- verset 6:17 (p. 129) : « Ilestomnipotent. » → « Il est omnipotent »
+- verset 6:18 (p. 129) : « Ilest » → « Il est »
+- verset 6:19 (p. 130) : « qu’ilest » → « qu’ il est »
+- verset 6:20 (p. 130) : « donnéle » → « donné le »
+- verset 6:20 (p. 130) : « leurspropresenfants. » → « leurs propres enfants »
+- verset 6:25 (p. 130) : « viennentt’écouter, » → « viennent t’ écouter »
+- verset 6:25 (p. 130) : « mêmeils » → « même ils »
+- verset 6:28 (p. 131) : « quileurétaitinterdit. » → « qui leur était interdit »
+- verset 6:29 (p. 131) : « Etils » → « Et ils »
+- verset 6:35 (p. 131) : « Sile » → « Si le »
+- verset 6:35 (p. 131) : « auraittous » → « aurait tous »
+- verset 6:37 (p. 132) : « luiunsignede » → « lui un signe de »
+- verset 6:54 (p. 134) : « etmiséricordieux.» » → « et miséricordieux »
+- verset 6:56 (p. 134) : « m’ainterdit » → « m’ a interdit »
+- verset 6:57 (p. 134) : « Dis:«Je » → « Dis: «Je »
+- verset 6:57 (p. 134) : « quevous » → « que vous »
+- verset 6:59 (p. 134) : « laterre, » → « la terre »
+- verset 6:61 (p. 135) : « Ilest » → « Il est »
+- verset 6:64 (p. 135) : «  Dis:«C’est » → «  Dis: «C’est »
+- verset 6:67 (p. 135) : « Bientôtvous » → « Bientôt vous »
+- verset 6:70 (p. 136) : « cequ’elle » → « ce qu’ elle »
+- verset 6:70 (p. 136) : « nimaître » → « ni maître »
+- verset 6:74 (p. 137) : « Jete » → « Je te »
+- verset 6:81 (p. 137) : « sivousle » → « si vous le »
+- verset 6:92 (p. 139) : « Ceuxqui » → « Ceux qui »
+- verset 6:93 (p. 139) : « pourvous » → « pour vous »
+- verset 6:94 (p. 139) : « voustout » → « vous tout »
+- verset 6:100 (p. 140) : « Ilest » → « Il est »
+- verset 6:101 (p. 140) : « delaterre. » → « de la terre »
+- verset 6:103 (p. 141) : « Ilest » → « Il est »
+- verset 6:108 (p. 141) : « chaquecommunautésesactes » → « chaque communauté ses actes »
+- verset 6:112 (p. 142) : « Siton » → « Si ton »
+- verset 6:120 (p. 143) : « quicommettent » → « qui commettent »
+- verset 6:120 (p. 143) : « péchéseront » → « péché seront »
+- verset 6:126 (p. 144) : « voiedroite » → « voie droite »
+- verset 6:127 (p. 144) : « deleurs » → « de leurs »
+- verset 6:129 (p. 144) : « àcertainstransgresseurs » → « à certains transgresseurs »
+- verset 6:136 (p. 145) : « -selonleur » → « selon leur »
+- verset 6:137 (p. 145) : « denombre » → « de nombre »
+- verset 6:138 (p. 146) : « »Ilest » → « Il est »
+- verset 6:138 (p. 146) : « leursmensonges. » → « leurs mensonges »
+- verset 6:139 (p. 146) : « Ilsdisent » → « Ils disent »
+- verset 6:141 (p. 146) : « crééles » → « créé les »
+- verset 6:141 (p. 146) : « [maisleursfruits] » → « mais leurs fruits »
+- verset 6:141 (p. 146) : « quicommettent » → « qui commettent »
+- verset 6:142 (p. 146) : « Mangezde » → « Mangez de »
+- verset 6:145 (p. 147) : « sanstoutefois » → « sans toute fois »
+- verset 6:148 (p. 148) : « jusqu’àagoûter » → « jusqu’ à a goûter »
+- verset 6:149 (p. 148) : «  Dis:«L’argument » → «  Dis: «L’argument »
+- verset 6:149 (p. 148) : « auraittousguidés.» » → « aurait tous guidés »
+- verset 6:150 (p. 148) : «  Dis-leur:«Amenezvostémoinsquiattestentqu’Allaha » → «  Dis-leur: «Amenezvostémoinsquiattestentqu’Allaha »
+- verset 6:151 (p. 148) : « sice » → « si ce »
+- verset 6:151 (p. 148) : « quevous » → « que vous »
+- verset 6:156 (p. 149) : « avonsrévélé » → « avons révélé »
+- verset 6:157 (p. 149) : « «Sile » → « Si le »
+- verset 6:162 (p. 150) : «  Dis:«Maprière,monsacrifices, » → «  Dis: «Maprière,monsacrifices, »
+- verset 6:164 (p. 150) : « c’estvers » → « c’ est vers »
+- verset 6:164 (p. 150) : « seulque » → « seul que »
+- verset 7:3 (p. 151) : « suivezaucun » → « suivez aucun »
+- verset 7:5 (p. 151) : « nousétions » → « nous étions »
+- verset 7:6 (p. 151) : « aussiles » → « aussi les »
+- verset 7:8 (p. 151) : « lesbienheureux! » → « les bienheureux »
+- verset 7:9 (p. 151) : « àceuxdontles » → « à ceux dont les »
+- verset 7:12 (p. 152) : « quit’a » → « qui t’ a »
+- verset 7:12 (p. 152) : « dete » → « de te »
+- verset 7:17 (p. 152) : « puisjeles » → « puis je les »
+- verset 7:18 (p. 152) : « quite » → « qui te »
+- verset 7:19 (p. 152) : « destransgresseurs.» » → « des transgresseurs »
+- verset 7:22 (p. 152) : « pasinterdit » → « pas interdit »
+- verset 7:27 (p. 153) : « Ôfils » → « Ô fils »
+- verset 7:27 (p. 153) : « carilvous » → « car il vous »
+- verset 7:27 (p. 153) : « démonsles » → « démons les »
+- verset 7:27 (p. 153) : « quinecroient » → « qui ne croient »
+- verset 7:28 (p. 153) : « quilorsqu’ilscommettent » → « qui lorsqu’ ils commettent »
+- verset 7:29 (p. 153) : « Dis:«Mon » → « Dis: «Mon »
+- verset 7:33 (p. 154) : « n’ainterdit » → « n’ a interdit »
+- verset 7:34 (p. 154) : « d’uninstant. » → « d’ un instant »
+- verset 7:35 (p. 154) : « surterre]. » → « sur terre »
+- verset 7:37 (p. 154) : « Quiest » → « Qui est »
+- verset 7:37 (p. 154) : « Etilstémoigneront » → « Et ils témoigner ont »
+- verset 7:48 (p. 156) : « d’aucuneutilité!» » → « d’ aucune utilité »
+- verset 7:50 (p. 156) : « auxmécréants » → « aux mécréants »
+- verset 7:55 (p. 157) : « Iln’aimepas » → « Il n’ aime pas »
+- verset 7:56 (p. 157) : « etespoir, » → « et espoir »
+- verset 7:57 (p. 157) : « Nousfaisons » → « Nous faisons »
+- verset 7:59 (p. 158) : « etilleur » → « et il leur »
+- verset 7:60 (p. 158) : « peupledirent » → « peuple dirent »
+- verset 7:60 (p. 158) : « «Nouste » → « Nous te »
+- verset 7:61 (p. 158) : « monpeuple! » → « mon peuple »
+- verset 7:65 (p. 158) : « quileur » → « qui leur »
+- verset 7:67 (p. 158) : « Ildit:«Ô » → « Ildit: «Ô »
+- verset 7:67 (p. 158) : « Ildit: » → « Il dit »
+- verset 7:68 (p. 159) : « demon » → « de mon »
+- verset 7:78 (p. 160) : « contreterre. » → « contre terre »
+- verset 7:82 (p. 161) : « votrecité, » → « votre cité »
+- verset 7:82 (p. 161) : « gensqui » → « gens qui »
+- verset 7:83 (p. 161) : « Nousle » → « Nous le »
+- verset 7:83 (p. 161) : « ainsique » → « ainsi que »
+- verset 7:86 (p. 161) : « vousétiez » → « vous étiez »
+- verset 7:86 (p. 161) : « Etvoyez » → « Et voyez »
+- verset 7:88 (p. 162) : « sinous » → « si nous »
+- verset 7:91 (p. 162) : « contreterre. » → « contre terre »
+- verset 7:96 (p. 163) : « Siles » → « Si les »
+- verset 7:103 (p. 163) : « etles » → « et les »
+- verset 7:103 (p. 163) : « maisils » → « mais ils »
+- verset 7:105 (p. 164) : « moiles » → « moi les »
+- verset 7:106 (p. 164) : « dit:«Situ » → « dit: «Situ »
+- verset 7:109 (p. 164) : « «C’estun » → « C’ est un »
+- verset 7:110 (p. 164) : « quiveut » → « qui veut »
+- verset 7:110 (p. 164) : « votreterre! » → « votre terre »
+- verset 7:115 (p. 164) : « nouslaisser » → « nous laisser »
+- verset 7:128 (p. 165) : « Laterre » → « La terre »
+- verset 7:131 (p. 166) : « sescompagnons. » → « ses compagnons »
+- verset 7:131 (p. 166) : « d’entreeux » → « d’ entre eux »
+- verset 7:134 (p. 166) : « châtimentles » → « châtiment les »
+- verset 7:134 (p. 166) : « ilsdirent » → « ils dirent »
+- verset 7:134 (p. 166) : « Situécartes » → « Si tué car tes »
+- verset 7:142 (p. 167) : « dixautres, » → « dix autres »
+- verset 7:142 (p. 167) : « sortequele » → « sorte que le »
+- verset 7:142 (p. 167) : « délaifixé » → « délai fixé »
+- verset 7:146 (p. 168) : « n’ycroient » → « n’ y croient »
+- verset 7:148 (p. 168) : « pourdivinitéle » → « pour divinité le »
+- verset 7:150 (p. 169) : « vousavez » → « vous avez »
+- verset 7:155 (p. 169) : « périravant » → « périr avant »
+- verset 7:155 (p. 169) : « moiaveceux. » → « moi avec eux »
+- verset 7:160 (p. 171) : « Nousvous » → « Nous vous »
+- verset 7:169 (p. 172) : « qu’ilcontient, » → « qu’ il contient »
+- verset 7:184 (p. 174) : « Votrecompagnon » → « Votre compagnon »
+- verset 7:193 (p. 175) : « lesilence. » → « les il en ce »
+- verset 7:194 (p. 175) : « vousinvoquezen » → « vous invoquez en »
+- verset 7:199 (p. 176) : « designorants. » → « des ignorants »
+- verset 7:200 (p. 176) : « saittout. » → « sait tout »
+- verset 7:203 (p. 176) : « Quandtune » → « Quand tu ne »
+- verset 8:10 (p. 178) : « puissantet » → « puissant et »
+- verset 8:13 (p. 178) : « carils » → « car ils »
+- verset 8:17 (p. 179) : « saittout. » → « sait tout »
+- verset 8:19 (p. 179) : « Sivous » → « Si vous »
+- verset 8:20 (p. 179) : « quoiilvous » → « quoi il vous »
+- verset 8:24 (p. 179) : « entrel’hommeet » → « entre l’ homme et »
+- verset 8:24 (p. 179) : « serezrassemblés. » → « serez rassemblés »
+- verset 8:30 (p. 180) : « Allahest » → « Allah est »
+- verset 8:33 (p. 180) : « neles » → « ne les »
+- verset 8:34 (p. 181) : « sontpasles » → « sont pas les »
+- verset 8:42 (p. 182) : « Sivous » → « Si vous »
+- verset 8:42 (p. 182) : « vousétiez » → « vous étiez »
+- verset 8:42 (p. 182) : « grandnombre]. » → « grand nombre »
+- verset 8:59 (p. 184) : « Notrechâtiment]. » → « Notre châtiment »
+- verset 8:61 (p. 184) : « Ilentend » → « Il entend »
+- verset 8:61 (p. 184) : « saittout. » → « sait tout »
+- verset 8:62 (p. 185) : « Luiquit’a » → « Lui qui t’ a »
+- verset 8:62 (p. 185) : « deSon » → « deS on »
+- verset 8:64 (p. 185) : « quite » → « qui te »
+- verset 8:67 (p. 185) : « surterre. » → « sur terre »
+- verset 9:4 (p. 187) : « pacteconcluaveceux » → « pacte conclu avec eux »
+- verset 9:8 (p. 188) : « nilien » → « ni lien »
+- verset 9:8 (p. 188) : « Ilscherchent » → « Ils cherchent »
+- verset 9:9 (p. 188) : « mauvaisce » → « mauvais ce »
+- verset 9:14 (p. 189) : « Allahles » → « Allah les »
+- verset 9:16 (p. 189) : « vouslaisserait » → « vous laisser ait »
+- verset 9:18 (p. 189) : « parmiles » → « parmi les »
+- verset 9:20 (p. 189) : « quiont » → « qui ont »
+- verset 9:23 (p. 190) : « vousquiles » → « vous qui les »
+- verset 9:23 (p. 190) : « pouralliés » → « pour alliés »
+- verset 9:32 (p. 192) : « aientles » → « aient les »
+- verset 9:42 (p. 194) : « ilst’auraient » → « ils t’ auraient »
+- verset 9:44 (p. 194) : « leursbienset » → « leurs biens et »
+- verset 9:44 (p. 194) : « deleurs » → « de leurs »
+- verset 9:49 (p. 195) : « d’entreeux » → « d’ entre eux »
+- verset 9:50 (p. 195) : « quenousavionspris » → « que nous avions pris »
+- verset 9:50 (p. 195) : « Etils » → « Et ils »
+- verset 9:52 (p. 195) : « qu’ilnous » → « qu’ il nous »
+- verset 9:54 (p. 195) : « quiempêcheleurs » → « qui empêche leurs »
+- verset 9:54 (p. 195) : « qu’ilsne » → « qu’ ils ne »
+- verset 9:55 (p. 196) : « leursenfants » → « leurs enfants »
+- verset 9:59 (p. 196) : « [Ileut » → « Il eut »
+- verset 9:61 (p. 196) : « Prophèteet » → « Prophète et »
+- verset 9:61 (p. 196) : « «Ilécoutetout » → « Il écoute tout »
+- verset 9:61 (p. 196) : « qu’onlui » → « qu’ on lui »
+- verset 9:61 (p. 196) : « etilest » → « et il est »
+- verset 9:61 (p. 196) : « châtimentdouloureuxleur » → « châtiment douloureux leur »
+- verset 9:66 (p. 197) : « àvous » → « à vous »
+- verset 9:69 (p. 198) : « fauxet » → « faux et »
+- verset 9:75 (p. 199) : « «S’ilnous » → « S’ il nous »
+- verset 9:80 (p. 200) : « mêmesitule » → « même si tu le »
+- verset 9:81 (p. 200) : « l’ils » → « l’ ils »
+- verset 9:84 (p. 200) : « carils » → « car ils »
+- verset 9:88 (p. 201) : « leursbiens » → « leurs biens »
+- verset 9:91 (p. 201) : « quiagissentenbien. » → « qui agissent en bien »
+- verset 9:92 (p. 201) : « quetu » → « que tu »
+- verset 9:98 (p. 202) : « soientsur » → « soient sur »
+- verset 9:99 (p. 202) : « parmiles » → « parmi les »
+- verset 9:101 (p. 203) : « terriblechâtiment. » → « terrible châtiment »
+- verset 9:102 (p. 203) : « œuvrespieuses » → « œuvres pieuses »
+- verset 9:103 (p. 203) : « saittout. » → « sait tout »
+- verset 9:111 (p. 204) : « :ilscombattent » → « ils combattent »
+- verset 9:112 (p. 205) : « quise » → « qui se »
+- verset 9:118 (p. 206) : « laterre, » → « la terre »
+- verset 9:120 (p. 206) : « Médineet » → « Médine et »
+- verset 9:120 (p. 206) : « auxbédouins » → « aux bédouins »
+- verset 9:121 (p. 206) : « nesoitinscrit » → « ne soit inscrit »
+- verset 9:122 (p. 206) : « d’avertirlesleurs » → « d’ avertir les leurs »
+- verset 9:122 (p. 206) : « qu’ainsiils » → « qu’ ainsi ils »
+- verset 9:126 (p. 207) : « ?*Malgrétout, » → « Malgré tout »
+- verset 10:2 (p. 208) : « etannonceaux » → « et annonce aux »
+- verset 10:2 (p. 208) : « unebelle » → « une belle »
+- verset 10:4 (p. 208) : « réaliseraen » → « réaliser a en »
+- verset 10:5 (p. 208) : « unelumièreet » → « une lumière et »
+- verset 10:11 (p. 209) : « quin’espèrent » → « qui n’ espèrent »
+- verset 10:17 (p. 210) : « mensongecontre » → « mensonge contre »
+- verset 10:24 (p. 211) : « àuneeauque » → « à une eau que »
+- verset 10:26 (p. 212) : « ceuxqui » → « ceux qui »
+- verset 10:32 (p. 212) : « Telest » → « Tel est »
+- verset 10:35 (p. 213) : « jugerainsi?» » → « juger ainsi »
+- verset 10:36 (p. 213) : « d’aucuneutilité » → « d’ aucune utilité »
+- verset 10:46 (p. 214) : « seulqu’ils » → « seul qu’ ils »
+- verset 10:48 (p. 214) : « vousêtes » → « vous êtes »
+- verset 10:52 (p. 214) : « auxtransgresseurs » → « aux transgresseurs »
+- verset 10:52 (p. 214) : « «Goûtezau » → « Goûtez au »
+- verset 10:52 (p. 214) : « choseque » → « chose que »
+- verset 10:54 (p. 215) : « Sichacunde » → « Si chacun de »
+- verset 10:54 (p. 215) : « etils » → « et ils »
+- verset 10:58 (p. 215) : « qu’ilsdoivent » → « qu’ ils doivent »
+- verset 10:61 (p. 215) : « nisur » → « ni sur »
+- verset 10:62 (p. 216) : « surterre]. » → « sur terre »
+- verset 10:68 (p. 216) : « appartienttout » → « appartient tout »
+- verset 10:68 (p. 216) : « laterre » → « la terre »
+- verset 10:68 (p. 216) : « vousn’avez » → « vous n’ avez »
+- verset 10:75 (p. 217) : « Pharaonet » → « Pharaon et »
+- verset 10:77 (p. 217) : « semanifeste » → « se manifeste »
+- verset 10:79 (p. 218) : « dit:«Amenez-moitout » → « dit: «Amenez-moitout »
+- verset 10:80 (p. 218) : « dit:«Jetezce » → « dit: «Jetezce »
+- verset 10:90 (p. 219) : « entouteinjustice » → « en toute injustice »
+- verset 10:90 (p. 219) : « jusqu’aumoment » → « jusqu’ au moment »
+- verset 10:95 (p. 219) : « dunombre » → « du nombre »
+- verset 10:95 (p. 219) : « desperdants. » → « des perdants »
+- verset 10:96 (p. 219) : « deton » → « de ton »
+- verset 10:106 (p. 220) : « nite » → « ni te »
+- verset 11:1 (p. 221) : « Luine » → « Lui ne »
+- verset 11:1 (p. 221) : « émanantd’un » → « émanant d’ un »
+- verset 11:7 (p. 222) : « laterreen » → « la terre en »
+- verset 11:8 (p. 222) : « Etsi » → « Et si »
+- verset 11:8 (p. 222) : « ilne » → « il ne »
+- verset 11:8 (p. 222) : « Nouslelui » → « Nous le lui »
+- verset 11:10 (p. 222) : « Nouslui » → « Nous lui »
+- verset 11:12 (p. 222) : « quit’est » → « qui t’ est »
+- verset 11:13 (p. 223) : « vousêtes » → « vous êtes »
+- verset 11:15 (p. 223) : « Ceuxquine » → « Ceux qui ne »
+- verset 11:15 (p. 223) : « etses » → « et ses »
+- verset 11:15 (p. 223) : « Nousleur » → « Nous leur »
+- verset 11:15 (p. 223) : « etils » → « et ils »
+- verset 11:16 (p. 223) : « quele » → « que le »
+- verset 11:16 (p. 223) : « etleursœuvres » → « et leurs œuvres »
+- verset 11:18 (p. 223) : « plustransgresseur » → « plus transgresseur »
+- verset 11:22 (p. 224) : « cequ’ils » → « ce qu’ ils »
+- verset 11:25 (p. 224) : « etentend. » → « et entend »
+- verset 11:28 (p. 224) : « Ildit » → « Il dit »
+- verset 11:28 (p. 224) : « vousêtes » → « vous êtes »
+- verset 11:42 (p. 226) : « Etelle » → « Et elle »
+- verset 11:45 (p. 226) : « Monfils » → « Mon fils »
+- verset 11:46 (p. 227) : « Iln’est » → « Il n’ est »
+- verset 11:55 (p. 228) : « donctous » → « donc tous »
+- verset 11:55 (p. 228) : « moiet » → « moi et »
+- verset 11:56 (p. 228) : « Jeplace » → « Je place »
+- verset 11:57 (p. 228) : « {dece » → « de ce »
+- verset 11:63 (p. 229) : « sije » → « si je »
+- verset 11:65 (p. 229) : « illeur » → « il leur »
+- verset 11:65 (p. 229) : « pourtrois » → « pour trois »
+- verset 11:70 (p. 229) : « quenoussommesenvoyés.» » → « que nous sommes envoyés »
+- verset 11:79 (p. 230) : « ettu » → « et tu »
+- verset 11:80 (p. 230) : « Ildit » → « Il dit »
+- verset 11:84 (p. 231) : « detoutesparts. » → « de toutes parts »
+- verset 11:88 (p. 231) : « Voyezsi » → « Voyez si »
+- verset 11:91 (p. 232) : « quetu » → « que tu »
+- verset 11:94 (p. 232) : « contreterre, » → « contre terre »
+- verset 11:102 (p. 233) : « Telest » → « Tel est »
+- verset 11:102 (p. 233) : « deton » → « de ton »
+- verset 11:102 (p. 233) : « frappeles » → « frappe les »
+- verset 11:107 (p. 233) : « laterre » → « la terre »
+- verset 11:110 (p. 234) : « sonsujet. » → « son sujet »
+- verset 11:114 (p. 234) : « Ceciestun » → « Ceci est un »
+- verset 11:118 (p. 235) : « S'ton » → « S' ton »
+- verset 11:121 (p. 235) : « votrefaçon! » → « votre façon »
+- verset 12:7 (p. 236) : « ILest, » → « IL est »
+- verset 12:7 (p. 236) : « pourceux » → « pour ceux »
+- verset 12:15 (p. 237) : « qu’ilsne » → « qu’ ils ne »
+- verset 12:15 (p. 237) : « serendentcompte » → « se rendent compte »
+- verset 12:17 (p. 237) : « etdirent: » → « et dirent »
+- verset 12:18 (p. 237) : « Illeurdit » → « Il leur dit »
+- verset 12:19 (p. 237) : « dela » → « de la »
+- verset 12:21 (p. 237) : « avonsétabli » → « avons établi »
+- verset 12:23 (p. 238) : « porteset » → « portes et »
+- verset 12:23 (p. 238) : « etles » → « et les »
+- verset 12:25 (p. 238) : « avoulu » → « a voulu »
+- verset 12:26 (p. 238) : « quiment. » → « qui ment »
+- verset 12:27 (p. 238) : « ditlavérité.» » → « dit la vérité »
+- verset 12:32 (p. 239) : « dele » → « de le »
+- verset 12:32 (p. 239) : « quejelui » → « que je lui »
+- verset 12:38 (p. 240) : « demes » → « de mes »
+- verset 12:44 (p. 241) : « etnousne » → « et nous ne »
+- verset 12:45 (p. 241) : « vousen » → « vous en »
+- verset 12:65 (p. 243) : « launecharge » → « la une charge »
+- verset 12:66 (p. 243) : « Illeur » → « Il leur »
+- verset 12:70 (p. 244) : « ilfit » → « il fit »
+- verset 12:76 (p. 244) : « sice » → « si ce »
+- verset 12:80 (p. 245) : « cequemon » → « ce que mon »
+- verset 12:82 (p. 245) : « nousétions, » → « nous étions »
+- verset 12:82 (p. 245) : « ainsique » → « ainsi que »
+- verset 12:86 (p. 245) : « Illeur » → « Il leur »
+- verset 12:94 (p. 246) : « Sivous » → « Si vous »
+- verset 12:96 (p. 247) : « dela » → « de la »
+- verset 12:99 (p. 247) : « dit:«Entrez » → « dit: «Entrez »
+- verset 12:99 (p. 247) : « entoute » → « en toute »
+- verset 12:101 (p. 247) : « unepartie » → « une partie »
+- verset 12:101 (p. 247) : « laterre, » → « la terre »
+- verset 12:104 (p. 248) : « neleur » → « ne leur »
+- verset 12:108 (p. 248) : « moietceux » → « moi et ceux »
+- verset 12:109 (p. 248) : « quite » → « qui te »
+- verset 12:110 (p. 248) : « qu’onleur » → « qu’ on leur »
+- verset 12:111 (p. 248) : « Ilest » → « Il est »
+- verset 13:2 (p. 249) : « larencontre » → « la rencontre »
+- verset 13:3 (p. 249) : « Ilest » → « Il est »
+- verset 13:5 (p. 249) : « encoreest » → « encore est »
+- verset 13:15 (p. 251) : « laterre » → « la terre »
+- verset 13:16 (p. 251) : « desortequeles » → « de sorte que les »
+- verset 13:19 (p. 252) : « quit’est » → « qui t’ est »
+- verset 13:19 (p. 252) : « n’entirent » → « n’ en tirent »
+- verset 13:23 (p. 252) : « Dechaqueporte, » → « De chaque porte »
+- verset 13:24 (p. 252) : « «Paixsur » → « Paix sur »
+- verset 13:36 (p. 254) : « Nousavons » → « Nous avons »
+- verset 13:36 (p. 254) : « ycroientcommeil » → « y croient comme il »
+- verset 13:36 (p. 254) : « quit’est » → « qui t’ est »
+- verset 13:36 (p. 254) : « étéordonné » → « été ordonné »
+- verset 13:36 (p. 254) : « Allahet » → « Allah et »
+- verset 13:37 (p. 254) : « quetu » → « que tu »
+- verset 13:38 (p. 254) : « sonterme » → « son terme »
+- verset 13:40 (p. 254) : « Nouste » → « Nous te »
+- verset 14:7 (p. 256) : « seraterrible.» » → « sera terrible »
+- verset 14:9 (p. 256) : « Leursmessagersleur » → « Leurs messagers leur »
+- verset 14:12 (p. 257) : « vousnous » → « vous nous »
+- verset 14:19 (p. 258) : « créélescieux » → « créé les cieux »
+- verset 14:19 (p. 258) : « laterreen » → « la terre en »
+- verset 14:21 (p. 258) : « lechâtiment » → « le châtiment »
+- verset 14:25 (p. 259) : « auxhommes, » → « aux hommes »
+- verset 14:25 (p. 259) : « entirent » → « en tirent »
+- verset 14:27 (p. 259) : « Allahfait » → « Allah fait »
+- verset 14:29 (p. 259) : « d’établissementellesera » → « d’ établissement elle sera »
+- verset 14:29 (p. 259) : « poureux! » → « pour eux »
+- verset 14:31 (p. 259) : « serviteurscroyants » → « serviteurs croyants »
+- verset 14:32 (p. 259) : « laterre » → « la terre »
+- verset 14:34 (p. 260) : « accordéde » → « accordé de »
+- verset 14:34 (p. 260) : « Etsivous » → « Et si vous »
+- verset 14:36 (p. 260) : « medésobéit, » → « me désobéit »
+- verset 14:38 (p. 260) : « nisurterre » → « ni sur terre »
+- verset 14:40 (p. 260) : « ainsiqu’une » → « ainsi qu’ une »
+- verset 14:41 (p. 260) : « etauxcroyants, » → « et aux croyants »
+- verset 14:44 (p. 261) : « Etavertisles » → « Et avertis les »
+- verset 14:52 (p. 261) : « Cecile » → « Ceci le »
+- verset 15:8 (p. 262) : « Nousne » → « Nous ne »
+- verset 15:23 (p. 263) : « laterre » → « la terre »
+- verset 15:23 (p. 263) : « quis’ytrouve]. » → « qui s’ y trouve »
+- verset 15:31 (p. 263) : « àl’exception » → « à l’ exception »
+- verset 15:33 (p. 264) : « —Jenepuis » → « Je ne puis »
+- verset 15:36 (p. 264) : « lamalédictionte » → « la malédiction te »
+- verset 15:40 (p. 264) : « àl’exception » → « à l’ exception »
+- verset 15:45 (p. 264) : « quise » → « qui se »
+- verset 15:45 (p. 264) : « jardinsetdesources » → « jardins et de sources »
+- verset 15:46 (p. 264) : « malet » → « mal et »
+- verset 15:46 (p. 264) : « entoute » → « en toute »
+- verset 15:62 (p. 265) : « celui-cidit:«Vous » → « celui-cidit: «Vous »
+- verset 15:65 (p. 265) : « denuit » → « de nuit »
+- verset 15:65 (p. 265) : « vousne » → « vous ne »
+- verset 15:66 (p. 265) : « aumatin, » → « au matin »
+- verset 15:75 (p. 266) : « Ilest » → « Il est »
+- verset 15:77 (p. 266) : « Ilest » → « Il est »
+- verset 15:81 (p. 266) : « Nossignes, » → « Nos signes »
+- verset 15:81 (p. 266) : « maisils » → « mais ils »
+- verset 15:83 (p. 266) : « Crilessaisit, » → « Cri les saisit »
+- verset 15:85 (p. 266) : « laterre, » → « la terre »
+- verset 15:88 (p. 266) : « descroyants. » → « des croyants »
+- verset 16:2 (p. 267) : « «Iln’ya » → « Il n’ y a »
+- verset 16:6 (p. 267) : « vousles » → « vous les »
+- verset 16:6 (p. 267) : « vousles » → « vous les »
+- verset 16:9 (p. 268) : « guideraittous. » → « guider ait tous »
+- verset 16:13 (p. 268) : « quise » → « qui se »
+- verset 16:15 (p. 269) : « pasen » → « pas en »
+- verset 16:23 (p. 269) : « Entoute » → « En toute »
+- verset 16:25 (p. 269) : « [Ilenest » → « Il en est »
+- verset 16:25 (p. 269) : « dela » → « de la »
+- verset 16:26 (p. 269) : « sureuxet » → « sur eux et »
+- verset 16:30 (p. 270) : « maisleur » → « mais leur »
+- verset 16:30 (p. 270) : « serabien » → « sera bien »
+- verset 16:32 (p. 270) : « auxquelsils » → « auxquels ils »
+- verset 16:32 (p. 270) : « survous! » → « sur vous »
+- verset 16:33 (p. 270) : « neles » → « ne les »
+- verset 16:38 (p. 271) : « pasles » → « pas les »
+- verset 16:39 (p. 271) : « qu’ilsétaientmenteurs. » → « qu’ ils étaient menteurs »
+- verset 16:41 (p. 271) : « grandeencore, » → « grande encore »
+- verset 16:43 (p. 272) : « savezpas. » → « savez pas »
+- verset 16:44 (p. 272) : « Nousles » → « Nous les »
+- verset 16:49 (p. 272) : « laterre, » → « la terre »
+- verset 16:55 (p. 273) : « pourun » → « pour un »
+- verset 16:59 (p. 273) : « cettenouvellel’afflige. » → « cette nouvelle l’ afflige »
+- verset 16:60 (p. 273) : « plusélevés. » → « plus élevés »
+- verset 16:60 (p. 273) : « estle » → « est le »
+- verset 16:61 (p. 273) : « surterre » → « sur terre »
+- verset 16:62 (p. 273) : « cequ’ils » → « ce qu’ ils »
+- verset 16:63 (p. 273) : « quit’ontprécédé, » → « qui t’ ont précédé »
+- verset 16:65 (p. 274) : « laterre » → « la terre »
+- verset 16:70 (p. 274) : « etomnipotent. » → « et omnipotent »
+- verset 16:73 (p. 275) : « laterre » → « la terre »
+- verset 16:73 (p. 275) : « quin’est » → « qui n’ est »
+- verset 16:79 (p. 275) : « pourceuxqui » → « pour ceux qui »
+- verset 16:80 (p. 276) : « pouruntemps. » → « pour un temps »
+- verset 16:82 (p. 276) : « S’ilsse » → « S’ ils se »
+- verset 16:82 (p. 276) : « qu’ilne » → « qu’ il ne »
+- verset 16:84 (p. 276) : « chaquecommunauté, » → « chaque communauté »
+- verset 16:88 (p. 277) : « Ceuxquine » → « Ceux qui ne »
+- verset 16:88 (p. 277) : « etempêchent » → « et empêchent »
+- verset 16:88 (p. 277) : « [leshommes » → « les hommes »
+- verset 16:88 (p. 277) : « Nousleur » → « Nous leur »
+- verset 16:90 (p. 277) : « Ilinterdit » → « Il interdit »
+- verset 16:90 (p. 277) : « latransgression. » → « la transgression »
+- verset 16:98 (p. 278) : « Satanlemaudit. » → « Satan le maudit »
+- verset 16:99 (p. 278) : « quicroient » → « qui croient »
+- verset 16:101 (p. 278) : « d’entreeuxne » → « d’ entre eux ne »
+- verset 16:105 (p. 279) : « pasaux » → « pas aux »
+- verset 16:115 (p. 280) : « etmiséricordieux. » → « et miséricordieux »
+- verset 16:116 (p. 280) : « «Ceciest » → « Ceci est »
+- verset 16:116 (p. 280) : « etcelaestillicite», » → « et cela est illicite »
+- verset 16:120 (p. 281) : « Abrahamétait » → « Abraham était »
+- verset 16:121 (p. 281) : « Ilétait » → « Il était »
+- verset 16:122 (p. 281) : « dunombredes » → « du nombre des »
+- verset 16:127 (p. 281) : « quetu » → « que tu »
+- verset 16:127 (p. 281) : « deleurs » → « de leurs »
+- verset 17:23 (p. 284) : « Neles » → « Ne les »
+- verset 17:28 (p. 285) : « Situne » → « Si tu ne »
+- verset 17:28 (p. 285) : « quetu » → « que tu »
+- verset 17:41 (p. 286) : « entirent » → « en tirent »
+- verset 17:43 (p. 286) : « Gloireet » → « Gloire et »
+- verset 17:43 (p. 286) : « Ilest » → « Il est »
+- verset 17:44 (p. 286) : « Iln’estrien » → « Il n’ est rien »
+- verset 17:48 (p. 286) : « quoiilste » → « quoi ils te »
+- verset 17:51 (p. 287) : « latête » → « la tête »
+- verset 17:59 (p. 288) : « lacrainte. » → « la crainte »
+- verset 17:63 (p. 288) : « quite » → « qui te »
+- verset 17:66 (p. 288) : « Ilest » → « Il est »
+- verset 17:74 (p. 289) : « net’avions » → « ne t’ avions »
+- verset 17:76 (p. 290) : « n’yresteraient » → « n’ y rester aient »
+- verset 17:76 (p. 290) : « detemps » → « de temps »
+- verset 17:76 (p. 290) : « aprèstoi, » → « après toi »
+- verset 17:86 (p. 290) : « Nousle » → « Nous le »
+- verset 17:86 (p. 290) : « Noust’avons » → « Nous t’ avons »
+- verset 17:86 (p. 290) : « ettune » → « et tu ne »
+- verset 17:87 (p. 291) : « estimmense. » → « est immense »
+- verset 17:92 (p. 291) : « cielen » → « ciel en »
+- verset 17:94 (p. 291) : « deshommesde » → « des hommes de »
+- verset 17:94 (p. 291) : « sice » → « si ce »
+- verset 17:99 (p. 292) : « lescieux » → « les cieux »
+- verset 17:99 (p. 292) : « terreest » → « terre est »
+- verset 17:99 (p. 292) : « ?Illeur » → « Il leur »
+- verset 17:101 (p. 292) : « quetu » → « que tu »
+- verset 17:107 (p. 293) : «  Dis-leur:«Croyez-y » → «  Dis-leur: «Croyez-y »
+- verset 17:107 (p. 293) : « contreterre, » → « contre terre »
+- verset 18:5 (p. 294) : « Nieuxnileurs » → « Ni eux ni leurs »
+- verset 18:7 (p. 294) : « d’entreeux » → « d’ entre eux »
+- verset 18:16 (p. 295) : « dirententre » → « dirent entre »
+- verset 18:24 (p. 296) : « ladroiture.» » → « la droiture »
+- verset 18:28 (p. 297) : « dontlecomportementest » → « dont le comportement est »
+- verset 18:35 (p. 298) : « «Jene » → « Je ne »
+- verset 18:36 (p. 298) : « Sije » → « Si je »
+- verset 18:46 (p. 299) : « Lesrichesses » → « Les richesses »
+- verset 18:46 (p. 299) : « lavie » → « la vie »
+- verset 18:49 (p. 299) : « quise » → « qui se »
+- verset 18:54 (p. 300) : « quetout, » → « que tout »
+- verset 18:72 (p. 301) : « pasdit » → « pas dit »
+- verset 18:74 (p. 301) : « Puisils » → « Puis ils »
+- verset 18:76 (p. 302) : « —Sijet’interroge » → « Si je t’ interroge »
+- verset 18:84 (p. 303) : « atoute » → « a toute »
+- verset 18:88 (p. 303) : « plusbelle » → « plus belle »
+- verset 18:94 (p. 303) : « euxet » → « eux et »
+- verset 18:95 (p. 303) : « dit:«Ce » → « dit: «Ce »
+- verset 18:98 (p. 304) : « laune » → « la une »
+- verset 18:98 (p. 304) : « dela » → « de la »
+- verset 18:98 (p. 304) : « estinéluctable.» » → « est inéluctable »
+- verset 19:2 (p. 305) : « Sonserviteur » → « Son serviteur »
+- verset 19:3 (p. 305) : « àvoixbasse » → « à voix bas se »
+- verset 19:5 (p. 305) : « uneffet » → « un effet »
+- verset 19:35 (p. 307) : « etelleest. » → « et elle est »
+- verset 19:39 (p. 308) : « lamécréance. » → « la mécréance »
+- verset 19:40 (p. 308) : « laterre » → « la terre »
+- verset 19:47 (p. 308) : « -—Paixsurtoi! » → « Paix sur toi »
+- verset 19:61 (p. 309) : « yauront » → « y auront »
+- verset 19:63 (p. 309) : « Telest » → « Tel est »
+- verset 19:65 (p. 310) : « descieuxet » → « des cieux et »
+- verset 19:65 (p. 310) : « quiestentre » → « qui est entre »
+- verset 19:66 (p. 310) : « :«Unefoismort, » → « Une fois mort »
+- verset 19:73 (p. 310) : « demeuresles » → « demeures les »
+- verset 19:79 (p. 311) : « Iln’en » → « Il n’ en »
+- verset 19:95 (p. 311) : « etau » → « et au »
+- verset 20:10 (p. 312) : « m’indiquerale » → « m’ indiquer a le »
+- verset 20:24 (p. 313) : « caril » → « car il »
+- verset 20:39 (p. 314) : « Parun » → « Par un »
+- verset 20:40 (p. 314) : « Noust’avons » → « Nous t’ avons »
+- verset 20:40 (p. 314) : « Noust’avons » → « Nous t’ avons »
+- verset 20:42 (p. 314) : « toietton » → « toi et ton »
+- verset 20:48 (p. 314) : « Ilnous » → « Il nous »
+- verset 20:54 (p. 315) : « Ilest » → « Il est »
+- verset 20:54 (p. 315) : « ceuxqui » → « ceux qui »
+- verset 20:65 (p. 316) : « premierounouslaisser » → « premier ou nous laisser »
+- verset 20:66 (p. 316) : « lacrainte. » → « la crainte »
+- verset 20:66 (p. 316) : « paspeur, » → « pas peur »
+- verset 20:69 (p. 316) : « qu’ilsoit.» » → « qu’ il soit »
+- verset 20:70 (p. 316) : « «Nouscroyons » → « Nous croyons »
+- verset 20:88 (p. 318) : « Puisilena » → « Puis il en a »
+- verset 20:89 (p. 318) : « êtreutile » → « être utile »
+- verset 20:90 (p. 318) : « mesordres.» » → « mes ordres »
+- verset 20:91 (p. 318) : « l’adorertant » → « l’ adorer tant »
+- verset 20:91 (p. 318) : « parminous.» » → « parmi nous »
+- verset 20:100 (p. 319) : « s’endétournent » → « s’ en détournent »
+- verset 20:100 (p. 319) : « leurspéchés]. » → « leurs péchés »
+- verset 20:114 (p. 320) : « [dece » → « de ce »
+- verset 20:122 (p. 320) : « Adamse » → « Adam se »
+- verset 20:128 (p. 321) : « Ilest » → « Il est »
+- verset 20:135 (p. 321) : « bientôtquiestsur » → « bientôt qui est sur »
+- verset 20:135 (p. 321) : « lavoiedroite » → « la voie droite »
+- verset 20:135 (p. 321) : « quiest » → « qui est »
+- verset 21:1 (p. 322) : « leshommeset, » → « les hommes et »
+- verset 21:7 (p. 322) : « envoyéavant » → « envoyé avant »
+- verset 21:7 (p. 322) : « toique » → « toi que »
+- verset 21:7 (p. 322) : « accordéde » → « accordé de »
+- verset 21:8 (p. 322) : « denourritureet » → « de nourriture et »
+- verset 21:11 (p. 323) : « dontleshabitants » → « dont les habitants »
+- verset 21:22 (p. 323) : « S’ily » → « S’ il y »
+- verset 21:23 (p. 323) : « Iln’a » → « Il n’ a »
+- verset 21:35 (p. 324) : « malet » → « mal et »
+- verset 21:36 (p. 325) : « ilste » → « ils te »
+- verset 21:43 (p. 325) : « protégercontre » → « protéger contre »
+- verset 21:48 (p. 326) : « quiest » → « qui est »
+- verset 21:48 (p. 326) : « etunrappelpour » → « et un rappel pour »
+- verset 21:48 (p. 326) : « lespieux, » → « les pieux »
+- verset 21:49 (p. 326) : « quicraignent » → « qui craignent »
+- verset 21:51 (p. 326) : « qu'ilen » → « qu' il en »
+- verset 21:54 (p. 326) : « dansun » → « dans un »
+- verset 21:56 (p. 326) : « descieuxet » → « des cieux et »
+- verset 21:56 (p. 326) : « quiles » → « qui les »
+- verset 21:58 (p. 327) : « Illesmiten » → « Il les mit en »
+- verset 21:58 (p. 327) : « dela » → « de la »
+- verset 21:65 (p. 327) : « Puisils » → « Puis ils »
+- verset 21:66 (p. 327) : « vousnuire? » → « vous nuire »
+- verset 21:68 (p. 327) : « fairetriompher!» » → « faire triompher »
+- verset 21:71 (p. 327) : « Nousl’avons » → « Nous l’ avons »
+- verset 21:74 (p. 328) : « Nouslui » → « Nous lui »
+- verset 21:74 (p. 328) : « sauvédelacité » → « sauvé de la cité »
+- verset 21:82 (p. 329) : « Parmiles » → « Parmi les »
+- verset 21:82 (p. 329) : « luiles » → « lui les »
+- verset 21:86 (p. 329) : « faitentrer » → « fait entrer »
+- verset 21:91 (p. 330) : « eten » → « et en »
+- verset 21:97 (p. 330) : « etils » → « et ils »
+- verset 21:98 (p. 330) : « serezle » → « serez le »
+- verset 21:99 (p. 330) : « Sices » → « Si ces »
+- verset 21:103 (p. 331) : « quivousétait » → « qui vous était »
+- verset 21:104 (p. 331) : « premièrecréation, » → « première création »
+- verset 21:106 (p. 331) : « pourceux » → « pour ceux »
+- verset 21:106 (p. 331) : « quiadorent » → « qui adorent »
+- verset 21:108 (p. 331) : «  Dis:«Il » → «  Dis: «Il »
+- verset 22:5 (p. 332) : « voitlaterre » → « voit la terre »
+- verset 22:5 (p. 332) : « faisonstomber » → « faisons tomber »
+- verset 22:6 (p. 333) : « lavieaux » → « la vie aux »
+- verset 22:17 (p. 334) : « detoutechose. » → « de toute chose »
+- verset 22:18 (p. 334) : « quiest » → « qui est »
+- verset 22:18 (p. 334) : « danslescieux » → « dans les cieux »
+- verset 22:18 (p. 334) : « laterre, » → « la terre »
+- verset 22:21 (p. 334) : « etils » → « et ils »
+- verset 22:24 (p. 335) : « ontété » → « ont été »
+- verset 22:27 (p. 335) : « àton » → « à ton »
+- verset 22:30 (p. 335) : « Ilenestainsi! » → « Il en est ainsi »
+- verset 22:31 (p. 336) : « quitombe » → « qui tombe »
+- verset 22:32 (p. 336) : « Ilenest » → « Il en est »
+- verset 22:32 (p. 336) : « lapiété » → « la piété »
+- verset 22:36 (p. 336) : « l’ils » → « l’ ils »
+- verset 22:40 (p. 337) : « Telest » → « Tel est »
+- verset 22:40 (p. 337) : « quiontété, » → « qui ont été »
+- verset 22:46 (p. 337) : « laterre » → « la terre »
+- verset 22:49 (p. 338) : « avertisseurexplicite. » → « avertisseur explicite »
+- verset 22:54 (p. 338) : « véritéémanant » → « vérité émanant »
+- verset 22:60 (p. 339) : « quiest » → « qui est »
+- verset 22:60 (p. 339) : « victimed’une » → « victime d’ une »
+- verset 22:61 (p. 339) : « Ilenest » → « Il en est »
+- verset 22:61 (p. 339) : « entendet » → « entend et »
+- verset 22:61 (p. 339) : « voittout. » → « voit tout »
+- verset 22:62 (p. 339) : « Ilenest » → « Il en est »
+- verset 22:64 (p. 339) : « laterre. » → « la terre »
+- verset 22:67 (p. 340) : « doncpasaveceux » → « donc pas avec eux »
+- verset 22:67 (p. 340) : « quit’aété » → « qui t’ a été »
+- verset 22:67 (p. 340) : « cartu » → « car tu »
+- verset 22:72 (p. 340) : « quisera » → « qui sera »
+- verset 22:73 (p. 341) : « ilsne » → « ils ne »
+- verset 22:73 (p. 341) : « lelui » → « le lui »
+- verset 22:74 (p. 341) : « fortet » → « fort et »
+- verset 22:75 (p. 341) : « parmiles » → « parmi les »
+- verset 22:78 (p. 341) : « quivous » → « qui vous »
+- verset 23:14 (p. 342) : « avonsfait » → « avons fait »
+- verset 23:14 (p. 342) : « avonscréé » → « avons créé »
+- verset 23:19 (p. 343) : « vousmangez, » → « vous mangez »
+- verset 23:30 (p. 344) : « Ilesten » → « Il est en »
+- verset 23:38 (p. 344) : « Cen’est » → « Ce n’ est »
+- verset 23:38 (p. 344) : « pasenlui.» » → « pas en lui »
+- verset 23:39 (p. 344) : « ilsme » → « ils me »
+- verset 23:43 (p. 345) : « sonterme. » → « son terme »
+- verset 23:49 (p. 345) : « Nousavons » → « Nous avons »
+- verset 23:49 (p. 345) : « donnéle » → « donné le »
+- verset 23:51 (p. 345) : « quiest » → « qui est »
+- verset 23:63 (p. 346) : « etilest » → « et il est »
+- verset 23:65 (p. 346) : « vousprotégeracontre » → « vous protéger a contre »
+- verset 23:70 (p. 346) : « lavérité. » → « la vérité »
+- verset 23:86 (p. 347) : « septcieuxet » → « sept cieux et »
+- verset 23:86 (p. 347) : « Trôneimmense?» » → « Trône immense »
+- verset 23:91 (p. 348) : « cequ’ils » → « ce qu’ ils »
+- verset 23:92 (p. 348) : « Ilest » → « Il est »
+- verset 23:92 (p. 348) : « quiconnaît » → « qui connaît »
+- verset 23:101 (p. 348) : « deparentéet » → « de parenté et »
+- verset 23:111 (p. 349) : « Jeles » → « Je les »
+- verset 23:114 (p. 349) : « —-Vousn’y » → « Vous n’ y »
+- verset 24:3 (p. 350) : « auxcroyants. » → « aux croyants »
+- verset 24:9 (p. 350) : « etune » → « et une »
+- verset 24:16 (p. 351) : « nousest » → « nous est »
+- verset 24:17 (p. 351) : « sivousêtes » → « si vous êtes »
+- verset 24:19 (p. 351) : « laturpitude » → « la turpitude »
+- verset 24:20 (p. 351) : « lagrâceet » → « la grâce et »
+- verset 24:31 (p. 353) : « etdene » → « et de ne »
+- verset 24:33 (p. 354) : « desbiens » → « des biens »
+- verset 24:33 (p. 354) : « Sionles » → « Si on les »
+- verset 24:34 (p. 354) : « quicraignent » → « qui craignent »
+- verset 24:38 (p. 355) : « surcroit » → « sur croit »
+- verset 24:58 (p. 357) : « permissiond’entrer, » → « permission d’ entrer »
+- verset 24:59 (p. 358) : « lemoment], » → « le moment »
+- verset 24:60 (p. 358) : « auxfemmes » → « aux femmes »
+- verset 24:62 (p. 359) : « quicroient » → « qui croient »
+- verset 25:1 (p. 359) : « vousqui » → « vous qui »
+- verset 25:1 (p. 359) : « laterre. » → « la terre »
+- verset 25:2 (p. 359) : « laterre, » → « la terre »
+- verset 25:2 (p. 359) : « quines’est » → « qui ne s’ est »
+- verset 25:9 (p. 360) : « quoiils » → « quoi ils »
+- verset 25:10 (p. 360) : « labénédiction » → « la bénédiction »
+- verset 25:17 (p. 361) : « qu’ilsadoraient » → « qu’ ils adoraient »
+- verset 25:17 (p. 361) : « vousquiavezégaré » → « vous qui avez égaré »
+- verset 25:22 (p. 362) : « ,iln’y » → « il n’ y »
+- verset 25:25 (p. 362) : « lesnuages » → « les nuages »
+- verset 25:32 (p. 362) : « »Nousl’avons » → « Nous l’ avons »
+- verset 25:32 (p. 362) : « Nouste » → « Nous te »
+- verset 25:35 (p. 363) : « Moïsele » → « Moïse le »
+- verset 25:38 (p. 363) : « ainsique » → « ainsi que »
+- verset 25:39 (p. 363) : « Àtous, » → « À tous »
+- verset 25:47 (p. 364) : « pourvous, » → « pour vous »
+- verset 25:47 (p. 364) : « lanuit » → « la nuit »
+- verset 25:57 (p. 365) : « sil’un » → « si l’ un »
+- verset 25:57 (p. 365) : « vousveut » → « vous veut »
+- verset 25:59 (p. 365) : « ensix » → « en six »
+- verset 25:59 (p. 365) : « quileconnaît. » → « qui le connaît »
+- verset 25:70 (p. 366) : « Allahest » → « Allah est »
+- verset 25:71 (p. 366) : « Quiconquese » → « Quiconque se »
+- verset 25:71 (p. 366) : « œuvrespieuses, » → « œuvres pieuses »
+- verset 25:71 (p. 366) : « sonrepentir. » → « son repentir »
+- verset 25:74 (p. 366) : « quidisent » → « qui disent »
+- verset 25:75 (p. 366) : « récompensele » → « récompense le »
+- verset 25:77 (p. 366) : « Dis:«Sice » → « Dis: «Sice »
+- verset 25:77 (p. 366) : « «Sice » → « Si ce »
+- verset 26:11 (p. 367) : « peuplede » → « peuple de »
+- verset 26:16 (p. 367) : « qu’ilsvousrépondront]. » → « qu’ ils vous répondront »
+- verset 26:21 (p. 368) : « moiun » → « moi un »
+- verset 26:28 (p. 368) : « —Ilest » → « Il est »
+- verset 26:29 (p. 368) : « enprison. » → « en pris on »
+- verset 26:30 (p. 368) : « —Mêmesije » → « Même si je »
+- verset 26:55 (p. 369) : « maisils » → « mais ils »
+- verset 26:67 (p. 370) : « Ilest » → « Il est »
+- verset 26:73 (p. 370) : « vousnuire? » → « vous nuire »
+- verset 26:75 (p. 370) : « —Voyezce » → « Voyez ce »
+- verset 26:76 (p. 370) : « vouset » → « vous et »
+- verset 26:77 (p. 370) : « del’univers, » → « de l’ univers »
+- verset 26:85 (p. 371) : « dela » → « de la »
+- verset 26:88 (p. 371) : « nienfants » → « ni enfants »
+- verset 26:88 (p. 371) : « d’aucuneutilité, » → « d’ aucune utilité »
+- verset 26:98 (p. 371) : « del’univers! » → « de l’ univers »
+- verset 26:99 (p. 371) : « nousont » → « nous ont »
+- verset 26:108 (p. 371) : « Craignezdonc » → « Craignez donc »
+- verset 26:109 (p. 371) : « enretour » → « en retour »
+- verset 26:114 (p. 372) : « pasles » → « pas les »
+- verset 26:143 (p. 373) : « deconfiance. » → « de confiance »
+- verset 26:160 (p. 374) : « démentiles » → « démenti les »
+- verset 26:168 (p. 374) : « quevousfaites! » → « que vous faites »
+- verset 26:174 (p. 374) : « unsigne, » → « un signe »
+- verset 26:177 (p. 374) : « démentiles » → « démenti les »
+- verset 26:188 (p. 375) : « vouscommettez.» » → « vous commettez »
+- verset 26:189 (p. 375) : « lechâtiment » → « le châtiment »
+- verset 26:202 (p. 375) : « s’yattendent. » → « s’ y attendent »
+- verset 26:215 (p. 376) : « quitesuivent, » → « qui te suivent »
+- verset 26:218 (p. 376) : « quite » → « qui te »
+- verset 26:224 (p. 376) : « quilessuivent. » → « qui les suivent »
+- verset 26:226 (p. 376) : « jamaisfait? » → « jamais fait »
+- verset 27:2 (p. 377) : « quiest » → « qui est »
+- verset 27:7 (p. 377) : « [concernantnotre » → « concernant notre »
+- verset 27:8 (p. 377) : « quiest » → « qui est »
+- verset 27:11 (p. 377) : « lebien » → « le bien »
+- verset 27:12 (p. 377) : « ilssont » → « ils sont »
+- verset 27:17 (p. 378) : « dedjinns, » → « de djinns »
+- verset 27:26 (p. 379) : « iln’est » → « il n’ est »
+- verset 27:32 (p. 379) : « dedécisionqu’en » → « de décision qu’ en »
+- verset 27:38 (p. 380) : «  Ildit:«Ô » → «  Ildit: «Ô »
+- verset 27:49 (p. 381) : « meurtreet » → « meurtre et »
+- verset 27:49 (p. 381) : « noussommes » → « nous sommes »
+- verset 27:54 (p. 381) : « laturpitude » → « la turpitude »
+- verset 27:60 (p. 382) : « autredieu » → « autre dieu »
+- verset 27:64 (p. 383) : « Quicréeles » → « Qui crée les »
+- verset 27:64 (p. 383) : « ducieletde » → « du ciel et de »
+- verset 27:68 (p. 383) : « adéjà » → « a déjà »
+- verset 27:69 (p. 383) : « nete » → « ne te »
+- verset 27:75 (p. 383) : « Iln’est » → « Il n’ est »
+- verset 27:77 (p. 384) : « etune » → « et une »
+- verset 27:82 (p. 384) : « quileurparlera » → « qui leur parler a »
+- verset 27:82 (p. 384) : « etleurdira » → « et leur dira »
+- verset 27:83 (p. 384) : « Nossignes, » → « Nos signes »
+- verset 27:87 (p. 384) : « toutehumilité. » → « toute humilité »
+- verset 27:89 (p. 385) : « Ceuxquise » → « Ceux qui se »
+- verset 27:91 (p. 385) : « pourordre » → « pour ordre »
+- verset 28:3 (p. 385) : « Nouste » → « Nous te »
+- verset 28:26 (p. 388) : « tonservicecar » → « ton service car »
+- verset 28:27 (p. 388) : « Ildit:«/J’aimerais » → « Ildit: «/J’aimerais »
+- verset 28:27 (p. 388) : « Ildit: » → « Il dit »
+- verset 28:39 (p. 390) : « Parorgueil, » → « Par orgueil »
+- verset 28:45 (p. 391) : « Nousavons » → « Nous avons »
+- verset 28:51 (p. 392) : « [etentirent » → « et en tirent »
+- verset 28:57 (p. 392) : « Neles » → « Ne les »
+- verset 28:59 (p. 392) : « dit:«lls » → « dit: «lls »
+- verset 28:67 (p. 393) : « desbienheureux. » → « des bienheureux »
+- verset 28:70 (p. 393) : « Ilest » → « Il est »
+- verset 28:72 (p. 394) : « lanuit » → « la nuit »
+- verset 28:77 (p. 394) : « surterre, » → « sur terre »
+- verset 28:78 (p. 395) : « anéantides » → « anéanti des »
+- verset 28:80 (p. 395) : « quiétaient » → « qui étaient »
+- verset 28:86 (p. 396) : « quele » → « que le »
+- verset 28:86 (p. 396) : « Livreteserait » → « Livre te serait »
+- verset 29:2 (p. 396) : « »sansles » → « sans les »
+- verset 29:3 (p. 396) : « Nousavons » → « Nous avons »
+- verset 29:3 (p. 396) : « quiles » → « qui les »
+- verset 29:4 (p. 396) : « quicommettent » → « qui commettent »
+- verset 29:5 (p. 396) : « propreintérêt, » → « propre intérêt »
+- verset 29:8 (p. 397) : « Nousavons » → « Nous avons »
+- verset 29:11 (p. 397) : « deshypocrites. » → « des hypocrites »
+- verset 29:15 (p. 398) : « l’archeet » → « l’ arche et »
+- verset 29:26 (p. 399) : « quidit » → « qui dit »
+- verset 29:26 (p. 399) : « Luile » → « Lui le »
+- verset 29:28 (p. 399) : « avantvous. » → « avant vous »
+- verset 29:29 (p. 399) : « survenirle » → « sur venir le »
+- verset 29:32 (p. 400) : « citéet » → « cité et »
+- verset 29:33 (p. 400) : « [danslacitéet » → « dans la cité et »
+- verset 29:37 (p. 400) : « Maisils » → « Mais ils »
+- verset 29:44 (p. 401) : « .Ilest » → « Il est »
+- verset 29:45 (p. 401) : « révéléet » → « révélé et »
+- verset 29:46 (p. 402) : « dela » → « de la »
+- verset 29:51 (p. 402) : « pourceuxquicroient. » → « pour ceux qui croient »
+- verset 29:53 (p. 403) : « dehâter » → « de hâter »
+- verset 29:60 (p. 403) : « decréatures » → « de créatures »
+- verset 30:7 (p. 405) : « lavie » → « la vie »
+- verset 30:13 (p. 405) : « Ilsn’auront » → « Ils n’ auront »
+- verset 30:19 (p. 406) : « Ilfait » → « Il fait »
+- verset 30:20 (p. 406) : « [surterre]. » → « sur terre »
+- verset 30:22 (p. 406) : « laterre, » → « la terre »
+- verset 30:24 (p. 406) : « Unautrede » → « Un autre de »
+- verset 30:25 (p. 407) : « laterre' » → « la terre »
+- verset 30:27 (p. 407) : « laterre. » → « la terre »
+- verset 30:28 (p. 407) : « ceque » → « ce que »
+- verset 30:29 (p. 407) : « Maisles » → « Mais les »
+- verset 30:34 (p. 408) : « avonsaccordés. » → « avons accordés »
+- verset 30:41 (p. 408) : « laterreeten » → « la terre et en »
+- verset 30:41 (p. 408) : « enraison » → « en raison »
+- verset 30:42 (p. 409) : « etvoyez » → « et voyez »
+- verset 30:46 (p. 409) : « signesest » → « signes est »
+- verset 30:46 (p. 409) : « pourvous » → « pour vous »
+- verset 30:50 (p. 409) : « laterre » → « la terre »
+- verset 30:50 (p. 409) : « Ilestomnipotent. » → « Il est omnipotent »
+- verset 30:51 (p. 410) : « Etsi » → « Et si »
+- verset 30:54 (p. 410) : « Ilest » → « Il est »
+- verset 30:56 (p. 410) : « etlafoi » → « et la foi »
+- verset 31:16 (p. 412) : « connaîtles » → « connaît les »
+- verset 31:16 (p. 412) : « chosesles » → « choses les »
+- verset 31:16 (p. 412) : « Ilestomniscient. » → « Il est omniscient »
+- verset 31:17 (p. 412) : « monenfant » → « mon enfant »
+- verset 31:17 (p. 412) : « Observela » → « Observe la »
+- verset 31:17 (p. 412) : « malet » → « mal et »
+- verset 31:20 (p. 413) : « quiest » → « qui est »
+- verset 31:20 (p. 413) : « Ilest » → « Il est »
+- verset 31:20 (p. 413) : « aucunescience, » → « aucune science »
+- verset 31:30 (p. 414) : « Ilenest » → « Il en est »
+- verset 31:33 (p. 414) : « nile » → « ni le »
+- verset 32:4 (p. 415) : « s’estétabli » → « s’ est établi »
+- verset 32:14 (p. 416) : « Goûtezdonc » → « Goûtez donc »
+- verset 33:5 (p. 418) : « religionet » → « religion et »
+- verset 33:9 (p. 419) : « contreelles » → « contre elles »
+- verset 33:18 (p. 420) : « partau » → « part au »
+- verset 33:19 (p. 420) : « etse » → « et se »
+- verset 33:23 (p. 421) : « d’entreeuxont » → « d’ entre eux ont »
+- verset 33:23 (p. 421) : « accomplileur » → « accompli leur »
+- verset 33:29 (p. 421) : « pourles » → « pour les »
+- verset 33:29 (p. 421) : « vousune » → « vous une »
+- verset 33:50 (p. 424) : « Nousavons » → « Nous avons »
+- verset 33:51 (p. 425) : « quetu » → « que tu »
+- verset 33:53 (p. 425) : « N’entrezdans » → « N’ entrez dans »
+- verset 33:55 (p. 426) : « leursfrères, » → « leurs frères »
+- verset 33:55 (p. 426) : « femmescroyantes, » → « femmes croyantes »
+- verset 34:2 (p. 428) : « laterre » → « la terre »
+- verset 34:2 (p. 428) : « Ilest » → « Il est »
+- verset 34:4 (p. 428) : « etune » → « et une »
+- verset 34:13 (p. 429) : « Messerviteurs » → « Mes serviteurs »
+- verset 34:14 (p. 429) : « compteque » → « compte que »
+- verset 34:14 (p. 429) : « siles » → « si les »
+- verset 34:16 (p. 430) : « enses » → « en ses »
+- verset 34:17 (p. 430) : « Maisils » → « Mais ils »
+- verset 34:20 (p. 430) : « decroyants. » → « de croyants »
+- verset 34:21 (p. 430) : « Iln’avait » → « Il n’ avait »
+- verset 34:22 (p. 430) : « dansle » → « dans le »
+- verset 34:25 (p. 431) : « Dis:«Vous » → « Dis: «Vous »
+- verset 34:32 (p. 432) : « ?Vousétiez » → « Vous étiez »
+- verset 34:35 (p. 432) : « Etils » → « Et ils »
+- verset 34:35 (p. 432) : « etnousne » → « et nous ne »
+- verset 34:41 (p. 433) : « plutôtles » → « plutôt les »
+- verset 34:41 (p. 433) : « d’entreeux » → « d’ entre eux »
+- verset 34:42 (p. 433) : « Ence » → « En ce »
+- verset 34:42 (p. 433) : « êtreutileou » → « être utile ou »
+- verset 34:43 (p. 433) : « »Etils » → « Et ils »
+- verset 34:47 (p. 433) : « Ilest » → « Il est »
+- verset 34:47 (p. 433) : « detoutechose.» » → « de toute chose »
+- verset 34:48 (p. 433) : « Dis:«Mon » → « Dis: «Mon »
+- verset 34:49 (p. 434) : « Ilentend » → « Il entend »
+- verset 35:2 (p. 434) : « Ilest » → « Il est »
+- verset 35:3 (p. 434) : « Ôhommes! » → « Ô hommes »
+- verset 35:4 (p. 435) : « quedes » → « que des »
+- verset 35:4 (p. 435) : « ontété » → « ont été »
+- verset 35:6 (p. 435) : « Satanest » → « Satan est »
+- verset 35:13 (p. 436) : « àceuxque » → « à ceux que »
+- verset 35:14 (p. 436) : « Nulne » → « Nul ne »
+- verset 35:16 (p. 436) : « vousferait » → « vous fer ait »
+- verset 35:17 (p. 436) : « etcelan’est » → « et cela n’ est »
+- verset 35:20 (p. 437) : « niles » → « ni les »
+- verset 35:22 (p. 437) : « lestombes. » → « les tombes »
+- verset 35:24 (p. 437) : « Noust’avonsenvoyé » → « Nous t’ avons envoyé »
+- verset 35:28 (p. 437) : « Parmileshommes, » → « Parmi les hommes »
+- verset 35:28 (p. 437) : « savantscraignent » → « savants craignent »
+- verset 35:30 (p. 437) : « surcroit » → « sur croit »
+- verset 35:31 (p. 438) : « quiest » → « qui est »
+- verset 35:37 (p. 438) : « quenous » → « que nous »
+- verset 35:40 (p. 439) : « vousinvoquez » → « vous invoquez »
+- verset 35:40 (p. 439) : « descieux » → « des cieux »
+- verset 35:40 (p. 439) : « auxautres » → « aux autres »
+- verset 35:41 (p. 439) : « cieuxet » → « cieux et »
+- verset 35:41 (p. 439) : « laterre » → « la terre »
+- verset 35:42 (p. 439) : « autrecommunauté. » → « autre communauté »
+- verset 35:42 (p. 439) : « qu’accroîtreleur » → « qu’ accroître leur »
+- verset 35:43 (p. 439) : « surterre » → « sur terre »
+- verset 36:13 (p. 441) : « habitantsdelacité » → « habitants de la cité »
+- verset 36:18 (p. 441) : « Ilnenous » → « Il ne nous »
+- verset 36:19 (p. 441) : « -Nousvous » → « Nous vous »
+- verset 36:19 (p. 441) : « mauvaissortsonten » → « mauvais sort sont en »
+- verset 36:24 (p. 441) : « Jeserais » → « Je serais »
+- verset 36:28 (p. 442) : « Nousdelefaire. » → « Nous de le faire »
+- verset 36:29 (p. 442) : « seulcri » → « seul cri »
+- verset 36:33 (p. 442) : « Ilest » → « Il est »
+- verset 36:33 (p. 442) : « poureuxunsigne » → « pour eux un signe »
+- verset 36:33 (p. 442) : « enlaterremorte » → « en la terre morte »
+- verset 36:34 (p. 442) : « yavons » → « y avons »
+- verset 36:41 (p. 443) : « Ilest » → « Il est »
+- verset 36:41 (p. 443) : « euxun » → « eux un »
+- verset 36:49 (p. 443) : « quiles » → « qui les »
+- verset 36:53 (p. 443) : « Iln’y » → « Il n’ y »
+- verset 36:55 (p. 444) : « Ence » → « En ce »
+- verset 36:61 (p. 444) : « lavoiedroite. » → « la voie droite »
+- verset 36:63 (p. 444) : « vousétait » → « vous était »
+- verset 36:64 (p. 444) : « pourprixde » → « pour prix de »
+- verset 36:65 (p. 444) : « Encejour, » → « En ce jour »
+- verset 36:67 (p. 444) : « Etsi » → « Et si »
+- verset 36:72 (p. 445) : « Nousles » → « Nous les »
+- verset 36:73 (p. 445) : « Etils » → « Et ils »
+- verset 36:78 (p. 445) : « àdes » → « à des »
+- verset 36:81 (p. 445) : « créerleurs » → « créer leurs »
+- verset 36:82 (p. 445) : « dire:«Sois!»etlachoseest. » → « dire: «Sois!»etlachoseest. »
+- verset 36:83 (p. 445) : « surtoute » → « sur toute »
+- verset 37:11 (p. 446) : « Nousles » → « Nous les »
+- verset 37:12 (p. 446) : « tut’en » → « tu t’ en »
+- verset 37:20 (p. 446) : « Voicile » → « Voici le »
+- verset 37:29 (p. 447) : « pascroyants! » → « pas croyants »
+- verset 37:33 (p. 447) : « danslechâtiment. » → « dans le châtiment »
+- verset 37:38 (p. 447) : « auchâtimentdouloureux, » → « au châtiment douloureux »
+- verset 37:42 (p. 447) : « enabondance, » → « en abondance »
+- verset 37:45 (p. 447) : « àunesource, » → « à une source »
+- verset 37:54 (p. 448) : « d’enhaut?» » → « d’ en haut »
+- verset 37:72 (p. 448) : « avonsenvoyé » → « avons envoyé »
+- verset 37:77 (p. 449) : « descendanceles » → « descendance les »
+- verset 37:84 (p. 449) : « cœurpur, » → « cœur pur »
+- verset 37:88 (p. 449) : « regardvers » → « regard vers »
+- verset 37:88 (p. 449) : « lesétoiles » → « les étoiles »
+- verset 37:89 (p. 449) : « etdit:«Jesuissouffrant.» » → « etdit: «Jesuissouffrant.» »
+- verset 37:89 (p. 449) : « etdit: » → « et dit »
+- verset 37:94 (p. 449) : « leursidoles » → « leurs idoles »
+- verset 37:99 (p. 449) : « dit:«Je » → « dit: «Je »
+- verset 37:103 (p. 450) : « contreterre', » → « contre terre »
+- verset 37:109 (p. 450) : « Quelesalutsoit » → « Que le salut soit »
+- verset 37:114 (p. 450) : « Moïseet » → « Moïse et »
+- verset 37:117 (p. 450) : « Moïseet » → « Moïse et »
+- verset 37:120 (p. 450) : « Quele » → « Que le »
+- verset 37:120 (p. 450) : « soitsur » → « soit sur »
+- verset 37:121 (p. 450) : « ainsique » → « ainsi que »
+- verset 37:131 (p. 451) : « lesbienfaisants. » → « les bienfaisants »
+- verset 37:141 (p. 451) : « parmiles » → « parmi les »
+- verset 37:147 (p. 451) : « Nousl’avons » → « Nous l’ avons »
+- verset 37:171 (p. 452) : « sonteuxquiseront » → « sont eux qui seront »
+- verset 37:179 (p. 452) : « Bientôtils » → « Bientôt ils »
+- verset 37:180 (p. 452) : « dece » → « de ce »
+- verset 38:2 (p. 453) : « [n’entirent » → « n’ en tirent »
+- verset 38:4 (p. 453) : « etun » → « et un »
+- verset 38:8 (p. 453) : « quiaccordetout? » → « qui accorde tout »
+- verset 38:10 (p. 453) : « Sitel » → « Si tel »
+- verset 38:23 (p. 454) : « dit:«Confie-la-moi. » → « dit: «Confie-la-moi. »
+- verset 38:24 (p. 454) : « entreeux, » → « entre eux »
+- verset 38:26 (p. 454) : « Noust’avons » → « Nous t’ avons »
+- verset 38:26 (p. 454) : « surterre. » → « sur terre »
+- verset 38:29 (p. 455) : « laterreettout » → « la terre et tout »
+- verset 38:34 (p. 455) : « corpssur » → « corps sur »
+- verset 38:35 (p. 455) : « etdit » → « et dit »
+- verset 38:37 (p. 455) : « ainsiquedes » → « ainsi que des »
+- verset 38:42 (p. 455) : « Frappelaterre » → « Frappe la terre »
+- verset 38:48 (p. 456) : « parmiles » → « parmi les »
+- verset 38:56 (p. 456) : « mauvaisecouche » → « mauvaise couche »
+- verset 38:56 (p. 456) : « serapoureux]! » → « sera pour eux »
+- verset 38:57 (p. 456) : « Ilenest » → « Il en est »
+- verset 38:84 (p. 458) : « ,etla » → « et la »
+- verset 39:9 (p. 459) : « àceuxquine » → « à ceux qui ne »
+- verset 39:9 (p. 459) : « N’entirent » → « N’ en tirent »
+- verset 39:12 (p. 460) : « etil » → « et il »
+- verset 39:14 (p. 460) : « Dis:«C’est » → « Dis: «C’est »
+- verset 39:15 (p. 460) : « dela » → « de la »
+- verset 39:15 (p. 460) : « quecellede » → « que celle de »
+- verset 39:22 (p. 461) : « sibien » → « si bien »
+- verset 39:36 (p. 462) : « parceux » → « par ceux »
+- verset 39:38 (p. 462) : « Luiseulque » → « Lui seul que »
+- verset 39:39 (p. 462) : « :«Ômon » → « Ô mon »
+- verset 39:40 (p. 462) : « subiraun » → « subir a un »
+- verset 39:42 (p. 463) : « adécrété » → « a décrété »
+- verset 39:42 (p. 463) : « Ilest » → « Il est »
+- verset 39:44 (p. 463) : « serezramenés.» » → « serez ramenés »
+- verset 39:47 (p. 463) : « Siles » → « Si les »
+- verset 39:47 (p. 463) : « laterre, » → « la terre »
+- verset 39:51 (p. 464) : « etils » → « et ils »
+- verset 39:53 (p. 464) : « votrepropre » → « votre propre »
+- verset 39:58 (p. 465) : « «Siun » → « Si un »
+- verset 39:58 (p. 465) : « [surterre] » → « sur terre »
+- verset 39:62 (p. 465) : « detout. » → « de tout »
+- verset 39:63 (p. 465) : « delaterre. » → « de la terre »
+- verset 39:68 (p. 466) : « quetoutes » → « que toutes »
+- verset 39:69 (p. 466) : « Laterre » → « La terre »
+- verset 39:69 (p. 466) : « lalumière » → « la lumière »
+- verset 39:73 (p. 466) : « avezétébons » → « avez été bons »
+- verset 40:4 (p. 467) : « surterre. » → « sur terre »
+- verset 40:6 (p. 467) : « Dela » → « De la »
+- verset 40:6 (p. 467) : « êtreles » → « être les »
+- verset 40:11 (p. 468) : « deuxfois » → « deux fois »
+- verset 40:11 (p. 468) : « donnéla » → « donné la »
+- verset 40:15 (p. 468) : « Ilest » → « Il est »
+- verset 40:22 (p. 469) : « futainsicar » → « fut ainsi car »
+- verset 40:24 (p. 469) : « Maisils » → « Mais ils »
+- verset 40:26 (p. 470) : « surterre.» » → « sur terre »
+- verset 40:27 (p. 470) : « Moïselui » → « Moïse lui »
+- verset 40:29 (p. 470) : « s’ilnous » → « s’ il nous »
+- verset 40:29 (p. 470) : « lechemin » → « le chemin »
+- verset 40:37 (p. 471) : « Pharaonétait » → « Pharaon était »
+- verset 40:48 (p. 472) : « Ceuxquiétaient » → « Ceux qui étaient »
+- verset 40:53 (p. 473) : « auxfils » → « aux fils »
+- verset 40:58 (p. 473) : « Ilest » → « Il est »
+- verset 40:58 (p. 473) : « quientendet » → « qui entend et »
+- verset 40:58 (p. 473) : « nele » → « ne le »
+- verset 40:68 (p. 475) : « etelleest. » → « et elle est »
+- verset 40:75 (p. 475) : « [Etonleur » → « Et on leur »
+- verset 40:75 (p. 475) : « aucundroit. » → « aucun droit »
+- verset 40:78 (p. 476) : « Iln’appartient » → « Il n’ appartient »
+- verset 40:78 (p. 476) : « sice » → « si ce »
+- verset 40:80 (p. 476) : « voustiennent » → « vous tiennent »
+- verset 41:2 (p. 477) : « Ceciest » → « Ceci est »
+- verset 41:3 (p. 477) : « dontles » → « dont les »
+- verset 41:3 (p. 477) : « enlanguearabe » → « en langue arabe »
+- verset 41:10 (p. 477) : « quit’interrogent. » → « qui t’ interrogent »
+- verset 41:12 (p. 478) : « Ilenfit » → « Il en fit »
+- verset 41:14 (p. 478) : « Sinotre » → « Si notre »
+- verset 41:16 (p. 478) : « quiles » → « qui les »
+- verset 41:16 (p. 478) : « acréés, » → « a créés »
+- verset 41:22 (p. 479) : « Vousne » → « Vous ne »
+- verset 41:27 (p. 479) : « deleursméfaits. » → « de leurs méfaits »
+- verset 41:34 (p. 480) : « quite » → « qui te »
+- verset 41:44 (p. 481) : « cequ’onleur » → « ce qu’ on leur »
+- verset 41:45 (p. 481) : « Etsice » → « Et si ce »
+- verset 41:47 (p. 482) : « metbas, » → « met bas »
+- verset 41:49 (p. 482) : « siunmalle » → « si un mal le »
+- verset 41:50 (p. 482) : « s’écrie:«Ceci » → « s’écrie: «Ceci »
+- verset 42:11 (p. 484) : « quientendet » → « qui entend et »
+- verset 42:11 (p. 484) : « voittout. » → « voit tout »
+- verset 42:13 (p. 484) : « Nouste » → « Nous te »
+- verset 42:13 (p. 484) : « lareligion » → « la religion »
+- verset 42:19 (p. 485) : « Ilest » → « Il est »
+- verset 42:20 (p. 485) : « iln’en » → « il n’ en »
+- verset 42:21 (p. 485) : « Maisils » → « Mais ils »
+- verset 42:22 (p. 485) : « Onverrales » → « On verra les »
+- verset 42:26 (p. 486) : « surcroit » → « sur croit »
+- verset 42:27 (p. 486) : « sansmesure » → « sans mesure »
+- verset 42:27 (p. 486) : « surterre. » → « sur terre »
+- verset 42:36 (p. 487) : « cequi » → « ce qui »
+- verset 42:41 (p. 487) : « aucuntort. » → « aucun tort »
+- verset 42:45 (p. 488) : « Onles » → « On les »
+- verset 42:45 (p. 488) : « propreperte » → « propre perte »
+- verset 42:47 (p. 488) : « l’appelde » → « l’ appel de »
+- verset 42:47 (p. 488) : « quene » → « que ne »
+- verset 43:9 (p. 489) : « quiles » → « qui les »
+- verset 43:10 (p. 489) : « pourvous, » → « pour vous »
+- verset 43:10 (p. 489) : « delaterre » → « de la terre »
+- verset 43:12 (p. 490) : « votreintention', » → « votre intention »
+- verset 43:16 (p. 490) : « l’ils » → « l’ ils »
+- verset 43:20 (p. 490) : « Ilsdisent:«Sile » → « Ilsdisent: «Sile »
+- verset 43:20 (p. 490) : « Ilsdisent: » → « Ils disent »
+- verset 43:20 (p. 490) : « «Sile » → « Si le »
+- verset 43:20 (p. 490) : « adoréces » → « adoré ces »
+- verset 43:30 (p. 491) : « nousn’y » → « nous n’ y »
+- verset 43:31 (p. 491) : « Etils » → « Et ils »
+- verset 43:38 (p. 492) : « Etce, » → « Et ce »
+- verset 43:38 (p. 492) : « ilse » → « il se »
+- verset 43:39 (p. 492) : « Ence » → « En ce »
+- verset 43:39 (p. 492) : « ilne » → « il ne »
+- verset 43:41 (p. 492) : « Nouste » → « Nous te »
+- verset 43:42 (p. 492) : « Nouste » → « Nous te »
+- verset 43:46 (p. 492) : « Nousavonsenvoyé » → « Nous avons envoyé »
+- verset 43:46 (p. 492) : « Pharaonet » → « Pharaon et »
+- verset 43:53 (p. 493) : « [S’ilest » → « S’ il est »
+- verset 43:57 (p. 493) : « enexemple, » → « en exemple »
+- verset 43:62 (p. 494) : « ilest » → « il est »
+- verset 43:68 (p. 494) : « surterre]! » → « sur terre »
+- verset 43:74 (p. 495) : « quise » → « qui se »
+- verset 44:8 (p. 496) : « Ilest » → « Il est »
+- verset 44:10 (p. 496) : « [partous] » → « par tous »
+- verset 44:15 (p. 496) : « tempsle » → « temps le »
+- verset 44:17 (p. 496) : « Avanteux, » → « Avant eux »
+- verset 44:17 (p. 496) : « aeux » → « a eux »
+- verset 44:23 (p. 497) : « vousserez » → « vous serez »
+- verset 44:25 (p. 497) : « sourcesils » → « sources ils »
+- verset 44:29 (p. 497) : « Nile » → « Ni le »
+- verset 44:30 (p. 497) : « lesfils » → « les fils »
+- verset 44:31 (p. 497) : « Pharaonquiétait » → « Pharaon qui était »
+- verset 44:36 (p. 497) : « sivous » → « si vous »
+- verset 44:45 (p. 498) : « Telun » → « Tel un »
+- verset 45:14 (p. 500) : « enlarétribution » → « en la rétribution »
+- verset 45:17 (p. 500) : « .Ilsn’ont » → « Ils n’ ont »
+- verset 45:25 (p. 501) : « «Faitesrevenir » → « Faites revenir »
+- verset 45:33 (p. 502) : « dontils » → « dont ils »
+- verset 45:33 (p. 502) : « detoutesparts. » → « de toutes parts »
+- verset 45:34 (p. 502) : « Onleurdira » → « On leur dira »
+- verset 46:11 (p. 503) : « n’yauraient » → « n’ y auraient »
+- verset 46:15 (p. 504) : « mèrel’a » → « mère l’ a »
+- verset 46:19 (p. 504) : « neserontpointlésés. » → « ne seront point lésés »
+- verset 46:20 (p. 504) : « [illeursera » → « il leur sera »
+- verset 46:20 (p. 504) : « del’humiliation » → « de l’ humiliation »
+- verset 46:25 (p. 505) : « ainsique » → « ainsi que »
+- verset 46:26 (p. 505) : « neleur » → « ne leur »
+- verset 46:29 (p. 506) : « verstoipour » → « vers toi pour »
+- verset 46:33 (p. 506) : « laterre » → « la terre »
+- verset 47:3 (p. 507) : « Ilenest » → « Il en est »
+- verset 47:3 (p. 507) : « auxhommes » → « aux hommes »
+- verset 47:4 (p. 507) : « sonttués » → « sont tués »
+- verset 47:15 (p. 508) : « quidemeureront » → « qui demeureront »
+- verset 47:26 (p. 509) : « carils » → « car ils »
+- verset 47:27 (p. 509) : « visageet » → « visage et »
+- verset 47:29 (p. 509) : « Ceuxquiontune » → « Ceux qui ont une »
+- verset 47:29 (p. 509) : « lecœur » → « le cœur »
+- verset 47:30 (p. 510) : « teles » → « te les »
+- verset 47:30 (p. 510) : « tules » → « tu les »
+- verset 47:38 (p. 510) : « semontrent » → « se montrent »
+- verset 48:5 (p. 511) : « Ceciest, » → « Ceci est »
+- verset 48:10 (p. 512) : « Ceuxquite » → « Ceux qui te »
+- verset 48:15 (p. 512) : « maisils » → « mais ils »
+- verset 48:25 (p. 514) : « douloureuxchâtiment. » → « douloureux châtiment »
+- verset 48:26 (p. 514) : « Tandisque » → « Tandis que »
+- verset 49:1 (p. 515) : « Ôvousqui » → « Ô vous qui »
+- verset 49:17 (p. 517) : « l’islamcommeune » → « l’ islam comme une »
+- verset 50:2 (p. 518) : « desleurs » → « des leurs »
+- verset 50:8 (p. 518) : « àtout » → « à tout »
+- verset 50:11 (p. 518) : « laterre » → « la terre »
+- verset 50:16 (p. 519) : « l’hommeet » → « l’ homme et »
+- verset 50:19 (p. 519) : « quetu » → « que tu »
+- verset 50:22 (p. 519) : « dira:«{Par » → « dira: «{Par »
+- verset 50:30 (p. 519) : « répon-dra:«Enest-ilencore?» » → « répon-dra: «Enest-ilencore?» »
+- verset 50:42 (p. 520) : « crien » → « cri en »
+- verset 51:7 (p. 521) : « Parleciel » → « Par le ciel »
+- verset 51:14 (p. 521) : « [Illeur » → « Il leur »
+- verset 51:18 (p. 521) : « lanuit, » → « la nuit »
+- verset 51:22 (p. 521) : « Ilest » → « Il est »
+- verset 51:28 (p. 521) : « nemangez » → « ne mangez »
+- verset 51:44 (p. 522) : « deleur » → « de leur »
+- verset 51:45 (p. 522) : « Ilsne » → « Ils ne »
+- verset 51:48 (p. 522) : « Laterre, » → « La terre »
+- verset 52:27 (p. 524) : « acomblés » → « a comblés »
+- verset 52:27 (p. 524) : « grâceet » → « grâce et »
+- verset 52:31 (p. 524) : «  Dis:«Attendez » → «  Dis: «Attendez »
+- verset 52:32 (p. 525) : « quileurordonnecela » → « qui leur ordonne cela »
+- verset 52:37 (p. 525) : « plutôtaucune » → « plutôt aucune »
+- verset 52:41 (p. 525) : « qu’ilen » → « qu’ il en »
+- verset 53:1 (p. 526) : « lesétoiles » → « les étoiles »
+- verset 53:3 (p. 526) : « ilne » → « il ne »
+- verset 53:4 (p. 526) : « luiest » → « lui est »
+- verset 53:7 (p. 526) : « dansle » → « dans le »
+- verset 53:16 (p. 526) : « quele » → « que le »
+- verset 53:29 (p. 527) : « lavieprésente. » → « la vie présente »
+- verset 53:30 (p. 527) : « Voilàtoutce » → « Voilà tout ce »
+- verset 53:31 (p. 527) : « auxbienfaisants » → « aux bienfaisants »
+- verset 53:41 (p. 527) : « etil » → « et il »
+- verset 53:54 (p. 528) : « etles » → « et les »
+- verset 53:56 (p. 528) : « Voiciun » → « Voici un »
+- verset 54:3 (p. 528) : « Ilsdémentent » → « Ils démentent »
+- verset 54:13 (p. 529) : « Nousle » → « Nous le »
+- verset 54:24 (p. 529) : « hommeseul » → « homme seul »
+- verset 54:24 (p. 529) : « parminous » → « parmi nous »
+- verset 54:24 (p. 529) : « égaréset » → « égarés et »
+- verset 54:25 (p. 529) : « grandmenteur » → « grand menteur »
+- verset 54:30 (p. 530) : « Quelfut » → « Quel fut »
+- verset 54:32 (p. 530) : « pourentirer » → « pour en tirer »
+- verset 54:44 (p. 530) : « etilsfuiront. » → « et ils fuir ont »
+- verset 54:47 (p. 530) : « Ceuxquise » → « Ceux qui se »
+- verset 54:50 (p. 531) : « ilse » → « il se »
+- verset 54:51 (p. 531) : « pourentirer » → « pour en tirer »
+- verset 54:52 (p. 531) : « actessont » → « actes sont »
+- verset 54:52 (p. 531) : « dansles » → « dans les »
+- verset 55:4 (p. 531) : « etluia » → « et lui a »
+- verset 55:10 (p. 531) : « àlaterre, » → « à la terre »
+- verset 55:10 (p. 531) : « pourles » → « pour les »
+- verset 55:14 (p. 531) : « laterre » → « la terre »
+- verset 55:17 (p. 531) : « Ilestle » → « Il est le »
+- verset 55:26 (p. 532) : « surterre » → « sur terre »
+- verset 55:31 (p. 532) : « [surlaterre]! » → « sur la terre »
+- verset 55:33 (p. 532) : « desdjinns » → « des djinns »
+- verset 55:46 (p. 533) : « auracraint » → « aura craint »
+- verset 55:46 (p. 533) : « yauradeuxjardins. » → « y aura deux jardins »
+- verset 55:56 (p. 533) : « auregard » → « au regard »
+- verset 55:66 (p. 533) : « ytrouve » → « y trouve »
+- verset 56:12 (p. 534) : « dansles » → « dans les »
+- verset 56:19 (p. 535) : « detête » → « de tête »
+- verset 56:64 (p. 536) : « quilafaisons » → « qui la faisons »
+- verset 56:91 (p. 537) : « surtoi! » → « sur toi »
+- verset 57:4 (p. 538) : « crééles » → « créé les »
+- verset 57:4 (p. 538) : « ensix » → « en six »
+- verset 57:4 (p. 538) : « ducielet » → « du ciel et »
+- verset 57:5 (p. 538) : « cieuxet » → « cieux et »
+- verset 57:5 (p. 538) : « laterre, » → « la terre »
+- verset 57:8 (p. 538) : « votreengagement » → « votre engagement »
+- verset 57:8 (p. 538) : « Sivous » → « Si vous »
+- verset 57:10 (p. 538) : « laterre » → « la terre »
+- verset 57:11 (p. 538) : « dit:«Il » → « dit: «Il »
+- verset 57:11 (p. 538) : « Allahunprêt » → « Allah un prêt »
+- verset 57:13 (p. 539) : « quenous » → « que nous »
+- verset 57:27 (p. 541) : « ilse » → « il se »
+- verset 58:1 (p. 542) : « toiconcernant » → « toi concernant »
+- verset 58:3 (p. 542) : « puisreviennent » → « puis reviennent »
+- verset 58:4 (p. 542) : « quin’entrouve » → « qui n’ en trouve »
+- verset 58:7 (p. 543) : « laterre » → « la terre »
+- verset 58:7 (p. 543) : « nesoit » → « ne soit »
+- verset 59:6 (p. 546) : « leursbiens » → « leurs biens »
+- verset 59:9 (p. 546) : « lafoiavanteux. » → « la foi avant eux »
+- verset 59:12 (p. 547) : « S’ilssont » → « S’ ils sont »
+- verset 59:23 (p. 548) : « quiatteste » → « qui atteste »
+- verset 59:23 (p. 548) : « Ilest » → « Il est »
+- verset 59:24 (p. 548) : « toutecréature]. » → « toute créature »
+- verset 60:10 (p. 550) : « necommettez » → « ne commettez »
+- verset 61:1 (p. 551) : « quiest » → « qui est »
+- verset 61:1 (p. 551) : « danslescieux » → « dans les cieux »
+- verset 61:14 (p. 552) : « contreleurs » → « contre leurs »
+- verset 62:7 (p. 553) : « jamaisils » → « jamais ils »
+- verset 62:8 (p. 553) : « Dis:«La » → « Dis: «La »
+- verset 63:1 (p. 554) : « ette » → « et te »
+- verset 63:1 (p. 554) : « hypocritessontmenteurs. » → « hypocrites sont menteurs »
+- verset 63:2 (p. 554) : « leurssermentsun » → « leurs serments un »
+- verset 63:4 (p. 554) : « quandils » → « quand ils »
+- verset 63:4 (p. 554) : « écouteleurs » → « écoute leurs »
+- verset 63:7 (p. 555) : « qu’appartiennentles » → « qu’ appartiennent les »
+- verset 63:7 (p. 555) : « descieux » → « des cieux »
+- verset 63:7 (p. 555) : « delaterre, » → « de la terre »
+- verset 63:7 (p. 555) : « leshypocrites » → « les hypocrites »
+- verset 63:8 (p. 555) : « maisles » → « mais les »
+- verset 63:10 (p. 555) : « parmiles » → « parmi les »
+- verset 64:2 (p. 556) : « d’autrescroyants. » → « d’ autres croyants »
+- verset 64:4 (p. 556) : « dansles » → « dans les »
+- verset 64:5 (p. 556) : « unchâtiment » → « un châtiment »
+- verset 64:6 (p. 556) : « messagersleur » → « messagers leur »
+- verset 64:15 (p. 557) : « vosenfants » → « vos enfants »
+- verset 64:17 (p. 557) : « vousle » → « vous le »
+- verset 64:17 (p. 557) : « etvous » → « et vous »
+- verset 65:1 (p. 558) : « dela » → « de la »
+- verset 65:2 (p. 558) : « labienséance, » → « la bienséance »
+- verset 65:2 (p. 558) : « parmivous. » → « parmi vous »
+- verset 66:1 (p. 560) : « Allahest » → « Allah est »
+- verset 67:2 (p. 562) : « mortet » → « mort et »
+- verset 67:3 (p. 562) : « lacréation » → « la création »
+- verset 67:10 (p. 562) : « (Etils » → « Et ils »
+- verset 67:10 (p. 562) : « nousne » → « nous ne »
+- verset 67:10 (p. 562) : « leshôtes » → « les hôtes »
+- verset 67:11 (p. 562) : « Brasiersoient » → « Brasier soient »
+- verset 67:16 (p. 563) : « quiest » → « qui est »
+- verset 67:16 (p. 563) : « laterre » → « la terre »
+- verset 67:19 (p. 563) : « pasles » → « pas les »
+- verset 67:28 (p. 564) : « Dis-leur:«Voyez, » → « Dis-leur: «Voyez, »
+- verset 68:1 (p. 564) : « Dis-leur:«lIl » → « Dis-leur: «lIl »
+- verset 68:6 (p. 564) : « laraison. » → « la raison »
+- verset 68:13 (p. 564) : « quiest » → « qui est »
+- verset 68:13 (p. 564) : « desurcroit, » → « de sur croit »
+- verset 68:14 (p. 564) : « luiobéis » → « lui obéis »
+- verset 68:14 (p. 564) : « mêmes'il » → « même s' il »
+- verset 68:14 (p. 564) : « nombreuxfils! » → « nombreux fils »
+- verset 68:23 (p. 565) : « voixbasse: » → « voix bas se »
+- verset 68:24 (p. 565) : « yentrer!» » → « y entrer »
+- verset 68:30 (p. 565) : « Puisils » → « Puis ils »
+- verset 68:49 (p. 566) : « Siun » → « Si un »
+- verset 68:49 (p. 566) : « uneterre » → « une terre »
+- verset 69:3 (p. 566) : « Quite » → « Qui te »
+- verset 69:9 (p. 567) : « ainsiqueles » → « ainsi que les »
+- verset 69:16 (p. 567) : « serabien » → « sera bien »
+- verset 69:18 (p. 567) : « Ence » → « En ce »
+- verset 69:36 (p. 568) : « quele » → « que le »
+- verset 69:38 (p. 568) : « pastelquelles » → « pas tel quel les »
+- verset 70:2 (p. 568) : « réservéaux » → « réservé aux »
+- verset 70:7 (p. 568) : « Noussavons » → « Nous savons »
+- verset 70:7 (p. 568) : « qu'ilest » → « qu' il est »
+- verset 70:11 (p. 569) : « sesenfants, » → « ses enfants »
+- verset 70:15 (p. 569) : « Maisiln’en » → « Mais il n’ en »
+- verset 70:23 (p. 569) : « quiy » → « qui y »
+- verset 70:25 (p. 569) : « etau » → « et au »
+- verset 70:36 (p. 569) : « verstoi, » → « vers toi »
+- verset 70:39 (p. 569) : « Iln’en » → « Il n’ en »
+- verset 70:41 (p. 570) : « deles » → « de les »
+- verset 71:1 (p. 570) : « leursidoles. » → « leurs idoles »
+- verset 71:5 (p. 570) : « nuitet » → « nuit et »
+- verset 71:13 (p. 571) : « desrivières. » → « des rivières »
+- verset 71:18 (p. 571) : « delaterre, » → « de la terre »
+- verset 71:26 (p. 571) : « surterre! » → « sur terre »
+- verset 71:28 (p. 571) : « croyantquientre » → « croyant qui entre »
+- verset 72:16 (p. 573) : « Nousles » → « Nous les »
+- verset 72:20 (p. 573) : « etje » → « et je »
+- verset 72:22 (p. 573) : « Dis-leur:«{Si » → « Dis-leur: «{Si »
+- verset 72:22 (p. 573) : « refugeen » → « refuge en »
+- verset 72:23 (p. 573) : « Géhennepour » → « Géhenne pour »
+- verset 72:24 (p. 573) : « moinsnombreux. » → « moins nombreux »
+- verset 72:25 (p. 573) : «  Dis-leur:«Je » → «  Dis-leur: «Je »
+- verset 73:7 (p. 574) : « àtes » → « à tes »
+- verset 73:9 (p. 574) : « dedivinitédigne » → « de divinité digne »
+- verset 73:20 (p. 575) : « dela » → « de la »
+- verset 73:20 (p. 575) : « avecune » → « avec une »
+- verset 73:20 (p. 575) : « lanuit » → « la nuit »
+- verset 74:1 (p. 575) : « vousdes » → « vous des »
+- verset 74:1 (p. 575) : « Toutbienquevous » → « Tout bien que vous »
+- verset 74:1 (p. 575) : « quite » → « qui te »
+- verset 74:7 (p. 575) : « Pourton » → « Pour ton »
+- verset 74:7 (p. 575) : « auxtorts » → « aux torts »
+- verset 74:10 (p. 575) : « detoute » → « de toute »
+- verset 74:11 (p. 575) : « crééétaitseul, » → « créé était seul »
+- verset 74:13 (p. 575) : « desfils » → « des fils »
+- verset 74:16 (p. 575) : « Iln’en » → « Il n’ en »
+- verset 74:19 (p. 576) : « cequ’ila » → « ce qu’ il a »
+- verset 74:20 (p. 576) : « Qu’ilsoit » → « Qu’ il soit »
+- verset 74:27 (p. 576) : « Quite » → « Qui te »
+- verset 74:31 (p. 576) : « queles » → « que les »
+- verset 74:31 (p. 576) : « cenombre]?» » → « ce nombre »
+- verset 74:32 (p. 576) : « lalune! » → « la lune »
+- verset 74:37 (p. 576) : « leshommes, » → « les hommes »
+- verset 74:41 (p. 576) : « quise » → « qui se »
+- verset 75:2 (p. 577) : « jurepar » → « jure par »
+- verset 75:2 (p. 577) : « l’àme » → « l’ à me »
+- verset 75:11 (p. 577) : « derefuge! » → « de refuge »
+- verset 75:17 (p. 577) : « quite » → « qui te »
+- verset 75:19 (p. 577) : « lesens. » → « le sens »
+- verset 75:20 (p. 578) : « vousle » → « vous le »
+- verset 75:22 (p. 578) : « visagesseront » → « visages seront »
+- verset 75:24 (p. 578) : « Eten » → « Et en »
+- verset 75:28 (p. 578) : « estvenu, » → « est venu »
+- verset 75:29 (p. 578) : « etquelesaffres » → « et que les affres »
+- verset 75:29 (p. 578) : « [dela » → « de la »
+- verset 75:32 (p. 578) : « maisil » → « mais il »
+- verset 76:22 (p. 579) : « :«Cecisera » → « Ceci sera »
+- verset 76:27 (p. 580) : « venirterrible. » → « venir terrible »
+- verset 77:14 (p. 580) : « Quite » → « Qui te »
+- verset 77:34 (p. 581) : « Malheuren » → « Malheur en »
+- verset 77:36 (p. 581) : « etonne » → « et on ne »
+- verset 77:46 (p. 581) : « !]Mangezet » → « Mangez et »
+- verset 78:6 (p. 582) : « delaterre » → « de la terre »
+- verset 78:10 (p. 582) : « dela » → « de la »
+- verset 78:11 (p. 582) : « votresubsistance]. » → « votre subsistance »
+- verset 78:13 (p. 582) : « yavons » → « y avons »
+- verset 78:38 (p. 583) : « etles » → « et les »
+- verset 79:12 (p. 583) : « Ceseraitun » → « Ce serait un »
+- verset 79:14 (p. 583) : « laterre. » → « la terre »
+- verset 79:17 (p. 584) : « caril » → « car il »
+- verset 79:20 (p. 584) : « Illui » → « Il lui »
+- verset 79:20 (p. 584) : « dela » → « de la »
+- verset 79:22 (p. 584) : « àlavérité]. » → « à la vérité »
+- verset 79:30 (p. 584) : « d’eauetses » → « d’ eau et ses »
+- verset 79:42 (p. 584) : « Ilst’interrogent » → « Ils t’ interrogent »
+- verset 80:4 (p. 585) : « entireune » → « en tire une »
+- verset 80:5 (p. 585) : « croireet » → « croire et »
+- verset 80:10 (p. 585) : « tut’en » → « tu t’ en »
+- verset 80:19 (p. 585) : « l’acrééet » → « l’ a créé et »
+- verset 80:37 (p. 585) : « chacund’eux » → « chacun d’ eux »
+- verset 80:37 (p. 585) : « propresort. » → « propre sort »
+- verset 81:3 (p. 586) : « montagnesseront » → « montagnes seront »
+- verset 81:15 (p. 586) : « Jejure » → « Je jure »
+- verset 81:15 (p. 586) : « danslajournée], » → « dans la journée »
+- verset 81:16 (p. 586) : « lanuit], » → « la nuit »
+- verset 81:17 (p. 586) : « parlanuit » → « par la nuit »
+- verset 81:21 (p. 586) : « deconfiance. » → « de confiance »
+- verset 81:22 (p. 586) : « Votrecompagnonn’est » → « Votre compagnon n’ est »
+- verset 82:2 (p. 587) : « étoilestomberont, » → « étoiles tomber ont »
+- verset 82:7 (p. 587) : « quit’a » → « qui t’ a »
+- verset 82:8 (p. 587) : « voulute » → « voulu te »
+- verset 82:9 (p. 587) : « Iln’en » → « Il n’ en »
+- verset 82:9 (p. 587) : « Malgrétout » → « Malgré tout »
+- verset 82:17 (p. 587) : « Quitedira » → « Qui te dira »
+- verset 82:18 (p. 587) : « quite » → « qui te »
+- verset 82:18 (p. 587) : « dirace » → « dira ce »
+- verset 82:18 (p. 587) : « dela » → « de la »
+- verset 83:5 (p. 588) : « enunjourterrible, » → « en un jour terrible »
+- verset 83:6 (p. 588) : « leshommesse » → « les hommes se »
+- verset 83:8 (p. 588) : « celieu » → « ce lieu »
+- verset 83:14 (p. 588) : « Iln’en » → « Il n’ en »
+- verset 83:14 (p. 588) : « sontplutôt » → « sont plutôt »
+- verset 83:15 (p. 588) : « Iln’en » → « Il n’ en »
+- verset 83:26 (p. 588) : « leshommes » → « les hommes »
+- verset 83:34 (p. 589) : « ence » → « en ce »
+- verset 84:4 (p. 589) : « s’et » → « s’ et »
+- verset 84:11 (p. 589) : « êtreanéanti » → « être anéanti »
+- verset 84:13 (p. 589) : « parmiles » → « parmi les »
+- verset 85:10 (p. 590) : « Géhenneet » → « Géhenne et »
+- verset 85:15 (p. 590) : « Ilestle » → « Il est le »
+- verset 86:4 (p. 591) : « Iln’est » → « Il n’ est »
+- verset 87:12 (p. 592) : « plusgrandfeu, » → « plus grand feu »
+- verset 88:2 (p. 592) : « Encejour, » → « En ce jour »
+- verset 88:10 (p. 592) : « l’ils » → « l’ ils »
+- verset 88:23 (p. 593) : « quise » → « qui se »
+- verset 89:3 (p. 593) : « quiest » → « qui est »
+- verset 89:17 (p. 593) : « Iln’enest » → « Il n’ en est »
+- verset 89:22 (p. 593) : « queton » → « que ton »
+- verset 90:8 (p. 594) : « Nelui » → « Ne lui »
+- verset 90:8 (p. 594) : « s’ainsi » → « s’ ainsi »
+- verset 91:1 (p. 595) : « dela » → « de la »
+- verset 91:6 (p. 595) : « Parlaterre » → « Par la terre »
+- verset 91:14 (p. 595) : « Maisils » → « Mais ils »
+- verset 91:15 (p. 595) : « quin’en » → « qui n’ en »
+- verset 92:3 (p. 595) : « luiest » → « lui est »
+- verset 92:3 (p. 595) : « s’et » → « s’ et »
+- verset 92:3 (p. 595) : « s’et » → « s’ et »
+- verset 92:17 (p. 596) : « enpratique]; » → « en pratique »
+- verset 92:18 (p. 596) : « quicraint » → « qui craint »
+- verset 93:3 (p. 596) : « net’ani » → « ne t’ a ni »
+- verset 93:6 (p. 596) : « detes » → « de tes »
+- verset 93:10 (p. 596) : « quite » → « qui te »
+- verset 94:4 (p. 597) : « detonnom? » → « de ton nom »
+- verset 95:5 (p. 597) : « surcroit, » → « sur croit »
+- verset 95:5 (p. 597) : « lavoiedroite » → « la voie droite »
+- verset 96:15 (p. 598) : « nele » → « ne le »
+- verset 97:2 (p. 598) : « Quite » → « Qui te »
+- verset 99:2 (p. 599) : « porteenelle, » → « porte en elle »
+- verset 99:3 (p. 599) : « dira:«Qu’a-t-elle » → « dira: «Qu’a-t-elle »
+- verset 99:3 (p. 599) : « etque » → « et que »
+- verset 100:6 (p. 600) : « pasles » → « pas les »
+- verset 100:7 (p. 600) : « enesttémoin!, » → « en est témoin »
+- verset 100:8 (p. 600) : « ilaime » → « il aime »
+- verset 101:3 (p. 600) : « Quite » → « Qui te »
+- verset 104:5 (p. 601) : « Quite » → « Qui te »
+- verset 106:2 (p. 602) : « etenété! » → « et en été »
+- verset 106:4 (p. 602) : « quiles » → « qui les »
+- verset 107:2 (p. 602) : « quin’incite » → « qui n’ incite »
+- verset 109:2 (p. 603) : « Jen’adore » → « Je n’ adore »
+- verset 109:2 (p. 603) : « pasceuxquevous » → « pas ceux que vous »
+- verset 110:2 (p. 603) : « voisles » → « vois les »
+- verset 113:1 (p. 604) : « quandelles » → « quand elles »
+- verset 113:1 (p. 604) : « lamention » → « la mention »
+
+## Apostrophes restituées
+
+- p. 3 : « ouïe3, » → « ouïe⟦renvoi 3⟧, »
+- p. 5 : « Allah7, » → « Allah⟦renvoi 7⟧, »
+- p. 7 : « renier.5 » → « renier.⟦renvoi 5⟧ »
+- p. 8 : « entretuant5, » → « entretuant⟦renvoi 5⟧, »
+- p. 11 : « d’Allah5, » → « d’Allah⟦renvoi 5⟧, »
+- p. 12 : « !5 » → « !⟦renvoi 5⟧ »
+- p. 14 : « manifestes5, » → « manifestes⟦renvoi 5⟧, »
+- p. 17 : « cas8,jusqu’àce » → « cas⟦renvoi 8⟧,jusqu’àce »
+- p. 22 : « communautés3, » → « communautés⟦renvoi 3⟧, »
+- p. 30 : « !5 » → « !⟦renvoi 5⟧ »
+- p. 39 : « Allah3, » → « Allah⟦renvoi 3⟧, »
+- p. 43 : « ténèbres.3 » → « ténèbres.⟦renvoi 3⟧ »
+- p. 44 : « grains.5 » → « grains.⟦renvoi 5⟧ »
+- p. 75 : « !3 » → « !⟦renvoi 3⟧ »
+- p. 84 : « grand!5 » → « grand!⟦renvoi 5⟧ »
+- p. 94 : « élevés3, » → « élevés⟦renvoi 3⟧, »
+- p. 98 : « ?3Allaha » → « ?⟦renvoi 3⟧Allaha »
+- p. 102 : « »6, » → « »⟦renvoi 6⟧, »
+- p. 104 : « sage.5 » → « sage.⟦renvoi 5⟧ »
+- p. 106 : « d’Allah5, » → « d’Allah⟦renvoi 5⟧, »
+- p. 108 : « janäbah3, » → « janäbah⟦renvoi 3⟧, »
+- p. 108 : « »5 » → « »⟦renvoi 5⟧ »
+- p. 112 : « perdants.5 » → « perdants.⟦renvoi 5⟧ »
+- p. 121 : « !2 » → « !⟦renvoi 2⟧ »
+- p. 122 : « serments!4 » → « serments!⟦renvoi 4⟧ »
+- p. 123 : « g1 » → « g⟦renvoi 1⟧ »
+- p. 144 : « salut5 » → « salut⟦renvoi 5⟧ »
+- p. 145 : « !5 » → « !⟦renvoi 5⟧ »
+- p. 148 : « turpitudes5, » → « turpitudes⟦renvoi 5⟧, »
+- p. 176 : « indulgent3, » → « indulgent⟦renvoi 3⟧, »
+- p. 179 : « {[pleinement}7, » → « {[pleinement}⟦renvoi 7⟧, »
+- p. 189 : « d’Allah3, » → « d’Allah⟦renvoi 3⟧, »
+- p. 189 : « d’Allah5, » → « d’Allah⟦renvoi 5⟧, »
+- p. 192 : « »5 » → « »⟦renvoi 5⟧ »
+- p. 205 : « miséricordieux.5 » → « miséricordieux.⟦renvoi 5⟧ »
+- p. 211 : « »2, » → « »⟦renvoi 2⟧, »
+- p. 227 : « impies.2Nem’interroge » → « impies.⟦renvoi 2⟧Nem’interroge »
+- p. 239 : « temps.2 » → « temps.⟦renvoi 2⟧ »
+- p. 244 : « transgresseurs.2» » → « transgresseurs.⟦renvoi 2⟧» »
+- p. 248 : « cités4, » → « cités⟦renvoi 4⟧, »
+- p. 252 : « vous5, » → « vous⟦renvoi 5⟧, »
+- p. 253 : « !5 » → « !⟦renvoi 5⟧ »
+- p. 253 : « présente7, » → « présente⟦renvoi 7⟧, »
+- p. 270 : « survous!5 » → « survous!⟦renvoi 5⟧ »
+- p. 273 : « oubliés.5 » → « oubliés.⟦renvoi 5⟧ »
+- p. 280 : « etmiséricordieux.2 » → « etmiséricordieux.⟦renvoi 2⟧ »
+- p. 281 : « différend.5 » → « différend.⟦renvoi 5⟧ »
+- p. 283 : « signes3, » → « signes⟦renvoi 3⟧, »
+- p. 312 : « Nousnet’avonspasrévéléleCoranpourt’accabler3, » → « Nousnet’avonspasrévéléleCoranpourt’accabler⟦renvoi 3⟧, »
+- p. 314 : « »3 » → « »⟦renvoi 3⟧ »
+- p. 316 : « mécréance]5, » → « mécréance]⟦renvoi 5⟧, »
+- p. 317 : « droite.2 » → « droite.⟦renvoi 2⟧ »
+- p. 322 : « détournent2 » → « détournent⟦renvoi 2⟧ »
+- p. 322 : « pas.5 » → « pas.⟦renvoi 5⟧ »
+- p. 336 : « Allah8, » → « Allah⟦renvoi 8⟧, »
+- p. 340 : « !5 » → « !⟦renvoi 5⟧ »
+- p. 342 : « recueillement3, » → « recueillement⟦renvoi 3⟧, »
+- p. 352 : « [paroles].5 » → « [paroles].⟦renvoi 5⟧ »
+- p. 353 : « sœurs5, » → « sœurs⟦renvoi 5⟧, »
+- p. 356 : « !5 » → « !⟦renvoi 5⟧ »
+- p. 358 : « clés5, » → « clés⟦renvoi 5⟧, »
+- p. 368 : « d’Israël?2 » → « d’Israël?⟦renvoi 2⟧ »
+- p. 382 : « !3 » → « !⟦renvoi 3⟧ »
+- p. 391 : « !5 » → « !⟦renvoi 5⟧ »
+- p. 408 : « d’Allah5 » → « d’Allah⟦renvoi 5⟧ »
+- p. 408 : « péchés/7, » → « péchés/⟦renvoi 7⟧, »
+- p. 411 : « distrayants3, » → « distrayants⟦renvoi 3⟧, »
+- p. 412 : « parents.5 » → « parents.⟦renvoi 5⟧ »
+- p. 417 : « patientaient3, » → « patientaient⟦renvoi 3⟧, »
+- p. 421 : « cœur.5 » → « cœur.⟦renvoi 5⟧ »
+- p. 436 : « amère.2 » → « amère.⟦renvoi 2⟧ »
+- p. 436 : « pas3, » → « pas⟦renvoi 3⟧, »
+- p. 438 : « d’Allah.2 » → « d’Allah.⟦renvoi 2⟧ »
+- p. 451 : « Allah5, » → « Allah⟦renvoi 5⟧, »
+- p. 454 : « l’épreuve.5 » → « l’épreuve.⟦renvoi 5⟧ »
+- p. 457 : « mécréants5 » → « mécréants⟦renvoi 5⟧ »
+- p. 457 : « d’icil8 » → « d’icil⟦renvoi 8⟧ »
+- p. 463 : « mort3, » → « mort⟦renvoi 3⟧, »
+- p. 471 : « l’échec.5 » → « l’échec.⟦renvoi 5⟧ »
+- p. 476 : « utilité.5 » → « utilité.⟦renvoi 5⟧ »
+- p. 478 : « commettaient.5 » → « commettaient.⟦renvoi 5⟧ »
+- p. 479 : « actes.2 » → « actes.⟦renvoi 2⟧ »
+- p. 486 : « faites.5 » → « faites.⟦renvoi 5⟧ »
+- p. 487 : « mal5 » → « mal⟦renvoi 5⟧ »
+- p. 491 : « [mécréante/7, » → « [mécréante/⟦renvoi 7⟧, »
+- p. 518 : « tombes].5 » → « tombes].⟦renvoi 5⟧ »
+- p. 521 : « parvenu?5 » → « parvenu?⟦renvoi 5⟧ »
+- p. 531 : « vérité2, » → « vérité⟦renvoi 2⟧, »
+- p. 547 : « secourrons.»3Allahatteste » → « secourrons.»⟦renvoi 3⟧Allahatteste »
+- p. 548 : « chose/J7, » → « chose/J⟦renvoi 7⟧, »
+- p. 564 : « !s8 » → « !s⟦renvoi 8⟧ »
+- p. 578 : « mal]?»2, » → « mal]?»⟦renvoi 2⟧, »
+- p. 579 : « gingembre7, » → « gingembre⟦renvoi 7⟧, »
+- p. 580 : « |5 » → « |⟦renvoi 5⟧ »
+- p. 582 : « drus.5 » → « drus.⟦renvoi 5⟧ »
+- p. 588 : « Paradis}8, » → « Paradis}⟦renvoi 8⟧, »
+- p. 591 : « plantes]!5 » → « plantes]!⟦renvoi 5⟧ »
+- p. 594 : « sereine!2 » → « sereine!⟦renvoi 2⟧ »
+- p. 597 : « l’Enfer}5, » → « l’Enfer}⟦renvoi 5⟧, »
+- p. 598 : « S’‘1 » → « S’‘⟦renvoi 1⟧ »
+- p. 604 : « [tout}5, » → « [tout}⟦renvoi 5⟧, »
+- note 5:4 (p. 5) : « «Lorsqu’'Allah » → « «Lorsqu’Allah »
+- note 31:10 (p. 31) : « l’'exaucement; » → « l’exaucement; »
+- note 32:6 (p. 32) : « l’'empêchèrent » → « l’empêchèrent »
+- note 32:8 (p. 32) : « qu’'Allah » → « qu’Allah »
+- note 48:10 (p. 48) : « qu'’Allah » → « qu’Allah »
+- note 52:2 (p. 52) : « d’'adoration » → « d’adoration »
+- note 56:7 (p. 56) : « l’'égarement. » → « l’égarement. »
+- note 86:4 (p. 86) : « l’'égarement. » → « l’égarement. »
+- note 103:5 (p. 103) : « qu'’Il » → « qu’Il »
+- note 152:3 (p. 152) : « m'’aies » → « m’aies »
+- note 152:3 (p. 152) : « Lorsqu’'Allah » → « Lorsqu’Allah »
+- note 153:1 (p. 153) : « qu'’ajouter » → « qu’ajouter »
+- note 157:4 (p. 157) : « qu'’Allah » → « qu’Allah »
+- note 172:2 (p. 172) : « l’'abandonnent » → « l’abandonnent »
+- note 187:1 (p. 187) : « l’'Exemplaire-guide » → « l’Exemplaire-guide »
+- note 187:2 (p. 187) : « l’'accomplir » → « l’accomplir »
+- note 216:4 (p. 216) : « qu’'Allah » → « qu’Allah »
+- note 251:6 (p. 251) : « l’'écume » → « l’écume »
+- note 255:5 (p. 255) : « l’'égarement, » → « l’égarement, »
+- note 280:1 (p. 280) : « qu’'Allah » → « qu’Allah »
+- note 295:1 (p. 295) : « l’'émigration, » → « l’émigration, »
+- note 326:2 (p. 326) : « l’'égarement, » → « l’égarement, »
+- note 366:1 (p. 366) : « qu’'Allah » → « qu’Allah »
+- note 380:1 (p. 380) : « qu’'Allah » → « qu’Allah »
+- note 447:5 (p. 447) : « d’'ici-bas, » → « d’ici-bas, »
+- note 448:2 (p. 448) : « qu’'afin » → « qu’afin »
+- note 471:4 (p. 471) : « N est » → « N’est »
+- note 494:5 (p. 494) : « s a » → « s’a »
+- note 508:3 (p. 508) : « l’'Heure » → « l’Heure »
+- note 510:1 (p. 510) : « qu’'Allah » → « qu’Allah »
+- note 528:7 (p. 528) : « lexégèse » → « l’exégèse »
+- note 538:4 (p. 538) : « qu’'Allah » → « qu’Allah »
+- note 551:6 (p. 551) : « s’'écartèrent » → « s’écartèrent »
+- note 552:4 (p. 552) : « m'’assister » → « m’assister »
+- note 600:6 (p. 600) : « l’'Abyme » → « l’Abyme »
+- verset 2:26 (p. 5) : « Qu'’a » → « Qu’a »
+- verset 2:126 (p. 19) : « lici-bas], » → « l’ici-bas], »
+- verset 2:137 (p. 21) : « l’'Omniscient. » → « l’Omniscient. »
+- verset 2:179 (p. 27) : « vie'', » → « vie’, »
+- verset 3:30 (p. 54) : « souhaiteraqu'’ily » → « souhaiteraqu’ily »
+- verset 3:114 (p. 64) : « s’'empressent » → « s’empressent »
+- verset 3:141 (p. 68) : « qu’'Allah » → « qu’Allah »
+- verset 4:65 (p. 88) : « lils » → « l’ils »
+- verset 4:90 (p. 92) : « etqu’'ilsvous » → « etqu’ilsvous »
+- verset 5:117 (p. 127) : « m'’as » → « m’as »
+- verset 6:103 (p. 141) : « l’'Omniscient. » → « l’Omniscient. »
+- verset 6:119 (p. 143) : « Qu'’avez-vous » → « Qu’avez-vous »
+- verset 7:2 (p. 151) : « Qu’'1n’y » → « Qu’1n’y »
+- verset 7:33 (p. 154) : « n'’ainterdit » → « n’ainterdit »
+- verset 7:160 (p. 171) : « Cen’estpasNousqu'’ils » → « Cen’estpasNousqu’ils »
+- verset 7:188 (p. 175) : « m'’attirer » → « m’attirer »
+- verset 8:1 (p. 177) : « t’'nterrogent » → « t’nterrogent »
+- verset 9:81 (p. 200) : « lils » → « l’ils »
+- verset 9:82 (p. 200) : « lici-bas], » → « l’ici-bas], »
+- verset 10:65 (p. 216) : « l’'Omniscient. » → « l’Omniscient. »
+- verset 11:110 (p. 234) : « lici-bas] » → « l’ici-bas] »
+- verset 12:96 (p. 247) : « Lorsqu'’arrivale » → « Lorsqu’arrivale »
+- verset 14:39 (p. 260) : « m'’a » → « m’a »
+- verset 15:54 (p. 265) : « m’'annoncez-vous » → « m’annoncez-vous »
+- verset 15:86 (p. 266) : « l’'Omniscient. » → « l’Omniscient. »
+- verset 16:24 (p. 269) : « Qu'’a » → « Qu’a »
+- verset 16:39 (p. 271) : « qu’'ilsétaientmenteurs. » → « qu’ilsétaientmenteurs. »
+- verset 16:62 (p. 273) : « cequ'’ils » → « cequ’ils »
+- verset 17:62 (p. 288) : « m'’accordes » → « m’accordes »
+- verset 17:105 (p. 293) : « qu’’l » → « qu’l »
+- verset 19:21 (p. 306) : « M'’est » → « M’est »
+- verset 21:28 (p. 324) : « qu'’Il » → « qu’Il »
+- verset 22:36 (p. 336) : « lils » → « l’ils »
+- verset 24:31 (p. 353) : « Qu'’elles » → « Qu’elles »
+- verset 26:3 (p. 367) : « qu’'Is » → « qu’Is »
+- verset 27:8 (p. 377) : « s Ô » → « s’Ô »
+- verset 27:78 (p. 384) : « l’'Omniscient. » → « l’Omniscient. »
+- verset 28:28 (p. 388) : « l’'accomplit. » → « l’accomplit. »
+- verset 28:87 (p. 396) : « Qu’'Isnete » → « Qu’Isnete »
+- verset 29:64 (p. 404) : « d’’ci-bas » → « d’ci-bas »
+- verset 33:48 (p. 424) : « N'’obéis » → « N’obéis »
+- verset 34:23 (p. 431) : « «Qu'’a » → « «Qu’a »
+- verset 36:11 (p. 440) : « n'’avertis » → « n’avertis »
+- verset 36:38 (p. 442) : « l’'Omniscient. » → « l’Omniscient. »
+- verset 38:88 (p. 458) : « qu’'1 » → « qu’1 »
+- verset 42:21 (p. 485) : « lici-bas]. » → « l’ici-bas]. »
+- verset 43:9 (p. 489) : « l’'Omniscient » → « l’Omniscient »
+- verset 43:16 (p. 490) : « lils » → « l’ils »
+- verset 43:27 (p. 491) : « m'’a » → « m’a »
+- verset 43:84 (p. 495) : « l’'Omniscient. » → « l’Omniscient. »
+- verset 44:6 (p. 496) : « lOmniscient, » → « l’Omniscient, »
+- verset 45:33 (p. 502) : « qu’’Is » → « qu’Is »
+- verset 48:8 (p. 511) : « s afin » → « s’afin »
+- verset 50:36 (p. 520) : « [lorsqu’'1les » → « [lorsqu’1les »
+- verset 51:52 (p. 523) : « qu’'ls » → « qu’ls »
+- verset 52:29 (p. 524) : « [N’'aie » → « [N’aie »
+- verset 54:47 (p. 530) : « lici-bas] » → « l’ici-bas] »
+- verset 58:2 (p. 542) : « quis’’nterdisent » → « quis’nterdisent »
+- verset 58:7 (p. 543) : « qu’Ilnesoitlesixième.Qu'’ils » → « qu’Ilnesoitlesixième.Qu’ils »
+- verset 59:15 (p. 547) : « lici-bas] » → « l’ici-bas] »
+- verset 59:16 (p. 547) : « lorsqu'’ildit » → « lorsqu’ildit »
+- verset 64:16 (p. 557) : « lici-bas » → « l’ici-bas »
+- verset 67:14 (p. 563) : « l’'Omniscient. » → « l’Omniscient. »
+- verset 68:43 (p. 566) : « qu’'Is » → « qu’Is »
+- verset 69:34 (p. 567) : « etn'’incitait » → « etn’incitait »
+- verset 69:44 (p. 568) : « S’’1 » → « S’1 »
+- verset 70:36 (p. 569) : « Qu'’ont » → « Qu’ont »
+- verset 70:42 (p. 570) : « qu’'ls » → « qu’ls »
+- verset 71:9 (p. 570) : « m'’adressant » → « m’adressant »
+- verset 72:4 (p. 572) : « L’'nsensé » → « L’nsensé »
+- verset 74:20 (p. 576) : « pourcequ'’ila » → « pourcequ’ila »
+- verset 75:30 (p. 578) : « qu’'Isera » → « qu’Isera »
+- verset 75:37 (p. 578) : «  N'’était-il » → «  N’était-il »
+- verset 81:22 (p. 586) : « Votrecompagnonn'’est » → « Votrecompagnonn’est »
+- verset 84:4 (p. 589) : « s et » → « s’et »
+- verset 86:10 (p. 591) : « n'’aura » → « n’aura »
+- verset 88:10 (p. 592) : « lils » → « l’ils »
+- verset 89:16 (p. 593) : « m'’aavili!» » → « m’aavili!» »
+- verset 90:8 (p. 594) : « s ainsi » → « s’ainsi »
+- verset 92:3 (p. 595) : « s et » → « s’et »
+- verset 92:3 (p. 595) : « s et » → « s’et »
+- verset 96:15 (p. 598) : « S’‘ » → « S’ »
+
+## Mots recollés
+
+- note 3:7 : « hypo- crites » → « hypocrites »
+- p. 4 (corps) : « pré- cédés, » → « précédés, »
+- p. 5 (corps) : « aupara- vant.» » → « auparavant.» »
+- p. 5 (corps) : « [insigni- fiant] » → « [insignifiant] »
+- note 5:6 : « corrup- tion » → « corruption »
+- p. 6 (corps) : « suc- cesseur » → « successeur »
+- p. 6 (corps) : « trans- gresseurs.» » → « transgresseurs.» »
+- note 6:7 : « éga- lement » → « également »
+- note 7:9 : « l’accom- plissement » → « l’accomplissement »
+- p. 8 (corps) : « qua- rante » → « quarante »
+- p. 8 (corps) : « recon- naissants. » → « reconnaissants. »
+- note 9:2 : « interpré- tation » → « interprétation »
+- note 10:1 : « l'in- tensité » → « l'intensité »
+- p. 14 (corps) : « Révé- lation], » → « Révélation], »
+- p. 15 (corps) : « trans- gresseurs. » → « transgresseurs. »
+- note 15:7 : « com- portant » → « comportant »
+- note 17:7 : « trou- vaient » → « trouvaient »
+- note 17:10 : « agis- sements, » → « agissements, »
+- note 17:12 : « puis- sance » → « puissance »
+- p. 18 (corps) : « tour- niez, » → « tourniez, »
+- note 18:5 : « châ- timent » → « châtiment »
+- note 20:2 : « textuel- lement » → « textuellement »
+- note 20:8 : « n'ac- complissez » → « n'accomplissez »
+- p. 21 (corps) : « men- tionnée » → « mentionnée »
+- note 22:2 : « s'orien- tait » → « s'orientait »
+- p. 23 (corps) : « recon- naissent » → « reconnaissent »
+- note 23:3 : « caracté- ristique » → « caractéristique »
+- note 24:3 : « indi- gence » → « indigence »
+- note 26:2 : « bien- faits » → « bienfaits »
+- p. 27 (corps) : « préser- vation » → « préservation »
+- note 27:2 : « obéis- sance, » → « obéissance, »
+- note 27:12 : « dila- pidation » → « dilapidation »
+- p. 28 (corps) : « par- donneur » → « pardonneur »
+- note 28:7 : « res- sentant » → « ressentant »
+- note 28:7 : « d'in- voquer, » → « d'invoquer, »
+- note 29:5 : « recom- mandation » → « recommandation »
+- p. 32 (corps) : « troi- sième » → « troisième »
+- note 32:3 : « contro- verse, » → « controverse, »
+- note 33:6 : « musul- mans » → « musulmans »
+- p. 34 (corps) : « renfer- ment » → « renferment »
+- note 34:8 : « com- merce. » → « commerce. »
+- note 39:8 : « décé- dèrent, » → « décédèrent, »
+- p. 41 (corps) : « s’abstien- dra » → « s’abstiendra »
+- p. 42 (corps) : « inter- cession. » → « intercession. »
+- note 42:9 : « lim- pides, » → « limpides, »
+- note 42:11 : « inter- prétations » → « interprétations »
+- note 43:3 : « éga- lement » → « également »
+- p. 45 (corps) : « tan- dis » → « tandis »
+- note 45:4 : « infruc- tueuses. » → « infructueuses. »
+- note 45:9 : « interpré- tations, » → « interprétations, »
+- note 48:2 : « hon- nêtement, » → « honnêtement, »
+- p. 50 (corps) : « l'en- semble » → « l'ensemble »
+- p. 50 (corps) : « équi- voques » → « équivoques »
+- p. 50 (corps) : « interpré- tation, » → « interprétation, »
+- note 52:9 : « com- pagne. » → « compagne. »
+- p. 54 (corps) : « exclusi- vité » → « exclusivité »
+- p. 55 (corps) : « Com- ment » → « Comment »
+- note 55:3 : « l’ado- ration » → « l’adoration »
+- note 55:5 : « choi- sissant » → « choisissant »
+- p. 59 (corps) : « reli- gion!, » → « religion!, »
+- note 59:2 : « ser- viteur » → « serviteur »
+- note 59:4 : « acca- parer » → « accaparer »
+- note 63:9 : « s'as- sombriront » → « s'assombriront »
+- note 64:1 : « men- tionnées » → « mentionnées »
+- note 64:3 : « réel- lement » → « réellement »
+- p. 66 (corps) : « crai- gnez » → « craignez »
+- note 67:2 : « récom- pensée » → « récompensée »
+- p. 68 (corps) : « récom- pense » → « récompense »
+- note 69:2 : « déso- béirent » → « désobéirent »
+- note 71:2 : « com- munauté » → « communauté »
+- note 71:7 : « pri- sonniers » → « prisonniers »
+- p. 72 (corps) : « der- rière » → « derrière »
+- note 72:5 : « nécessai- rement » → « nécessairement »
+- note 76:8 : « men- tionna » → « mentionna »
+- note 76:9 : « pro- téger » → « protéger »
+- p. 78 (corps) : « néces- siteux » → « nécessiteux »
+- p. 80 (corps) : « indi- vidus » → « individus »
+- p. 80 (corps) : « miséri- cordieux. » → « miséricordieux. »
+- p. 81 (corps) : « pater- nelles » → « paternelles »
+- note 81:7 : « nécessai- rement » → « nécessairement »
+- p. 82 (corps) : « l’au- torisation » → « l’autorisation »
+- p. 83 (corps) : « trans- gression » → « transgression »
+- note 83:9 : « éga- lement » → « également »
+- p. 84 (corps) : « favo- risés » → « favorisés »
+- p. 84 (corps) : « pré- somptueux, » → « présomptueux, »
+- note 84:4 : « com- portement] » → « comportement] »
+- note 85:1 : « linguis- tique, » → « linguistique, »
+- note 86:1 : « enne- mis, » → « ennemis, »
+- note 86:2 : « plu- tôt: » → « plutôt: »
+- note 86:7 : « éga- lement » → « également »
+- p. 89 (corps) : « l’au- raient » → « l’auraient »
+- note 90:4 : « souhai- taient » → « souhaitaient »
+- p. 91 (corps) : « tra- ment. » → « trament. »
+- note 92:4 : « ado- rant » → « adorant »
+- p. 95 (corps) : « men- tionner » → « mentionner »
+- note 95:1 : « égale- ment » → « également »
+- note 102:3 : « bien- faisance, » → « bienfaisance, »
+- note 102:5 : « entête- ment, » → « entêtement, »
+- note 102:6 : « interpré- tation » → « interprétation »
+- p. 104 (corps) : « profon- dément. » → « profondément. »
+- note 106:9 : « trans- gression » → « transgression »
+- note 107:4 : « décou- paient » → « découpaient »
+- note 107:5 : « accom- plissait » → « accomplissait »
+- note 108:1 : « recom- mandation » → « recommandation »
+- note 108:3 : « l’éloi- gnement » → « l’éloignement »
+- p. 111 (corps) : « crai- gnaient » → « craignaient »
+- note 112:4 : « abs- tiendrait, » → « abstiendrait, »
+- p. 114 (corps) : « châ- timent » → « châtiment »
+- note 115:9 : « précé- dent. » → « précédent. »
+- note 117:4 : « hypo- crites. » → « hypocrites. »
+- p. 120 (corps) : « rede- vinrent » → « redevinrent »
+- p. 121 (corps) : « mutuelle- ment » → « mutuellement »
+- note 121:6 : « témoi- gneront » → « témoigneront »
+- p. 124 (corps) : « mau- vais » → « mauvais »
+- p. 127 (corps) : « appar- tient » → « appartient »
+- p. 131 (corps) : « dissi- mulaient » → « dissimulaient »
+- p. 131 (corps) : « lors- qu’on » → « lorsqu’on »
+- p. 132 (corps) : « Pour- quoi » → « Pourquoi »
+- note 132:1 : « phy- siquement » → « physiquement »
+- note 134:1 : « trans- mettre » → « transmettre »
+- note 134:6 : « connais- sance, » → « connaissance, »
+- p. 135 (corps) : « afflic- tion. » → « affliction. »
+- p. 139 (corps) : « inter- cesseurs] » → « intercesseurs] »
+- p. 143 (corps) : « pas- sions. » → « passions. »
+- p. 144 (corps) : « éga- rer, » → « égarer, »
+- note 145:6 : « n'hé- sitaient » → « n'hésitaient »
+- note 152:1 : « bénédic- tions » → « bénédictions »
+- p. 154 (corps) : « [concer- nant » → « [concernant »
+- p. 157 (corps) : « puis- sance » → « puissance »
+- p. 159 (corps) : « puis- sance). » → « puissance). »
+- p. 165 (corps) : « stra- tagème » → « stratagème »
+- p. 167 (corps) : « sem- blable » → « semblable »
+- p. 168 (corps) : « meil- leures. » → « meilleures. »
+- note 168:1 : « encou- ragées, » → « encouragées, »
+- p. 170 (corps) : « repen- tants. » → « repentants. »
+- p. 171 (corps) : « commu- nautés. » → « communautés. »
+- p. 173 (corps) : « ombra- geux, » → « ombrageux, »
+- note 173:4 : « l’ex- hortes » → « l’exhortes »
+- p. 174 (corps) : « habi- tants] » → « habitants] »
+- note 174:2 : « com- prennent » → « comprennent »
+- p. 175 (corps) : « abon- dance, » → « abondance, »
+- p. 176 (corps) : « rede- viennent » → « redeviennent »
+- note 177:3 : « cara- vane » → « caravane »
+- p. 178 (corps) : « tour- nez » → « tournez »
+- p. 179 (corps) : « recom- mencerons » → « recommencerons »
+- p. 180 (corps) : « sciem- ment » → « sciemment »
+- note 180:6 : « par- don; » → « pardon; »
+- p. 181 (corps) : « gar- diens » → « gardiens »
+- p. 181 (corps) : « sub- version » → « subversion »
+- p. 183 (corps) : « agis- sements. » → « agissements. »
+- p. 183 (corps) : « terri- fiante] » → « terrifiante] »
+- note 183:2 : « délais- sement » → « délaissement »
+- note 185:2 : « com- battent » → « combattent »
+- p. 186 (corps) : « pardon- nera. » → « pardonnera. »
+- p. 186 (corps) : « prio- ritaires » → « prioritaires »
+- note 187:2 : « accom- plissaient » → « accomplissaient »
+- note 187:2 : « pour- ront » → « pourront »
+- note 191:4 : « com- merciales » → « commerciales »
+- p. 194 (corps) : « s’en- tendirent » → « s’entendirent »
+- p. 195 (corps) : « [Heu- reusement] » → « [Heureusement] »
+- note 197:1 : « par- venues » → « parvenues »
+- note 197:1 : « repen- tant » → « repentant »
+- note 198:4 : « cour- roucerai » → « courroucerai »
+- note 200:2 : « dis- posaient » → « disposaient »
+- p. 201 (corps) : « frap- pera » → « frappera »
+- note 203:3 : « l’expédi- tion » → « l’expédition »
+- p. 205 (corps) : « inter- disent » → « interdisent »
+- note 205:1 : « fonc- tion » → « fonction »
+- p. 206 (corps) : « récom- pense » → « récompense »
+- p. 207 (corps) : « d’hy- pocrisie] » → « d’hypocrisie] »
+- note 209:2 : « uni- quement » → « uniquement »
+- p. 210 (corps) : « confor- mer » → « conformer »
+- p. 212 (corps) : « récom- penses, » → « récompenses, »
+- note 212:1 : « n’ob- tiendront » → « n’obtiendront »
+- p. 213 (corps) : « inno- cents » → « innocents »
+- p. 214 (corps) : « qu’au- paravant » → « qu’auparavant »
+- p. 216 (corps) : « affli- gés » → « affligés »
+- p. 218 (corps) : « pré- sentèrent, » → « présentèrent, »
+- p. 219 (corps) : « suc- cesseurs. » → « successeurs. »
+- note 219:7 : « l’in- sistance. » → « l’insistance. »
+- note 221:6 : « pour- quoi » → « pourquoi »
+- note 221:7 : « dissi- muler » → « dissimuler »
+- p. 223 (corps) : « n’ob- tiendront » → « n’obtiendront »
+- note 226:1 : « jail- lissantes, » → « jaillissantes, »
+- p. 227 (corps) : « cou- pables » → « coupables »
+- p. 232 (corps) : « châ- timents] » → « châtiments] »
+- note 234:3 : « servi- teurs » → « serviteurs »
+- p. 237 (corps) : « révé- lâmes » → « révélâmes »
+- note 238:1 : « nom- breuses » → « nombreuses »
+- note 239:5 : « trans- gresseurs: » → « transgresseurs: »
+- p. 242 (corps) : « pardon- neur » → « pardonneur »
+- p. 242 (corps) : « provi- sions, » → « provisions, »
+- note 245:3 : « égale- ment » → « également »
+- p. 248 (corps) : « misé- ricorde » → « miséricorde »
+- note 248:2 : « dis- tinguer » → « distinguer »
+- note 248:4 : « com- portement » → « comportement »
+- p. 252 (corps) : « sem- blable » → « semblable »
+- note 253:4 : « triom- pher » → « triompher »
+- note 254:8 : « confor- mément » → « conformément »
+- p. 255 (corps) : « per- mission » → « permission »
+- p. 255 (corps) : « par- lait » → « parlait »
+- note 255:4 : « expo- sées. » → « exposées. »
+- p. 256 (corps) : « ado- raient. » → « adoraient. »
+- p. 257 (corps) : « appor- ter » → « apporter »
+- p. 259 (corps) : « exhor- tations]. » → « exhortations]. »
+- note 259:1 : « reconnais- sance » → « reconnaissance »
+- note 259:3 : « égale- ment » → « également »
+- p. 262 (corps) : « complè- tement » → « complètement »
+- p. 262 (corps) : « véri- dique?» » → « véridique?» »
+- note 263:7 : « éga- lement » → « également »
+- p. 264 (corps) : « trans- formée. » → « transformée. »
+- note 268:2 : « nom- mément » → « nommément »
+- p. 270 (corps) : « répon- dront » → « répondront »
+- p. 272 (corps) : « misé- ricordieux. » → « miséricordieux. »
+- p. 275 (corps) : « capa- cité, » → « capacité, »
+- p. 275 (corps) : « rapi- dement » → « rapidement »
+- p. 282 (corps) : « ser- viteur » → « serviteur »
+- p. 283 (corps) : « dou- loureux » → « douloureux »
+- note 283:1 : « domi- nation » → « domination »
+- p. 284 (corps) : « misé- ricorde » → « miséricorde »
+- p. 284 (corps) : « miséri- cordieux » → « miséricordieux »
+- note 284:5 : « déso- béissance » → « désobéissance »
+- p. 287 (corps) : « détour- ner.» » → « détourner.» »
+- note 287:5 : « ado- rateurs, » → « adorateurs, »
+- p. 289 (corps) : « dispa- raissent » → « disparaissent »
+- note 289:2 : « éga- lement » → « également »
+- p. 290 (corps) : « réali- sait, » → « réalisait, »
+- note 290:10 : « rétri- buera » → « rétribuera »
+- p. 294 (corps) : « concer- nant » → « concernant »
+- p. 296 (corps) : « [l’avène- ment » → « [l’avènement »
+- note 298:8 : « mini- mum » → « minimum »
+- p. 299 (corps) : « pré- tendiez » → « prétendiez »
+- note 299:1 : « tota- lement » → « totalement »
+- note 299:5 : « s'accu- mulent » → « s'accumulent »
+- p. 300 (corps) : « polé- miquent » → « polémiquent »
+- p. 300 (corps) : « trans- perçant » → « transperçant »
+- p. 301 (corps) : « éton- nante.» » → « étonnante.» »
+- p. 303 (corps) : « don- nerons » → « donnerons »
+- p. 303 (corps) : « mon- tagnes, » → « montagnes, »
+- p. 305 (corps) : « suc- cesseur » → « successeur »
+- p. 307 (corps) : « incon- cevable » → « inconcevable »
+- p. 307 (corps) : « éga- rement » → « égarement »
+- note 309:6 : « d'accomplis- sement » → « d'accomplissement »
+- note 312:1 : « sub- sistance » → « subsistance »
+- p. 313 (corps) : « men- tionner. » → « mentionner. »
+- note 314:4 : « d'ac- cueillir » → « d'accueillir »
+- p. 316 (corps) : « magi- ciens » → « magiciens »
+- p. 316 (corps) : « présen- teront, » → « présenteront, »
+- p. 317 (corps) : « des- cendre » → « descendre »
+- p. 318 (corps) : « obser- vez » → « observez »
+- p. 320 (corps) : « [Men- tionne] » → « [Mentionne] »
+- note 320:4 : « l'obéis- sance. » → « l'obéissance. »
+- p. 321 (corps) : « trans- gressé » → « transgressé »
+- note 323:6 : « simul- tanément; » → « simultanément; »
+- p. 324 (corps) : « servi- teurs » → « serviteurs »
+- p. 325 (corps) : « éphé- mères, » → « éphémères, »
+- p. 327 (corps) : « l’inter- roger. » → « l’interroger. »
+- p. 327 (corps) : « transgres- seurs!» » → « transgresseurs!» »
+- p. 327 (corps) : « salu- taire.» » → « salutaire.» »
+- p. 332 (corps) : « aupa- ravant. » → « auparavant. »
+- note 332:1 : « accomplis- sement. » → « accomplissement. »
+- p. 334 (corps) : « chré- tiens', » → « chrétiens', »
+- note 335:4 : « com- mettre » → « commettre »
+- note 341:5 : « l'accom- plissement » → « l'accomplissement »
+- p. 343 (corps) : « abon- dance » → « abondance »
+- p. 343 (corps) : « consom- ment. » → « consomment. »
+- note 350:4 : « gou- verneur » → « gouverneur »
+- note 351:1 : « palan- quin » → « palanquin »
+- note 351:2 : « qu'ob- tiendront » → « qu'obtiendront »
+- note 353:7 : « corres- pond » → « correspond »
+- note 353:8 : « uni- quement » → « uniquement »
+- note 353:8 : « pré- occupés » → « préoccupés »
+- note 354:3 : « l'affran- chissement. » → « l'affranchissement. »
+- p. 356 (corps) : « Cer- tains » → « Certains »
+- note 359:3 : « l’invo- cation » → « l’invocation »
+- p. 360 (corps) : « éga- lement » → « également »
+- p. 361 (corps) : « récom- pense » → « récompense »
+- note 361:1 : « s’inten- sifieront » → « s’intensifieront »
+- p. 363 (corps) : « trans- gresseurs » → « transgresseurs »
+- p. 363 (corps) : « anté- islamique, » → « antéislamique, »
+- p. 364 (corps) : « com- prennent » → « comprennent »
+- note 364:1 : « com- prennent » → « comprennent »
+- p. 366 (corps) : « fornica- tion. » → « fornication. »
+- p. 366 (corps) : « persévé- rance » → « persévérance »
+- p. 371 (corps) : « accom- pagnés » → « accompagnés »
+- note 371:4 : « d’inno- vations. » → « d’innovations. »
+- p. 372 (corps) : « trou- peaux’, » → « troupeaux’, »
+- note 374:2 : « appar- tenance » → « appartenance »
+- note 375:2 : « pou- vant » → « pouvant »
+- note 377:2 : « gar- dée, » → « gardée, »
+- p. 384 (corps) : « parfai- tement » → « parfaitement »
+- note 384:9 : « connais- sance. » → « connaissance. »
+- p. 385 (corps) : « présen- teront » → « présenteront »
+- p. 386 (corps) : « réelle- ment » → « réellement »
+- note 386:3 : « révé- lation » → « révélation »
+- note 393:1 : « pré- férence » → « préférence »
+- p. 396 (corps) : « mani- feste.» » → « manifeste.» »
+- p. 396 (corps) : « misé- ricorde » → « miséricorde »
+- p. 397 (corps) : « récom- penses. » → « récompenses. »
+- p. 400 (corps) : « trans- gression.» » → « transgression.» »
+- note 403:2 : « aban- donnent » → « abandonnent »
+- p. 404 (corps) : « n’ap- partient » → « n’appartient »
+- note 405:1 : « confor- mément » → « conformément »
+- note 405:5 : « désem- paré. » → « désemparé. »
+- p. 408 (corps) : « repen- tants » → « repentants »
+- note 412:6 : « déso- béissance » → « désobéissance »
+- p. 413 (corps) : « contrain- drons » → « contraindrons »
+- p. 413 (corps) : « résur- rection » → « résurrection »
+- note 414:7 : « appa- rentes, » → « apparentes, »
+- p. 415 (corps) : « harmo- nieusement » → « harmonieusement »
+- p. 416 (corps) : « main- tenant » → « maintenant »
+- note 417:7 : « vis- a- » → « visa- »
+- p. 425 (corps) : « lon- ganime.? » → « longanime.? »
+- note 426:3 : « salu- tations » → « salutations »
+- note 427:7 : « l’obéis- sance, » → « l’obéissance, »
+- p. 431 (corps) : « s’invec- tiver » → « s’invectiver »
+- p. 433 (corps) : « transgres- seurs » → « transgresseurs »
+- p. 434 (corps) : « conjec- tures » → « conjectures »
+- p. 434 (corps) : « omni- potent. » → « omnipotent. »
+- note 434:2 : « demande- ront » → « demanderont »
+- note 434:8 : « sub- sistance, » → « subsistance, »
+- p. 438 (corps) : « bra- celets » → « bracelets »
+- p. 439 (corps) : « trans- gresseurs » → « transgresseurs »
+- note 440:5 : « l'inca- pacité » → « l'incapacité »
+- p. 446 (corps) : « per- pétuel. » → « perpétuel. »
+- note 447:1 : « puis- sants. » → « puissants. »
+- p. 452 (corps) : « pro- noncée. » → « prononcée. »
+- note 455:5 : « formelle- ment » → « formellement »
+- note 457:6 : « puis- sance. » → « puissance. »
+- note 458:3 : « bien- heureux » → « bienheureux »
+- p. 459 (corps) : « d’ex- hortations » → « d’exhortations »
+- note 461:3 : « mono- théiste » → « monothéiste »
+- p. 462 (corps) : « récom- pensera » → « récompensera »
+- p. 463 (corps) : « don- neraient » → « donneraient »
+- p. 464 (corps) : « désespé- rez » → « désespérez »
+- p. 466 (corps) : « plei- nement » → « pleinement »
+- note 466:1 : « connais- sance. » → « connaissance. »
+- p. 467 (corps) : « Sei- gneur. » → « Seigneur. »
+- p. 467 (corps) : « l’Omni- scient, » → « l’Omniscient, »
+- note 468:3 : « éternel- lement » → « éternellement »
+- p. 469 (corps) : « par- faitement » → « parfaitement »
+- p. 469 (corps) : « mani- festes, » → « manifestes, »
+- note 469:8 : « tem- poraire, » → « temporaire, »
+- note 473:2 : « ven- geront » → « vengeront »
+- p. 474 (corps) : « recon- naissants. » → « reconnaissants. »
+- p. 475 (corps) : « rai- sonniez. » → « raisonniez. »
+- note 475:2 : « traî- neront » → « traîneront »
+- p. 479 (corps) : « répon- dront » → « répondront »
+- p. 480 (corps) : « deman- derez. » → « demanderez. »
+- note 480:1 : « accom- plissent » → « accomplissent »
+- note 480:1 : « accom- pagnée » → « accompagnée »
+- p. 481 (corps) : « gué- rison.» » → « guérison.» »
+- p. 481 (corps) : « qui- conque » → « quiconque »
+- note 481:5 : « trans- gression. » → « transgression. »
+- p. 482 (corps) : « appa- raisse » → « apparaisse »
+- note 483:3 : « imperfec- tion, » → « imperfection, »
+- note 486:3 : « récom- pense » → « récompense »
+- p. 487 (corps) : « [com- munes], » → « [communes], »
+- note 487:4 : « précé- dent » → « précédent »
+- p. 491 (corps) : « totale- ment » → « totalement »
+- p. 491 (corps) : « par- vint, » → « parvint, »
+- p. 491 (corps) : « «Pour- quoi » → « «Pourquoi »
+- note 491:4 : « habi- tants » → « habitants »
+- p. 492 (corps) : « s’installe- raient » → « s’installeraient »
+- note 492:6 : « récon- fort » → « réconfort »
+- p. 493 (corps) : « polé- mique » → « polémique »
+- p. 495 (corps) : « détes- taient » → « détestaient »
+- p. 495 (corps) : « conver- sations » → « conversations »
+- p. 495 (corps) : « appar- tient » → « appartient »
+- p. 497 (corps) : « pré- cédés » → « précédés »
+- p. 498 (corps) : « compréhen- sion » → « compréhension »
+- p. 499 (corps) : « déri- sion. » → « dérision. »
+- note 500:1 : « formu- lation » → « formulation »
+- note 500:2 : « par- donnent » → « pardonnent »
+- note 500:5 : « pro- phète » → « prophète »
+- p. 501 (corps) : « scel- lant » → « scellant »
+- p. 501 (corps) : « argu- ment » → « argument »
+- note 503:5 : « accom- plissent » → « accomplissent »
+- note 503:5 : « accom- pagnée » → « accompagnée »
+- note 505:5 : « men- songe » → « mensonge »
+- p. 507 (corps) : « pré- décesseurs » → « prédécesseurs »
+- note 507:6 : « résur- rection; » → « résurrection; »
+- p. 509 (corps) : « révé- lée » → « révélée »
+- note 511:6 : « tota- lement. » → « totalement. »
+- p. 514 (corps) : « par- faitement » → « parfaitement »
+- note 515:2 : « pros- ternaient » → « prosternaient »
+- p. 516 (corps) : « circonspec- tion, » → « circonspection, »
+- note 516:1 : « apparte- ments » → « appartements »
+- note 517:5 : « appa- rentes, » → « apparentes, »
+- p. 519 (corps) : « l’accompa- gnait » → « l’accompagnait »
+- p. 520 (corps) : « atten- tivement » → « attentivement »
+- p. 522 (corps) : « répon- dirent » → « répondirent »
+- p. 522 (corps) : « d’abomi- nations], » → « d’abominations], »
+- p. 522 (corps) : « com- portant » → « comportant »
+- p. 522 (corps) : « nau- séabond. » → « nauséabond. »
+- p. 524 (corps) : « vicis- situdes » → « vicissitudes »
+- note 525:8 : « suréro- gatoires » → « surérogatoires »
+- p. 526 (corps) : « four- voyé, » → « fourvoyé, »
+- note 527:3 : « l'accomplis- sement » → « l'accomplissement »
+- p. 529 (corps) : « épar- pillées » → « éparpillées »
+- p. 529 (corps) : « perpé- tuellement » → « perpétuellement »
+- p. 529 (corps) : « avertis- sements! » → « avertissements! »
+- note 530:3 : « s'en- foncèrent » → « s'enfoncèrent »
+- note 531:10 : « dif- férentes » → « différentes »
+- p. 536 (corps) : « cam- pagnards, » → « campagnards, »
+- p. 537 (corps) : « recon- naissance » → « reconnaissance »
+- note 538:4 : « men- tionne » → « mentionne »
+- note 540:6 : « suré- rogatoire, » → « surérogatoire, »
+- note 542:3 : « antéis- lamique, » → « antéislamique, »
+- p. 543 (corps) : « transgres- sion » → « transgression »
+- p. 544 (corps) : « récom- pense] » → « récompense] »
+- note 545:4 : « pre- mier » → « premier »
+- p. 547 (corps) : « misé- ricordieux » → « miséricordieux »
+- p. 550 (corps) : « récom- pense » → « récompense »
+- p. 550 (corps) : « miséri- cordieux. » → « miséricordieux. »
+- note 550:3 : « émi- gration » → « émigration »
+- p. 551 (corps) : « Lors- qu'ils » → « Lorsqu'ils »
+- p. 552 (corps) : « trans- gresseur » → « transgresseur »
+- p. 552 (corps) : « répul- sion » → « répulsion »
+- note 554:2 : « inten- tion » → « intention »
+- note 554:4 : « pro- nonçait » → « prononçait »
+- note 555:1 : « l’obéis- sance » → « l’obéissance »
+- note 555:3 : « prolonge- ment, » → « prolongement, »
+- p. 557 (corps) : « ren- dra » → « rendra »
+- note 557:3 : « com- pensation, » → « compensation, »
+- note 558:3 : « reli- gieuse, » → « religieuse, »
+- p. 559 (corps) : « des- cendre » → « descendre »
+- p. 563 (corps) : « transgres- sion » → « transgression »
+- p. 565 (corps) : « téné- breuse. » → « ténébreuse. »
+- p. 565 (corps) : « récol- terons » → « récolterons »
+- p. 565 (corps) : « espé- rons] » → « espérons] »
+- note 566:3 : « ail- leurs » → « ailleurs »
+- p. 568 (corps) : « mon- tagnes » → « montagnes »
+- note 568:5 : « pre- miers » → « premiers »
+- p. 570 (corps) : « l’humi- liation » → « l’humiliation »
+- p. 571 (corps) : « n’en- gendreront » → « n’engendreront »
+- note 572:7 : « redou- tables. » → « redoutables. »
+- p. 575 (corps) : « consi- dérables, » → « considérables, »
+- note 575:5 : « com- pensation, » → « compensation, »
+- note 577:6 : « prédéces- seurs, » → « prédécesseurs, »
+- note 578:4 : « châ- timent] » → « châtiment] »
+- note 580:4 : « pré- cipitent » → « précipitent »
+- p. 581 (corps) : « pro- jette » → « projette »
+- note 581:2 : « cha- meaux » → « chameaux »
+- p. 582 (corps) : « sur- viendra » → « surviendra »
+- note 582:1 : « l'an- nonce » → « l'annonce »
+- p. 583 (corps) : « preste- ment » → « prestement »
+- p. 584 (corps) : « puri- fier » → « purifier »
+- p. 584 (corps) : « s’op- poser » → « s’opposer »
+- p. 584 (corps) : « rap- pellera » → « rappellera »
+- p. 584 (corps) : « [cou- pables], » → « [coupables], »
+- note 584:1 : « connais- sance » → « connaissance »
+- note 585:5 : « éga- lement: » → « également: »
+- note 586:1 : « l’avè- nement » → « l’avènement »
+- p. 588 (corps) : « éga- rés!» » → « égarés!» »
+- note 588:7 : « fre- laté. » → « frelaté. »
+- p. 590 (corps) : « exhor- tation » → « exhortation »
+- p. 591 (corps) : « éja- culé, » → « éjaculé, »
+- p. 592 (corps) : « nour- riture » → « nourriture »
+- note 593:4 : « pèle- rinage, » → « pèlerinage, »
+- note 594:2 : « cala- mités » → « calamités »
+- note 595:2 : « bien- faits » → « bienfaits »
+- note 596:1 : « l'accomplisse- ment » → « l'accomplissement »
+- note 599:2 : « satis- faits » → « satisfaits »
+- note 600:7 : « formu- lation » → « formulation »
+- note 601:1 : « per- sonne, » → « personne, »
+- note 601:2 : « gra- vitent » → « gravitent »
+- note 602:1 : « sou- rate » → « sourate »
+- note 602:5 : « l'abon- dance » → « l'abondance »
+- p. 603 (corps) : « embras- ser, » → « embrasser, »
+- note 604:3 : « par- fait, » → « parfait, »
+- note 604:6 : « pronon- çant » → « prononçant »
