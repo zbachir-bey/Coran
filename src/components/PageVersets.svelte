@@ -1,9 +1,17 @@
 <script lang="ts">
-  import { chargerPage, chargerHamidullah, chargerTafsirMokhtasar, policePage, type Page, type Mot } from '../lib/donnees';
+  import { etat } from '../lib/etat.svelte';
+  import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, policePage, policePageV4, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots } from '../lib/donnees';
+  import type { Selection } from '../lib/selection';
+  import { selectionMot } from '../lib/toucher';
 
   type Verset = { cle: string; mots: Mot[] };
-  let { page }: { page: number } = $props();
-  let donnees = $state<Page | null | undefined>(undefined);
+  let { page, onselection }: { page: number; onselection: (s: Selection) => void } = $props();
+  let donnees = $state<Page | PageV4 | null | undefined>(undefined);
+  let tajwid = $state<Tajwid | null>(null);
+  let balisesPage = $state<TajwidMots | null>(null);
+  const modeTajwid = $derived(etat.mode === 'tajwid');
+  // En mode Tajwid : mêmes polices couleur (V4) et mêmes données que le mushaf ; sinon polices V2 sans couleur.
+  const prefixe = $derived(modeTajwid ? 't' : 'p');
   let policesOk = $state(false);
   let traduction = $state<Record<string, string> | null | undefined>(undefined);
 
@@ -15,18 +23,24 @@
   };
   $effect(() => { chargerHamidullah().then((t) => (traduction = t)); });
   $effect(() => {
-    const courante = page;
+    const courante = page, tj = modeTajwid;
     donnees = undefined; policesOk = false;
     (async () => {
-      const d = await chargerPage(courante);
-      if (courante !== page) return;
-      donnees = d;
-      if (d) {
-        const res = await Promise.all([...new Set(d.lignes.flatMap((l) => l.mots.map((m) => m.f)))].map(policePage));
-        if (courante === page) policesOk = res.every(Boolean);
+      const d = await (tj ? chargerPageV4 : chargerPage)(courante);
+      if (courante !== page || tj !== modeTajwid) return;
+      if (!d) { donnees = null; return; }
+      if (tj) {
+        tajwid = tajwid ?? (await chargerTajwid());
+        const b = await chargerTajwidMots(courante);
+        if (courante !== page || tj !== modeTajwid) return;
+        balisesPage = b;
       }
+      donnees = d;
+      const res = await Promise.all([...new Set(d.lignes.flatMap((l) => l.mots.map((m) => m.f)))].map(tj ? policePageV4 : policePage));
+      if (courante === page && tj === modeTajwid) policesOk = res.every(Boolean) && (!tj || !!tajwid);
     })();
   });
+  const toucher = (e: MouseEvent | KeyboardEvent, m: Mot) => onselection(selectionMot(e, m, { modeTajwid, donnees, tajwid, balisesPage }));
 
   // Versets dans l'ordre du mushaf, mots dans l'ordre de lecture
   function versets(p: Page): Verset[] {
@@ -47,7 +61,9 @@
     <article>
       <small>{v.cle}</small>
       <p class="arabe" dir="rtl" lang="ar">
-        {#each v.mots as m (m.i)}<span style:font-family={`p${m.f}`} title={m.u}>{m.c}</span>{' '}{/each}
+        {#each v.mots as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null}
+          data-verset={m.v} data-pos={m.i} title={m.u}
+          onclick={(e) => toucher(e, m)} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>{' '}{/each}
       </p>
       {#if traduction === undefined}<p class="indispo">…</p>
       {:else if traduction && traduction[v.cle]}<p lang="fr">{traduction[v.cle]}</p>
@@ -77,6 +93,8 @@
   article { border-bottom: 1px solid var(--bord); padding: .6rem 0; }
   .arabe { font-size: 1.9rem; line-height: 2.4; margin: .2rem 0; }
   small, .mention { color: var(--discret); }
+  .mot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .mot:focus-visible { outline: 2px solid var(--accent); }
   .boutons { display: flex; gap: .4rem; margin: .3rem 0; }
   .panneau { background: var(--carte); border: 1px solid var(--bord); border-radius: 8px; padding: .5rem .7rem; margin: .3rem 0; }
   .tafsir { white-space: pre-line; }
