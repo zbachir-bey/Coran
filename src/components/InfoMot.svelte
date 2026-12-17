@@ -1,7 +1,8 @@
 <script lang="ts">
   import { route } from '../lib/route.svelte';
   import { etat } from '../lib/etat.svelte';
-  import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, type RegleTajwid, chargerSymboles, chargerSajda, chargerJson, type Tajwid } from '../lib/donnees';
+  import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, type RegleTajwid, chargerSymboles, chargerSajda, chargerJson, chargerClassesRegles, type ClassesRegles, type Balise, type Tajwid } from '../lib/donnees';
+  import Exemple from './Exemple.svelte';
   import type { Selection } from '../lib/selection';
 
   import { chargerLemmes, chargerSens, chargerVocabPage, categorie, urlAudio, type Lemme, type Sens, type MotVocab } from '../lib/vocabulaire';
@@ -25,12 +26,14 @@
   function ecouter(a: string) { audio?.pause(); audio = new Audio(urlAudio(a)); audio.play().catch(() => {}); }
 
   let tajwid = $state<Tajwid | null>(null);
+  let classesRegles = $state<ClassesRegles | null>(null);
   let reglesTajwid = $state<ReglesTajwid | null>(null);
   let symboles = $state<Record<string, { u: string; nom: string }> | null>(null);
   let sajda = $state<Record<string, number> | null>(null);
   let sourates = $state<{ id: number; nom: string; arabe: string }[] | null>(null);
   $effect(() => {
     chargerTajwid().then((d) => (tajwid = d));
+    chargerClassesRegles().then((d) => (classesRegles = d));
     chargerReglesTajwid().then((d) => (reglesTajwid = d));
     chargerSymboles().then((d) => (symboles = d));
     chargerSajda().then((d) => (sajda = d));
@@ -51,6 +54,37 @@
     const touchee = selection.touchee !== null ? fiche(selection.touchee) : null;
     return { touchee, autres: selection.couleurs.filter((n) => n !== selection.touchee).map(fiche) };
   });
+  // --- Règle exacte d'une partie colorée : classe de balise de Quran Foundation -> règle(s) de Mawaqit (table classes-qf-regles.json) ---
+  type Groupe = { cls: string; regles: RegleTajwid[]; familles: string[] };
+  const regleParId = $derived(new Map((reglesTajwid?.regles ?? []).map((r) => [r.id, r])));
+  function reglesDe(b: Balise): RegleTajwid[] {
+    if (!classesRegles) return [];
+    const exacte = Object.entries(classesRegles.parLettre[b.cls] ?? {}).find(([lettre]) => b.texte.startsWith(lettre));
+    const ids = exacte ? [exacte[1]] : (classesRegles.classes[b.cls] ?? []);
+    return ids.map((id) => regleParId.get(id)).filter((r): r is RegleTajwid => !!r && !!r.desc);
+  }
+  const groupes = $derived.by((): Groupe[] => {
+    if (selection.type !== 'mot' || !classesRegles || !reglesTajwid) return [];
+    const vus = new Map<string, Groupe>();
+    for (const b of selection.balises) {
+      const regles = reglesDe(b);
+      const cle = b.cls + regles.map((r) => r.id).join();
+      if (vus.has(cle)) continue;
+      const familles = classesRegles.couleursClasse[b.cls] ?? [...new Set(regles.flatMap((r) => r.couleurs).filter((c) => c !== 'noir'))];
+      vus.set(cle, { cls: b.cls, regles, familles });
+    }
+    return [...vus.values()];
+  });
+  const familleTouchee = $derived(fiches.touchee?.famille ?? null);
+  const groupesTouches = $derived(familleTouchee ? groupes.filter((g) => g.familles.includes(familleTouchee)) : []);
+  const groupesAutres = $derived(groupes.filter((g) => !groupesTouches.includes(g)));
+  const couleurRegle = (r: RegleTajwid): string | null => {
+    const f = r.couleurs.find((c) => c !== 'noir');
+    return f && variante && reglesTajwid ? variante.palettes[idxTheme][reglesTajwid.familles[f][0]] : null;
+  };
+  const cleMot = $derived(selection.type === 'mot' ? `${selection.mot.v}:${selection.mot.i}` : '');
+  const exempleDe = (r: RegleTajwid) => r.exemples.find((e) => e.cle !== cleMot) ?? r.exemples[0] ?? null;
+  const voirTout = () => { route.aller('/regles'); onfermer(); };
   const symbolesDuMot = $derived(
     selection.type === 'mot' && symboles ? [...new Set([...selection.mot.u])].filter((c) => symboles![c]).map((c) => ({ c, ...symboles![c] })) : [],
   );
@@ -61,39 +95,52 @@
   const NON_DISPO = 'non disponible';
 </script>
 
-{#snippet regle(f: Fiche)}
-  <div class="regle">
-    <span class="pastille" style:background={f.couleur} aria-hidden="true"></span>
-    <div>
-      {#if !reglesTajwid}
-        <p>Règles : <span class="indispo">{NON_DISPO}</span>.</p>
-      {:else if !f.famille}
-        <p>Couleur absente des règles publiées. Règle : <span class="indispo">{NON_DISPO}</span>.</p>
-      {:else}
-        {@const cle = selection.type === 'mot' ? `${selection.mot.v}:${selection.mot.i}` : ''}
-        {@const possibles = reglesTajwid.regles.filter((r) => r.couleurs.includes(f.famille!) && r.desc)}
-        {@const citees = possibles.filter((r) => r.exemples.some((e) => e.cle === cle))}
-        <p><strong>{NOMS[f.famille]}</strong></p>
-        {#if citees.length}
-          <p><small>Ce mot est cité en exemple pour :</small></p>
-          {#each citees as r (r.id)}{@render detail(r)}{/each}
-        {/if}
-        <details>
-          <summary>{citees.length ? 'Autres règles' : 'Règles'} possibles pour cette couleur ({possibles.length - citees.length})</summary>
-          {#if !citees.length}<p><small>Une même couleur peut correspondre à plusieurs règles : l'application ne sait pas laquelle s'applique à ce mot précis. Vérifie avec un enseignant.</small></p>{/if}
-          {#each possibles.filter((r) => !citees.includes(r)) as r (r.id)}{@render detail(r)}{/each}
-        </details>
-      {/if}
-    </div>
+{#snippet carte(r: RegleTajwid)}
+  {@const ex = exempleDe(r)}
+  <div class="carte">
+    <h3 class="nom-regle" style:color={couleurRegle(r)}>{r.nom}</h3>
+    <p>{r.desc}{r.tronque ? '…' : ''}</p>
+    {#if r.tronque}<p><small>(texte coupé dans la source ; la suite n'est pas disponible)</small></p>{/if}
+    {#if ex}<Exemple cle={ex.cle} page={ex.page} onvoir={voir} />{:else}<p><small>Exemple : <span class="indispo">{NON_DISPO}</span></small></p>{/if}
+    <button class="tout" onclick={voirTout}>Voir tout le tajwid →</button>
   </div>
 {/snippet}
 
-{#snippet detail(r: RegleTajwid)}
-  <div class="extrait">
-    <p><strong>{r.nom}</strong></p>
-    <p>{r.desc}{r.tronque ? '… ' : ''}{#if r.tronque}<small>(texte coupé dans la source)</small>{/if}</p>
-    {#if r.exemples.length}<p><small>Exemples :</small> {#each r.exemples as e}<button class="ex" onclick={() => voir(e.cle, e.page)}>{e.cle}</button>{/each}</p>{/if}
-  </div>
+{#snippet groupe(g: Groupe, ouvert: boolean)}
+  {@const citees = g.regles.filter((r) => r.exemples.some((e) => e.cle === cleMot))}
+  {#if !g.regles.length}
+    {@render parCouleur(g.familles[0] ?? null)}
+  {:else if citees.length}
+    {#each citees as r (r.id)}{@render carte(r)}{/each}
+    {#if g.regles.length > citees.length}
+      <details><summary>Autres règles possibles pour cette marque ({g.regles.length - citees.length})</summary>
+        {#each g.regles.filter((r) => !citees.includes(r)) as r (r.id)}{@render carte(r)}{/each}
+      </details>
+    {/if}
+  {:else if g.regles.length === 1}
+    {@render carte(g.regles[0])}
+  {:else}
+    <details open={ouvert}>
+      <summary>{g.regles.length} règles possibles pour cette marque</summary>
+      <p class="doute"><small>L'application ne sait pas laquelle s'applique à ce mot précis. Vérifie avec un enseignant.</small></p>
+      {#each g.regles as r (r.id)}{@render carte(r)}{/each}
+    </details>
+  {/if}
+{/snippet}
+
+<!-- Repli quand aucune règle exacte n'est connue : la couleur seule, avec les règles de cette couleur. -->
+{#snippet parCouleur(famille: string | null)}
+  {#if !reglesTajwid}<p>Règles : <span class="indispo">{NON_DISPO}</span>.</p>
+  {:else if !famille}<p>Couleur absente des règles publiées. Règle : <span class="indispo">{NON_DISPO}</span>.</p>
+  {:else}
+    {@const possibles = reglesTajwid.regles.filter((r) => r.couleurs.includes(famille) && r.desc)}
+    {#if possibles.length === 1}
+      {@render carte(possibles[0])}
+    {:else}
+      <p><strong>{NOMS[famille]}</strong> <small>: plusieurs règles possibles, l'application ne sait pas laquelle s'applique à ce mot précis. Vérifie avec un enseignant.</small></p>
+      {#each possibles as r (r.id)}{@render carte(r)}{/each}
+    {/if}
+  {/if}
 {/snippet}
 
 <div class="feuille" role="dialog" aria-label="Détail" aria-live="polite">
@@ -103,7 +150,6 @@
     {#if sourate}
       <h2>Sourate {sourate.id}</h2>
       <p>{sourate.nom} <span class="arabe">{sourate.arabe}</span></p>
-      <p><small>Données : Quran Foundation.</small></p>
     {:else}<p class="indispo">Sourate : {NON_DISPO}.</p>{/if}
   {:else}
     {@const m = selection.mot}
@@ -113,6 +159,27 @@
     {#if m.t === 'e'}
       <p>Le chiffre marque la fin du verset {m.v}.</p>
       {#if sajda && sajda[m.v]}<p>Quran Foundation signale ce verset comme verset de prosternation (n° {sajda[m.v]}). Explication : <span class="indispo">{NON_DISPO}</span>.</p>{/if}
+    {/if}
+
+    {#if etat.mode === 'tajwid'}
+      {#if !variante}<p class="indispo">Couleurs : {NON_DISPO}.</p>
+      {:else if fiches.touchee || fiches.autres.length || groupes.length}
+        {#if fiches.touchee}
+          {#if groupesTouches.length}{#each groupesTouches as g (g.cls)}{@render groupe(g, true)}{/each}
+          {:else}{@render parCouleur(fiches.touchee.famille)}{/if}
+        {/if}
+        {#if groupesAutres.length}
+          <details open={!fiches.touchee}>
+            <summary>{fiches.touchee ? 'Autres règles de ce mot' : 'Règles de ce mot'} ({groupesAutres.length})</summary>
+            {#each groupesAutres as g (g.cls)}{@render groupe(g, false)}{/each}
+          </details>
+        {:else if !groupes.length && fiches.autres.length}
+          <h3 class="titre-sec">{fiches.touchee ? 'Autres couleurs de ce mot' : 'Couleurs de ce mot'}</h3>
+          {#each fiches.autres as f (f.n)}{@render parCouleur(f.famille)}{/each}
+        {/if}
+      {:else if m.t !== 'e'}<p>Aucune couleur de tajwid dans ce mot.</p>{/if}
+    {:else if m.t !== 'e'}
+      <p><small>Passe en mode Tajwid pour voir les couleurs des règles.</small></p>
     {/if}
 
     {#if m.t !== 'e'}
@@ -130,7 +197,6 @@
               <ul class="sens">
                 {#each sensLemme as b}{#each b.defs.slice(0, 3) as d}<li>{d} <small>({b.cat})</small></li>{/each}{/each}
               </ul>
-              <p><small>Sens du dictionnaire (Wiktionnaire, CC BY-SA 4.0), ce n'est pas la traduction du Coran. <a href={`https://fr.wiktionary.org/wiki/${encodeURIComponent(sensLemme[0].titre)}`} target="_blank" rel="noopener">Voir la page</a></small></p>
             {:else}<p>Sens du dictionnaire : <span class="indispo">{NON_DISPO}</span></p>{/if}
             <label class="connais"><input type="checkbox" checked={etat.connait(lemme.k)} onchange={(e) => (e.currentTarget.checked ? etat.apprendre(lemme.k) : etat.oublier(lemme.k))} /> Je connais ce mot <small>(tous les mots de ce lemme prennent la couleur du mode Vocabulaire)</small></label>
           {:else}
@@ -140,15 +206,6 @@
       </div>
     {/if}
 
-    {#if etat.mode === 'tajwid'}
-      {#if !variante}<p class="indispo">Couleurs : {NON_DISPO}.</p>
-      {:else if fiches.touchee || fiches.autres.length}
-        {#if fiches.touchee}<h3>Partie touchée</h3>{@render regle(fiches.touchee)}{/if}
-        {#if fiches.autres.length}<h3>{fiches.touchee ? 'Autres couleurs de ce mot' : 'Couleurs de ce mot'}</h3>{#each fiches.autres as f (f.n)}{@render regle(f)}{/each}{/if}
-      {:else if m.t !== 'e'}<p>Aucune couleur de tajwid dans ce mot.</p>{/if}
-    {:else if m.t !== 'e'}
-      <p><small>Passe en mode Tajwid pour voir les couleurs des règles.</small></p>
-    {/if}
 
     {#if symbolesDuMot.length}
       <h3>Symboles du mushaf dans ce mot</h3>
@@ -163,7 +220,7 @@
       {/each}
     {/if}
     {#if etat.mode === 'tajwid' && variante}
-      <p class="limite"><small>Règles : {reglesTajwid?.source.mention ?? NON_DISPO}. Fiabilité non vérifiée. Cela ne remplace pas un enseignant.</small></p>
+      <p class="limite"><small>Fiabilité non vérifiée. Cela ne remplace pas un enseignant.</small></p>
     {/if}
   {/if}
 </div>
@@ -177,11 +234,13 @@
   h3 { margin: .8rem 0 .3rem; font-size: .9rem; color: var(--discret); }
   p { margin: .2rem 0; }
   .texte-mot { font-size: 1.6rem; line-height: 1.8; margin: .2rem 0; }
-  .regle, .symbole { display: flex; gap: .7rem; align-items: flex-start; margin: .4rem 0; }
-  .pastille { flex: none; width: 1.4rem; height: 1.4rem; border-radius: 50%; border: 1px solid var(--bord); margin-top: .2rem; }
+  .symbole { display: flex; gap: .7rem; align-items: flex-start; margin: .4rem 0; }
   .glyphe { flex: none; font-size: 1.8rem; width: 2rem; text-align: center; line-height: 1.3; }
-  .extrait { margin: .4rem 0 .2rem; }
-  .ex { min-height: 36px; padding: .1rem .5rem; margin-right: .3rem; color: var(--accent); text-decoration: underline; background: none; border: 0; font: inherit; }
+  .carte { margin: .5rem 0; padding: .5rem .7rem; border: 1px solid var(--bord); border-radius: 10px; }
+  .nom-regle { margin: 0 0 .2rem; font-size: 1.1rem; }
+  .titre-sec { margin-top: .8rem; }
+  .tout { min-height: 40px; background: none; border: 0; color: var(--accent); font: inherit; padding: 0; text-decoration: underline; }
+  .doute { margin-top: .5rem; }
   summary { cursor: pointer; min-height: 36px; }
   .limite { margin-top: .8rem; }
   .vocab { border-bottom: 1px solid var(--bord); padding-bottom: .5rem; }

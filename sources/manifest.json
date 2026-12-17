@@ -73,6 +73,14 @@
    "licence": "Licence Unicode (https://www.unicode.org/license.txt)",
    "version": "16.0.0",
    "mention": "Noms des caractères : Unicode Character Database, Unicode, Inc."
+  },
+  {
+   "id": "qf-tajwid-mots",
+   "nom": "Quran Foundation : balises de tajwid de chaque mot (champ text_uthmani_tajweed, mushaf=19)",
+   "usage": "Règle (classe QF) de chaque partie colorée, pour la fenêtre au clic en mode Tajwid",
+   "licence": "Conditions d'utilisation de Quran Foundation",
+   "version": "API qdc (relevé du 17/12/2026)",
+   "mention": "Balises fournies par Quran Foundation (quran.foundation), importées sans modification. Elles semblent produites par un algorithme : voir docs/etape-3-tajwid-cliquable.md."
   }
  ],
  "fichiers": [
@@ -18897,6 +18905,3630 @@
    "chemin": "unicode/UnicodeData.txt",
    "url": "https://www.unicode.org/Public/16.0.0/ucd/UnicodeData.txt",
    "sha256": "ff58e5823bd095166564a006e47d111130813dcf8bf234ef79fa51a870edb48f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/1.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/1?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "95b606567824477ebb91a7058219dedea8b9914c101d83885529164324be13b1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/2.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/2?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1051f8a256b9210fbb81b732866352974082e6a3a37ec2969a1105383ff6296d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/3.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/3?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "66f733e36800e6984d781dd9659971cd2b9ecd1279896fe82ad59291384f8ef0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/4.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/4?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0198a575748ef167c47d9a44c1f5ae8ebb69025f22a793f7a392d533a30e2a8e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/5.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/5?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "412d5a2ebf355c0ffe678b9c10d72470d597569b81d1cd6003ed621e0995c896"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/6.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/6?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ac79fdf4d72c71018b6278ab767583b225b46f6025a021e280e31230c5c6ea6a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/7.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/7?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3dcd5def27f178d1e74909d08895993c1097965a850aacc787c180fef9493976"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/8.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/8?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9ebdc04558472be97fa78b7e30fbc83d649e601c56440659e73058bf7ea440fa"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/9.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/9?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "11b1d8b134bca0d338bf5f90466357b3b01c008621488c5c9c3545cbcd4c56ac"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/10.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/10?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3ec7abb2ecd486a6fbe5c5e6c6b18c5eb52200db1df85ea91abf35eeb66fad30"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/11.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/11?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b957bd7ee137a609c7f185fe75ec35f5213d27cd1fad6cb404156d6e916dc210"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/12.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/12?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4c01c6b4a4bc0d645214ce7d5da7be22518752965680aab5f7c3a109dd4b9604"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/13.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/13?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e595ecc1a4121524fde3f1d1bd611c89b17a2e10ca30aad87b809d633479f15c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/14.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/14?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1288f31ee999b6ed05c7df184cd8c59c198ae4fb3e968b81b091f2dad7a274dd"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/15.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/15?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b874c0c53fc8bdddf97e9a37544e0c4091373fd357a67b84673af7670fd3b5b0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/16.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/16?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "829f4439987595f1fa68afda8162d94517964fe04660b8fb68e55e88cd5710f8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/17.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/17?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "46f8af84a0f67841586ef4d9a7fcefce8485bc98128e816f21b18ef129ae731b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/18.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/18?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a687781b4529fc06870204b70531f3055b2b7f3fa147a7d55e8faa4fcfc84a1d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/19.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/19?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "183c85695115d4c2754ffd597259d0c9a28d56697eeac00745444be0d9f2b3f7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/20.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/20?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c9bd66e48cc66843482eb6b96fa5380d712583fafbd6ae4ed4e6d980e654425b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/21.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/21?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "00ae4776f1bc07c20f36a14011e7b5c363771f1187720cb56fb909e31b743a8b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/22.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/22?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9e08f1a059c9cba7ca75b56c52e6f929f27c139e6c6d59c018eb22f70b6db8c2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/23.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/23?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "92dd2f96d798be788169209b54ab1d5142bda6546f05e817c7e763b90707a931"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/24.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/24?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fe6b0387c2a729cf8c87777fbc86d5d7d917b52bd07e82ad674a345febdaa38f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/25.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/25?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b65dff6bf97266e4ee675a0fffd89892f67e7027d8a90df75f1eb89d18fa6a41"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/26.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/26?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d395c5cea149b8e0da3311cecbcc882949a75e1ac08c5debb62b4af66265b8f3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/27.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/27?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ca4e5af9de51edbf0a09900629f0b96787985cdd16538fa4ffe95795e5c493ca"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/28.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/28?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c66326029b9199a024b7e2c1b974c67eddd06aebb10381841161cfd076f497ea"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/29.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/29?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "55f2acf8493903428e2a1f34e7ee1ad6b5e9052c85a0bc62f250c6145ff98d6c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/30.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/30?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a5a4adcc182214ec3ceebc36eccb0b86bade97e8534b481b1491db9cba0fec7a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/31.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/31?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "960c850e23381387f8548f5988cba1431b1fa99c129f51abc0ce8de814e3ca78"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/32.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/32?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fb598663eaa1a0df6116c2a3421d3c3ba4464b62062319070cf2ca8ef3323744"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/33.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/33?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "de3ab3692f00ffc6a49eb180a8ef5685ae0d472bd6577b8bac6d10149fef8aa2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/34.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/34?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ebc40f3dad78ad80fa23e45d4201b9922222e15b211758e944653519786ac23b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/35.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/35?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "96abfb2b1f44065204655a7aa891f154eff4c70b2e587584ac16aae0dde28159"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/36.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/36?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "59c9718ee58269d69f36da1bf3e8391464ab734615539772d4af31a2f2058a91"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/37.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/37?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5a6944d445157c49679f68de55edb23cfbff41e57b7fe6c6723d83cd101e44a9"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/38.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/38?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8a2feedc4836a8adfb410898166dea9f0acb8283b7552fa9f4b9c773471f7f3d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/39.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/39?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "cfe3786577691d82d1c5735c486c04da498bcdfee382d93f814006dda29045b8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/40.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/40?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "cb5739449af47d44e47edadceab116a340fc7b7f7a23ede0eae26c6247ed442f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/41.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/41?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "55304f1d8e0faed36930b888b70b6ffecc442dc7a7d72ebcbbb18c2124884483"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/42.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/42?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "324770d8dccb503bdd225e10294d2214bbea9098b2ad6bcde5b5e159703dd60d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/43.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/43?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5544169e8635938514d7ee203010692ae2eba09d6472219f758a2a48a7c6a9d5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/44.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/44?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0d449044bc946a5fcd8b4488c8a44fc6abe6c157100e80adb03837d12b8a756e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/45.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/45?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "cf67ed30c2e47d309ff6df8351263366835c603b8f1aef15d81ac8a5947e06bf"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/46.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/46?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9e0ac700a4251ad0566eff0577cf8f75855f64908ed9ef7d5ee3d1543681eaea"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/47.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/47?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "85f6ac475f2a66643adf1db56bf185be2760be73602dd2e74139e5ddc34c494a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/48.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/48?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f9bc19eb30e27a88b0f828bed94e5d6d74e4edf280bf4397e0bd2328b7ce35f5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/49.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/49?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "224b5c11288e28c91e3217d16f2a7c690e4e0e6ad0ff363bf0e97c56d709d16d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/50.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/50?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4ef0a8d16dc5eb99a5fbefafb9e5dd43725a9f1247c1d6663c0d46464774d0ea"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/51.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/51?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b4ab4c5602faace176dc416737e78ae63b821172272e56379424766f210a6c94"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/52.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/52?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c12057f38654752e78ec61abe88cb1d24803ab2192ee0a74a0265b4128c164e0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/53.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/53?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1465bd1fd09384ac09392cec09a2dcb08ca55ee778deaa629f593f637b8276c0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/54.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/54?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d5fb8855f3b01dbc17f5074dd54eddf0298ea2315d2038b9bde157fc60ecab00"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/55.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/55?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "73ac9a06dbdc32abc9a48fc2e70bae8e9ec9e11106f83a414fb3de936393eb5e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/56.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/56?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3617f542c36c0189d45451ea856b4661fd5037cdde45ea9054517c847d592678"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/57.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/57?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "18730a037e93cdcb3ec32a101c3acaf9d92d3d7551f481a950d3c53bde98e74e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/58.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/58?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d14156d749e2030b3f16106961a10de2770e66206ce24ff1b1d0a2196db0b869"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/59.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/59?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fedb5a828b87e14442e6521b47218cd22d285a43ffe1328325b750fa73a52676"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/60.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/60?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a4a67033804ae9588cbef32f7612451b1a9bcd60a722ee192a6f8d56235c0723"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/61.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/61?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b944fdb4fb64cf9486b2dddb1a7cf614847c3fb71f2e229239d70572ed0c8298"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/62.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/62?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6a8fe0151014b60ea269c90fec288f5973773844de4e97b35b6c4147e2dd7968"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/63.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/63?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "cadb7f46edd716e3c8366a6ed07ead7eeaa1305cf3cf5ee8a85006e427347f32"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/64.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/64?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6ee961f964d79edf66ffb0abaae6e6e978cc305afc190163f839240ca5548fec"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/65.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/65?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "51ae4adef471134bfcd84e7b6348ad89e75c02119a5e5ca08d494e04c82b0a98"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/66.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/66?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e3bfcf9ee663857c2a9e9a701f48bd815e692014e00c527d7a5371fd62aacbcc"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/67.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/67?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f2a9e0e15dace9c14ac28dbd7804e1830054bef23cde8927b3143f1508814e7d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/68.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/68?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "087b0e28edb65185f0c4d508ecde61c540a05d59b43bda056d7a339e0eea6005"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/69.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/69?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "14b8490dabc450a7dd25bf41f1ff6b81c8d9acd0b79c01740d62bb4b2f312faa"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/70.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/70?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "59bcf94a053404ed70c7070bbc17e2ffbfad4ad61175b12ad6ab7d687fc52d90"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/71.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/71?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4013b531f99a095e9048fe1a4bdf4ee7838f1bd6f52e0e9d8628e3ff7c882595"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/72.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/72?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4e5505d2925e44bc39c8e4e76796897cadca10697e1d3f569ddc40591f761f8e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/73.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/73?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "cd054fa4d8468e7acd24cb26a9c5d12baffdcab66ad8ae52b2504322a4d75a0b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/74.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/74?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "956e8794480f4a51b086821f17485c4d7f5d2d20d4b48d35ae93480884cc4606"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/75.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/75?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f83520f24f022809325754f4712611a05052b21d9af23eb6cd631f8712a8e57d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/76.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/76?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8b90e713b572b6eff825d19b7af132afdbe0ad054b2fddebed738039558aa0c6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/77.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/77?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "bb13da24f63cd5fb8809225cd353e98c82f6f38a8879c103f9bebda73ee1b9df"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/78.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/78?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fb1cab5e93b6675238729b1e0dc4bff9af12dbd3d7738aba4817f113fda000c5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/79.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/79?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4bac3bfd67e22fbc10f5348456dd69a941b1385a682a10d28370a9efea38286e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/80.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/80?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1c4d229aa206c4795a533aa9e6f2afec698b3b962111ea1f73c0ca6d6af22e45"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/81.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/81?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "643fee0f3110492ee69b809c33b4c5b840131ed4e32a2cc81f9b29fcd1b67c7d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/82.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/82?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "72e9285751560c0b32f874f18eabfe20711632701b316de2b172de7045eb61d2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/83.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/83?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2d04cddf0af505c439efeb8b48fa9d04ef9d2745bf1c905bb153ac4c33368856"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/84.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/84?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8eaa42c84af8c18b137be170217aac5a2556a8d1b5e6342e1c913a5e763d28f0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/85.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/85?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "010a79f83c6d625f5321a9b40b8d03b21a82c1337e6b42dc79757a72e302f16f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/86.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/86?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "557a9af2914b9d301357b759d12b04037894fb467eabbbcae68238c14296b29d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/87.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/87?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "491f5a1614f2e805be9b80e76d4a6778c68c8350dfa6f85f52944c1b166cdca7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/88.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/88?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "dcced640ed2f0954bd593d10de27a49310d8977e64fb8b48cde4063994c26256"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/89.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/89?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "671c1367c075ecbde027a1e426148b067e4a48095b6070a73008eae3ad129aca"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/90.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/90?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "934c141587ef9190224f5c766cf7d0e35d4329312e37a60dacd154c0c1d56ac6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/91.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/91?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "77246f6a94dd52fc432d6b4bd1083ca8ea4fa85e0951fc83901ac1f1fe0a4b04"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/92.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/92?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c4e9fe46d076846fc05a616af1e46275f7deaff65d5c60eec763f32e67483495"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/93.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/93?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f536fbbc8868437c17b90b0ed723d55b855cb80485a19c0373dbbef450f18764"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/94.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/94?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6e49912a47d4bb0517d3b6fb1a91495d4c467d813a761bd1110f0b8d40f28cfb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/95.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/95?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "70bdbc62de4271152614c09d9d7bec7a286f429fa685e3ba83501b750b7477f8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/96.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/96?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a4e26569be62f4e3a483bef3337db4eb70458dde2e1738767554d7b5a9c9d040"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/97.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/97?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "95f847ccaee2ff905d79c68341ef467a73dbed102c8735e5d003832de82b6680"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/98.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/98?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f6a25416a4894c645b2e9aa6d9a7e0f1c06f1393970953d286aa593f29527aa6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/99.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/99?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9a5ccfe122e5f1acd0931984b003b9588ffa09b2117becc9b25f0e7a4b69ba0d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/100.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/100?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "60142cd9f41a896bc7623982e346a52318440a1bdfc56935a906ab12f1e8ccba"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/101.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/101?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8a3e9f5530025c23ac8896a8a500eb838e19dc128420dd50d8f8e62bcdc628aa"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/102.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/102?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c107ffcd686ad1d70c4584270020e18826c00dd4b8fb37eafa00122d9ace5330"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/103.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/103?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f055738c386737fbac57b03d8dbcc9203b88b174e00eb149705748ee3bb25c6e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/104.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/104?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ad01012a93b626e74967be2c206b5c4cd4a0f83a620c4b96a57f5cecf23b5dda"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/105.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/105?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8ca07a69e2a003667f00cc157dc7e0a2a8c319712330e810f6faa85550a4509e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/106.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/106?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "34da2b0db56036f34be803d176467f558b5bc97f6b6435c92f64688a3508711f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/107.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/107?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ac76c824ffaf5bf7e451d3477c8c2dd1246da3357362f2b68e25ed64bd845890"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/108.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/108?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7533c3c5ee87045cc3998d4872e05b6d5b8a914e247cc03889896639252e2bf1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/109.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/109?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "84acaae6555e9f380c7c8ca8146720320facabd186fb20b3c3c4cac936b74e8e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/110.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/110?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3167fc67054c8b713a7ac4cfbe3f4157b1d9362dab096cd6ebd96b179ff8c669"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/111.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/111?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2a47236b9954fe266e4e6af0207f5923234de67e2fa969928b791ba9a59308b8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/112.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/112?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "efa71ef00155b65cb3722f6a85591f907807eda69148886260e083410ce23285"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/113.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/113?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b7c7114782e59dd9dfc92a517a73c90c8ffea676b3004a45ecabea350e6475bb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/114.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/114?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6533c52a3cf44a40adde712ccc0b7ef42ae7cf95914aa8fd6ff39b396f681ee2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/115.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/115?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "56c44eb8ba5ee04207551875cfdb4eeb934caeb6aac294d366ef0b2adf3218af"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/116.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/116?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "521785b76a92a8f98ec26d10b0821c7c6b9cbcdc40c96184fbb7634595e5086f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/117.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/117?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "def1a8a33a3bd47a0daff22eaf28923afdbf39bbf4c64d4f4ccb80c4675555a4"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/118.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/118?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "524cf0aff4a377aac4865d2613d8112be955210a12a74e99888ad51db812c74c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/119.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/119?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8d8df454a9fa44996cce2e4c9acb5ec2bc975cb8f85509bbc7d4c731c559169c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/120.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/120?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4f2af7d1fcab8f30347e96f919a93a8c482bda9befe9a9319407803300d53923"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/121.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/121?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c29e8f5cbe96c693c4e641abef943014d5a8d3f9c9a4400a8cf75d07b8d9faad"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/122.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/122?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e90506de3cd627845e040e650e09c1404089cc9b735077a12f527c9040e4d66f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/123.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/123?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a79983edc0b1bd6b5fc20c2023f3779881e9ef98b716cb234fd5b0d8fa4a17e3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/124.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/124?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ceb268bf25e531d24c9dac1f31e4ee8fabebcf8cae1161d9f9f2ae92d4585f1e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/125.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/125?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ad2999fc8cdb438663651845b91dc3763fb88c76d3497d08ac8005f7b1d7f9d2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/126.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/126?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1de8e940874b2d3c7cf45887f3cddab7999e963c94b677e4643de4c2de584fe7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/127.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/127?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6bb5be71929161efe9b2603be148efc2fcc5d54b5645028cdb848298a63c6cd5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/128.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/128?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "732dc5b2ef8c280d067419bba20b519e954d33c8e120ed50ec83e5b60410c0c7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/129.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/129?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "275c22b92c0947bd7d515b1cad22f8af478000a64a9c195c9a8f2deef4bc5e80"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/130.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/130?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ea3e52baaa446123142c6b2f38173eed3c791897d3f53cb186f583a64be5e1e6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/131.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/131?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "216db7be1815da8e135dcf36dd8b51744ab191dce71d9b27ab511d4f4d8bfe16"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/132.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/132?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3639a020dcc02cd13c86d88a01024eb59f84959a963ec80c5c51fc55e4a02567"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/133.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/133?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "bd8b10a64b4d7da718fb475f9619c8b499939d368cc0f43c94894aef4ad2f205"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/134.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/134?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "03c26c32b0d57cee783f25f86265d6d1bf0e302b26e5427769a6741e4d27718e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/135.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/135?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c83f4654523f35d5121af8895969aaba728793dc55babb39db243f73ff4387f3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/136.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/136?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e3e9bcb858c5f2b57b8c8969dc056ddd14c8aabd1f1c313d55dd4d5db86969ef"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/137.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/137?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1e50fbcf66c1da1eab5a4440f548138d2b014dea87c7a9bfab7ea4ec141dcbfd"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/138.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/138?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fdcf7fba83be5ee7c1c91dd8829cb685fd6a07904e34c2948e28323215aba056"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/139.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/139?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "106b04502a058c8009d89bcdd5fa3f92661582b230ab62fb2ba99ce46f963fd9"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/140.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/140?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1aa6d132f68360c38aad68a1f6d0c85b0b6d44a885e7bc340eb9adf2e489e416"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/141.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/141?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f45eefb883f9f6faa75d3cef1495c60c1e4d5e743bfaa36363524063b2d1e1fd"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/142.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/142?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "09a139bae17b4573822e0d2c995c4519832a3de7938a164d1ae0925cfdb64a41"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/143.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/143?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "56f603cb90f256d69c27c8a128da715c1a77067f6f389548eae464c2aa21497e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/144.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/144?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0df48b1bb86f31ecebd1badbd0d1570fac909fbf6292db606add892608a1f9da"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/145.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/145?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "62fbb81d9ead18f7c4433fd8de66a1a3d8692fb5f21ce074ea047000724e601c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/146.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/146?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3cc03dd6028da7d31205e75eed8229e18e4c695137c25061deca49feee901998"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/147.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/147?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6aa0f78220263f300e511522dd85e5b25e0bf30e21ecfc7d06b3475cabaae93c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/148.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/148?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fa89ad7aab99362e662951118900a0700c8c585fd0ce67b37faa7bf14970a08c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/149.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/149?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "aeeae20a7b3543d2ea6202fafde4f69bd35134712c1aabe51ef7fe9c66f3531d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/150.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/150?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d2ae4c999cec0c16d9b91ed02679bfa4664bdde15a3dd823eaf3a381f7f01e05"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/151.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/151?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "acefd51811bc89585aff69660d9ba449503010af08fc2f2e6692fbb553f7bae1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/152.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/152?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d573eac3b2e091343997e3a913f7c0eaf1ad54dbbfee4bbc237d29c55c605079"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/153.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/153?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2731a7e1908a8e83487083c77120d93f46e6ba44255236b2240b57c38f397b45"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/154.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/154?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "72d9ac0b66a9edb3f94f3b9728347de4e7bdbb81363ebec42f69912e2b07e7bb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/155.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/155?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "af4c4ce9856d04dc77d35f1d062666b65b4bd49337682a24b90e2e8087957891"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/156.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/156?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0860815a7e3b0c3d09c488f743bdab4f4fc282a93e36e831f125cc4572048e5d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/157.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/157?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9e9b96975a323ab8be2de50692d66246bb060fcce52028b14845262b75c8531e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/158.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/158?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0c35c4fe2ba680c1f5753af45e18a3aa7c3c0811dfb8cfec69b3d258bc6ac45d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/159.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/159?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "808ea6573b7e4cefd0df9c1cd683891a21cec562ee3bf0ada6ca9fd314d83f1a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/160.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/160?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "67aad8d0bf2a9b8c61249ec0a57039f4ac60ea33ea4a63de44e1fa7067e3cea9"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/161.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/161?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c3982009bc602b92624faf92f8533e3e87a307a7567b671ef3c6e3be65c8ad76"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/162.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/162?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "83221ad8825e561097c95b21c012f3e2686116c640adb1a76e99d8ada76b02ea"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/163.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/163?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "440d6b5fa5951899edee69336aae4cf6f4fac9041501e937f96f46756dd11731"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/164.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/164?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "904875e59f08facff2e998c2b22aeeb34d5db5c278c7a0b0c7a70ea009002e06"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/165.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/165?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fa9e46e56c5ecc2493b4b8e1528ed3340c87631a51ceea1e297c8ca8a1b65c7a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/166.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/166?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "bf0e4f7fc8bc38468f798c2d6fba7aa4c47b45558565f2d67d6f12aba8b0454a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/167.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/167?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d9e8abce19d0f6b93c06f9befaa7ce1bb726f943035f23fa8e43a5a568347bfb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/168.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/168?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b71b5bc52ee7b79c3cf5441d643013d45f65e7fe42176b7f74eebb1c52fe247d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/169.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/169?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9e3852a987b9e83beeaf7e4950e76d01a0d15991216ee62c8f5d48790bf8c6d6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/170.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/170?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "84799f2f7c110b9b42df54c0931cfc5c816f6b3171341e448c29a75395e68423"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/171.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/171?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c95ca1514dc601c3289dbc3b04349133d3704a0ace2d9d0fce5fe29c0d662310"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/172.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/172?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ff60ef8ecd090d615db068b4cae18311bf3acd546881aa9faec915a21a86d653"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/173.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/173?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d4ec0e54685d1adb1f5972bd7e7eb7bd652c93bc7b2797ad1089626bff779d78"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/174.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/174?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0171ad4e45d889d58c07dcabf4a1efb30bb6863bbe86ff0f04a50e9c36fa8415"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/175.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/175?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "05ef6b61326307ea0eacf35f0e33e095d88e13baa9fef938b9f257f47e7a4fb7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/176.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/176?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "40be750873b7628feca0d69e268c6b58bf059a76a80fa593d07cbd394ba10bd7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/177.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/177?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "67a03fbf3a075a5def2ad28d94ebf99f8df56da8297927c33a98d85fc058f08c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/178.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/178?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6d53043bf0cdb766cbbf73dfc1a8ccfc4098b58403eee2c4aad51d6cfd0b1d7a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/179.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/179?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4d312bc4cd2659b06bb1f550ed2932a9194b37ee14cdd67cf9c6410c104b1edc"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/180.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/180?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "bbfedd9df487d0c9db9c3fd9d1f265fc8127dcd3f8f5f9b4a7198ef8c270195c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/181.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/181?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "49d7a37b93efc0265ca2ba6b491b10aff1452189c4c9e2b26d90e499e89e74ff"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/182.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/182?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4ddbb222a4929d81acb2819b01c265e8bfc3d183ae10da2c44564be646f4944a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/183.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/183?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4cda2a5e95895e958934c4cc28f198a316999d35396783034eca2ec376434a19"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/184.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/184?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "11aad0dc7e621aa668a69353c5d49f6ce021e8395f486a71d9772a83c44749e0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/185.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/185?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "49a28547f160944fd773d5f10d2c8843c8f547a29fe5592d2e86ece16ea6dd56"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/186.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/186?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2737476c575a5498de621941d8bcc85008e80b12a2aac1f4e29825184a6932a0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/187.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/187?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f5a0cff74d30b9923f5116be6eb590c45ce02112877ce908f3a7cc35be844fe3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/188.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/188?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8116765e4f0e0ac8be7438124bfff2cc567b8fb6c355f8a6c1431cc5c7800322"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/189.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/189?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "86bafd7967577db4dc8cd6be361009679daec7a7d81590222a385d96281e5c40"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/190.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/190?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "cf4b5883fe8582245722f1a7795e36307a83a5cb9c0be00b5e403bb64331f289"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/191.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/191?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c9d95389e6a1aa8cc872d4482ca0f1bff157b28f5013c35aa0fe6686da87fbab"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/192.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/192?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f5d3216d466039bd3818ad130a35acd9b12ca8f7ae9227b18a5fabdc3563a26e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/193.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/193?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "06595f70e78feb2f6d03d338aba55eb2a727d3809a3a9049346f05d38dda117c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/194.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/194?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "386dae258b48bf4e69594fe438d2712b083da334963340214dba1c2cc3e0fc8f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/195.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/195?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e02e1fa049e8ed02de2e4615e982934445b724d8374001e82409446a36770810"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/196.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/196?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "51458243053258981709782e576204a0e47435c86b875b5eee33e46461c8e5d3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/197.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/197?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "165207a53f6d7ec8ca6dbb0fba21e843b97063248babd04e7b627b7bfefa98b0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/198.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/198?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6bc379fa480433c9265d84d2323a95cadbfc20b40c22181b8fc06f5803643017"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/199.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/199?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d8fbb7833f1bd9270a1734f37857bc733db4ca637db3185f6980ffebcf572706"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/200.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/200?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d84a40c34b5538c1fdffd019ad5ca98b47f7801871ad043c76766d5883791ecb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/201.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/201?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a3cdd98c393281d51f8d6d1e368519cbf38af331dc6afe859f970eb825e6ea0a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/202.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/202?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f487a65730e23689ec733f606223e725e2a270b96415842463c391b34ea0433c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/203.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/203?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7b8f148962ec3dcbb5aefbdcafe38a8e4869e58efc238d959080767726a62808"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/204.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/204?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e05806c7bdbe366ff9d1507f40d05ca68bcd04aa4684f8907a085d6b47e59d96"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/205.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/205?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f5608801ae4cbdd18ee72c075fd9d8112d4c0fef77d430ea01a852d466a2ce07"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/206.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/206?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "42ae22a855f590bc50a83dfc34a43efc8ecf92977bc1fd2f88c4acab75bc280b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/207.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/207?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "66559833bbb652ff69630552fbd05fd30ece713156ee07ac85fed903c5c0bed0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/208.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/208?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "34d8a031dc0fe79b946c009392070a64ac7cfd8deb034a2529b3fff3d96561d0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/209.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/209?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "39e2ff91fc72c478b78bc226a2c0e3dc5b88fa7e80f58d563c0f346c37184b35"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/210.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/210?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "eed5828decb9f0ab5cbe3fff0b47a5fdf2dd216bcf54b8c7e2d7dca89fe65a91"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/211.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/211?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6875b7728fa5e08446225bee1a380f88bf342ac1cc159fb8fa0447495f805ee4"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/212.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/212?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "39b0df28d36afb3bb9553371f4a8bb75cda3f41e9b50cfad85199090a6580432"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/213.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/213?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e3c0aec5c29936b3e2d90306ce37c0b1d2914382d7fbc0e4088de7fedb4c136e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/214.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/214?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ad29cf63075bc855fd7d988f67de08f355bf62317ec595823b591882d56f0495"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/215.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/215?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f1c7aca204576cc6d99cf3226df368d124561bf26db598ae82537f42a5ec09b2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/216.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/216?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7642456796c66926bb1652699280605f5150c9cf6c18cf37ecd64fac810607c0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/217.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/217?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5f0c714a59a8f3a6e1cc5f94c7ed48dcdc279bb2f676a63b2587874fd0c4091a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/218.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/218?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e41c3ce5d884748cb83aaaa6887ecb416c9c86e5c01d68008f6d16ab5e623c33"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/219.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/219?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "903d90f9ec8aefa5771d7f34289638e64e1e875ee75419c7acb31017f6563fa7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/220.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/220?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d9a723452699090a7223bd433696d963ff939ae8cc6536ed334481252215f92e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/221.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/221?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "07158c671e21286283265caa2d3b868cda3da86f2fa8aff62954e5d423689e32"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/222.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/222?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8cbff744343bf5af12e0c71acf046242ffe2a276c1563609d88877f48da552d2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/223.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/223?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "bc86f913eb842e3ecfb318df872bf3976fbd0a78d508dfcdf313ee902ab95148"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/224.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/224?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4bb7980ad134cb9b6b3cadf1872b5aca1476629f40cad20355ffb0d7f5543ac8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/225.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/225?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3766bc54ea7dd024eb1615c8f15ba1e55f01f68c05f859c07fefa5575739f2d3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/226.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/226?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "745ed80fb4683e29c2f2a0876b43ca0af72378db1ab1ef50ef3c20f56d9bb3e7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/227.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/227?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "cbb7d1c0c000c1258050df425eada7ab7599c656a640546b0ab6f8252840cd65"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/228.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/228?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "82728d76d71b525b93310bea37e37e87daaf099dc013c7454d22be07fe5b871b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/229.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/229?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9ea782caac35f1c6b73240512b7934298fbb84d258ba8705300485d10aeeeb69"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/230.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/230?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8847a626a8dfa6d1ac5eb58c99d698301ad9febd8971ed986d6e33a55c122d4e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/231.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/231?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7b97202c5351c0a1fbbadfc0671f0378a843713fbbe91c229e68f7e697815f80"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/232.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/232?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4be158145bd457cdd8316b3cb06f05c5383fd5ff114a83fca94e6447d91c320e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/233.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/233?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8812f890ee585666d03281bdc369b4c642ca08ee6525726d2aa5432c88146441"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/234.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/234?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "16f6dbdfcac5c96fea295389970b6708ea7f38086c359b98a25a8d1dec07757f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/235.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/235?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6e412997e8b4196aaeca73f61e89f48ebd0f6b526b4d4e1f45b9dc649524ec1a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/236.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/236?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a6a2b251a0456dbfd14f2aee6ce7cef9d2f74165c85ba377b39dd67aafa19415"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/237.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/237?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "851f37ee09008592c2e9ee8d72ff6f270d82bc87365a08ab8514fe11854f0427"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/238.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/238?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "75598a06906776e0f076d44ff36bffcb1893d55fbb90fa8f8ef6edf7fc03a3fe"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/239.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/239?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "890ed3f515d3d7d53620368b71be4ba63b1a4e49e8b43882d52c84fc7fbe6b38"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/240.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/240?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "50fbba985bb89f479464356abb5b67d80b6534665358c9d62a91dea89cdadd31"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/241.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/241?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fb1eecc2e698ce17c13dc85a189fee6c14f0016a77ed25e35e51d371f92e9745"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/242.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/242?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "39a8df25ef982fca00500e446e36a6a4f592bf6996fac78ad5b625f1acf418c3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/243.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/243?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2f16c70ef7f811fd330e36d65705e3a80811fb062a0435218bf16f359debe9bc"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/244.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/244?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "08e3ab45804c421f85f1172bb7e053e0868fec7f51a9b719df97003555cffc2f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/245.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/245?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c42de5b04c797e3ba7e157bca959f0f87d122f30d60e87c6f79e3bf534b344f2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/246.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/246?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "df828d140af26cc4a3df08266dbdc6d072e34f5f87d73646559fbec7b6f66db0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/247.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/247?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c2b4d9e03ae82156021a85a920f35448cb36a6cb3ada5c10a3db70aff2b9b761"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/248.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/248?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1982289e0c527ac925a7f6da09302076bd320880bac5000c5bc1e9ac4a97020b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/249.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/249?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8826f1771222c6bbd3b4ce9363d98db89c39115e59c3349fa979450f2df3d13e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/250.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/250?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "428ba26cb3fe247d2c5490e38a0c4afe37523ee43c6c5ac2766b348076e0e0f6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/251.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/251?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fd46d12045a1aff9a45a827666bea98ed53e7e7cb883208ce8c4dc8e2e33d423"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/252.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/252?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ae3441faf83b0602b3049e6b3a22b9a1ae136a7473a79da99f23d6c31aab9721"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/253.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/253?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "894132c94f8745aa56f1738beaa01ad0f7ca9fb5733b54e805c0ebf649f028ad"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/254.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/254?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a3754962748d36f8d07b3e389f3e3c6cd76c04e2f89db1fc3a697ab5711164c0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/255.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/255?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "824b59db835e9880a175204561d9ddb21cb34186f6e5cc1ab09d601f13e5ea23"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/256.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/256?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6f65a75ad706af8e47f9e2d4706ce258ec372e92f7fa172e91cd780ea4c660f4"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/257.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/257?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "42ce7b8b3e112e2f00b82944d67484c3ca6248d89bcbe2b9d4336c14220a8d23"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/258.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/258?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e0a5d90c989accf854fed3d49a7ddc511d018c06e010e4986e3b53adb128579c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/259.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/259?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "67c0612cf9ccba56dcae9880e914faeefa28bd9c10131ecdab34cdf28ea14861"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/260.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/260?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4b39b3118632c3f3edd7a15a9d70992e3f0c21fa13ca89386d6b1b9363ac48f7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/261.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/261?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4bec57a31ada6a5d71e2da9af171aaaa8f69ea030c3b0a82f0fa2fcf5d7096eb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/262.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/262?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2f06225788deb48ad469b0c6829a4ca81830ed2f961fca0076b1f1d4c2f77670"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/263.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/263?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "aff4d47d766bfed32bb9d24d849a9e70052b57b3a1d6132dd359767cfad9bdd9"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/264.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/264?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "206ac7d071d341ea5f969cabd2a606cf473f958945eea0f09174d74095423e28"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/265.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/265?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a609e8a271f0e991f30a81b05eebd10a7217ab68e98b28968296095d6e863acb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/266.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/266?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "06c8bc1c67f4dfd7cb72d1fe753c9a8f9365d909ed301c1e74412d06bf91d117"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/267.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/267?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "37eb80c8676f8770d472a34a98df9f53edb56244202e6b24b965d1f5fe0a2eeb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/268.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/268?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e3ffe4b14b988c3ecd68ce9f6beda9383b1830c19006d2925d0df4781dab6b9c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/269.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/269?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3f419800e15ec27df5093b15fe21c324fdff97289f4e8a13353d6cdbb7ec4204"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/270.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/270?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3386dafe3c147d5cb5d8b49b801ae9c40ab189acb55dc585334d2cd379c67995"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/271.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/271?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2a6fd9a0b2eb4b7bd61e5f14ff901500e7e02d718effbc5d82f178ad95e6a5b5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/272.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/272?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ffc14080fd2d5b56f102388afa6aa1f36553dbe85cbf71284c7056b35d14c377"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/273.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/273?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "010780a023ee91aba0ae552385ed0524528c11dcb3a141975127f838f8f31d4a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/274.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/274?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "daf4893193a86d4ee4997eaee76eb2683ef4ed0d51384facad6aec4f02b67e6e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/275.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/275?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9f50f08078dcef453599fdf0095f342e19f6d59cd6b7bbf127eb86125f24dfb0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/276.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/276?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1b316a88f5d21e1a46ed16bcdaf1e4d0d186c6f7cab096dca5edf17bcdf0b60b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/277.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/277?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a8f7dd654e7a03664d15697fbe5011eb4b2390d14fb70c84055b97a6a9516d76"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/278.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/278?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "42ca7a5b3681c53915ba4a134117a7c7c606d4b9e7fa638e8528bcf95c89f28b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/279.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/279?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "39bb40411e87107d07044d01f03ede2e8599bcbf182020da4d854ec66b5799dd"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/280.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/280?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3b8931ac5b972c1127742833461455ad535e7779824f1eb11e3cabe8aef0473a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/281.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/281?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1707cdc7416bbd3b1b95b1bca08e96f4ff8311a3d2afbd8580b48e9865336866"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/282.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/282?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "aeda6e2712d897004fdabb3ed340a7acc49c07b7f7519185a22e645dd133f124"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/283.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/283?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "658d91fcec341eea8a3e4b2527c2aef7798a32ec215521542e2c42f6d6dba0c8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/284.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/284?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1e5bf00f3cbc049ce20cb65d8bd92e2119be777e35520c7a6df243b123f94afc"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/285.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/285?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "faf98c01a75c48864b7e1c1d31d1e01eb8552d5cfae35f5f5cdfbff44b677606"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/286.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/286?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0ff71e237443c31cae4d60014ac4c4d7d534d790990abe07c403ba4e353e79e0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/287.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/287?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7cfd831e954b4feb9a3f002ea6b025f60f13773313b89b219bdfdfdfc27155ef"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/288.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/288?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "73a10c47f905575b3d4cb9f07f7599e70c0072916083f880369d7d71917bf0ef"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/289.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/289?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "33a79c6f3c889352448ffd6bdb6e9042e9d215b635c246ac296703b9c71b10ec"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/290.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/290?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8091e5e7e06e3237c424f3505177bbffd3e6db1dbfbe37917da7aa25bdad7574"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/291.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/291?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "19d1f7b21ab0d0db2373f1efb6e692e85c02dd0f963fe3734adaac132ebbb30c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/292.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/292?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b496f3b4215083a881b08011fe523c97982a3f6ea7db3adf4ed2ad5223461b5e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/293.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/293?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "cb76e2d777b401d1a311fe52b0c12ce304677b8ad6143c1a94b2e036fd1e86f5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/294.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/294?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ad22d1fda684a4ee0f021f9b90b3e0ea92046e94339a1187dd234f1daa472d50"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/295.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/295?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0d50e3d20c7b694f4b3d5b3e768dbc18e2f49895cc586b5c7a0157dd361671c9"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/296.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/296?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0fe6d48dd8b778cd21da70de533089be62c9698c4c115f2baa7706e9bd7c7f27"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/297.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/297?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "af656844e9f4c7cd87657d8449ef3a79af4763f50e2e2a54334c57d60ef5c490"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/298.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/298?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "860b79561f15347d521e5cc84ff5f2b2f6453c4fefb3d8f517ac66614d34d308"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/299.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/299?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8b49cb2286586a44d2148380d06ac02940a5414f275e2910175c0b423bbd2920"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/300.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/300?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "be8b26304bdc8c35a432d8d5cd21170c3d5b7e4b6da93a726720d0d5630e1e68"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/301.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/301?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e5e30f7ccf11f847133503a24f88a3b9352182637f4765684e8aeaf90a66004d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/302.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/302?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2b2a08ceb1578b45a691458ce794db85ecef4dfb66d6c5d8ea5d7def3d20e273"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/303.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/303?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ffb46bab639d187e026bd3502c610cf0fd96d16a6e179a6dea52669e15c3e57d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/304.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/304?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "768cfdb6ea18faa8965388d8d0daac16ab2d58b4c01695b02cfc2f0783311d4f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/305.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/305?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9ff740b95192b66918c937b5c4b82981e11d6f7f88cd30b6543c58bea7158eaa"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/306.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/306?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d29e509d2f413bbc29dd0abe50d8b28f1ba30d30a508f77e08c4f2262b86712a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/307.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/307?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3047b5a41935c6ccda7428b07b88e7e252a54faaf23199d6a7128ca47ccd2817"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/308.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/308?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "de6661a0eba8868f87aae35896f28617f7463edb55d0180be1554b8a2d0c8d64"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/309.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/309?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f4d27c26fd917b49eca5487d9bccf960bdfcd1c37921ae1b301a53a489b2198f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/310.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/310?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b88ce8a7760fab4f6c9b6d2e38400a6899cda1da4e1eb3d2dc2a93fb5b828349"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/311.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/311?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "532f260bd72fd3f0383c129ba2afa58f51a294c601485eee78d033310a06f14b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/312.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/312?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1c519bc3f06b8f35da9fb93eddb507d1b5b5556df73b5e6699829f902359f942"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/313.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/313?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7e5297cd05a5c5b08e377f819b1ef619ecfefe74cdd15cdcfc8c291a6a4fd429"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/314.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/314?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "cd3832357d76c0732b9ce7c2a2f88860ea59c1a2988fe80412dac37e5b53a103"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/315.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/315?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1ca5253a29c837d32b76ff0c5663aa61339e346d9e381649b979771823bfb940"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/316.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/316?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "430ddd2f50d5f73db870ccf74b261d8b3c80065e982b6f9e5bf46477ee004329"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/317.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/317?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2cc82a23f182bd8e27107b9e5c9dcdd79b226848184ffa0f461bde5b518d2670"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/318.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/318?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4b0aef0f480a426b7b406d069bbdb4578dd730ed13cec7807af17ceee93419d0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/319.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/319?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "16e6db946f2f5ce74edb29d0d6d46caf2f40734108ad15d540c0fabc3e451d34"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/320.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/320?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1e296c151e1489fd1dad24b81da138ea3dc6848c33ca965f78498f3f8e0f0123"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/321.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/321?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a538a1731d9075f0919b8f3d4b295e1a462e01422dd7a639fa2571786abc73fc"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/322.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/322?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6c9b696be90b168fc42579b09ec76b1d4f04dab5ba44ffdfbce2f21624b984e4"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/323.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/323?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "349d3f80bbe66dc272606edd742d189f8fd4676313bf20cae891f0f8702e9f19"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/324.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/324?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "bcf8a278f1c21242c5a55699219e2e1f9b88c02d5b2a6e1adc5771c91d0ac9df"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/325.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/325?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1cd9a3f9b347aff79cb56cd2796d7ce9f4ff11a4056a292ef9a7cf97553fb89e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/326.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/326?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3ce3473693cadc6311c0c01b7dc26d4bc72e161a7a0ceaf2c40eb5c578d72be8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/327.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/327?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "47a71dc1b2958e5a5df7411913622771662ef03b9474523f79d5abd42ad14f21"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/328.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/328?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "441d604bcc8519d6e5a99111e0eeedec086c72378b39ce372cb97a43f67300c7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/329.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/329?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "59112b5d5d259677ec27014cdc7b219c8fd34e58e281f788762b10ebb529ce10"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/330.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/330?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3f2f507f42311afb0c1363c13a7fa8fa90aece17491f5cb0c1a80061638e1a99"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/331.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/331?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ab8af9dbe67ba4ad8e4cd594360063c6bbcfc9771a5e49710d5dfd5c186666d0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/332.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/332?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9df9b9cfad7d7f63986ca89ea91ede9ac1bd3a1ddf2c35dd8320723bc95c7b1d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/333.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/333?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fe4ad3b8f99cfaf661c80afa463fca349af090d2c1bc046c077f36625d3c6f9a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/334.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/334?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5f794d16cb4d70d9a043fd9a5f11c296f0e20ee9b683181eaaddcaf977ba24db"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/335.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/335?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "37e6007ca55d70187c31580682d80f033d8bcfa5a88a7f43643028e3a3ce2768"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/336.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/336?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "709e5f612065d2c60a99df9c93d7a90a262a0c365754c739ae18dbdee991edcb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/337.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/337?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2004fb3196637e31b5a5b5a1e4e571828df42ebfc19fabac8ee00a485262ce0b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/338.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/338?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b01275aa195b79f328573cf94c38f7b92aa847ead185780b18a2272e0d128d7f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/339.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/339?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ad59577035207ecaa1ca0e0372c3767b791f682fe32740a2336bac1340a6d45a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/340.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/340?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8f697c630233b84d3b4a9987a2790634b8f88af0311ea6b2f337935a5af97cc9"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/341.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/341?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "40afefbad4c0c2322637bd2fe556f2180bd33c2d42358edfc0dc1f6f733b3ef8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/342.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/342?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "26c52a14d56da3a42e4af42130546f1629e88f8c9e89c58c3d104040f4dfb885"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/343.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/343?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9bca99c348c56246d439f64992fa521b6ac95acf754440db3daa7ecb7156808c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/344.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/344?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9d2cd0450ed255ff5a8d8f69abafc45669caa0e7324af5c029be1889c0aac5a2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/345.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/345?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "640ce3d44edbb29e1836f46aeb4578d993f012537887a6ec767c8ef653b3db56"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/346.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/346?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4c4f50e5202dc8044767cbdd98aac5fd6107780a8c44f32a28c94b6f8b546dcb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/347.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/347?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b462605ead52bd716611687b850df33605c35a693b597e8d395644acfcdda105"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/348.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/348?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4d206b5010b00d0025ec7ceae4e36420b68a85c8e90418d26f1bb2d8caecc842"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/349.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/349?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f5136f3bd6bdbce691fb1dab5fb53d2c82a732a2f827fd180f34752b532c2114"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/350.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/350?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9daaf62885f3a11d0b4acb7df7ba986be36120bf22c69e73bba99b7dbaa521c4"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/351.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/351?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7f56455322d33752fa969655e70bff60470c00af61a6eae23b469c4b0016c7ad"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/352.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/352?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5c534893ae4a037aee0f761c8bcf95810a1fecc7a0f8a92a93ac6eac32e91422"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/353.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/353?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3ade9233cda849413a60e6294003b2d25cbfa94bb835e0edb060c2f25412c8f6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/354.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/354?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1786952a44be220f159175a12d97144608f59ca217282745bf3ae1ce74db8b94"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/355.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/355?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c8894da09f59a034119c8c3f3791e33ea8e2779a75c10b65faf688f8fe6fe927"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/356.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/356?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "657d44244fb153f91e66be12b08664b932798f228eb2220f9c271a14c5d709b4"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/357.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/357?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "dd5939d66a01ad0de8c6570f987bce656d235bfd6d80158762f1fb45f510b740"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/358.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/358?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "68db8870f66d7e36b1eb0d6d3cb76fb35fc7f6c72c06ae0470906b80187590b3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/359.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/359?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7b537798463f72af525f1615aab019f2205c0203197722578fbdb796c0925829"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/360.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/360?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9b84b6da20371fbce40287294fb51dc0856b8c67cafcbd5b08d742e68fcd6ef2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/361.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/361?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "eb20651c555571818a49c2e7a2e5d757c74b24ac6739579da79b9a3ddd3c8499"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/362.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/362?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "348a9b89509dc53662a313d9c03bae5271c86f4454f16acf571d9e5a104aa5ce"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/363.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/363?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "88f8dce9add020bd0f27ae79279a4f286ef3f249e833a1db08ccdf05864ff056"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/364.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/364?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "449f0263565e7e690dae768173e53b1e9ffff2b848c7f799a9063abee874ae0d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/365.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/365?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "04c20f3b5cdc95feacee76c0b6d525e51caa9e4b0c4dc600a1e42518e15150ad"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/366.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/366?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "51d9ab0178db3b8cabca115e73528fa41faa75705e401281717620a5f99da18f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/367.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/367?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6ce355a5c70d3e17bb461e41f22ab452e07d9736f62afc0fd9e77adb35f89d94"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/368.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/368?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "908567a75b19b2853e9828797a014ba8e046aafa9be6e07680da429a9cfa0dc1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/369.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/369?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "79744791333e7100f7b21c1f982bd26a03c8b60d2924f23257070ff4e3c280cd"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/370.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/370?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ff66415981d987b9c968bc1eb0c3ab15317341398278a4042d5ed5d55252c13f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/371.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/371?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e051ee478621cd1bc4710656b2b598f93344609972691de53b8c54392e11d550"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/372.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/372?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ec30a16f02e881fc0600b77263985a980fdf71a3e8d13d6e4df5136754165958"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/373.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/373?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6be834e0821ec933a5fc0920fef858a04de0836f4499f69b962cb09c8effb420"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/374.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/374?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "43a01251d58c6ab17595334ad1b686214f615cd557194e3eccfa8bd87731d0c4"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/375.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/375?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "69fae1500f97536f8c54146842e2705f5a7cfb7d358fb3ad203d99dc64d5cf28"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/376.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/376?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "83d159a7d868ea2de59f4aacd4bc19b93cf112ac7009847090b2059ba1d8ffa4"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/377.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/377?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "42c6aa69cbeb874de0fa601c55688f9bae234c5ade3fa16d31462a591bda2cde"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/378.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/378?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "28f719193a86b217b8145a9d619fbdf127b3b9eb8e8888ebc996dc477e70e79e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/379.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/379?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1aa545d017aac1627412ba1582c5dc39d58d0d1eb7b430a428299effce826cd0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/380.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/380?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b4c3081adb714f070ed1af8ae90d4f25a3ccc00897e578cf85a02d4ae51e1533"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/381.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/381?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "dd11582f135121e8880ff3e7d3251956403dbdc99080a7073fcde3639579af80"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/382.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/382?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6f3d1745f0fb5bcac6a02f6fc743f5e57fe5348e3090e95166624633fc77d336"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/383.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/383?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b686828719a2c380b879f7a1b4dee7d588ab0662d87d79a5c03161a2bffd7f2c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/384.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/384?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "30745cfa4bc126a3a8410beb0c4cab68fbd7703cbb5e2debdc606258bc666fb4"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/385.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/385?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f1173961e4efcf6e95e95c71ab8fa56c1bd6e39bc0a091978871220cd54181ef"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/386.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/386?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4ee80b7442ac54d267e1a66023a1511f5758546d12aa3894fbe6c822f453d8c8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/387.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/387?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "83c5acdfd04fdbce7098ce2bc688bbd551912cc48db0c97da701334856b9cbd8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/388.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/388?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "39e041c70310928317b1ffe07c7f306738261ccae4f748f91b86c395d4947b91"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/389.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/389?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b76a5248d9222dac30a146bc396f7755bbc1d4fd36698823be2a9ce0e2e073b3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/390.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/390?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "604e2c393bf306bbc58fbd9cfe73323b2840a0aa554cd2a53baad644b4def968"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/391.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/391?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0b9882480e5d6b553fd7b40678a6deebfd4d2203ca1434bb7c1a429d908bef99"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/392.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/392?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f784fadee77fe9f7c01c2c0f294e9f8b3d335442da859e35dc0fa2bb04a5a721"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/393.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/393?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0c8bfb6d672241a1cf9d5f5373be886d2ad7b62c042b8faac447573afdda70fe"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/394.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/394?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e70ff5880317ecefce1f4a3c1c8f7adf01b53cfa2c41c78b2957422eab3497e7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/395.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/395?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c496454ecb1bab5cf5c2a2d03e8b8fcd6fad13f1cbc83e1041d913a45649f778"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/396.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/396?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8f28d56050e93234183d06f18114fbd9aeae85bd5690c9146576349a3f91165b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/397.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/397?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "896f3dd02246df4f32236d9815dd6ba51e9ed0acbf91000d5aa2a3d562ae3dff"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/398.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/398?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "329faa627d0c19deab25dcd1e8a83bfebb2f7d25bca5f6ce30c05c6faf1c7b30"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/399.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/399?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7cb3b650c883d7efb31b05ad72987a496332ccf2f72b573a921a1466a5ca70b7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/400.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/400?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e3c3d864c6ba34be72774519e7433032f027d6fbec8358527ab75d45fd679157"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/401.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/401?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "44c7b67d02ccecb5229061027c8fe30469ced36a6f39e17065284bade2241bb2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/402.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/402?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7b1ba1715461ec76603d7e36fc8a63ce8db45e6afd860505ec6e28d8ae5f1b0a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/403.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/403?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9c9157f9fa60d40f7ac8d4611bf8a4632b0198c9bd7c597c1a59dc92e2857a64"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/404.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/404?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c688d55086715670fbdb88c360a2c0be8708c3c8d03280b0f025b888d7a7b5e3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/405.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/405?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d7727c5069d2691e06ecba8f98f7513f6572597f95e1810288f749f3a61c62dd"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/406.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/406?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "debce2deee8d823267ac5f0db396b4fbfdd94def179eadc209c142ab8bf9c504"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/407.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/407?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "81fde12adf527fd110a03c04b6aa50dc7929e7cbed64108fe029d179ece29151"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/408.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/408?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "dcd7dd07c1c6a7b7bcab873576b9123659263c549421a59c50e987b8feaf1985"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/409.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/409?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "13a84c4476381dd83fafaa6ee10b125f09ab19ca993a36abb07bd51227823615"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/410.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/410?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4f4f317ae57e3a3be30cc35340603b25d12551183f198131a78530478e5096ff"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/411.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/411?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b8da3ee48315614f7a226d2ff76045c4409e575cec1b26b588fd4ce1b6cd3eb5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/412.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/412?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "38d4a1666dd86c009b0e626aa5e038fdc83061c3833d9d1f2ce39f2b28954277"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/413.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/413?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6035badd9bb75856a0ee27a8f1319dd43e6a8ca69fdaea75304864349c75b6ed"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/414.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/414?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1fb505bfd0708415403691ae85fe173cdfd305ecf360c5ae5dccb980e45b7038"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/415.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/415?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "011fc8f0c1001eb19f17f5e1438abef14404d2974a246639bb042a0afc94a343"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/416.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/416?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a196c9ebea7052bd85dd6e35f2c406092dae3aff8702c12a89e7a698f0656fa1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/417.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/417?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7e7174e59adf3666e96431d96925b146cc0be462e3c0db48e70aa3fd6a31f216"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/418.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/418?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fd1466b4dff3bbd2c883981357fbbbb2be8e4bbfed2cd16f076f5fa0745c1c1a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/419.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/419?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "90674808a862cbf99c5ed9db74751c0c977e0a8ae37faee75ca7f103640e3816"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/420.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/420?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "819c467d61e417ed924945c50b4acae4f30c08c66b402acf31ab3ffff740cc4b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/421.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/421?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d7bc6380341e0b0c9df4df4c57da6154a41a6fdbed195147259c0f9ec03f3815"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/422.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/422?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "61dd671fdb800fa9a406c7fc093e020a25b7c25c44d9bf3af693de577579eb3f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/423.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/423?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "104ee176a377cef3f85a37ef36b37bb10448b10f62751e8df7490f23f785b286"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/424.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/424?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ba75b01606a3b3768da68f47515cacd128874e280232153f793ffb95605956ac"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/425.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/425?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "650af578669a908df57beaefa3a3c71ff85ef715bc2a448012d127c5818a0b96"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/426.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/426?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5538c7bcf323ed7958dc4966740e6ffb2fb42a4ab7dd43ed2ef7fe185fa62ae5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/427.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/427?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ec8f6554d77c1feecfcc1f6d641cb28f8339c7eb5a45d9362f6a4b735c53ba6b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/428.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/428?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "77b930b067182589a077ba4c1e3c620145a7c5900ee8af25627f99fec4117ccf"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/429.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/429?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "437de0c1189381fd31c986531b16aa3af5f939331e324b57062bab6cd6aac238"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/430.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/430?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5c9acdc89e09fec82025bffbf6cee7cc8213cc8b59e044ebf79008b207b589c2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/431.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/431?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6f3cb93f533c83451d56fd916ccfc2e247fb4e081b90aa7c134ffe1b704c1b8f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/432.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/432?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e8cb711ed8d9e049bc56c7ea82a95beab6851bace400a973cd342b921d3a8958"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/433.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/433?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "83af99048f602e90d073d0d469876651d381c655b4c8f8ee0d6764308a5305c5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/434.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/434?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b16e35b36095786d6767d4570bed1487ca8659111a4fe57e34b8f06b25c03180"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/435.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/435?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "be42922ae29667c11ada3625882a62a41b73c8d39afbd62a57a9c172bfc9e4ba"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/436.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/436?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5446fe2daccf675a58855459578e916876c5d73fb54fd7da003409e54c465174"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/437.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/437?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7fe52b137475bcf176625750ede406c8ecdc3253cfa07e4508697668c95590a6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/438.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/438?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f94d741d7872a07697ee4a394cc873140444f7365e7a5f516d111ff72a561c9d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/439.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/439?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6df12d16e7053fe1d85d85a3e8b543868c3587afb701f23193b90cff569204d2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/440.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/440?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c1c40ef5ad28199de8eebfbcfb80474d8c3725da75fe209fb4301be1d187aa66"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/441.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/441?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "886b48be6a9f6635f7a8ce165d18bba52afa20648a5bf8adb0e5c4a0daa29e69"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/442.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/442?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8c7b9bee9d680166a693b6c1843f9d055ec5edfe11b368a3633156c33d998c48"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/443.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/443?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b86b1d3ed7fac7780ad6de4280a95c66b796aabe02f07e7f9e75aa8ebb32554b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/444.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/444?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "93158f9808c31a1032c3ae0e25eb30ed3389111c32b1717dd0741afb61b53479"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/445.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/445?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4d5a0df746a3b84bbc0f6a068c623ef462dc096ecf20d27648bab2876522410d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/446.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/446?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5e3c1fa760c07f84013dc0dec9a5c7c79964b3f28936fc5cd3052522ff2952ed"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/447.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/447?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3eae15d41e97beb5a6c270594573a356dc7b2fd74d069917e0f9c50b4f9ac996"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/448.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/448?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ec45a113202b663a6a7eefd461556bf23490746a1e19a8e713ac511c15bb3ede"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/449.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/449?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3152cae412593095f3d48f8c9a9cf34d6d1f470a0e5b78ef148fbc319f9db72f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/450.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/450?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d7a54ea65ae7e8150118b01ef3ca4a62b7e7a8907b6ef80ee5e8f3ceb2e62cb3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/451.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/451?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ba3496386ff0ac07c137b23a67c21055f49fb643b54c5ba76281498147f010a5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/452.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/452?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b5562a3f30ebca863cd2256de07b436467fcf35b2b3b057db30761d2c81ef3a2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/453.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/453?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d650336dbb3526e1772c9410ecca8977bb027143f2b8332ada23b739707b1253"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/454.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/454?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c26392d5c355e42dfcee7578344a465f8681b671c90483acf3eebe1603540b5f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/455.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/455?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a5c171384e64eaf94c660724621a77e0bcbe97a46f32d35c786c4adf3ac060a7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/456.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/456?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1993c850aa217b2989dfbe894dbc10fbc170a53a920daad63ccbb74c7e7fb0a8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/457.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/457?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "17f4c14da1b1d2fa17ff58ed2c04dedc13b503f79cba785887b91038545c2fe2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/458.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/458?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "93636dbcd242b4b087b374c9528bf2f65592abc2c79fd46d2dfefd944115f166"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/459.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/459?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "43aa6567531d790ad97b0c5021712dc980f04ced659a9bb2fd7f863b240c68e7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/460.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/460?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "af5360732cff34f5f88a9ecb35d5a2093008b88edb099550ce838eb412b20156"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/461.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/461?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5d857f734419e59cc4e402f144f31d06ef2dd042a35a8f3516a8ebc856f3bc44"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/462.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/462?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "39ce1bf40dd18cb63da53effca2baea7ff0d9041ea351c5e94ac8f3786315435"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/463.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/463?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ca22224f5c4350a12ac5db768029e05b06721fb433cfc19dd8d98317a839deab"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/464.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/464?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7a0dbb20858d74473aa30d5e5e68eb9f1bad5c6f5e539f910c938b745cf2a8e3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/465.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/465?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a2a42c879c190cef7e12e2437e8ec12d3c6fe737102fc49288832ebe5e24f438"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/466.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/466?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b6933d0d083435aef95490023c1961c61b8ec9113582f8827649fb13737c9032"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/467.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/467?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d41ff8e5da6e7a1ec6b6b01b71d8bfc401c50794aa30797281f0c1d52a5bb1a4"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/468.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/468?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f7f1bf3d77f6ec1594681a15744085d02e13e974f362ba4a83362393b059b657"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/469.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/469?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0b995cb5f7a457214125e92f01f3fad9de1ecae9e369d5185ab7bd31f426947e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/470.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/470?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3d27037cd093a8a3503935b81eea867577264f66fdd0b1562c4866c80edc53c2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/471.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/471?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e85cbac475e3773b7416e6f105df43835de987d955ff30a6b53c8b59b0587d83"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/472.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/472?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5842d62ea7734e5664da023daf7bc2b9c3e17fd2e0be445e84d775e8051aa443"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/473.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/473?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "abf96156c58e3c603720b617923581a3d2413f75823309f669a0e1b3e4ebc3b6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/474.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/474?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9f04207b7fb064c6411889db45e8955eac9dabf5440f673573b97658bf9d1bb2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/475.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/475?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "acc3638058085e436a3e8a246f5ba16dff6aa799f0c588e5ef7c3fc76964c07d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/476.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/476?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "580339a0028e87b9a91e21c43b5cd360b91fee32e76ce6a6b2c17c5ef5e3ebae"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/477.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/477?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "11165650f68b90559e6017595683f796f566a4b8cb6067ae71477bd1a32f8f17"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/478.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/478?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "35d9e6f287ac7134dd779c75e95b94c4948aee2890f5dbc5a8529e69c0fa257b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/479.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/479?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a99a4083c28662f2bff2eff29884f0d900069506afd19334bafeadb1e3b1049c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/480.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/480?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "11672a716b71d939a713084c900927358f928dbe00727a1e578cba476f6cbc0d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/481.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/481?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a0fe71a27e9610304b23b17cca5540a42cfb485e58685655595e13112003d6ec"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/482.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/482?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f9b15caa2214b9439e518d1bd32d0632a8ce0a5644445094c5e0a474e4a81023"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/483.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/483?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8253c1a2a3f51c0f1006dfa0c36425fa3cdef743f886c3d0d00741c5e395f466"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/484.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/484?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "36301a13ca4390c4a5beedcf126f8b9fe8af254c2bfea70c8fb13ffa5f973d3c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/485.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/485?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d5a7c3b12e6c0da6c0446aa78702377eba7d7dbf683576b0923d563a85a2e7d5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/486.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/486?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "edc135a3b09e4a2db54033fc8b2fcb6e92c5a3730abcd9d8be8017e7aaab4476"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/487.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/487?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "29c8541a3165516c533ad3277a5ccc801ea0d4202dd406bf055742f27a03b165"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/488.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/488?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "38242353c60da32fbf910b0e33025a3d4a1f83578f49323399da2a9c47fdfc33"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/489.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/489?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b1ea75dafd26e6820878d020ecd2ee6d7d4985d4f83210c8b9abf6babc48b42e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/490.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/490?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "96a0e18534fd3f8646e4d34e56a5e569e38fd93d6d399e9b0450985d7a453c2d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/491.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/491?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f833026616adecd95401d6dfd0e6b305d8b69e123c72934e8cce59bc18c90b69"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/492.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/492?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "55716e0ac0c41d34030c015210e800f8b1a6536e4410d9da180dbcf0cab6d627"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/493.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/493?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b00f6dfd0d3253e63d1370a7f8542bb1d561b612215779d682fd0d0a9c49c042"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/494.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/494?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ec4f28927f1a9de4c488a97ad5be920a9814302f3b67501fe6a5e4facf51e91e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/495.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/495?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0f2270ee53ba088ae995bf1b83c5ea6093f503f942a5727d431c10898720e3ba"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/496.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/496?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fc2282457e6aded938dfce87e704ea116777efc9457e6c4dbf45b6eb043fd289"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/497.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/497?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "378b85e05e11c81d176258efa79fc2031043d593e7ae45d27c1a7b91ae6fab5c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/498.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/498?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3a7017b6e54da4a4130a0ec54869f45ef4dc842ed38443b9f1087c67d5ec6c38"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/499.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/499?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "26013be3341cb931763bf62ff6560c3a70c10358a1fb4988ac11e58137ea8d42"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/500.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/500?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4bbd25253614ad2969d40dc329d8f515e40ea392bc6dc22261285db3c1aa5826"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/501.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/501?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "72707f3a6a3c87950fb96430f1db0d8605ce8125a870a63430cd9c5401fc6301"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/502.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/502?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d6c4debd3c78a845e44758990d8533b92545d8c8c2aafd3566b86769eaa99055"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/503.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/503?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fadff77898a823ac383cc9013e3b68a6db4052d243e7d9bb127695ff252543e9"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/504.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/504?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "74a661ce14178a38903bc044b64466d4239956c5bedbc91a2218a0068f4f7211"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/505.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/505?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5b824758591c257bbff1cc3123f9926c81c085ae7d8a40563ac52b6c19b434fd"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/506.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/506?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4cb918dabd66e6e557ddd45b35681069429bdf4c010ecdd190d270ee70e34a77"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/507.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/507?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "15595b70a8bc702410bafb3e78ff8f830e31c86637f336c264900a7a2f3d8f96"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/508.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/508?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6a58181cf673ec24449071fe0e63e5887703a8444930a68ab385a8bcb19fc920"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/509.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/509?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c764c89319a428399d01e01b8317387ddf7116a0433c18cbc89f39313315186c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/510.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/510?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a13ffbf6d8e56022cd634e1aa68d7a79ae3f92aa238b6cc59b914ff9ccfeb4c7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/511.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/511?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4087474e06efa09c64c504db796f833f7c1cf8a8faefc5a2c1ccc64160ee31bb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/512.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/512?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "dd60ddb0d44306e5a7edffdd204cffdff092b9b7e1220e70cc04a63a4a2031e2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/513.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/513?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5911ccf65c2e82e812d26425be392773c69973fdc231e73e57d77b4a60277091"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/514.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/514?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "72839a47689d7e3c0235d7fd0165db090fce9fafc05daaee0d78ed1ada8887dc"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/515.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/515?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "496f2a9ba2f35abd66294efe9721ce1472f360725849315b41498c446159184a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/516.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/516?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "38b3a0e94d91579911b4ba7b9d0c3d284244cc15a20bac78c48634a2d86596d0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/517.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/517?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1639e3ea31f18f3329a4959d08e56b60aa42fc70a32ab0a7fdf3a564d051157b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/518.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/518?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d8f57d90f65d009360ca68d6477cbe996793b75c1936824a7997a243d7840b3a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/519.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/519?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a9bdd6200ebcc070d7e8e5325cd9c60e051fb0a1a00fb68d3ffb49ff4d501fe7"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/520.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/520?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "71c8f68af083e1465960ff1af84491742dde77c758f1793916ef8250ff35c567"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/521.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/521?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b2725eaa1361c2761add8f923cd408899c7e7aab97f626b80514ee7fe74ebda0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/522.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/522?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4324711687be9a257524df572fa0e1636b56f1d7b93dbfbb40d2c241bada94eb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/523.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/523?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "d3c71ebd6772b39cd5a5e74a37348ff01a8d6edb177938a2dd6adbf0a558b314"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/524.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/524?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1c738a52beeb9eb8a9aa75dff27da9fa373f66a0de8804d40a5d9477464a40bc"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/525.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/525?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "be8b2ab4da5b894eb34f42a001642d98352fc26db8fb456f84b20fe80b9f43f2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/526.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/526?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "dfed18fd9dcdb7d1e791c569bd1f9c12aee2e88303df28e17cbec85850cb39b1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/527.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/527?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "63a23be0f088381abf0f6e2b12b819e68a0abac84a0a6037698c0e4ae697527b"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/528.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/528?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e46f74f3026cd131b05c3ee36adc25a4b1a3b7126462ae317d97af9cbee11928"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/529.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/529?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "6afcc8ad32aee7d61c8231276430d84e2386e9bf753cd9eba99ce0b1e0a82532"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/530.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/530?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "91257034a54efd8b2e38a9f71f955ed49d5ba3c93272480ac1d9001c60df1817"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/531.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/531?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "932fc76497e9e5eb22b195487b5424a39f4ce261fb308e01f87f0eb2c6ff24ed"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/532.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/532?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a154ba6b96ea7471d8f4582c25d3bc8879ab9df4d7dffbe69b968e4c81dfa5a1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/533.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/533?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c060f4cae913504ceb54de8eb8fd4fb3652e85af10271578f30153d4c8210e63"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/534.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/534?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4a345e97caa94d58c0b85b4b397b2701e39bbcb7c28c693e725c479e0acb24bb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/535.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/535?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "712c658ad668dd912b8123a9c2b853782811b3b5a140134a7b55d46656953161"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/536.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/536?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fa6df5e7fbb24faa8d0d7b2dc1dbf9b026f24890537b8b1123b4f864abed3923"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/537.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/537?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1810abc6906b907f70b586b4cebf35dfa3d5c7d73c522193064c4ce3bd30d650"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/538.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/538?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "61d9e085e64c25657d419f2b67b0f3792b120f4d402e3d92817418f2d2fd731a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/539.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/539?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "105786d3b2e0c473c0189c8708572889b6882a6e136802ed13cf8c2a51afbdbb"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/540.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/540?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "5c636a445e7605129447426ee0a6133c92de2a2fcf49ee90a47dd35ad1d8d1c5"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/541.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/541?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a8cf1b29eda92d5f90cae94d44de3154ff38883d94255ca0d79bf294a5c8b10c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/542.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/542?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f173e61a49543aff1a3727f825a7ae53d4d240bca35cc4ec4f76e6845a873c56"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/543.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/543?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ea4babce748ecc893c3bf6b8547c68bcb745a4d82f58207cf9a6f3ab17f61db2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/544.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/544?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "67633c54b74aed0adf71db4ba04478a16c5074df79c32d538d4bac7f59e1b819"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/545.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/545?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f3703c15f573bd1fafd581b0a48528da633996747e64a70298ef970ebe41dd9f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/546.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/546?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "dbfbe3f96c79bb3b9db4f6c906cb98b821be4c2aee71d8f1ada96675385b22d3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/547.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/547?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "969b9f147e489a88203121ad341d4174c917a99eadda6d4ffdd7f3edcf4d3e3d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/548.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/548?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "11fc3729680d32afe8c379da7ca16a70de18318925e10126d03260d484b7ed95"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/549.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/549?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "90338cbfdc779fbb8b7f524f9a497a2533a417ace0aeba1346398a59e41aa862"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/550.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/550?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "eddb2b635e995490620f75eaf65a963aef631b382d30c14bd8a7235035f762b1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/551.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/551?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ec060054b67d5e747a4bce85019c7b506c136f2f337c20ea7989cd43d320a794"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/552.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/552?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b614711b6a1b9ccae7db1d73600d49a910501423b005ae3c1771c7d6cc97091a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/553.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/553?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "788c81c26b8437b29588d9425738a3664a3d967012126ce1be440df9fa3fc3a2"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/554.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/554?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1feb1be7b1c8d4845a86941bae85c3dc2cc39e28dbf38ceec260319928422b7f"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/555.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/555?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ee3a5fac59cf05a5f0a313b068c3e118908649ddd0fe04482dbc5ffe82d91ab1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/556.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/556?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a3c5f407a1711e079e8273ff628bbea57bdb9592cc04cc078173b02cdf4e8af1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/557.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/557?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8d5afcd445d451e0591579c37ade33c2f74b5a2f4fc7d7013eb32856f54db5a6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/558.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/558?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "508237308a9d49d3da160f09a19b9963abe4b4be65673434361cc6131e3e61a6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/559.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/559?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8003080ffc938399cad9a638ab690454bf968e684971e12a907b76b7aeacf102"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/560.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/560?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4b3a1bcb733524327917d28dd69c731b60233072919d6960b647bcfcb3170a9e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/561.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/561?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9e52bfb19aa6e8a069eb281cd0e693cda0c9c4380061aa9419737dc5d0db51e6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/562.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/562?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4de3ee846f11d3a2d0a501696b1c642278e194dfe502500d8b9b37b427f0a983"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/563.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/563?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "87239d9003c045a1c3586655cb0d2837a5fd90c6ef2963b4b4c5ffa5081bd77d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/564.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/564?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7dfd7f60972e5b7231036b50c7da86d3cb6a1c156ba82d058323653d976ef4e8"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/565.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/565?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "67062374f940dd8b59d5d244fa372abccb91dee1bd5aa4ad70bd916b338e18d6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/566.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/566?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2ba1a0672d8deda96b65781743b27eb59767c45a882041bdb7520c7c3ac1f3d1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/567.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/567?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "92eab6ee703c2c0f17c7b0baeb425aa3690bd5915edc5be77cf3342c04486c60"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/568.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/568?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "894b2c58e1d2bf6be351a993c8cbfbb0f6b69e62ca2e32ac2df7c936b18570df"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/569.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/569?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "49c26666b786386d6a3a39c6f1908e9235641813a2730045056bfda572633a40"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/570.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/570?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "a568cad65292ee20b5fcd00604009e9c09bd71f544505658f28551e379715d4c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/571.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/571?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9bfe161b8500d33f762841b980cb0f7a30bbb1bd5765959386196647551eca41"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/572.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/572?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "e70e81d8bfe142ba6b29f3e40134c41bd51d4a142dff643384e74a877ef30a1d"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/573.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/573?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "62ebaf0cddb92ab7813378be7f0396591a11f07326af8bf7a1351217e158a50e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/574.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/574?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "44377d06f4f11364aefec56d68549776d4ef355d4615efd90b8ff8dc898584ff"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/575.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/575?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "41eed6284bca725f9b06892a8c692d3a5d2b8d64b7a14de0dd0ef677d1a31264"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/576.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/576?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "2eaee4fba7c93b1698a6f7dc9d6cb5599c691e97d30ef44b82e3b2235b226f5e"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/577.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/577?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f51b4cf9089207392141f977ba8c7cf9dc3224288215a8bf09cf90be5e0cebd3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/578.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/578?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0e067838c1da2e1792896979a80431024ae3558bfd98d7ac6000f3faf9f73980"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/579.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/579?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fce0c4d374c9d11f8be2cf3c5e3690deb5a15c589d554b0bcaead5f88c713681"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/580.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/580?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b6eaa2e1ce14e808080921a6f38339ad7338eb8b210da90f6d5bded2f011e179"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/581.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/581?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "4ce9dce0cbabdabaeba9a20cd3dd96a136727fb661fb6f26994dab4d9740344c"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/582.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/582?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "1ba47dc91eed02655404e13348ae4f40b72be1cef454d564fbc47422220a9722"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/583.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/583?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3b93734cdf96d31e7a19f58d72f910069c95a595f1fa229994f5842011824aa3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/584.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/584?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ffae7a923457cb2858944a93ea009d52cf8e9573137d660de9619a005e70eebe"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/585.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/585?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "629e099c2fd9a2d37372d267cb7548e7878af523db7886cb445ae727091814d1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/586.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/586?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "ec1ef08b56b5faf9fa9a0053e66e21011b37149acdf72eb3279676edfa044aed"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/587.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/587?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3efef25746837096fa6c0e8c334b8982dc9540bca112bcc9f6855898b31c8cbe"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/588.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/588?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "fc3181c6ca42b13b1e5dfa2324203e657b76257ca5f699fa68fa6c282a0314f6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/589.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/589?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "c0a67658986693681bea4c9cf68a8f8107284cab30881efcc00cc05aad04e823"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/590.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/590?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0e6a41e28ae2001b96a4b8c1de7499bb5afab5694fef9616a57e0fb7729e5d71"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/591.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/591?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "27dff754651875ef82869a274eed583e31d329df8f4fd093c5b5fa4206e74113"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/592.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/592?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "8092fa142ed72af5d867ccf787068d25419a142f6751bfbb79520401f5358cbf"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/593.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/593?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "012ac9559e3c7c90e7a852a0f1f1a6e292886216923c6326c8f2b5bd1f5d41ab"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/594.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/594?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3293ed71f2647cbe0b724b79924b1e820f25799a4b7d696e23e111e7a50c9410"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/595.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/595?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "24e1d9fe75501d69a7d115a7c850ef4fa84dc49ae67a9d7e2c0601efb859425a"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/596.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/596?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7b8ba1e68aca16a9d31cd3d8bd40913ffc8d2ad8645bb82a3340bd1e0a8ae3b3"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/597.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/597?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "f4290af9aa9c0e78e4d791a4d035fb9098656ce50b6e836fc721a612f84d28ea"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/598.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/598?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "9b576fc94db1d21344a258cd42d864c8c2470b3852f376a68f1df8769ff91430"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/599.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/599?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "cef7326710a50ab53084e8607a9036b2a8f5d95219d6b67efaf405f67b73ccf0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/600.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/600?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "3b198a894df23cbaa0079048352da85c04d2617ec1df7d726b11e93493e73ab1"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/601.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/601?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "7f22175e4de261e6dfbf80b122ba09e10c3b48f12638ac5e02f66f98ce65a0c6"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/602.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/602?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "b036acae96681b9d65f3d51d4e5d849767fd672b56fd17dd09d20b3b6c73e8b0"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/603.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/603?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "488b9b32e2716d43eac17adaf3dc05eead0b8ca34c870faad381a9a438c072ed"
+  },
+  {
+   "source": "qf-tajwid-mots",
+   "chemin": "tajwid-mots/604.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/604?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
+   "sha256": "0598fde082535209ace6bce0bede3b7ad765c30b7a78dcc535cc45d85d4ecc4b"
   }
  ]
 }

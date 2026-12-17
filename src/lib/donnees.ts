@@ -130,3 +130,25 @@ export function imageLivre(n: number): Promise<string | null> {
   }
   return p;
 }
+
+/** Balises de tajwid de Quran Foundation, mot par mot (texte publié tel quel), et table classe -> règles de Mawaqit. */
+export type ClassesRegles = {
+  remarque: string;
+  classes: Record<string, string[]>;
+  parLettre: Record<string, Record<string, string>>;
+  couleursClasse: Record<string, string[]>;
+  sansClasse: Record<string, string[]>;
+  arret: string[];
+};
+export const chargerClassesRegles = () => chargerJson<ClassesRegles>('classes-regles.json');
+const tajwidMots = new Map<number, Promise<Record<string, string> | null>>();
+export function chargerTajwidMots(n: number) {
+  let p = tajwidMots.get(n);
+  if (!p) { p = chargerJson<Record<string, string>>(`tajwid-mots/${n}.json`); tajwidMots.set(n, p); }
+  return p;
+}
+export type Balise = { cls: string; texte: string };
+/** Découpe un mot balisé (« hu<rule class=ghunnah>mm</rule>a ») en ses parties balisées. */
+export function lireBalises(t: string | undefined): Balise[] {
+  return t ? [...t.matchAll(/<rule class=([a-z_]+)>([^<]*)<\/rule>/g)].map((m) => ({ cls: m[1], texte: m[2] })) : [];
+}

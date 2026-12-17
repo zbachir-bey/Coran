@@ -1,0 +1,34 @@
+{
+  "remarque": "Table de correspondance entre la classe de balise de Quran Foundation (champ text_uthmani_tajweed) et l'entrée du panneau Mawaqit (sources/locales/regles-tajwid-mawaqit.json). Les entrées sont les identifiants des règles ; la première est la règle principale. Cette table n'est pas une source publiée : c'est un rapprochement fait par le dépôt, à faire relire (voir docs/etape-3-tajwid-cliquable.md). Quand plusieurs règles sont listées, l'application ne sait pas laquelle s'applique au mot touché et les affiche toutes, sans choisir (sauf si le mot est cité en exemple par une règle).",
+  "classes": {
+    "ham_wasl": ["hamzat-wasl", "hamzat-wasl-mots"],
+    "slnt": [],
+    "laam_shamsiyah": ["laam-shamsiyyah"],
+    "madda_normal": ["madd-tabeei", "alif-khanjariyyah", "madd-silah-sughra"],
+    "madda_permissible": ["madd-aarid-2", "madd-aarid-1", "madd-leen"],
+    "madda_obligatory_mottasel": ["madd-waajib-muttasil"],
+    "madda_obligatory_monfasel": ["madd-jaaiz-munfasil", "madd-silah-kubra"],
+    "madda_necessary": ["madd-laazim", "madd-laazim-kalimi", "madd-laazim-harfi", "madd-farq"],
+    "ghunnah": ["noun-mushaddadah", "meem-mushaddadah", "ghunnah"],
+    "ikhafa": ["ikhfaa"],
+    "ikhafa_shafawi": ["ikhfaa-shafawi"],
+    "iqlab": ["iqlaab"],
+    "idgham_ghunnah": ["idghaam-ghunnah"],
+    "idgham_wo_ghunnah": ["idghaam-kaamil"],
+    "idgham_shafawi": ["idghaam-mutamaathilayn"],
+    "idgham_mutajanisayn": ["idghaam-mutajaanisayn"],
+    "idgham_mutaqaribayn": ["idghaam-mutaqaaribayn"],
+    "qalaqah": ["qalqalah"]
+  },
+  "parLettre": {
+    "ghunnah": { "ن": "noun-mushaddadah", "م": "meem-mushaddadah" },
+    "madda_normal": { "ـٰ": "alif-khanjariyyah" }
+  },
+  "couleursClasse": {
+    "slnt": ["gris"]
+  },
+  "sansClasse": {
+    "bleu-fonce": ["tafkheem"]
+  },
+  "arret": ["signes-waqf", "fin-verset", "continuation", "madd-aarid-1", "madd-aarid-2", "madd-leen", "madd-iwad"]
+}

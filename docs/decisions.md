@@ -79,3 +79,9 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Mesures (16/12) : 77 430 mots, 74 118 rattachés à un lemme (5 écarts de rattachement, 3 307 mots sans lemme dans le corpus : particules et autres) ; 4 837 lemmes ; sens du Wiktionnaire affiché pour 824 lemmes, soit 49,9 % des occurrences.
 - **À trancher** : afficher aussi les correspondances « titre non voyellé » (exemple : يوم, « Jour ») avec la mention « à confirmer » ? Elles ajouteraient environ 5 points de couverture (4,9 % des occurrences), au prix d'un risque de mauvais sens pour un mot de même écriture.
 - **À trancher** : Abdel Nour (courrier à l'éditeur Dar El Ilm Lil Malayin, ou fichier fourni par Patrick) et GTAF pour les mots sans sens.
+
+## 9. Tajwid cliquable (17/12/2026)
+
+- **Décision de Patrick** : « exactement comme Muslim Pro », à partir du prototype (balises `text_uthmani_tajweed`). Vaut accord pour l'option B (règle exacte via les balises de Quran Foundation), malgré leur origine probablement algorithmique : risque noté dans `etape-3-tajwid-cliquable.md`.
+- Aucune explication ajoutée : textes Mawaqit seulement. Aucune mention de source dans la fenêtre au clic (crédits dans Sources).
+- **À trancher** : table classe → règle, regroupement « Règles d'arrêt », audio ▶ (verset entier, compte développeur Quran Foundation), 15 empreintes de polices V4 qui ont changé. Détail : `etape-3-tajwid-cliquable.md`.

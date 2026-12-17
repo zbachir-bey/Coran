@@ -1,6 +1,6 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
-  import { chargerPage, chargerPageV4, policePage, policePageV4, policeNomsSourates, chargerTajwid, type Page, type PageV4, type Mot, type Tajwid } from '../lib/donnees';
+  import { chargerPage, chargerPageV4, policePage, policePageV4, policeNomsSourates, chargerTajwid, chargerTajwidMots, lireBalises, type Page, type PageV4, type Mot, type Tajwid } from '../lib/donnees';
   import { chargerLemmes, chargerVocabPage, type Lemme, type MotVocab } from '../lib/vocabulaire';
   import type { Selection } from '../lib/selection';
 
@@ -12,6 +12,7 @@
   let { page, onselection }: { page: number; onselection: (s: Selection) => void } = $props();
   let donnees = $state<Page | PageV4 | null | undefined>(undefined);
   let tajwid = $state<Tajwid | null>(null);
+  let balisesPage = $state<Record<string, string> | null>(null);
   let basmala = $state<Mot[] | null>(null);
   let policesOk = $state(false);
   const modeVocab = $derived(etat.mode === 'vocabulaire');
@@ -56,7 +57,12 @@
       const d = await charger(courante);
       if (courante !== page || tj !== modeTajwid) return;
       if (!d) { donnees = null; return; }
-      if (tj) tajwid = tajwid ?? (await chargerTajwid());
+      if (tj) {
+        tajwid = tajwid ?? (await chargerTajwid());
+        const b = await chargerTajwidMots(courante);
+        if (courante !== page || tj !== modeTajwid) return;
+        balisesPage = b;
+      }
       donnees = d;
       // La basmala est celle du verset 1:1, avec les glyphes de la page 1 du mushaf.
       if (rangs(d).some((x) => x.type === 'basmala')) {
@@ -100,7 +106,8 @@
         }
       }
     }
-    onselection({ type: 'mot', mot: m, touchee, couleurs, variante: palette ? (donnees as PageV4).pv : null });
+    onselection({ type: 'mot', mot: m, touchee, couleurs, variante: palette ? (donnees as PageV4).pv : null,
+      balises: modeTajwid ? lireBalises(balisesPage?.[`${m.v}:${m.i}`]) : [] });
   }
 </script>
 
