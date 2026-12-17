@@ -81,6 +81,23 @@ function reperes(texte) {
   }
   return { texte: sortie.join(' '), arabe: nb, symboles: sym };
 }
+// Seule correction du texte (décidée par Patrick le 17/12/2026) : l'OCR lit « ) » à la place de « ] ». On remplace « ) » par « ] »
+// uniquement quand il ferme un « [ » resté ouvert ; chaque correction est notée dans docs/journal-corrections-crochets-2026-12-17.md.
+const journalCrochets = [];
+function corrigerCrochets(texte, ou) {
+  const pile = []; let sortie = '';
+  for (let i = 0; i < texte.length; i++) {
+    const c = texte[i];
+    if (c === '[' || c === '(') pile.push(c);
+    else if (c === ']') { if (pile[pile.length - 1] === '[') pile.pop(); }
+    else if (c === ')') {
+      const haut = pile.pop();
+      if (haut === '[') { journalCrochets.push({ ou, avant: texte.slice(Math.max(0, i - 30), i + 1), apres: texte.slice(Math.max(0, i - 30), i) + ']' }); sortie += ']'; continue; }
+    }
+    sortie += c;
+  }
+  return sortie;
+}
 const suspects = (texte) => mots(texte).filter(motSuspect).map((t) => nettoyer(t));
 
 // ---------- Découpage d'une page ----------
@@ -305,8 +322,9 @@ for (const pg of resultatPages) {
 // Contrôle des mots + marquage final
 const vide = (x) => x.replace(SYMBOLE, '').trim();
 let nbSymboles = 0;
-for (const nt of Object.values(notesMap)) {
+for (const [idNote, nt] of Object.entries(notesMap)) {
   const pg = resultatPages[nt.page - 1];
+  nt.texte = corrigerCrochets(nt.texte, `note ${idNote} (p. ${nt.page})`);
   const rp = reperes(nt.texte);
   nt.texte = rp.texte; nt.arabe = rp.arabe; nt.symboles = rp.symboles;
   const s = suspects(nt.texte.replace(/⟦(arabe|symbole)⟧/g, ' '));
@@ -319,7 +337,7 @@ for (const nt of Object.values(notesMap)) {
 }
 rapport.symboles = nbSymboles;
 for (const e of versetsMap.values()) {
-  { const rp = reperes(e.morceaux.join(' ').replace(/\s+/g, ' ').trim()); e.texte = rp.texte; e.arabe = rp.arabe; e.symboles = rp.symboles; }
+  { const rp = reperes(corrigerCrochets(e.morceaux.join(' ').replace(/\s+/g, ' ').trim(), `verset ${e.cle} (p. ${[...new Set(e.pages)].join('–')})`)); e.texte = rp.texte; e.arabe = rp.arabe; e.symboles = rp.symboles; }
   const s = suspects(e.texte.replace(/⟦(\d+:[\d?]+|arabe|symbole)⟧/g, ' '));
   if (s.length) e.raisons.push(`mots inconnus : ${[...new Set(s)].slice(0, 6).join(', ')}`);
   // une note douteuse rend le renvoi inutilisable, pas le verset : on le garde, le renvoi affichera « non disponible »
@@ -390,7 +408,7 @@ Ce fichier est produit par \`scripts/extraire-tawbah.mjs\`. Le texte vient de la
 3. **Renvois** : chaque petit numéro est relié à la note du même numéro (numéro lu, ou position quand l'OCR a mis une apostrophe ou un point à la place du chiffre). Un renvoi illisible devient « ? » non cliquable.
 4. **Mots** : chaque mot doit être dans le dictionnaire français (Hunspell) ; hors dictionnaire, il n'est accepté que s'il ressemble à un nom ou à une translittération répétés dans le livre. Les mots coupés par l'OCR (« man ière »), les signes étrangers et les lettres isolées rendent le passage douteux.
 
-**Limites** : ces contrôles détectent surtout les fautes visibles ; un accent perdu ou une lettre changée en un autre mot français valide peut passer. Le texte affiché reste donc une lecture automatique : la page en image fait foi (message affiché dans l'application). Les crochets fermants sont souvent lus « ) » à la place de « ] » : le texte est affiché comme lu (à décider avec Patrick).
+**Limites** : ces contrôles détectent surtout les fautes visibles ; un accent perdu ou une lettre changée en un autre mot français valide peut passer. Le texte affiché reste donc une lecture automatique : la page en image fait foi (message affiché dans l'application). Les crochets fermants sont souvent lus « ) » à la place de « ] » : seule correction du texte, décidée par Patrick, « ) » devient « ] » quand il ferme un « [ » resté ouvert ; chaque correction est dans `docs/journal-corrections-crochets-2026-12-17.md`. **Nature du texte** : le PDF est une image (JPEG de la page) sous laquelle Adobe Acrobat « ClearScan » a ajouté une couche de texte invisible issue d'une reconnaissance de caractères : ce n'est pas du texte numérique d'origine.
 
 ## Par sourate
 
@@ -404,3 +422,10 @@ detailTexte += '\n## Notes\n\n';
 for (const [id, x] of Object.entries(notesMap)) if (x.raisons.length) detailTexte += `- note ${id.split(':')[1]} (p. ${x.pages ? x.pages.join('–') : x.page}) : ${x.raisons.join(' ; ')}\n`;
 await writeFile(join(racine, 'docs', 'controle-tawbah-detail.md'), detailTexte);
 console.log('Rapports : docs/controle-tawbah.md et docs/controle-tawbah-detail.md');
+
+let jc = `# Journal des corrections de crochets (17/12/2026)
+
+Décision de Patrick : remplacer « ) » par « ] » uniquement quand il ferme un « [ » resté ouvert (l'OCR lit « ) » à la place de « ] »). Aucune autre modification du texte. ${journalCrochets.length} correction(s), produites par \`scripts/extraire-tawbah.mjs\` (une ligne par correction : emplacement, avant → après).\n\n`;
+for (const j of journalCrochets) jc += `- ${j.ou} : « …${j.avant} » → « …${j.apres.slice(-31)} »\n`;
+await writeFile(join(racine, 'docs', 'journal-corrections-crochets-2026-12-17.md'), jc);
+console.log('Journal des crochets :', journalCrochets.length, 'corrections');

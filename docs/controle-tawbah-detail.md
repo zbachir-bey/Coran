@@ -183,7 +183,7 @@ Format : verset ou note, page du livre (= page du mushaf), raison.
 - 4:34 (p. 84) : mots inconnus : s
 - 4:36 (p. 84) : mots inconnus : compagnon'0
 - 4:41 (p. 85) : mots inconnus : sera-t-il
-- 4:56 (p. 87) : mots inconnus : de)!'Enfer
+- 4:56 (p. 87) : mots inconnus : de]!'Enfer
 - 4:62 (p. 88) : mots inconnus : sera-t-il
 - 4:63 (p. 88) : mots inconnus : d
 - 4:64 (p. 88) : mots inconnus : d
@@ -1293,7 +1293,7 @@ Format : verset ou note, page du livre (= page du mushaf), raison.
 - 39:54 (p. 464) : mots inconnus : sivement
 - 39:65 (p. 465) : mots inconnus : J
 - 39:70 (p. 466) : mots inconnus : n
-- 39:71 (p. 466) : mots inconnus : terre)'0
+- 39:71 (p. 466) : mots inconnus : terre]'0
 - 39:72 (p. 466) : numéro de verset non lu
 - 39:73 (p. 466) : numéro de verset non lu ; texte vide
 - 39:74 (p. 466) : numéro de verset non lu ; texte vide
@@ -2653,7 +2653,7 @@ Format : verset ou note, page du livre (= page du mushaf), raison.
 - note 3 (p. 98) : mots inconnus : al-b.anîf
 - note 4 (p. 98) : mots inconnus : illJ, I, illJ1
 - note 7 (p. 98) : mots inconnus : J, u, bayr
-- note 1 (p. 99) : mots inconnus : Sawdah, Zam'ah, iab)'b, Abû, Oâwud, i
+- note 1 (p. 99) : mots inconnus : Sawdah, Zam'ah, iab]'b, Abû, Oâwud, i
 - note 3 (p. 99) : mots inconnus : parfa, itement
 - note 6 (p. 99) : mots inconnus : mendez
 - note 2 (p. 100) : mots inconnus : I, l
