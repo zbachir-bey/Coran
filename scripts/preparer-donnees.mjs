@@ -7,6 +7,7 @@ import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, relative } from 'node:path';
 import { preparerRegles } from './preparer-regles.mjs';
+import { preparerClasses } from './preparer-classes.mjs';
 import { preparerTafsir } from './preparer-tafsir.mjs';
 import { preparerTajwid } from './preparer-tajwid.mjs';
 import { preparerVocabulaire } from './preparer-vocabulaire.mjs';
@@ -65,6 +66,7 @@ await ecrireJson('sourates.json', chapters.map((c) => ({
 await ecrireJson('juz.json', [...premierePageJuz.entries()].sort((a, b) => a[0] - b[0]).map(([id, page]) => ({ id, nom: `Juz ${id}`, page })));
 await preparerTajwid({ racine, brut, sortie, lireJson, ecrireJson, echec });
 await preparerRegles({ racine, sortie, ecrireJson, echec });
+await preparerClasses({ racine, brut, sortie, ecrireJson, echec });
 await preparerVocabulaire({ racine, brut, sortie, lireJson, ecrireJson, echec, rapport: process.argv.includes('--rapport') });
 // Pages françaises du livre Tawbah : images déjà rendues par importer-tawbah.mjs, copiées sans modification.
 {
@@ -103,6 +105,16 @@ await ecrireJson('sources.json', {
     usage: 'Nom, explication et exemples des règles, au clic sur une couleur du mode Tajwid',
     licence: 'Non vérifiée : auteur du texte non identifié ; transcription faite à partir de captures fournies par patrick', version: 'captures du 15/12/2026 (sources/locales/regles-tajwid-mawaqit.json)',
     mention: 'D\'après l\'application Mawaqit (captures d\'écran, auteur non identifié). Fiabilité non vérifiée ; voir docs/decisions.md.',
+  }, {
+    id: 'classes-qf-regles', nom: 'Rapprochement entre les balises de tajwid de Quran Foundation et les règles de Mawaqit (table du dépôt)',
+    usage: 'Choisit la règle affichée au clic sur une partie colorée (mode Tajwid). Quand plusieurs règles sont possibles, toutes sont montrées',
+    licence: 'Table établie par le dépôt, non publiée par une source ; à faire relire', version: 'sources/locales/classes-qf-regles.json',
+    mention: 'Les balises de Quran Foundation semblent produites par un algorithme : leur fiabilité n\'est pas vérifiée. Voir docs/etape-3-tajwid-cliquable.md.',
+  }, {
+    id: 'qf-audio-verset', nom: 'Quran Foundation : enregistrement du verset (Mishari Alafasy), bouton ▶ des exemples de tajwid',
+    usage: 'Écoute du verset d\'un exemple de règle, en streaming depuis verses.quran.foundation (rien n\'est copié dans l\'application)',
+    licence: 'Conditions d\'utilisation de Quran Foundation', version: 'relevé du 17/12/2026',
+    mention: 'Audio fourni par Quran Foundation. Récitant : Mishari Alafasy.',
   }, {
     id: 'tawbah', nom: 'Le Coran et la traduction du sens de ses versets (Éditions Tawbah, 4e éd. 2022, ISBN 978-2-916457-38-3) : pages françaises',
     usage: 'Mode livre : page française (traduction, exégèse et annotations) face à la page arabe correspondante du mushaf',

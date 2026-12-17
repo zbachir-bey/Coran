@@ -19,7 +19,7 @@
   {:else}
     <ul>{#each lignes as l}<li><span class="pastille" style:background={l.couleur}></span><span><strong>{l.nom}</strong> : {l.regles.join(', ')}</span></li>{/each}</ul>
     <p><a href="#/regles">Toutes les règles, avec exemples</a></p>
-    <p><small>Règles : {regles.source.mention}. Une couleur peut correspondre à plusieurs règles : touche un mot pour voir lesquelles. Couleurs de la police QCF V4 Tajweed (Quran Foundation), ajoutées à la calligraphie du Complexe du Roi Fahd par des bénévoles.</small></p>
+    <p><small>Fiabilité non vérifiée ; les sources sont dans la page Sources. Une couleur peut correspondre à plusieurs règles : touche un mot pour voir lesquelles. Couleurs de la police QCF V4 Tajweed (Quran Foundation), ajoutées à la calligraphie du Complexe du Roi Fahd par des bénévoles.</small></p>
   {/if}
 </details>
 

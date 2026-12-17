@@ -1,0 +1,236 @@
+mot	classe	couleurs attendues	couleurs de la police (numéros)
+2:25:12	madda_normal	5	7 4 15
+2:44:8	madda_normal	5	8 4 15
+2:45:3	madda_normal	5	4 2 7 1
+2:74:18	madda_normal	5	7 4 15
+2:99:5	madda_normal	5	2 4
+2:102:7	madda_normal	5	4
+2:102:66	madda_normal	5	8 4 7 2
+2:110:4	madda_normal	5	2 4 15
+2:113:15	madda_normal	5	8 15 4
+2:148:6	madda_normal	5	7 15 4
+2:153:6	madda_normal	5	7 1 2 4
+2:154:8	madda_normal	5	4 6
+2:155:10	madda_normal	5	2 7 4 1
+2:168:12	madda_normal	5	7 4 2 15
+2:178:9	ham_wasl	1 2 15	7
+2:178:25	madda_normal	5	6 4
+2:184:2	madda_normal	5	6 4
+2:197:3	madda_normal	5	6 4
+2:203:5	madda_normal	5	4 6
+2:208:11	madda_normal	5	4 7 2 15
+2:229:7	madda_normal	5	4 2
+2:253:13	madda_normal	5	7 4 2
+2:257:18	madda_normal	5	15 2 7 4
+2:260:11	ikhafa	6	(aucune)
+2:260:12	ikhafa	6	7
+2:276:5	madda_normal	5	15 2 7 4
+3:19:5	madda_normal	5	4 15
+3:20:23	madda_normal	5	4 7 15
+3:24:9	madda_normal	5	2 4 6
+3:28:21	madda_normal	5	2 4 7
+3:86:13	madda_normal	5	15 4
+3:93:17	madda_normal	5	15 2 7 4
+3:105:10	madda_normal	5	15 4
+3:114:12	madda_normal	5	15 7 4
+3:118:27	madda_normal	5	15 4
+3:167:23	madda_normal	5	4
+3:180:12	ikhafa_shafawi	6	(aucune)
+3:180:13	ikhafa_shafawi	6	(aucune)
+4:3:15	madda_normal	5	7 4
+4:25:16	madda_normal	5	15 4
+4:25:19	ikhafa_shafawi	6	5
+4:25:20	ikhafa_shafawi	6	7
+4:76:15	madda_normal	5	15 2 7 4
+4:103:13	madda_normal	5	15 2 7 4
+4:123:6	madda_normal	5	8 4 15
+4:131:28	ham_wasl	1 2 15	7
+4:162:16	madda_normal	5	4 2 7 15
+4:163:22	madda_normal	5	4
+5:2:46	madda_normal	5	4 8 1
+5:3:28	madda_normal	5	4 1
+5:3:31	ham_wasl	1 2 15	(aucune)
+5:3:40	ham_wasl	1 2 15	(aucune)
+5:5:4	madda_normal	5	4 7 2 15
+5:12:36	madda_normal	5	4 7 15
+5:18:12	ikhafa_shafawi	6	(aucune)
+5:27:4	madda_obligatory_monfasel	9	8 15
+5:46:12	madda_normal	5	4 2 7 15
+5:48:42	madda_normal	5	4 7 15
+5:75:17	ham_wasl	1 2 15	7 6
+5:89:11	madda_normal	5	4 15
+5:91:17	madda_normal	5	4 2 7 15
+5:99:5	madda_normal	5	4 7 15
+6:12:20	ham_wasl	1 2 15	(aucune)
+6:20:8	ham_wasl	1 2 15	(aucune)
+6:39:7	madda_normal	5	4 7 2 15
+6:46:17	ham_wasl	1 2 15	7 6
+6:65:22	ham_wasl	1 2 15	7 6
+6:80:8	madda_normal	5	4 2
+6:93:35	ham_wasl	1 2 15	(aucune)
+6:103:6	madda_normal	5	4 7 8 15
+6:124:14	ham_wasl	1 2 15	7
+6:125:8	madda_normal	5	4
+6:142:12	madda_normal	5	4 7 2 15
+6:143:2	madda_normal	5	2 4 8
+7:37:15	madda_normal	5	4 8 15
+7:43:10	madda_normal	5	4 15 7
+7:57:24	madda_normal	5	4 2 7 15
+7:71:20	madda_normal	5	4 7 6
+7:92:8	ham_wasl	1 2 15	(aucune)
+7:148:20	ham_wasl	1 2 15	7
+7:155:17	madda_normal	5	4
+7:176:10	madda_normal	5	2 4
+7:176:20	idgham_mutajanisayn	1 2 15	(aucune)
+7:196:6	madda_normal	5	4 15 8
+8:6:7	ghunnah	6	7
+8:6:10	ham_wasl	1 2 15	(aucune)
+8:72:41	madda_normal	5	6 4 2 8
+9:23:13	madda_normal	5	15 4
+9:70:15	madda_normal	5	1 4
+9:70:18	madda_normal	5	1 4
+9:88:11	madda_normal	5	15 7 4
+10:10:7	madda_normal	5	4 2
+10:32:9	madda_normal	5	15 2 7 4
+10:38:3	madda_normal	5	15 7 4 2
+10:87:14	madda_normal	5	2 4 15 7
+11:13:3	madda_normal	5	15 7 2 4
+11:31:23	ham_wasl	1 2 15	7
+11:35:3	madda_normal	5	15 7 2 4
+11:69:9	madda_normal	5	4 6
+11:91:14	madda_normal	5	7 4
+12:6:21	madda_normal	5	8 4
+12:19:10	madda_normal	5	7 4 2
+12:40:15	madda_normal	5	7 4
+12:43:15	madda_normal	5	4 2
+12:44:3	madda_normal	5	4 2
+12:111:7	madda_normal	5	4 8 15
+13:1:4	madda_normal	5	15 8 4
+13:6:9	madda_normal	5	15 4
+13:30:17	madda_normal	5	4 1 7 2
+13:35:9	madda_normal	5	15 4 7
+14:39:9	madda_normal	5	4 8
+16:11:10	madda_normal	5	15 2 7 4
+16:31:7	madda_normal	5	15 4 7
+16:72:15	madda_normal	5	4 15 2 7
+16:75:22	ham_wasl	1 2 15	(aucune)
+17:7:12	madda_normal	5	9 2
+17:31:5	madda_normal	5	4 8 2
+17:65:6	madda_normal	5	2 4 7
+17:101:6	madda_normal	5	4 6
+17:110:6	madda_normal	5	7 4 2 15
+18:45:17	madda_normal	5	4 2 15
+19:13:4	madda_normal	5	4 2
+19:44:4	madda_normal	5	4 7 2 15
+20:52:6	madda_normal	5	4 2 8
+21:42:7	madda_normal	5	4 7 2 15
+21:50:4	madda_normal	5	4 6
+21:73:12	madda_normal	5	4 2 15
+21:79:2	madda_normal	5	4
+22:14:12	madda_normal	5	4 7 15
+22:28:15	madda_normal	5	4 15
+22:34:13	madda_normal	5	4 15
+22:70:13	madda_normal	5	4 8
+23:56:4	madda_normal	5	4 7 15
+23:91:10	madda_normal	5	4
+24:11:10	ikhafa_shafawi	6	(aucune)
+24:11:11	ikhafa_shafawi	6	(aucune)
+24:18:4	madda_normal	5	4 15
+24:21:7	madda_normal	5	4 7 2 15
+24:26:4	madda_normal	5	4 7
+24:26:8	madda_normal	5	4 7 2
+24:35:10	ham_wasl	1 2 15	7
+24:41:12	madda_normal	5	6 4 3 7
+24:46:4	madda_normal	5	2 4 6
+24:58:14	madda_normal	5	2 4 7
+24:58:46	madda_normal	5	4 15
+25:26:4	madda_normal	5	4 7 2
+25:39:4	madda_normal	5	4 15
+25:70:12	madda_normal	5	2 4
+26:94:4	madda_permissible	4	5 7 1
+26:166:7	ikhafa_shafawi	6	5
+26:166:8	ikhafa_shafawi	6	(aucune)
+27:16:3	madda_normal	5	8 4
+28:15:34	madda_normal	5	4 7 2 15
+28:29:17	idgham_wo_ghunnah	1 2 15	6 7
+28:29:18	idgham_wo_ghunnah	1 2 15	9
+29:45:8	madda_normal	5	4 2 15 7
+29:47:4	madda_normal	5	4 15 8
+30:9:24	madda_normal	5	1 4
+32:18:8	madda_permissible	4	5
+32:26:16	madda_normal	5	4
+33:15:9	madda_normal	5	15 8 4 7
+33:37:25	madda_normal	5	7 2 4
+33:40:12	madda_normal	5	4 6 2 15
+33:44:4	madda_normal	5	4 2
+33:72:14	madda_normal	5	15 6 4
+33:73:11	madda_normal	5	1 4
+34:13:11	madda_normal	5	7 4
+34:16:9	madda_obligatory_monfasel	9	(aucune)
+34:32:12	ikhafa_shafawi	6	9
+34:32:13	ikhafa_shafawi	6	(aucune)
+34:41:6	ikhafa_shafawi	6	(aucune)
+34:41:7	ikhafa_shafawi	6	(aucune)
+35:1:13	madda_normal	5	7 4
+35:8:20	madda_normal	5	4 7
+35:11:29	madda_normal	5	4 8
+35:18:26	madda_normal	5	15 2 4 7
+35:22:5	madda_normal	5	15 4
+36:19:5	ikhafa_shafawi	6	(aucune)
+36:19:6	ikhafa_shafawi	6	(aucune)
+36:60:9	madda_normal	5	7 4 2 15
+36:70:8	ham_wasl	1 2 15	4 5
+36:81:10	ikhafa_shafawi	6	(aucune)
+36:81:11	ikhafa_shafawi	6	(aucune)
+37:30:6	madda_normal	5	4 6 7
+37:113:4	madda_normal	5	4 8
+38:30:3	madda_normal	5	4
+38:35:15	ham_wasl	1 2 15	4 8
+39:6:14	madda_normal	5	2 4 8
+39:6:25	madda_normal	5	4 6
+39:20:14	madda_normal	5	4 7 15
+39:29:14	ham_wasl	1 2 15	(aucune)
+40:50:6	madda_normal	5	4 1
+40:64:14	madda_normal	5	4 7 2 15
+40:65:11	ham_wasl	1 2 15	(aucune)
+41:34:6	ham_wasl	1 2 15	8
+42:13:30	ham_wasl	1 2 15	7
+42:15:15	madda_normal	5	4 8 2
+42:15:19	ham_wasl	1 2 15	7
+42:15:30	ham_wasl	1 2 15	7
+42:48:10	madda_normal	5	15 4 7
+43:62:3	madda_normal	5	2 15 4 7
+43:80:7	ikhafa_shafawi	6	5 2 8
+43:80:8	ikhafa_shafawi	6	(aucune)
+43:84:8	madda_normal	5	4 2
+43:89:4	madda_normal	5	6 4
+46:4:18	ham_wasl	1 2 15	(aucune)
+46:8:3	madda_normal	5	15 7 2 4
+46:35:22	madda_normal	5	7 4 6
+47:12:12	madda_normal	5	15 7 4
+47:19:10	madda_normal	5	1 4
+48:17:22	madda_normal	5	15 4 7
+48:29:28	madda_normal	5	15 2 7 4
+49:11:28	madda_normal	5	1 7 4 8
+49:11:33	madda_normal	5	15 4
+49:17:9	ikhafa_shafawi	6	5
+49:17:10	ikhafa_shafawi	6	(aucune)
+50:34:2	madda_normal	5	4 6
+51:25:7	madda_normal	5	4 6
+51:41:7	ham_wasl	1 2 15	7 4
+53:23:13	madda_normal	5	7 4
+57:20:13	madda_normal	5	1 4 8
+57:20:33	madda_normal	5	7 4 2
+58:5:15	madda_normal	5	4 2
+58:11:26	madda_normal	5	2 4 7
+58:13:7	madda_normal	5	4 7 6
+58:19:9	madda_normal	5	4 7 2 15
+60:10:9	ham_wasl	1 2 15	7
+61:6:6	madda_normal	5	9
+61:7:11	madda_normal	5	4 15
+67:19:11	madda_normal	5	4 7 2 15
+67:20:10	madda_normal	5	4 7 2 15
+75:27:2	idgham_wo_ghunnah	1 2 15	(aucune)
+75:27:3	idgham_wo_ghunnah	1 2 15	8 7 4
+78:37:6	madda_normal	5	7 15 2 4
+85:11:11	madda_normal	5	15 4 7

@@ -136,3 +136,29 @@ export function imageLivre(n: number): Promise<string | null> {
   }
   return p;
 }
+
+/** Balises de tajwid de Quran Foundation, mot par mot (texte publié tel quel), et table classe -> règles de Mawaqit. */
+export type ClassesRegles = {
+  remarque: string;
+  classes: Record<string, string[]>;
+  parLettre: Record<string, Record<string, string>>;
+  couleursClasse: Record<string, string[]>;
+  sansClasse: Record<string, string[]>;
+  arret: string[];
+};
+export const chargerClassesRegles = () => chargerJson<ClassesRegles>('classes-regles.json');
+/** m : texte balisé de chaque mot balisé ; l : classes dont la balise est confirmée par la lettre voisine (règle de conversion). */
+export type TajwidMots = { m: Record<string, string>; l: Record<string, string[]> };
+const tajwidMots = new Map<number, Promise<TajwidMots | null>>();
+export function chargerTajwidMots(n: number) {
+  let p = tajwidMots.get(n);
+  if (!p) { p = chargerJson<TajwidMots>(`tajwid-mots/${n}.json`); tajwidMots.set(n, p); }
+  return p;
+}
+export type Balise = { cls: string; texte: string };
+/** Découpe un mot balisé (« hu<rule class=ghunnah>mm</rule>a ») en ses parties balisées. */
+export function lireBalises(t: string | undefined): Balise[] {
+  // une balise interne « custom-… » (ex. alif maqsura) est retirée : seule la balise de règle compte
+  t = t?.replace(/<rule class=custom-[a-z-]+>([^<]*)<\/rule>/g, '$1');
+  return t ? [...t.matchAll(/<rule class=([a-z_]+)>([^<]*)<\/rule>/g)].map((m) => ({ cls: m[1], texte: m[2] })) : [];
+}
