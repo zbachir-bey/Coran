@@ -1,10 +1,25 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
   import { toutExporter, toutImporter } from '../lib/db';
-  import { chargerVerifie } from '../lib/donnees';
+  import { chargerVerifie, listerFichiers } from '../lib/donnees';
 
   let message = $state('');
   let livre = $state('');
+  let mushaf = $state('');
+  // Garde le mushaf sur l'appareil : pages, polices et données du mode choisi. Chaque fichier est contrôlé (empreinte SHA-256)
+  // puis conservé par le service worker ; les polices viennent du site lui-même, pas de Quran Foundation.
+  async function telechargerMushaf(mode: 'lecture' | 'tajwid') {
+    const prefixes = mode === 'lecture' ? ['polices/', 'pages/'] : ['polices-v4/', 'pages-v4/', 'polices/sura_names'];
+    const file = await listerFichiers(prefixes);
+    const total = file.length;
+    if (!total) { mushaf = 'Liste des fichiers indisponible (réseau ?). Réessaie.'; return; }
+    let fait = 0, echecs = 0;
+    mushaf = `Téléchargement : 0 / ${total}`;
+    await Promise.all(Array.from({ length: 4 }, async () => {
+      for (let c; (c = file.shift());) { if (!(await chargerVerifie(c))) echecs++; fait++; if (fait % 20 === 0 || fait === total) mushaf = `Téléchargement : ${fait} / ${total}`; }
+    }));
+    mushaf = echecs ? `Terminé, mais ${echecs} fichier(s) n'ont pas pu être vérifiés ou téléchargés. Réessaie.` : `Le mode ${mode === 'lecture' ? 'Lecture' : 'Tajwid'} est disponible hors connexion.`;
+  }
   // Garde toutes les pages du livre sur l'appareil (le service worker conserve chaque image après son contrôle d'empreinte).
   async function telechargerLivre() {
     let fait = 0, echecs = 0;
@@ -46,6 +61,13 @@
     {/each}
     <label class="bouton">Autre<input type="color" value={etat.couleurAppris} onchange={(e) => etat.changerCouleurAppris(e.currentTarget.value)} /></label>
   </div>
+  <h2>Mushaf hors connexion</h2>
+  <p>Garde les pages et les polices du mushaf sur l'appareil pour lire sans réseau : mode Lecture (environ 100 Mo) et mode Tajwid (environ 60 Mo). Les pages déjà ouvertes sont gardées automatiquement. Sur iPhone, installe d'abord l'application sur l'écran d'accueil.</p>
+  <div class="ligne">
+    <button onclick={() => telechargerMushaf('lecture')}>Télécharger le mode Lecture</button>
+    <button onclick={() => telechargerMushaf('tajwid')}>Télécharger le mode Tajwid</button>
+  </div>
+  {#if mushaf}<p role="status">{mushaf}</p>{/if}
   <h2>Livre Tawbah hors connexion</h2>
   <p>Télécharge toutes les pages du livre (environ 57 Mo) pour les lire sans réseau. Sur iPhone, installe d'abord l'application sur l'écran d'accueil.</p>
   <div class="ligne"><button onclick={telechargerLivre}>Télécharger le livre</button></div>
