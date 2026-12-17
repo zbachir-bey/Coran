@@ -1,7 +1,7 @@
 import { lire, ecrire } from './db';
 
 export type Theme = 'clair' | 'sombre';
-export type Affichage = 'mushaf' | 'verset' | 'livre';
+export type Affichage = 'mushaf' | 'verset' | 'livre' | 'defilement';
 export type Mode = 'lecture' | 'tajwid' | 'vocabulaire';
 /** Un lemme appris : boîte de révision (0 à 4), date d'apprentissage et prochaine révision (ms). */
 export type Appris = { date: number; boite: number; prochaine: number; bon: number; faux: number };
@@ -21,7 +21,7 @@ class Etat {
     const reglages = await lire<{ theme?: Theme; affichage?: Affichage; mode?: Mode; couleurInconnu?: string; couleurAppris?: string }>('reglages', {});
     if (reglages.theme) this.theme = reglages.theme;
     else if (matchMedia('(prefers-color-scheme: dark)').matches) this.theme = 'sombre';
-    if (reglages.affichage === 'mushaf' || reglages.affichage === 'verset' || reglages.affichage === 'livre') this.affichage = reglages.affichage;
+    if (reglages.affichage === 'mushaf' || reglages.affichage === 'verset' || reglages.affichage === 'livre' || reglages.affichage === 'defilement') this.affichage = reglages.affichage;
     if (reglages.mode === 'tajwid' || reglages.mode === 'vocabulaire') this.mode = reglages.mode;
     if (reglages.couleurAppris) this.couleurAppris = reglages.couleurAppris;
     this.appris = await lire<Record<string, Appris>>('vocabulaire', {});
