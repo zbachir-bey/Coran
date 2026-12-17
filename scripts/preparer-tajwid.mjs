@@ -3,6 +3,7 @@
 // et le nom d'une règle n'est donné que si la couleur de la police est EXACTEMENT celle de la légende publiée.
 import { copyFile, mkdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import wawoff2 from 'wawoff2';
 import { lireTtf } from './lib-ttf.mjs';
 
 const THEMES = ['clair', 'sombre', 'sepia'];
@@ -24,7 +25,8 @@ export async function preparerTajwid({ racine, brut, sortie, lireJson, ecrireJso
   const variantes = []; // jeux de palettes distincts rencontrés dans les polices
   const utilises = new Map(); // numéro de couleur → nombre de glyphes distincts
   for (let p = 1; p <= 604; p++) {
-    const police = lireTtf(await readFile(join(brut, 'polices-v4-ttf', `p${p}.ttf`)));
+    // On lit la police woff2 hébergée, celle-là même qui est affichée : le woff2 est décompressé en mémoire (table par table, sans rien changer aux glyphes).
+    const police = lireTtf(Buffer.from(await wawoff2.decompress(await readFile(join(brut, 'polices-v4', `p${p}.woff2`)))));
     const pal = JSON.stringify(police.palettes), geom = String(police.unitesParEm);
     geomRef ??= geom;
     if (geom !== geomRef) echec(`police V4 page ${p} : unités par em différentes de celles de la page 1`);
