@@ -74,6 +74,14 @@ await preparerVocabulaire({ racine, brut, sortie, lireJson, ecrireJson, echec, r
     try { await copyFile(join(dossier, `p${n}.webp`), join(sortie, 'tawbah', `p${n}.webp`)); } catch { echec(`image du livre Tawbah manquante : p${n}.webp`); }
   }
 }
+// Texte français du livre Tawbah (mode défilement) : fichiers produits par extraire-tawbah.mjs, copiés sans modification.
+{
+  const dossier = join(racine, 'sources', 'locales', 'tawbah-texte');
+  for (let s = 1; s <= 114; s++) {
+    try { await ecrireJson(`tawbah-texte/${s}.json`, JSON.parse(await readFile(join(dossier, `${s}.json`), 'utf8'))); }
+    catch { echec(`texte du livre Tawbah manquant : sourate ${s} (lancer scripts/extraire-tawbah.mjs)`); }
+  }
+}
 await preparerTafsir({ brut, chapitres: chapters, ecrireJson, echec });
 // Traduction Hamidullah (QUL 227) : fichier importé à la main (voir importer-traduction.mjs), absent tant que non fourni.
 let hamidullah = null, md5Hamidullah = '';
@@ -108,7 +116,7 @@ await ecrireJson('sources.json', {
     usage: 'Mode livre : page française (traduction, exégèse et annotations) face à la page arabe correspondante du mushaf',
     licence: 'Tous droits réservés (Éditions Tawbah) : diffusé sous la responsabilité de Patrick ; retrait immédiat si l\'éditeur le demande',
     version: `traduction de Nabil Aliouane, révision de Rachid Ouzzi, relecture d'Idriss Nlate ; PDF fourni par Patrick (SHA-256 ${tawbah.pdf.sha256})`,
-    mention: 'Pages du livre reproduites en images, sans modification du contenu (aucun texte recopié ni corrigé). Rendu : gris, 130 dpi, WebP.',
+    mention: 'Pages du livre reproduites en images, sans modification du contenu. Mode défilement : texte lu automatiquement dans le PDF (reconnaissance de caractères), sans correction ; seuls les passages dont les contrôles automatiques sont satisfaisants sont affichés, les autres renvoient à l\'image de la page.',
   }, {
     id: 'qf-mots', nom: 'Quran Foundation : glose anglaise, translittération et son de chaque mot (mêmes fichiers de pages que le mushaf)',
     usage: 'Clic sur un mot : sens publié en anglais, translittération, son du mot (diffusé par verses.quran.foundation, non copié dans l\'application)',

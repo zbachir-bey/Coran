@@ -5,6 +5,7 @@
   import PageMushaf from './PageMushaf.svelte';
   import PageVersets from './PageVersets.svelte';
   import PageLivre from './PageLivre.svelte';
+  import DefilementTawbah from './DefilementTawbah.svelte';
   import InfoMot from './InfoMot.svelte';
   import Legende from './Legende.svelte';
   import Progression from './Progression.svelte';
@@ -51,6 +52,7 @@
     <button class:actif={etat.affichage === 'mushaf'} onclick={() => etat.changerAffichage('mushaf')}>Mushaf</button>
     <button class:actif={etat.affichage === 'verset'} onclick={() => etat.changerAffichage('verset')}>Arabe + français</button>
     <button class:actif={etat.affichage === 'livre'} onclick={() => etat.changerAffichage('livre')}>Livre (Tawbah)</button>
+    <button class:actif={etat.affichage === 'defilement'} onclick={() => etat.changerAffichage('defilement')}>Défilement (Tawbah)</button>
     <button aria-pressed={etat.estMarquee(page)} onclick={() => etat.basculerMarque(page)}>
       {etat.estMarquee(page) ? '★ Marquée' : '☆ Marquer'}
     </button>
@@ -60,7 +62,7 @@
 {#if etat.mode === 'vocabulaire'}<Progression {page} />{/if}
 
 <section class="corps" class:avec-feuille={selection}>
-  {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} />{/if}
+  {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} />{:else}<PageVersets {page} />{/if}
 </section>
 
 {#if selection}<InfoMot {selection} {page} onfermer={() => (selection = null)} />{/if}

@@ -117,6 +117,12 @@ export type ReglesTajwid = {
 };
 export const chargerReglesTajwid = () => chargerJson<ReglesTajwid>('regles-tajwid.json');
 
+/** Texte français du livre Tawbah, par sourate (mode défilement). Lecture automatique du PDF : tout passage douteux a `sur: false`. */
+export type TawbahVerset = { sur: boolean; pages: number[]; texte?: string; raisons?: string[]; nonLies?: string[] };
+export type TawbahNote = { sur: boolean; page: number; texte?: string; raisons?: string[] };
+export type TawbahSourate = { sourate: number; versets: Record<string, TawbahVerset>; notes: Record<string, TawbahNote> };
+export const chargerTawbahTexte = (sourate: number) => chargerJson<TawbahSourate>(`tawbah-texte/${sourate}.json`);
+
 /** Tafsir (Résumé de l'Exégèse du noble Coran, QuranEnc) : texte de chaque verset, tel quel. */
 export const chargerTafsirMokhtasar = () => chargerJson<Record<string, string>>('tafsir/mokhtasar.json');
 
