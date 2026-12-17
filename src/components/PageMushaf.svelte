@@ -1,8 +1,9 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
-  import { chargerPage, chargerPageV4, policePage, policePageV4, policeNomsSourates, chargerTajwid, chargerTajwidMots, lireBalises, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots } from '../lib/donnees';
+  import { chargerPage, chargerPageV4, policePage, policePageV4, policeNomsSourates, chargerTajwid, chargerTajwidMots, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots } from '../lib/donnees';
   import { chargerLemmes, chargerVocabPage, type Lemme, type MotVocab } from '../lib/vocabulaire';
   import type { Selection } from '../lib/selection';
+  import { selectionMot } from '../lib/toucher';
 
   type Rang =
     | { type: 'texte'; n: number; mots: Mot[] }
@@ -76,39 +77,9 @@
     })();
   });
 
-  const palette = $derived(modeTajwid && donnees && tajwid ? tajwid.variantes[(donnees as PageV4).pv] : null);
-
-  // Clic sur un mot : on cherche la partie colorée touchée (boîte englobante de chaque couche de couleur de la police).
-  // C'est une approximation : si aucune partie n'est trouvée, on liste toutes les couleurs du mot.
+  // Clic sur un mot : voir lib/toucher.ts (partagé avec la vue « arabe + français »)
   function toucher(e: MouseEvent | KeyboardEvent, m: Mot) {
-    const el = e.currentTarget as HTMLElement;
-    let touchee: number | null = null, couleurs: number[] = [];
-    if (modeTajwid && donnees && tajwid) {
-      const d = donnees as PageV4;
-      const g = d.g[[...m.c].map((c) => c.codePointAt(0)!.toString(16)).join('-')];
-      if (g) {
-        couleurs = [...new Set(g.l.map((c) => c[0]))].sort((a, b) => a - b);
-        if (e instanceof MouseEvent && e.detail > 0) {
-          const r = el.getBoundingClientRect();
-          const fs = parseFloat(getComputedStyle(el).fontSize), k = fs / tajwid.unitesParEm;
-          const x = (e.clientX - r.left) / k;
-          // ligne de base : la ligne fait 1 em de haut, le contenu (ascent + descent) y est centré
-          const base = (fs - (d.asc - d.desc) * k) / 2 + d.asc * k;
-          const y = (base - (e.clientY - r.top)) / k;
-          const marge = 40;
-          let meilleure: { n: number; aire: number } | null = null;
-          for (const [n, x0, y0, x1, y1] of g.l) {
-            if (x < x0 - marge || x > x1 + marge || y < y0 - marge || y > y1 + marge) continue;
-            const aire = (x1 - x0) * (y1 - y0);
-            if (!meilleure || aire < meilleure.aire) meilleure = { n, aire };
-          }
-          touchee = meilleure?.n ?? null;
-        }
-      }
-    }
-    onselection({ type: 'mot', mot: m, touchee, couleurs, variante: palette ? (donnees as PageV4).pv : null,
-      balises: modeTajwid ? lireBalises(balisesPage?.m[`${m.v}:${m.i}`]) : [],
-      liees: modeTajwid ? (balisesPage?.l[`${m.v}:${m.i}`] ?? []) : [] });
+    onselection(selectionMot(e, m, { modeTajwid, donnees, tajwid, balisesPage }));
   }
 </script>
 
