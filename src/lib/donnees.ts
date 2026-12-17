@@ -14,6 +14,12 @@ function empreintes() {
   return integrite;
 }
 
+/** Liste des fichiers de données (d'après integrite.json) : ceux dont le chemin commence par l'un des préfixes, et les petits fichiers communs à la racine. */
+export async function listerFichiers(prefixes: string[]): Promise<string[]> {
+  const e = await empreintes();
+  return e ? Object.keys(e).filter((c) => (!c.includes('/') && c !== 'integrite.json') || prefixes.some((p) => c.startsWith(p))) : [];
+}
+
 /** Télécharge un fichier et le renvoie seulement si son empreinte est celle attendue. */
 export async function chargerVerifie(chemin: string): Promise<ArrayBuffer | null> {
   try {
