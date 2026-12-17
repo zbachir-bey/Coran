@@ -81,8 +81,10 @@
     return [...vus.values()];
   });
   // Les deux sources (balise de Quran Foundation, couleur de la police) doivent s'accorder : sinon la règle n'est pas affichée.
-  const groupes = $derived(tousGroupes.filter((g) => g.familles.some((f) => famillesMot.has(f))));
-  const divergences = $derived(tousGroupes.length - groupes.length);
+  const accord = (g: Groupe) => g.familles.some((f) => famillesMot.has(f)) || (selection.type === 'mot' && selection.liees.includes(g.cls));
+  const groupes = $derived(tousGroupes.filter(accord));
+  const divergents = $derived(tousGroupes.filter((g) => !accord(g)));
+  const divergences = $derived(divergents.length);
   const familleTouchee = $derived(fiches.touchee?.famille ?? null);
   const groupesTouches = $derived(familleTouchee ? groupes.filter((g) => g.familles.includes(familleTouchee)) : []);
   const groupesAutres = $derived(groupes.filter((g) => !groupesTouches.includes(g)));
@@ -174,10 +176,12 @@
       {:else if fiches.touchee || fiches.autres.length || tousGroupes.length}
         {#if fiches.touchee}
           {#if groupesTouches.length}{#each groupesTouches as g (g.cls)}{@render groupe(g, true)}{/each}
+          {:else if divergents.some((g) => fiches.touchee && g.familles.includes(fiches.touchee.famille ?? ''))}
+            <p><strong>{NOMS[fiches.touchee.famille ?? ''] ?? 'Couleur'}</strong> : règle <span class="indispo">{NON_DISPO}</span> <small>(la balise de Quran Foundation et la couleur de la police ne s'accordent pas)</small></p>
           {:else}{@render parCouleur(fiches.touchee.famille)}{/if}
         {/if}
         {#if divergences}
-          <p class="doute"><small>Règle non disponible pour {divergences > 1 ? `${divergences} parties` : 'une partie'} de ce mot : la balise de Quran Foundation et la couleur de la police ne s'accordent pas, l'application n'affiche donc rien.</small></p>
+          <p class="doute"><small>Règle non disponible pour {divergences > 1 ? `${divergences} parties` : 'une partie'} de ce mot : la balise de Quran Foundation et la couleur de la police ne s'accordent pas.</small></p>
         {/if}
         {#if groupesAutres.length}
           <details open={!fiches.touchee}>

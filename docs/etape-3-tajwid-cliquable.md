@@ -34,7 +34,16 @@ Mesure faite par `npm run donnees` : pour chaque classe, part des mots dont la c
 | ikhafa_shafawi | 986 | 52,9 % |
 | slnt | 4 141 | sans objet (aucune règle Mawaqit liée) |
 
-**Décision de Patrick (17/12)** : quand les deux sources divergent (balise de Quran Foundation d'un côté, couleur de la police de l'autre), **la règle n'est pas affichée**. Si aucune couleur de la police du mot ne correspond à la couleur attendue pour la balise, l'application écrit « Règle non disponible… » pour cette partie. Elle montre seulement la couleur touchée et, comme avant, les règles possibles pour cette couleur (sans choisir). Le journal complet des divergences est dans `docs/journal-divergences-tajwid.tsv` (5 541 lignes : mot, classe, couleurs attendues, couleurs de la police), régénéré à chaque `npm run donnees`. Répartition : ikhafa 2 788, idgham_wo_ghunnah 917, idgham_shafawi 652, ikhafa_shafawi 464, iqlab 396, madda_normal 174, idgham_ghunnah 115, ham_wasl 28, autres 7.
+**Décision de Patrick (17/12)** : quand les deux sources divergent (balise de Quran Foundation d'un côté, couleur de la police de l'autre), **la règle n'est pas affichée** : l'application garde la couleur touchée et écrit « règle non disponible », sans liste de règles possibles.
+
+**Règle de conversion « lettre voisine »** (demandée par Patrick après examen de 20 exemples d'ikhfa') : pour l'ikhfa', l'idgham, l'iqlab, Quran Foundation balise les **deux** lettres de la règle (le nûn ou tanwîn en fin de mot **et** la lettre qui suit au début du mot suivant, ou l'inverse pour l'idgham shafawi et l'idgham avec ghunna). La police n'en colore qu'une. Les 20 exemples tirés au hasard étaient tous de ce type : balise en **début** de mot (ex. le qāf de « قَبْلِكَ », 2:4:9) et même balise en **fin** du mot précédent (le nûn de « مِن », 2:4:8, coloré par la police). Ce n'est donc pas une confusion entre `ikhafa` et `ikhafa_shafawi`, mais une balise sur la lettre non colorée. Règle appliquée par `scripts/preparer-classes.mjs` : une balise sans accord avec la police est **confirmée** si le mot voisin (précédent pour une balise en début de mot, suivant pour une balise en fin de mot) porte la même classe sur la lettre de l'autre extrémité **et** concorde lui-même avec sa couleur. Les balises confirmées sont enregistrées (`l` dans `tajwid-mots/{page}.json`) et la règle est affichée.
+
+| | Avant | Après |
+|---|---|---|
+| Divergences | 5 541 | **235** |
+| Converties par la règle | 0 | 5 306 (ikhafa 2 786, idgham_wo_ghunnah 913, idgham_shafawi 652, ikhafa_shafawi 443, iqlab 396, idgham_ghunnah 115) |
+
+**Divergences réelles restantes (235)** : `docs/journal-divergences-tajwid.tsv` (mot, classe, couleurs attendues, couleurs de la police), régénéré à chaque `npm run donnees`. 174 sont des `madda_normal` : Quran Foundation dit « madd naturel », la police colore en orange (madd permis) ; les trois cas examinés (2:25:12, 2:44:8, 2:45:3) sont des mots suivis d'un signe d'arrêt : la police traite le madd comme celui de l'arrêt. 28 `ham_wasl`, 21 `ikhafa_shafawi` (ex. 34:41:7, « بَلْ »), le reste isolé. Ces cas ne sont pas résolus : règle non disponible. À examiner si Patrick le souhaite.
 
 Lecture : pour l'ikhfa', l'idgham, l'iqlab, la balise de Quran Foundation est parfois sur la lettre **qui suit** (ex. le qāf après le nūn) alors que la police ne la colore pas. Ces cas sont donc masqués (voir la décision ci-dessus). Aucune règle n'est devinée.
 

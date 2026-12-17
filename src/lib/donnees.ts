@@ -141,14 +141,18 @@ export type ClassesRegles = {
   arret: string[];
 };
 export const chargerClassesRegles = () => chargerJson<ClassesRegles>('classes-regles.json');
-const tajwidMots = new Map<number, Promise<Record<string, string> | null>>();
+/** m : texte balisé de chaque mot balisé ; l : classes dont la balise est confirmée par la lettre voisine (règle de conversion). */
+export type TajwidMots = { m: Record<string, string>; l: Record<string, string[]> };
+const tajwidMots = new Map<number, Promise<TajwidMots | null>>();
 export function chargerTajwidMots(n: number) {
   let p = tajwidMots.get(n);
-  if (!p) { p = chargerJson<Record<string, string>>(`tajwid-mots/${n}.json`); tajwidMots.set(n, p); }
+  if (!p) { p = chargerJson<TajwidMots>(`tajwid-mots/${n}.json`); tajwidMots.set(n, p); }
   return p;
 }
 export type Balise = { cls: string; texte: string };
 /** Découpe un mot balisé (« hu<rule class=ghunnah>mm</rule>a ») en ses parties balisées. */
 export function lireBalises(t: string | undefined): Balise[] {
+  // une balise interne « custom-… » (ex. alif maqsura) est retirée : seule la balise de règle compte
+  t = t?.replace(/<rule class=custom-[a-z-]+>([^<]*)<\/rule>/g, '$1');
   return t ? [...t.matchAll(/<rule class=([a-z_]+)>([^<]*)<\/rule>/g)].map((m) => ({ cls: m[1], texte: m[2] })) : [];
 }
