@@ -45,7 +45,7 @@ Mesure faite par `npm run donnees` : pour chaque classe, part des mots dont la c
 
 **Divergences réelles restantes (235)** : `docs/journal-divergences-tajwid.tsv` (mot, classe, couleurs attendues, couleurs de la police), régénéré à chaque `npm run donnees`. 174 sont des `madda_normal` : Quran Foundation dit « madd naturel », la police colore en orange (madd permis) ; les trois cas examinés (2:25:12, 2:44:8, 2:45:3) sont des mots suivis d'un signe d'arrêt : la police traite le madd comme celui de l'arrêt. 28 `ham_wasl`, 21 `ikhafa_shafawi` (ex. 34:41:7, « بَلْ »), le reste isolé. Ces cas ne sont pas résolus : règle non disponible. À examiner si Patrick le souhaite.
 
-Lecture : pour l'ikhfa', l'idgham, l'iqlab, la balise de Quran Foundation est parfois sur la lettre **qui suit** (ex. le qāf après le nūn) alors que la police ne la colore pas. Ces cas sont donc masqués (voir la décision ci-dessus). Aucune règle n'est devinée.
+Lecture : ces pourcentages sont ceux d'avant la règle de conversion ci-dessus (la balise est souvent sur la lettre voisine que la police ne colore pas). Aucune règle n'est devinée.
 
 ## Doutes signalés (à trancher par Patrick)
 
