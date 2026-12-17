@@ -34,7 +34,9 @@ Mesure faite par `npm run donnees` : pour chaque classe, part des mots dont la c
 | ikhafa_shafawi | 986 | 52,9 % |
 | slnt | 4 141 | sans objet (aucune règle Mawaqit liée) |
 
-Lecture : pour l'ikhfa', l'idgham, l'iqlab, la balise de Quran Foundation est parfois sur la lettre **qui suit** (ex. le qāf après le nūn) alors que la police ne la colore pas. Le toucher sur une lettre colorée trouve alors la bonne règle seulement si la couleur correspond ; sinon la règle est listée sous « Autres règles de ce mot ». Aucune règle n'est devinée.
+**Décision de Patrick (17/12)** : quand les deux sources divergent (balise de Quran Foundation d'un côté, couleur de la police de l'autre), **la règle n'est pas affichée**. Si aucune couleur de la police du mot ne correspond à la couleur attendue pour la balise, l'application écrit « Règle non disponible… » pour cette partie. Elle montre seulement la couleur touchée et, comme avant, les règles possibles pour cette couleur (sans choisir). Le journal complet des divergences est dans `docs/journal-divergences-tajwid.tsv` (5 541 lignes : mot, classe, couleurs attendues, couleurs de la police), régénéré à chaque `npm run donnees`. Répartition : ikhafa 2 788, idgham_wo_ghunnah 917, idgham_shafawi 652, ikhafa_shafawi 464, iqlab 396, madda_normal 174, idgham_ghunnah 115, ham_wasl 28, autres 7.
+
+Lecture : pour l'ikhfa', l'idgham, l'iqlab, la balise de Quran Foundation est parfois sur la lettre **qui suit** (ex. le qāf après le nūn) alors que la police ne la colore pas. Ces cas sont donc masqués (voir la décision ci-dessus). Aucune règle n'est devinée.
 
 ## Doutes signalés (à trancher par Patrick)
 

@@ -3,7 +3,7 @@
 // et classes-regles.json = table de correspondance classe -> règles (sources/locales/classes-qf-regles.json).
 // Contrôles : chaque classe rencontrée est dans la table, chaque règle citée existe, chaque mot du mushaf V4 existe,
 // et pour chaque classe on mesure la part des mots dont la couleur de la police est celle attendue (rapport affiché).
-import { readFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { FAMILLES } from './preparer-regles.mjs';
 
@@ -15,6 +15,7 @@ export async function preparerClasses({ racine, brut, sortie, ecrireJson, echec 
   for (const [c, m] of Object.entries(table.parLettre)) for (const id of Object.values(m)) if (!parId.has(id)) echec(`classe ${c} : règle inconnue « ${id} »`);
   for (const ids of [...Object.values(table.sansClasse), table.arret]) for (const id of ids) if (!parId.has(id)) echec(`règle inconnue « ${id} »`);
 
+  const journal = ['mot\tclasse\tcouleurs attendues\tcouleurs de la police (numéros)'];
   const stats = new Map(); // classe -> { n, accord }
   const vus = new Set();
   let balises = 0, motsBalises = 0;
@@ -45,12 +46,14 @@ export async function preparerClasses({ racine, brut, sortie, ecrireJson, echec 
         s.n++;
         if (!attendues.size) s.sans++;
         else if ([...couleurs.get(cle)].some((x) => attendues.has(x))) s.accord++;
+        else journal.push(`${cle}\t${c}\t${[...attendues].join(' ')}\t${[...couleurs.get(cle)].join(' ') || '(aucune)'}`);
         stats.set(c, s);
       }
     }
     await ecrireJson(`tajwid-mots/${p}.json`, sortiePage);
   }
   await ecrireJson('classes-regles.json', table);
+  await writeFile(join(racine, 'docs', 'journal-divergences-tajwid.tsv'), journal.join('\n') + '\n');
   console.log(`Balises de tajwid : ${motsBalises} mots balisés, ${balises} balises, ${vus.size} classes.`);
   for (const [c, s] of [...stats].sort((a, b) => b[1].n - a[1].n)) {
     console.log(`  ${c.padEnd(26)} ${String(s.n).padStart(6)} mots · couleur de la police = celle des règles liées : ${s.sans === s.n ? 'sans objet (règles non listées)' : (100 * s.accord / (s.n - s.sans)).toFixed(1) + ' %'}`);

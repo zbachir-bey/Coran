@@ -63,7 +63,12 @@
     const ids = exacte ? [exacte[1]] : (classesRegles.classes[b.cls] ?? []);
     return ids.map((id) => regleParId.get(id)).filter((r): r is RegleTajwid => !!r && !!r.desc);
   }
-  const groupes = $derived.by((): Groupe[] => {
+  // Familles de couleur réellement présentes dans la police pour ce mot.
+  const famillesMot = $derived.by(() => {
+    if (selection.type !== 'mot' || !reglesTajwid) return new Set<string>();
+    return new Set(selection.couleurs.map((n) => Object.entries(reglesTajwid!.familles).find(([, idx]) => idx.includes(n))?.[0]).filter((f): f is string => !!f));
+  });
+  const tousGroupes = $derived.by((): Groupe[] => {
     if (selection.type !== 'mot' || !classesRegles || !reglesTajwid) return [];
     const vus = new Map<string, Groupe>();
     for (const b of selection.balises) {
@@ -75,6 +80,9 @@
     }
     return [...vus.values()];
   });
+  // Les deux sources (balise de Quran Foundation, couleur de la police) doivent s'accorder : sinon la règle n'est pas affichée.
+  const groupes = $derived(tousGroupes.filter((g) => g.familles.some((f) => famillesMot.has(f))));
+  const divergences = $derived(tousGroupes.length - groupes.length);
   const familleTouchee = $derived(fiches.touchee?.famille ?? null);
   const groupesTouches = $derived(familleTouchee ? groupes.filter((g) => g.familles.includes(familleTouchee)) : []);
   const groupesAutres = $derived(groupes.filter((g) => !groupesTouches.includes(g)));
@@ -163,10 +171,13 @@
 
     {#if etat.mode === 'tajwid'}
       {#if !variante}<p class="indispo">Couleurs : {NON_DISPO}.</p>
-      {:else if fiches.touchee || fiches.autres.length || groupes.length}
+      {:else if fiches.touchee || fiches.autres.length || tousGroupes.length}
         {#if fiches.touchee}
           {#if groupesTouches.length}{#each groupesTouches as g (g.cls)}{@render groupe(g, true)}{/each}
           {:else}{@render parCouleur(fiches.touchee.famille)}{/if}
+        {/if}
+        {#if divergences}
+          <p class="doute"><small>Règle non disponible pour {divergences > 1 ? `${divergences} parties` : 'une partie'} de ce mot : la balise de Quran Foundation et la couleur de la police ne s'accordent pas, l'application n'affiche donc rien.</small></p>
         {/if}
         {#if groupesAutres.length}
           <details open={!fiches.touchee}>
