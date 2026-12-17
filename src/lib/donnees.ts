@@ -123,8 +123,8 @@ export type ReglesTajwid = {
 };
 export const chargerReglesTajwid = () => chargerJson<ReglesTajwid>('regles-tajwid.json');
 
-/** Texte français du livre Tawbah, par sourate (mode défilement). Lecture automatique du PDF : tout passage douteux a `sur: false`. */
-export type TawbahVerset = { sur: boolean; pages: number[]; texte?: string; raisons?: string[]; nonLies?: string[] };
+/** Texte français du livre Tawbah, par sourate (mode défilement). Lecture automatique des images des pages : un mot douteux est écrit ⟦d|mot⟧ dans le texte, le passage a alors `sur: false`. */
+export type TawbahVerset = { sur: boolean; pages: number[]; texte?: string; raisons?: string[]; delimitation?: string[]; nonLies?: string[] };
 export type TawbahNote = { sur: boolean; page: number; texte?: string; raisons?: string[] };
 export type TawbahSourate = { sourate: number; versets: Record<string, TawbahVerset>; notes: Record<string, TawbahNote> };
 export const chargerTawbahTexte = (sourate: number) => chargerJson<TawbahSourate>(`tawbah-texte/${sourate}.json`);

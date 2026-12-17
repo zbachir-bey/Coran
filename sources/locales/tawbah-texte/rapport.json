@@ -1,336 +1,88 @@
 {
  "pages": 604,
- "pagesSures": 374,
- "pagesDouteuses": 230,
+ "pagesSures": 531,
+ "pagesDouteuses": 73,
  "raisons": {
-  "numéros de verset trouvés jusqu'à N sur N attendus": 164,
-  "numéro de verset non lu": 116,
-  "numéros de verset trouvés jusqu'à aucun sur N attendus": 4
+  "numéro de verset non lu": 91,
+  "numéros de verset trouvés jusqu'à N sur N attendus": 19
  },
  "versets": {
   "total": 6236,
-  "surs": 3986
+  "surs": 3921,
+  "delimitationDouteuse": 255,
+  "motsDouteux": 3195
  },
  "notes": {
-  "total": 3579,
-  "sures": 1849
+  "total": 3924,
+  "sures": 1644,
+  "motsDouteux": 4323
  },
- "symboles": 686,
- "numerosCorriges": 702,
- "pagesBornesParComptage": 62,
- "pagesLiensIncomplets": 356,
+ "renvois": {
+  "lus": 2954,
+  "deduits": 6,
+  "illisibles": 99,
+  "ecartes": 154
+ },
+ "symboles": 924,
+ "numerosCorriges": 209,
+ "scissions": 1853,
+ "pagesLiensIncomplets": 460,
  "detail": [
   {
-   "page": 1,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 7 attendus"
-   ]
-  },
-  {
-   "page": 5,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 26 sur 29 attendus"
-   ]
-  },
-  {
-   "page": 11,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 73 sur 76 attendus"
-   ]
-  },
-  {
-   "page": 16,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 104 sur 105 attendus"
-   ]
-  },
-  {
-   "page": 20,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 21,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 140 sur 141 attendus"
-   ]
-  },
-  {
-   "page": 23,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 152 sur 153 attendus"
-   ]
-  },
-  {
-   "page": 29,
+   "page": 2,
    "raisons": [
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 32,
+   "page": 60,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 206 sur 210 attendus"
-   ]
-  },
-  {
-   "page": 34,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 218 sur 219 attendus"
-   ]
-  },
-  {
-   "page": 36,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 225 sur 230 attendus"
-   ]
-  },
-  {
-   "page": 41,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 251 sur 252 attendus"
-   ]
-  },
-  {
-   "page": 50,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 7 sur 9 attendus"
-   ]
-  },
-  {
-   "page": 53,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 26 sur 29 attendus"
-   ]
-  },
-  {
-   "page": 54,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 36 sur 37 attendus"
-   ]
-  },
-  {
-   "page": 63,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 107 sur 108 attendus"
-   ]
-  },
-  {
-   "page": 64,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 113 sur 115 attendus"
-   ]
-  },
-  {
-   "page": 73,
-   "raisons": [
-    "numéro de verset non lu"
+    "numéros de verset trouvés jusqu'à 82 sur 83 attendus"
    ]
   },
   {
    "page": 78,
    "raisons": [
+    "numéro de verset non lu"
+   ]
+  },
+  {
+   "page": 121,
+   "raisons": [
+    "numéro de verset non lu"
+   ]
+  },
+  {
+   "page": 140,
+   "raisons": [
+    "numéro de verset non lu",
     "numéro de verset non lu",
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 96,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 112 sur 113 attendus"
-   ]
-  },
-  {
-   "page": 97,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 119 sur 121 attendus"
-   ]
-  },
-  {
-   "page": 98,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 125 sur 127 attendus"
-   ]
-  },
-  {
-   "page": 99,
+   "page": 173,
    "raisons": [
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 108,
+   "page": 214,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 9 attendus"
-   ]
-  },
-  {
-   "page": 111,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 116,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 49 sur 50 attendus"
-   ]
-  },
-  {
-   "page": 125,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 107 sur 108 attendus"
-   ]
-  },
-  {
-   "page": 126,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 111 sur 113 attendus"
-   ]
-  },
-  {
-   "page": 127,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 128,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 8 attendus"
-   ]
-  },
-  {
-   "page": 130,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 26 sur 27 attendus"
-   ]
-  },
-  {
-   "page": 133,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 136,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 71 sur 73 attendus"
-   ]
-  },
-  {
-   "page": 137,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 79 sur 81 attendus"
-   ]
-  },
-  {
-   "page": 141,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 106 sur 110 attendus"
-   ]
-  },
-  {
-   "page": 142,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 115 sur 118 attendus"
-   ]
-  },
-  {
-   "page": 152,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 162,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 164,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 108 sur 120 attendus"
-   ]
-  },
-  {
-   "page": 169,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 154 sur 155 attendus"
-   ]
-  },
-  {
-   "page": 177,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 4 sur 8 attendus"
-   ]
-  },
-  {
-   "page": 179,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 21 sur 25 attendus"
-   ]
-  },
-  {
-   "page": 180,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 26 sur 33 attendus"
-   ]
-  },
-  {
-   "page": 187,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 6 attendus"
-   ]
-  },
-  {
-   "page": 188,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 199,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 78 sur 79 attendus"
-   ]
-  },
-  {
-   "page": 203,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 105 sur 106 attendus"
-   ]
-  },
-  {
-   "page": 209,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 210,
-   "raisons": [
-    "numéro de verset non lu",
     "numéro de verset non lu"
    ]
   },
   {
    "page": 221,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 107 sur 5 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 222,
    "raisons": [
-    "numéros de verset trouvés jusqu'à aucun sur 12 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
@@ -340,76 +92,9 @@
    ]
   },
   {
-   "page": 234,
+   "page": 230,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 112 sur 117 attendus"
-   ]
-  },
-  {
-   "page": 236,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 14 attendus"
-   ]
-  },
-  {
-   "page": 237,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 21 sur 22 attendus"
-   ]
-  },
-  {
-   "page": 238,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 26 sur 30 attendus"
-   ]
-  },
-  {
-   "page": 241,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 245,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 85 sur 86 attendus"
-   ]
-  },
-  {
-   "page": 248,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 109 sur 111 attendus"
-   ]
-  },
-  {
-   "page": 250,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à aucun sur 13 attendus"
-   ]
-  },
-  {
-   "page": 256,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 258,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 21 sur 24 attendus"
-   ]
-  },
-  {
-   "page": 262,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 15 attendus"
-   ]
-  },
-  {
-   "page": 265,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 69 sur 70 attendus"
+    "numéros de verset trouvés jusqu'à 80 sur 81 attendus"
    ]
   },
   {
@@ -420,458 +105,97 @@
    ]
   },
   {
-   "page": 267,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 6 attendus"
-   ]
-  },
-  {
-   "page": 274,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 276,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 85 sur 87 attendus"
-   ]
-  },
-  {
-   "page": 281,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 126 sur 128 attendus"
-   ]
-  },
-  {
-   "page": 283,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 15 sur 17 attendus"
-   ]
-  },
-  {
-   "page": 284,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 285,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 286,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 48 sur 49 attendus"
-   ]
-  },
-  {
-   "page": 293,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 108 sur 4 attendus"
-   ]
-  },
-  {
    "page": 294,
    "raisons": [
-    "numéro de verset non lu",
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 295,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 19 sur 20 attendus"
-   ]
-  },
-  {
-   "page": 296,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 26 sur 27 attendus"
-   ]
-  },
-  {
-   "page": 298,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 44 sur 45 attendus"
-   ]
-  },
-  {
-   "page": 301,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 72 sur 74 attendus"
-   ]
-  },
-  {
-   "page": 304,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 109 sur 110 attendus"
-   ]
-  },
-  {
-   "page": 305,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 11 attendus"
-   ]
-  },
-  {
-   "page": 306,
+   "page": 300,
    "raisons": [
     "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 307,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 28 sur 38 attendus"
-   ]
-  },
-  {
-   "page": 310,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 75 sur 76 attendus"
    ]
   },
   {
    "page": 312,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 2 sur 12 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu"
    ]
   },
   {
-   "page": 315,
+   "page": 313,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 63 sur 64 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 316,
    "raisons": [
+    "numéro de verset non lu",
+    "numéro de verset non lu",
+    "numéro de verset non lu",
     "numéros de verset trouvés jusqu'à 74 sur 76 attendus"
-   ]
-  },
-  {
-   "page": 317,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 319,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 111 sur 113 attendus"
-   ]
-  },
-  {
-   "page": 320,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 124 sur 125 attendus"
-   ]
-  },
-  {
-   "page": 322,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 1 sur 10 attendus"
    ]
   },
   {
    "page": 326,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 56 sur 57 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
-   "page": 327,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 68 sur 72 attendus"
-   ]
-  },
-  {
-   "page": 329,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 88 sur 90 attendus"
-   ]
-  },
-  {
-   "page": 331,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 107 sur 112 attendus"
-   ]
-  },
-  {
-   "page": 333,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 15 attendus"
-   ]
-  },
-  {
-   "page": 334,
+   "page": 359,
    "raisons": [
     "numéro de verset non lu",
     "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 335,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 340,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 71 sur 72 attendus"
-   ]
-  },
-  {
-   "page": 342,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 17 attendus"
-   ]
-  },
-  {
-   "page": 345,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 346,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 73 sur 74 attendus"
-   ]
-  },
-  {
-   "page": 347,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 86 sur 89 attendus"
-   ]
-  },
-  {
-   "page": 348,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 349,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 115 sur 118 attendus"
-   ]
-  },
-  {
-   "page": 350,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 10 attendus"
-   ]
-  },
-  {
-   "page": 351,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 356,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 360,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 11 attendus"
-   ]
-  },
-  {
-   "page": 366,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 76 sur 77 attendus"
-   ]
-  },
-  {
-   "page": 367,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 19 attendus"
-   ]
-  },
-  {
-   "page": 369,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 370,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 80 sur 83 attendus"
-   ]
-  },
-  {
-   "page": 371,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 109 sur 111 attendus"
-   ]
-  },
-  {
-   "page": 372,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 116 sur 136 attendus"
    ]
   },
   {
    "page": 374,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 176 sur 183 attendus"
-   ]
-  },
-  {
-   "page": 375,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 201 sur 206 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 377,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 2 sur 13 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
-   "page": 385,
+   "page": 380,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 1 sur 5 attendus"
+    "numéros de verset trouvés jusqu'à 43 sur 44 attendus"
    ]
   },
   {
-   "page": 395,
+   "page": 383,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 83 sur 84 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 396,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 87 sur 6 attendus"
+    "numéro de verset non lu",
+    "numéros de verset trouvés jusqu'à 5 sur 6 attendus"
    ]
   },
   {
-   "page": 398,
+   "page": 404,
    "raisons": [
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 399,
+   "page": 429,
    "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 402,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 51 sur 52 attendus"
-   ]
-  },
-  {
-   "page": 405,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à aucun sur 15 attendus"
-   ]
-  },
-  {
-   "page": 406,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 411,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 1 sur 11 attendus"
-   ]
-  },
-  {
-   "page": 412,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 17 sur 19 attendus"
-   ]
-  },
-  {
-   "page": 419,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 421,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 25 sur 30 attendus"
-   ]
-  },
-  {
-   "page": 427,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 72 sur 73 attendus"
-   ]
-  },
-  {
-   "page": 428,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 7 attendus"
-   ]
-  },
-  {
-   "page": 430,
-   "raisons": [
-    "numéro de verset non lu",
     "numéro de verset non lu"
    ]
   },
   {
    "page": 434,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 2 sur 3 attendus"
-   ]
-  },
-  {
-   "page": 438,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 37 sur 38 attendus"
-   ]
-  },
-  {
-   "page": 440,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 441,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 19 sur 27 attendus"
-   ]
-  },
-  {
-   "page": 443,
    "raisons": [
     "numéro de verset non lu"
    ]
@@ -879,146 +203,37 @@
   {
    "page": 444,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 67 sur 70 attendus"
-   ]
-  },
-  {
-   "page": 446,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 24 attendus"
-   ]
-  },
-  {
-   "page": 447,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 31 sur 51 attendus"
-   ]
-  },
-  {
-   "page": 448,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 75 sur 76 attendus"
-   ]
-  },
-  {
-   "page": 449,
-   "raisons": [
     "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 450,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 116 sur 126 attendus"
    ]
   },
   {
    "page": 452,
    "raisons": [
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 178 sur 182 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 453,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 16 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
-   "page": 454,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 25 sur 26 attendus"
-   ]
-  },
-  {
-   "page": 455,
+   "page": 467,
    "raisons": [
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 457,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 80 sur 83 attendus"
-   ]
-  },
-  {
-   "page": 459,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 10 attendus"
-   ]
-  },
-  {
-   "page": 460,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 19 sur 21 attendus"
-   ]
-  },
-  {
-   "page": 461,
+   "page": 473,
    "raisons": [
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 462,
+   "page": 478,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 39 sur 40 attendus"
-   ]
-  },
-  {
-   "page": 466,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 72 sur 74 attendus"
-   ]
-  },
-  {
-   "page": 470,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 26 sur 33 attendus"
-   ]
-  },
-  {
-   "page": 477,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 11 attendus"
-   ]
-  },
-  {
-   "page": 483,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 10 attendus"
-   ]
-  },
-  {
-   "page": 485,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 19 sur 22 attendus"
-   ]
-  },
-  {
-   "page": 489,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 10 attendus"
-   ]
-  },
-  {
-   "page": 492,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 46 sur 47 attendus"
-   ]
-  },
-  {
-   "page": 493,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 494,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 71 sur 73 attendus"
+    "numéros de verset trouvés jusqu'à 19 sur 20 attendus"
    ]
   },
   {
@@ -1028,192 +243,60 @@
    ]
   },
   {
-   "page": 496,
+   "page": 498,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 4 sur 18 attendus"
-   ]
-  },
-  {
-   "page": 499,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 13 attendus"
-   ]
-  },
-  {
-   "page": 507,
-   "raisons": [
-    "numéro de verset non lu",
     "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 508,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 18 sur 19 attendus"
    ]
   },
   {
    "page": 511,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 7 sur 9 attendus"
-   ]
-  },
-  {
-   "page": 515,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 1 sur 4 attendus"
+    "numéros de verset trouvés jusqu'à 8 sur 9 attendus"
    ]
   },
   {
    "page": 518,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 15 attendus"
-   ]
-  },
-  {
-   "page": 519,
-   "raisons": [
-    "numéro de verset non lu",
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 520,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 6 attendus"
-   ]
-  },
-  {
-   "page": 521,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 24 sur 30 attendus"
-   ]
-  },
-  {
-   "page": 522,
+   "page": 530,
    "raisons": [
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 523,
+   "page": 533,
    "raisons": [
     "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 524,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 526,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 26 attendus"
-   ]
-  },
-  {
-   "page": 529,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 531,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 16 sur 18 attendus"
+    "numéros de verset trouvés jusqu'à 68 sur 69 attendus"
    ]
   },
   {
    "page": 534,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 16 attendus"
-   ]
-  },
-  {
-   "page": 536,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 68 sur 76 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 537,
    "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 538,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 11 attendus"
-   ]
-  },
-  {
-   "page": 542,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 6 attendus"
-   ]
-  },
-  {
-   "page": 543,
-   "raisons": [
     "numéro de verset non lu",
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 547,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 15 sur 16 attendus"
-   ]
-  },
-  {
-   "page": 548,
+   "page": 551,
    "raisons": [
     "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 552,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 555,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 11 attendus"
    ]
   },
   {
    "page": 556,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 9 attendus"
-   ]
-  },
-  {
-   "page": 557,
-   "raisons": [
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 559,
-   "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 561,
-   "raisons": [
-    "numéro de verset non lu"
+    "numéros de verset trouvés jusqu'à 8 sur 9 attendus"
    ]
   },
   {
@@ -1221,17 +304,18 @@
    "raisons": [
     "numéro de verset non lu",
     "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 15 sur 16 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 566,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 7 sur 8 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu"
    ]
   },
   {
-   "page": 569,
+   "page": 568,
    "raisons": [
     "numéro de verset non lu"
    ]
@@ -1239,124 +323,75 @@
   {
    "page": 570,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 1 sur 10 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu",
+    "numéro de verset non lu"
    ]
   },
   {
-   "page": 571,
+   "page": 573,
    "raisons": [
     "numéro de verset non lu"
    ]
   },
   {
-   "page": 572,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 13 attendus"
-   ]
-  },
-  {
-   "page": 574,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 1 sur 19 attendus"
-   ]
-  },
-  {
-   "page": 575,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 4 sur 18 attendus"
-   ]
-  },
-  {
-   "page": 576,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 21 sur 47 attendus"
-   ]
-  },
-  {
    "page": 577,
    "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 18 sur 19 attendus"
-   ]
-  },
-  {
-   "page": 578,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 39 sur 5 attendus"
-   ]
-  },
-  {
-   "page": 579,
-   "raisons": [
-    "numéro de verset non lu",
     "numéro de verset non lu"
    ]
   },
   {
    "page": 580,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 19 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 581,
    "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu",
-    "numéro de verset non lu",
-    "numéro de verset non lu",
     "numéro de verset non lu"
-   ]
-  },
-  {
-   "page": 582,
-   "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 30 attendus"
    ]
   },
   {
    "page": 583,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 16 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 584,
    "raisons": [
+    "numéro de verset non lu",
     "numéro de verset non lu"
    ]
   },
   {
    "page": 585,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 40 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 586,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 4 sur 29 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 587,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 4 sur 4 attendus"
+    "numéros de verset trouvés jusqu'à 2 sur 4 attendus"
    ]
   },
   {
    "page": 588,
    "raisons": [
-    "numéro de verset non lu",
-    "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 32 sur 33 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 589,
    "raisons": [
-    "numéro de verset non lu",
     "numéro de verset non lu",
     "numéro de verset non lu"
    ]
@@ -1364,30 +399,35 @@
   {
    "page": 590,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 22 attendus"
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 591,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 10 attendus"
+    "numéro de verset non lu",
+    "numéros de verset trouvés jusqu'à 1 sur 10 attendus"
    ]
   },
   {
    "page": 592,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 19 sur 22 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu",
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 593,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 22 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 594,
    "raisons": [
+    "numéro de verset non lu",
     "numéro de verset non lu",
     "numéro de verset non lu",
     "numéro de verset non lu"
@@ -1396,14 +436,17 @@
   {
    "page": 595,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 9 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu",
+    "numéros de verset trouvés jusqu'à 3 sur 9 attendus"
    ]
   },
   {
    "page": 596,
    "raisons": [
     "numéro de verset non lu",
-    "numéros de verset trouvés jusqu'à 2 sur 2 attendus"
+    "numéro de verset non lu",
+    "numéros de verset trouvés jusqu'à 1 sur 2 attendus"
    ]
   },
   {
@@ -1415,43 +458,49 @@
   {
    "page": 598,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 18 sur 5 attendus"
+    "numéros de verset trouvés jusqu'à 3 sur 5 attendus"
    ]
   },
   {
    "page": 599,
    "raisons": [
-    "numéros de verset trouvés jusqu'à aucun sur 5 attendus"
+    "numéros de verset trouvés jusqu'à 1 sur 5 attendus"
    ]
   },
   {
    "page": 600,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 7 sur 8 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu",
+    "numéro de verset non lu",
+    "numéros de verset trouvés jusqu'à 1 sur 8 attendus"
    ]
   },
   {
    "page": 601,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 5 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 602,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 4 sur 3 attendus"
+    "numéro de verset non lu",
+    "numéro de verset non lu"
    ]
   },
   {
    "page": 603,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 6 sur 5 attendus"
+    "numéros de verset trouvés jusqu'à 2 sur 5 attendus"
    ]
   },
   {
    "page": 604,
    "raisons": [
-    "numéros de verset trouvés jusqu'à 5 sur 6 attendus"
+    "numéro de verset non lu",
+    "numéros de verset trouvés jusqu'à 1 sur 6 attendus"
    ]
   }
  ]
