@@ -5,6 +5,7 @@
   import { route } from '../lib/route.svelte';
   import type { Selection } from '../lib/selection';
   import { selectionMot } from '../lib/toucher';
+  import { motsAppris } from '../lib/motsAppris.svelte';
 
   // Mode défilement du livre Tawbah : les versets défilent (texte français du livre), un clic sur le petit numéro
   // en exposant ouvre la note de bas de page dans une petite fenêtre. Le texte vient d'une lecture automatique du PDF :
@@ -52,6 +53,7 @@
         for (const m of dePage) (suite[m.v] ??= []).push(m);
         for (const k of Object.keys(suite)) suite[k] = [...suite[k]].sort((a, b) => a.i - b.i);
         paquets[p] = { d, b };
+        if (!tj) motsAppris.demander(p);
         motsParVerset = suite;
       }
       if (encore()) arabeFini = true;
@@ -138,7 +140,7 @@
       <small class="num">{cle} · p. {v.pages.join('–')}</small>
       {#if motsParVerset[cle]}
         <p class="arabe" dir="rtl" lang="ar">
-          {#each motsParVerset[cle] as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null}
+          {#each motsParVerset[cle] as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null} style:color={motsAppris.couleur(m)}
             data-verset={m.v} data-pos={m.i} title={m.u}
             onclick={(e) => toucher(e, m)} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>{' '}{/each}
         </p>

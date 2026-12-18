@@ -3,6 +3,7 @@
   import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, policePage, policePageV4, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
   import { selectionMot } from '../lib/toucher';
+  import { motsAppris } from '../lib/motsAppris.svelte';
 
   type Verset = { cle: string; mots: Mot[] };
   let { page, onselection }: { page: number; onselection: (s: Selection) => void } = $props();
@@ -13,6 +14,8 @@
   // En mode Tajwid : mêmes polices couleur (V4) et mêmes données que le mushaf ; sinon polices V2 sans couleur.
   const prefixe = $derived(modeTajwid ? 't' : 'p');
   let policesOk = $state(false);
+  // Mots appris en couleur (Lecture et Vocabulaire) ; en mode Tajwid, la couleur du tajwid garde la priorité.
+  $effect(() => { motsAppris.demander(page); });
   let traduction = $state<Record<string, string> | null | undefined>(undefined);
 
   let tafsir = $state<Record<string, string> | null | undefined>(undefined);
@@ -61,7 +64,7 @@
     <article>
       <small>{v.cle}</small>
       <p class="arabe" dir="rtl" lang="ar">
-        {#each v.mots as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null}
+        {#each v.mots as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null} style:color={motsAppris.couleur(m)}
           data-verset={m.v} data-pos={m.i} title={m.u}
           onclick={(e) => toucher(e, m)} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>{' '}{/each}
       </p>
