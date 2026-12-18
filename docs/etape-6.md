@@ -36,3 +36,14 @@ Essais faits avec des récitants professionnels (Alafasy, Husary) sur Al-Fatiha,
 - Mesures faites : récitations correctes (Alafasy, Husary, avec bruit) avec le mode prononciation : 0 faute signalée, dans Node et dans le navigateur avec un micro simulé.
 - Limites annoncées par les auteurs (à afficher) : voyelles fausses détectées ≈ 96 %, une fausse alerte pour ≈ 100 mots corrects ; lettres proches échangées ≈ 59 % ; qalqalah ≈ 61 % ; un madd naturel raccourci et une voyelle courte allongée ne sont pas jugés ; essais d'apprenants peu nombreux.
 - Non fait (6c) : page effacée avec mots qui apparaissent au fil de la récitation.
+
+## 6b bis : fin du blocage et réglages mesurés (18/12)
+
+**Blocage de la page au clic sur le micro.** Cause : Tilawa calculait dans la page elle-même (fil principal). Mesuré dans Chromium : chargement + test de vitesse jusqu'à 2 475 ms de blocage (9 229 ms avec le processeur ralenti 4 fois pour imiter un téléphone), et des blocages de 0,2 à 0,9 s pendant l'écoute. Correction : le moteur tourne dans un Worker (`src/lib/recitation.worker.ts`), la page capte seulement le micro (`src/lib/recitation-moteur.ts`). Après : 0 blocage mesuré (au plus 85 ms avec le processeur ralenti 4 fois). Le calcul n'est pas plus rapide, il ne gèle plus l'interface. Le test de vitesse n'est plus automatique : bouton sur la page d'essai seulement.
+
+**Voyelles : limite mesurée de Tilawa.** Banc d'essai : 4 récitants professionnels (Alafasy, Husary, Hudhaify, As-Sudais), 15 sourates courtes, 328 versets ; un mot par verset reçoit une voyelle courte différente dans la référence attendue (l'audio est exact).
+- Règles de prononciation par défaut : 39 % des voyelles changées vues ; 55 fausses alertes sur 328 versets corrects (lourd/léger 21, qalqalah 20, ghunna 10, shadda 2, lettre 1, voyelle 1).
+- Voyelles seules, réglage par défaut : 116/328 = 35 % vues, 1 fausse alerte. Réglages plus sensibles : 38 %, mais 12 à 36 fausses alertes. Ce n'est donc pas un problème de réglage ; les 96 % annoncés par les auteurs ne sont pas retrouvés par cette méthode.
+- Conséquence : on garde pour Tilawa les voyelles, la shadda et les lettres proches (sauf ث/س), et on retire lourd/léger, qalqalah, ghunna et madd. La détection fiable des voyelles est confiée à `tajweed-v2` (étape suivante).
+
+**tajweed-v2 (Python, hors application, pour mesure).** 126 versets (Alafasy, Husary, 13 sourates courtes) : une voyelle changée par verset dans le script phonétique attendu : 126/126 vues, 0 voyelle différente sur récitation correcte, idem avec bruit et bande téléphone. Mesure sur récitants professionnels, pas sur des apprenants.

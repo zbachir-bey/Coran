@@ -1,19 +1,16 @@
 <script module lang="ts">
   // Gardés d'une ouverture à l'autre : le modèle n'est chargé qu'une fois par visite.
-  import type { Tilawa } from '@tilawa/core/web';
-  let tilawaPartage: Tilawa | null = null;
-  let webPartage: typeof import('@tilawa/core/web') | null = null;
+  import { Moteur } from '../lib/recitation-moteur';
+  let moteurPartage: Moteur | null = null;
   let indicePartage: { c: string[]; p: number[]; t: string[][] } | null = null;
-  let vitessePartagee: { facteur: number; verdict: string } | null = null;
   let infosPartagees: string[] = [];
 </script>
 
 <script lang="ts">
   // Récitation au micro (étape 6). Deux usages : la feuille du bas ouverte par le bouton micro (panneau = true)
   // et la page d'essai #/recitation-test (panneau = false, avec le détail technique).
-  // Tout se calcule sur l'appareil. L'audio n'est ni enregistré ni envoyé. Le texte affiché vient du mushaf importé, jamais du module.
-  import type { Microphone, PreparedMicrophone } from '@tilawa/core/web';
-  import type { EngineEvent, TilawaSession } from '@tilawa/core';
+  // Le calcul tourne dans un Worker (la page ne se fige pas) et sur l'appareil. L'audio n'est ni enregistré ni envoyé.
+  // Le texte affiché vient du mushaf importé, jamais du module.
   import { chargerJson } from '../lib/donnees';
   import { SuiviOrdre, motMushaf } from '../lib/ordre.js';
   import { route } from '../lib/route.svelte';
@@ -22,18 +19,17 @@
   let { panneau = false, fermer = () => {} }: { panneau?: boolean; fermer?: () => void } = $props();
 
   type Indice = { c: string[]; p: number[]; t: string[][] };
+  type Ev = { type: string; state?: string; errorClass?: string; observed?: { word: { surah: number; ayah: number; word: number } }[]; hypotheses?: { word: { surah: number; ayah: number; word: number } }[]; location?: { surah: number; ayah: number; word: number } };
 
-  const base = new URL('./recitation/v3/', document.baseURI).href;
   let version = $state<'auto' | 'lite' | 'full'>('auto');
-  let etatChargement = $state<'attente' | 'charge' | 'pret' | 'erreur'>(tilawaPartage ? 'pret' : 'attente');
+  let etatChargement = $state<'attente' | 'charge' | 'pret' | 'erreur'>(moteurPartage ? 'pret' : 'attente');
   let reglesVues = $state<boolean | null>(panneau ? null : true);
   let progression = $state('');
   let infos = $state<string[]>(infosPartagees);
-  let vitesse = $state<{ facteur: number; verdict: string } | null>(vitessePartagee);
+  let vitesse = $state<{ facteur: number; verdict: string } | null>(null);
   let erreur = $state('');
   let indice: Indice | null = indicePartage;
-  let web = webPartage;
-  let tilawa = tilawaPartage;
+  let moteur = moteurPartage;
 
   let mode = $state<'libre' | 'memo'>('libre');
   let sourate = $state(1), de = $state(1), a = $state(7);
@@ -42,10 +38,9 @@
   let position = $state<{ etat: string; cle: string; mot: number } | null>(null);
   let candidats = $state<{ cle: string; mot: number }[]>([]);
   let journal = $state<{ type: string; texte: string }[]>([]);
-  let session: TilawaSession | null = null;
-  let micro: Microphone | null = null;
   let suivi: SuiviOrdre | null = null;
   let dernierePage = 0;
+  let desabonner: (() => void) | null = null;
 
   if (panneau) lire<boolean>('recitation-regles-vues', false).then((v) => (reglesVues = v));
   const reglesCompris = () => { reglesVues = true; ecrire('recitation-regles-vues', true); };
@@ -76,42 +71,31 @@
     try {
       indice = await chargerJson<Indice>('recherche/coran.json');
       if (!indice) throw new Error('Texte du mushaf non disponible (contrôle d\'empreinte).');
-      web = await import('@tilawa/core/web');
-      tilawa = await web.createTilawa({
-        tier: version === 'auto' ? 'auto' : version,
-        assetBase: base,
-        telemetry: false,
-        onProgress: (p) => { progression = `Téléchargement et préparation : ${(p.fraction * 100).toFixed(0)} %${p.fromCache ? ' (déjà sur l\'appareil)' : ''}`; },
-      });
-      const m = tilawa.model;
+      const m = new Moteur();
+      const i = await m.charger(version, (f, cache) => { progression = `Téléchargement et préparation : ${(f * 100).toFixed(0)} %${cache ? ' (déjà sur l\'appareil)' : ''}`; });
       const mem = (navigator as unknown as { deviceMemory?: number }).deviceMemory;
       infos = [
-        `Version : ${m.tier === 'lite' ? 'légère' : 'complète'} (${m.id})`,
-        `Moteur de calcul : ${m.backend}${m.fallbacks.length ? ` (essais écartés : ${m.fallbacks.join(' ; ')})` : ''}`,
+        `Version : ${i.tier === 'lite' ? 'légère' : 'complète'} (${i.id})`,
+        `Moteur de calcul : ${i.backend}${i.fallbacks.length ? ` (essais écartés : ${i.fallbacks.join(' ; ')})` : ''}`,
+        `Vérificateur de prononciation : ${i.verificateur ? 'chargé' : 'ABSENT'}`,
         `Chargement : ${((performance.now() - t0) / 1000).toFixed(1)} s`,
         `Mémoire annoncée par l'appareil : ${mem ? mem + ' Go' : 'inconnue (normal sur iPhone)'} ; cœurs : ${navigator.hardwareConcurrency ?? 'inconnu'}`,
       ];
       if (typeof navigator.storage?.persist === 'function') navigator.storage.persist().catch(() => {});
-      await testerVitesse();
-      tilawaPartage = tilawa; webPartage = web; indicePartage = indice; vitessePartagee = vitesse; infosPartagees = infos;
+      moteur = moteurPartage = m; indicePartage = indice; infosPartagees = infos;
+      progression = '';
       etatChargement = 'pret';
     } catch (e) {
+      progression = '';
       erreur = `${(e as Error).name ?? 'Erreur'} : ${(e as Error).message ?? e}`;
       etatChargement = 'erreur';
     }
   }
 
-  // Dix secondes de bruit léger : le calcul coûte pareil quel que soit le son. On mesure combien de fois plus vite que le temps réel.
+  // Page d'essai seulement : dix secondes de calcul pour savoir combien de fois plus vite que le temps réel l'appareil va.
   async function testerVitesse() {
     progression = 'Test de vitesse…';
-    const s = tilawa!.startFreeRecitation();
-    const x = new Float32Array(16000 * 10);
-    for (let i = 0; i < x.length; i++) x[i] = (Math.random() * 2 - 1) * 0.01;
-    const t0 = performance.now();
-    for (let i = 0; i < x.length; i += 4800) await s.pushAudio(x.subarray(i, i + 4800), 16000);
-    await s.end();
-    s.dispose();
-    const facteur = 10 / ((performance.now() - t0) / 1000);
+    const facteur = await moteur!.vitesse();
     const verdict = facteur >= 4 ? 'Fluide : ton appareil calcule bien plus vite que tu ne récites.'
       : facteur >= 1.5 ? 'Limite : ça marchera, avec un petit retard. Utilise la version légère.'
       : 'Trop lent : les mots apparaîtraient en retard. Utilise la version légère, ou un appareil plus récent.';
@@ -119,13 +103,13 @@
     progression = '';
   }
 
-  function surEvenement(e: EngineEvent) {
+  function surEvenement(e: Ev) {
     if (e.type === 'position') {
-      const o = e.observed[0];
+      const o = e.observed?.[0];
       if (!o) return;
       const k = cle(o.word);
-      position = { etat: e.state, cle: k, mot: o.word.word };
-      candidats = e.state === 'ambiguous' ? (e.hypotheses ?? []).slice(0, 6).map((h: { word: { surah: number; ayah: number; word: number } }) => ({ cle: cle(h.word), mot: h.word.word })) : [];
+      position = { etat: e.state ?? '', cle: k, mot: o.word.word };
+      candidats = e.state === 'ambiguous' ? (e.hypotheses ?? []).slice(0, 6).map((h) => ({ cle: cle(h.word), mot: h.word.word })) : [];
       // Écoute libre : dès que le suivi est sûr, la page du mushaf s'ouvre sur le mot récité.
       if (panneau && mode === 'libre' && e.state === 'locked') {
         const p = page(k);
@@ -135,9 +119,9 @@
         const ecart = suivi.observer(k, o.word.word);
         if (ecart) noter('ordre', ecart.genre === 'hors-passage' ? `Verset ${ecart.entendu} entendu, hors du passage choisi.` : `Ordre des versets : attendu ${ecart.attendu}, entendu ${ecart.entendu} (${ecart.genre === 'saut' ? 'un verset a été sauté ou déplacé' : 'retour en arrière'}).`);
       }
-    } else if (e.type === 'checker') {
+    } else if (e.type === 'checker' && e.location) {
       const k = cle(e.location);
-      const quoi = `${etiquette(e.errorClass)}, verset ${k}, mot ${motMushaf(k, e.location.word)} « ${mot(k, e.location.word)} »`;
+      const quoi = `${etiquette(e.errorClass ?? '')}, verset ${k}, mot ${motMushaf(k, e.location.word)} « ${mot(k, e.location.word)} »`;
       if (e.state === 'confirmed') noter('faute', `Erreur : ${quoi}`);
       else if (e.state === 'resolved') noter('ok', `Corrigé par toi : ${quoi}`);
       else if (e.state === 'uncertain') noter('doute', `Non évalué (audio trop flou) : ${quoi}`);
@@ -147,35 +131,37 @@
 
   // À appeler directement dans le geste du doigt : indispensable sur iPhone pour ouvrir le micro.
   async function demarrer() {
-    if (!web || !tilawa || enCours) return;
-    const prepare: PreparedMicrophone = web.prepareMicrophone();
+    if (!moteur || enCours) return;
     journal = []; position = null; candidats = []; erreur = ''; dernierePage = 0;
+    let flux: Promise<MediaStream>;
+    try { flux = moteur.preparerMicro(); } catch (e) { erreur = (e as Error).message; return; }
     try {
+      let passage: { surah: number; fromAyah: number; toAyah: number } | null = null;
       if (mode === 'memo') {
         const cles = indice!.c.filter((k) => { const [s, v] = k.split(':').map(Number); return s === sourate && v >= de && v <= a; });
-        if (!cles.length) { prepare.release(); erreur = 'Passage vide : vérifie la sourate et les versets.'; return; }
+        if (!cles.length) { moteur.liberer(); erreur = 'Passage vide : vérifie la sourate et les versets.'; return; }
         suivi = new SuiviOrdre(cles, (k) => indice!.t[rang(k)].length);
-        // pronunciation : contrôle aussi les voyelles, la shadda, le madd, la ghunna, la qalqalah et les lettres proches.
-        session = tilawa.startMemorization({ surah: sourate, fromAyah: de, toAyah: a }, { confirm: { after: 'next-word' }, pronunciation: true });
+        passage = { surah: sourate, fromAyah: de, toAyah: a };
         if (panneau) { const p = page(cles[0]); if (p) route.aller(`/page/${p}`); }
-      } else { suivi = null; session = tilawa.startFreeRecitation(); }
-      session.subscribe(surEvenement);
-      micro = await tilawa.listen(session, { prepared: prepare, onLevel: (db) => { niveau = db; } });
+      } else suivi = null;
+      desabonner?.();
+      desabonner = moteur.abonner((m) => { if (m.t === 'ev') surEvenement(m.e as Ev); });
+      await moteur.demarrer(flux, passage, (db) => { niveau = db; });
       enCours = true;
     } catch (e) {
-      prepare.release();
-      const r = (e as { reason?: string }).reason;
-      erreur = r === 'denied' ? 'Micro refusé : autorise-le dans les réglages du navigateur.' : r === 'insecure-context' ? 'Le micro demande une connexion sécurisée (https).' : `${(e as Error).name} : ${(e as Error).message}`;
+      moteur.liberer();
+      const nom = (e as Error).name;
+      erreur = nom === 'NotAllowedError' || nom === 'PermissionDeniedError' ? 'Micro refusé : autorise-le dans les réglages du navigateur.' : `${nom} : ${(e as Error).message}`;
     }
   }
   async function arreter() {
     enCours = false;
-    try { await micro?.stop(); } catch { /* déjà arrêté */ }
-    session?.dispose(); micro = null; session = null; niveau = -100;
+    try { await moteur?.arreter(); } catch { /* déjà arrêté */ }
+    desabonner?.(); desabonner = null; niveau = -100;
     noter('info', 'Arrêté.');
   }
   async function fermerPanneau() { if (enCours) await arreter(); fermer(); }
-  $effect(() => () => { micro?.stop().catch(() => {}); });
+  $effect(() => () => { desabonner?.(); moteur?.liberer(); });
   $effect(() => { if (sourate && indice) { const n = nbVersets(sourate); if (n) { de = Math.min(Math.max(1, de), n); a = Math.min(Math.max(de, a), n); } } });
 
   const libelle = (etat: string) => etat === 'locked' ? 'Suivi' : etat === 'ambiguous' ? 'Plusieurs possibilités' : etat === 'acquiring' ? 'Recherche…' : 'Perdu';
@@ -218,7 +204,8 @@
     {#if !panneau}
       {#if infos.length}<ul class="infos">{#each infos as i}<li>{i}</li>{/each}</ul>{/if}
     {/if}
-    {#if vitesse && (!panneau || vitesse.facteur < 4)}<p class="verdict"><strong>Vitesse : {vitesse.facteur.toFixed(1)} fois plus rapide que le temps réel.</strong> {vitesse.verdict}</p>{/if}
+    {#if etatChargement === 'pret' && !panneau && !vitesse}<div class="ligne"><button onclick={testerVitesse}>Tester la vitesse de mon appareil</button></div>{/if}
+    {#if vitesse}<p class="verdict"><strong>Vitesse : {vitesse.facteur.toFixed(1)} fois plus rapide que le temps réel.</strong> {vitesse.verdict}</p>{/if}
 
     {#if etatChargement === 'pret'}
       {#if !panneau}<h2>2. Réciter</h2>{/if}
