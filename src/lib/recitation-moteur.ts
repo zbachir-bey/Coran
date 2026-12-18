@@ -1,5 +1,5 @@
 // Côté page : pilote le Worker de récitation et capte le micro (traitement de l'audio : toujours sur l'appareil).
-export type Info = { tier: string | null; id: string; backend: string; fallbacks: string[]; verificateur: boolean };
+export type Info = { tier: string | null; id: string; backend: string; fallbacks: string[]; verificateur: boolean; voyelles?: boolean; erreurVoyelles?: string };
 type Rappel = (m: { t: string; [k: string]: unknown }) => void;
 
 export class Moteur {
@@ -24,7 +24,9 @@ export class Moteur {
   async charger(tier: 'auto' | 'lite' | 'full', surProgres: (f: number, cache: boolean) => void): Promise<Info> {
     const base = new URL('./recitation/v3/', document.baseURI).href;
     const attente = this.attendre<Info & { t: string }>('pret', surProgres);
-    this.w.postMessage({ t: 'init', tier, base });
+    const baseVoyelles = new URL('./recitation/tajweed-v2/', document.baseURI).href;
+    const urlSons = new URL('./data/recitation/sons-attendus.json', document.baseURI).href;
+    this.w.postMessage({ t: 'init', tier, base, voyelles: true, baseVoyelles, urlSons });
     this.info = await attente;
     return this.info;
   }

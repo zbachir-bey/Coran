@@ -43,5 +43,22 @@
    "bytes": 28312028,
    "sha256": "3ad23231b5bd6d9dda55a7f84606315e0bf35b6750c28ee993c987c54cacab0f"
   }
- ]
+ ],
+ "externes": {
+  "remarque": "tajweed-v2 (HisnLabs, Apache-2.0, https://huggingface.co/Hisnlabs/tajweed-v2), révision figée ; chaque fichier est vérifié (taille + SHA-256) avant d'être servi.",
+  "origine": "https://huggingface.co/Hisnlabs/tajweed-v2/resolve/b3b0503d32b4d9a8a0447880b4564fd3e9d69c15/",
+  "dossier": "tajweed-v2",
+  "fichiers": [
+   {
+    "path": "onnx/model-int8.onnx",
+    "bytes": 23173931,
+    "sha256": "79cca1a2fc7ef81e325a3071a5f26cfec69203ef2c63177549065cdc1022c373"
+   },
+   {
+    "path": "config.json",
+    "bytes": 793,
+    "sha256": "f1351c5753a77061eb1788b0e4e8863a6e197f0a56ace0adffd2cae6db43f369"
+   }
+  ]
+ }
 }

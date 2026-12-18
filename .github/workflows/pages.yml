@@ -26,6 +26,8 @@ jobs:
       - run: node scripts/preparer-recitation.mjs
       - run: node scripts/controle-mots-recitation.mjs
       - run: node scripts/tester-ordre-recitation.mjs
+      - run: node scripts/tester-logmel.mjs
+      - run: node scripts/tester-voyelles.mjs
       - run: npm run check
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3

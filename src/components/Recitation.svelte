@@ -78,6 +78,7 @@
         `Version : ${i.tier === 'lite' ? 'légère' : 'complète'} (${i.id})`,
         `Moteur de calcul : ${i.backend}${i.fallbacks.length ? ` (essais écartés : ${i.fallbacks.join(' ; ')})` : ''}`,
         `Vérificateur de prononciation : ${i.verificateur ? 'chargé' : 'ABSENT'}`,
+        `Contrôle des voyelles (tajweed-v2) : ${i.voyelles ? 'chargé' : 'ABSENT' + (i.erreurVoyelles ? ` (${i.erreurVoyelles})` : '')}`,
         `Chargement : ${((performance.now() - t0) / 1000).toFixed(1)} s`,
         `Mémoire annoncée par l'appareil : ${mem ? mem + ' Go' : 'inconnue (normal sur iPhone)'} ; cœurs : ${navigator.hardwareConcurrency ?? 'inconnu'}`,
       ];
@@ -129,6 +130,16 @@
     }
   }
 
+  // Voyelle courte entendue différemment de celle attendue (contrôle fait verset par verset, un peu après la fin du verset).
+  const NOM_VOYELLE: Record<string, string> = { '\u064e': 'a (fatha)', '\u064f': 'ou (damma)', '\u0650': 'i (kasra)' };
+  function surVoyelles(m: { cle: string; differences: { mot: number; attendu: string; entendu: string }[]; ms: number }) {
+    for (const d of m.differences) {
+      const w = motMushaf(m.cle, d.mot);
+      noter('faute', `Voyelle différente : verset ${m.cle}, mot ${w} « ${indice ? (indice.t[rang(m.cle)]?.[w - 1] ?? '') : ''} » : attendu « ${NOM_VOYELLE[d.attendu] ?? '?'} », entendu « ${NOM_VOYELLE[d.entendu] ?? '?'} ».`);
+    }
+    if (!panneau) noter('info', `Voyelles du verset ${m.cle} contrôlées en ${(m.ms / 1000).toFixed(1)} s${m.differences.length ? '' : ' : aucune différence'}.`);
+  }
+
   // À appeler directement dans le geste du doigt : indispensable sur iPhone pour ouvrir le micro.
   async function demarrer() {
     if (!moteur || enCours) return;
@@ -145,7 +156,11 @@
         if (panneau) { const p = page(cles[0]); if (p) route.aller(`/page/${p}`); }
       } else suivi = null;
       desabonner?.();
-      desabonner = moteur.abonner((m) => { if (m.t === 'ev') surEvenement(m.e as Ev); });
+      desabonner = moteur.abonner((m) => {
+        if (m.t === 'ev') surEvenement(m.e as Ev);
+        else if (m.t === 'voyelles') surVoyelles(m as unknown as { cle: string; differences: { mot: number; attendu: string; entendu: string }[]; ms: number });
+        else if (m.t === 'voyelles-erreur') noter('doute', `Voyelles non contrôlées (verset ${m.cle}).`);
+      });
       await moteur.demarrer(flux, passage, (db) => { niveau = db; });
       enCours = true;
     } catch (e) {
@@ -179,7 +194,7 @@
       <li><strong>Trouver ma page</strong> : l'application reconnaît ce que tu récites et ouvre la page du mushaf. Si le passage existe à plusieurs endroits, elle te propose les possibilités.</li>
       <li><strong>Vérifier un passage</strong> : tu choisis la sourate et les versets, tu récites par cœur. Elle signale les mots oubliés, ajoutés ou différents, les voyelles changées, quelques règles de prononciation et l'ordre des versets.</li>
     </ol>
-    <p class="aviso"><strong>Limites.</strong> Elle peut se tromper dans les deux sens : signaler une faute qui n'en est pas une, ou en laisser passer. Elle ne remplace pas un enseignant. Elle est prévue pour une voix d'adulte, en récitation Hafs, dans un endroit calme ; elle ne juge pas tout le tajwid (par exemple un madd naturel raccourci). Ta voix reste sur ton appareil : rien n'est enregistré ni envoyé.</p>
+    <p class="aviso"><strong>Limites.</strong> Elle peut se tromper dans les deux sens : signaler une faute qui n'en est pas une, ou en laisser passer. Elle ne remplace pas un enseignant. Elle est prévue pour une voix d'adulte, en récitation Hafs, dans un endroit calme ; elle ne juge pas tout le tajwid (par exemple un madd naturel raccourci). Les voyelles courtes (a, ou, i) sont contrôlées verset par verset, avec un léger retard : mesuré sur des récitants professionnels (environ 9 fois sur 10, sans fausse alerte sur 328 versets corrects) ; sur des apprenants, de rares fausses alertes sont possibles. Ta voix reste sur ton appareil : rien n'est enregistré ni envoyé.</p>
     <div class="ligne"><button class="actif" onclick={reglesCompris}>J'ai compris</button></div>
   {:else}
     {#if !panneau}

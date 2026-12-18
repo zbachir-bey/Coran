@@ -104,6 +104,11 @@ if (hamidullah) {
 }
 const vocabSource = JSON.parse(await readFile(join(racine, 'sources', 'locales', 'vocabulaire', 'source.json'), 'utf8'));
 const tawbah = JSON.parse(await readFile(join(racine, 'sources', 'locales', 'tawbah', 'source.json'), 'utf8'));
+// Sons attendus par verset (contrôle des voyelles de la récitation) : calculés par scripts/generer-sons-attendus.py, copiés tels quels.
+const sonsAttendus = JSON.parse(await readFile(join(racine, 'sources', 'locales', 'sons-attendus.json'), 'utf8'));
+if (Object.keys(sonsAttendus.versets).length !== 6236) echec('sons-attendus.json : 6 236 versets attendus');
+await mkdir(join(sortie, 'recitation'), { recursive: true });
+await copyFile(join(racine, 'sources', 'locales', 'sons-attendus.json'), join(sortie, 'recitation', 'sons-attendus.json'));
 await ecrireJson('sources.json', {
   sources: [...manifeste.sources, ...recherche.sources, {
     id: 'legende-tajwid-qf', nom: 'Légende des couleurs du tajwid (Quran Foundation, « Color Key » de la police QCF V4 Tajweed)',
@@ -145,6 +150,12 @@ await ecrireJson('sources.json', {
     usage: 'Sens français d\'un lemme, seulement quand la correspondance avec le lemme est sûre (sinon « non disponible »)',
     licence: 'CC BY-SA 4.0 (rédacteurs du Wiktionnaire)', version: `relevé du 16/12/2026, SHA-256 ${vocabSource.fichiers['wiktionnaire-arabe.jsonl'].sha256}`,
     mention: 'Sens du dictionnaire, ce n\'est pas la traduction du Coran. Texte du Wiktionnaire non modifié ; chaque page est consultable sur fr.wiktionary.org.',
+  }, {
+    id: 'tajweed-v2', nom: 'Contrôle des voyelles de la récitation : modèle tajweed-v2 (HisnLabs) et sons attendus calculés avec quran-transcript',
+    usage: 'Écoute la récitation et compare les voyelles courtes entendues à celles attendues pour le verset (mode « Vérifier un passage »)',
+    licence: 'Apache-2.0 (tajweed-v2, imam.py) et MIT (quran-transcript) ; textes de licence copiés avec le modèle',
+    version: 'tajweed-v2 révision b3b0503d32b4d9a8a0447880b4564fd3e9d69c15 ; sons attendus calculés automatiquement (sources/locales/sons-attendus.json), à valider par Patrick',
+    mention: 'Sons attendus : calcul automatique à partir du texte du Coran importé, rien n\'est écrit à la main. Le contrôle peut se tromper dans les deux sens et ne remplace pas un enseignant.',
   }, ...(hamidullah ? [{
     id: 'hamidullah', nom: 'Traduction du sens des versets : Muhammad Hamidullah, révision du Complexe du Roi Fahd (2000)',
     usage: 'Traduction française, verset par verset', licence: 'Non encore confirmée par QUL (autorisation demandée)',

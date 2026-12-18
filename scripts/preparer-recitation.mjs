@@ -30,7 +30,7 @@ async function telecharger(url) {
 
 if (process.argv.includes('--init')) {
   const m = JSON.parse((await telecharger(origine + 'manifest.json')).toString('utf8'));
-  const liste = { origine, ort: m.ort, remarque: 'Fichiers de Tilawa (MIT, https://github.com/yazinsai/tilawa). Empreintes relevées sur le manifeste de l\'auteur ; chaque fichier est revérifié à chaque construction.', fichiers: m.files };
+  const liste = { origine, ort: m.ort, remarque: 'Fichiers de Tilawa (MIT, https://github.com/yazinsai/tilawa). Empreintes relevées sur le manifeste de l\'auteur ; chaque fichier est revérifié à chaque construction.', fichiers: m.files, externes: JSON.parse(await readFile(cheminListe, 'utf8')).externes };
   await writeFile(cheminListe, JSON.stringify(liste, null, 1) + '\n');
   console.log(`${m.files.length} fichiers enregistrés dans sources/recitation.json (onnxruntime-web ${m.ort})`);
   process.exit(0);
@@ -48,6 +48,20 @@ for (const f of liste.fichiers) {
     console.log(`ok  ${f.path} (${(octets.length / 1e6).toFixed(1)} Mo)`);
   } catch (e) { console.error(String(e.message ?? e)); erreurs++; }
 }
+// Modèle tajweed-v2 (contrôle des voyelles), Apache-2.0 : révision figée, fichiers vérifiés, licence copiée avec eux.
+const ext = liste.externes;
+for (const f of ext.fichiers) {
+  const cible = join(racine, 'public', 'recitation', ext.dossier, f.path);
+  try {
+    const octets = await telecharger(ext.origine + f.path);
+    if (octets.length !== f.bytes || sha256(octets) !== f.sha256) throw new Error(`EMPREINTE DIFFÉRENTE ${ext.dossier}/${f.path}`);
+    await mkdir(dirname(cible), { recursive: true });
+    await writeFile(cible, octets);
+    console.log(`ok  ${ext.dossier}/${f.path} (${(octets.length / 1e6).toFixed(1)} Mo)`);
+  } catch (e) { console.error(String(e.message ?? e)); erreurs++; }
+}
+await copyFile(join(racine, 'sources', 'locales', 'recitation', 'APACHE-2.0.txt'), join(racine, 'public', 'recitation', ext.dossier, 'LICENSE-APACHE-2.0.txt'));
+await writeFile(join(racine, 'public', 'recitation', ext.dossier, 'NOTICE.md'), 'tajweed-v2, HisnLabs (https://huggingface.co/Hisnlabs/tajweed-v2), licence Apache-2.0 (voir LICENSE-APACHE-2.0.txt). Fichiers non modifiés, révision b3b0503d32b4d9a8a0447880b4564fd3e9d69c15.\n');
 // Licence et mentions de Tilawa : copiées avec les fichiers, comme la licence l'exige.
 for (const nom of ['LICENSE', 'NOTICE.md']) {
   const src = join(racine, 'node_modules', '@tilawa', 'core', nom);
