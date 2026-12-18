@@ -1,18 +1,66 @@
 <script lang="ts">
-  import { chargerPage, chargerJson, chargerTawbahTexte, type TawbahSourate, type TawbahNote } from '../lib/donnees';
+  import { chargerPage, chargerPageV4, chargerJson, chargerTawbahTexte, chargerTajwid, chargerTajwidMots, policePage, policePageV4, type TawbahSourate, type TawbahNote, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots } from '../lib/donnees';
+  import { untrack } from 'svelte';
   import { etat } from '../lib/etat.svelte';
   import { route } from '../lib/route.svelte';
+  import type { Selection } from '../lib/selection';
+  import { selectionMot } from '../lib/toucher';
 
   // Mode défilement du livre Tawbah : les versets défilent (texte français du livre), un clic sur le petit numéro
   // en exposant ouvre la note de bas de page dans une petite fenêtre. Le texte vient d'une lecture automatique du PDF :
   // tout passage dont les contrôles ne sont pas satisfaisants affiche « non disponible » et renvoie à l'image de la page.
-  let { page }: { page: number } = $props();
+  // Au-dessus du texte français de chaque verset : le verset en arabe (mêmes données, mêmes polices et même clic sur un mot
+  // que la vue « Arabe + français »), sans bouton Tafsir puisque le livre a ses propres notes.
+  let { page, onselection }: { page: number; onselection: (s: Selection) => void } = $props();
   type Entree = { id: number; nom: string; page: number };
   let sourate = $state<number | null>(null);
   let donnees = $state<TawbahSourate | null | undefined>(undefined);
   let noms = $state<Entree[] | null>(null);
   let noteOuverte = $state<{ id: string; note: TawbahNote | undefined } | null>(null);
   let autres = $state<Record<string, boolean | undefined>>({});
+
+  // Verset arabe : mots groupés par verset, pages du mushaf chargées au fur et à mesure (la sourate peut en couvrir plusieurs)
+  const modeTajwid = $derived(etat.mode === 'tajwid');
+  const prefixe = $derived(modeTajwid ? 't' : 'p');
+  let motsParVerset = $state<Record<string, Mot[]>>({});
+  let paquets = $state<Record<number, { d: Page | PageV4; b: TajwidMots | null }>>({});
+  let tajwid = $state<Tajwid | null>(null);
+  let arabeFini = $state(false);
+  let numeroTour = 0; // une seule série de chargements à la fois : un changement de sourate ou de mode annule la précédente
+  $effect(() => {
+    const s = sourate, tj = modeTajwid;
+    if (s === null || !noms) return;
+    const debut = noms.find((x) => x.id === s)?.page;
+    if (!debut) return;
+    const tour = ++numeroTour;
+    motsParVerset = {}; paquets = {}; arabeFini = false;
+    const encore = () => tour === numeroTour;
+    (async () => {
+      if (tj && !untrack(() => tajwid)) tajwid = await chargerTajwid();
+      for (let p = debut; p <= 604; p++) {
+        const d = await (tj ? chargerPageV4 : chargerPage)(p);
+        if (!encore()) return;
+        if (!d) break;
+        const b = tj ? await chargerTajwidMots(p) : null;
+        if (!encore()) return;
+        const dePage = d.lignes.flatMap((l) => l.mots).filter((m) => Number(m.v.split(':')[0]) === s);
+        if (!dePage.length) { if (p > debut) break; continue; }
+        const polices = await Promise.all([...new Set(dePage.map((m) => m.f))].map(tj ? policePageV4 : policePage));
+        if (!encore()) return;
+        if (!polices.every(Boolean) || (tj && !tajwid)) break;
+        const suite = { ...untrack(() => motsParVerset) };
+        for (const m of dePage) (suite[m.v] ??= []).push(m);
+        for (const k of Object.keys(suite)) suite[k] = [...suite[k]].sort((a, b) => a.i - b.i);
+        paquets[p] = { d, b };
+        motsParVerset = suite;
+      }
+      if (encore()) arabeFini = true;
+    })();
+  });
+  const toucher = (e: MouseEvent | KeyboardEvent, m: Mot) => {
+    const pq = paquets[m.f];
+    onselection(selectionMot(e, m, { modeTajwid, donnees: pq?.d, tajwid, balisesPage: pq?.b ?? null }));
+  };
 
   $effect(() => { chargerJson<Entree[]>('sourates.json').then((d) => (noms = d)); });
   // Sourate de la page demandée, puis chargement de son texte
@@ -88,6 +136,13 @@
     {@const cle = `${donnees.sourate}:${num}`}
     <article data-cle={cle}>
       <small class="num">{cle} · p. {v.pages.join('–')}</small>
+      {#if motsParVerset[cle]}
+        <p class="arabe" dir="rtl" lang="ar">
+          {#each motsParVerset[cle] as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null}
+            data-verset={m.v} data-pos={m.i} title={m.u}
+            onclick={(e) => toucher(e, m)} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>{' '}{/each}
+        </p>
+      {:else if arabeFini}<p class="indispo">Texte arabe : non disponible</p>{/if}
       {#if v.texte}
         {#if v.delimitation?.length}<p class="alerte">Début ou fin de ce verset incertain : le texte ci-dessous peut contenir des mots des versets voisins (numéro de verset non lu).
           <button class="lien" onclick={() => voirPage(v.pages[0])}>Voir la page {v.pages[0]} du livre</button></p>{/if}
@@ -138,6 +193,9 @@
   article { border-bottom: 1px solid var(--bord); padding: .6rem 0; }
   .num, .mention { color: var(--discret); }
   .mention { font-size: .8rem; }
+  .arabe { font-size: 1.9rem; line-height: 2.4; margin: .2rem 0; }
+  .mot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .mot:focus-visible { outline: 2px solid var(--accent); }
   .texte, .note { line-height: 1.7; margin: .3rem 0; }
   .renvoi { display: inline-block; vertical-align: super; font-size: .7rem; line-height: 1; min-width: 1.35rem; min-height: 1.35rem; padding: 0 .2rem; margin: 0 .1rem;
             border-radius: 50%; border: 1px solid var(--accent); color: var(--accent); background: var(--carte); cursor: pointer; }
