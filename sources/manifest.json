@@ -73,6 +73,30 @@
    "licence": "Conditions d'utilisation de Quran Foundation",
    "version": "API qdc (relevé du 17/12/2026)",
    "mention": "Balises fournies par Quran Foundation (quran.foundation), importées sans modification. Elles semblent produites par un algorithme : voir docs/etape-3-tajwid-cliquable.md."
+  },
+  {
+   "id": "hadith-ara-bukhari",
+   "nom": "Sahih al-Bukhari, texte arabe voyellé (édition ara-bukhari du projet hadith-api)",
+   "usage": "Recherche dans les hadiths et affichage du texte arabe",
+   "licence": "Texte arabe provenant de sunnah.com (qui le tient d'al-eman.com) ; le dépôt hadith-api est « Unlicense » mais le contenu n'a pas de licence propre ; usage familial décidé par Patrick",
+   "version": "relevé du 18/12/2026 (copie hébergée dans le dépôt, sources/locales/hadiths/)",
+   "mention": "Texte arabe des hadiths : projet hadith-api (fawazahmed0), d'après sunnah.com. Importé sans modification."
+  },
+  {
+   "id": "hadith-ara-muslim",
+   "nom": "Sahih Muslim, texte arabe voyellé (édition ara-muslim du projet hadith-api)",
+   "usage": "Recherche dans les hadiths et affichage du texte arabe",
+   "licence": "Texte arabe provenant de sunnah.com (qui le tient d'al-eman.com) ; le dépôt hadith-api est « Unlicense » mais le contenu n'a pas de licence propre ; usage familial décidé par Patrick",
+   "version": "relevé du 18/12/2026 (copie hébergée dans le dépôt, sources/locales/hadiths/)",
+   "mention": "Texte arabe des hadiths : projet hadith-api (fawazahmed0), d'après sunnah.com. Importé sans modification."
+  },
+  {
+   "id": "qf-imlaei",
+   "nom": "Quran Foundation : texte du Coran en orthographe usuelle sans voyelles (champ text_imlaei_simple)",
+   "usage": "Comparer ce que tape l'utilisateur au texte du Coran, mot par mot, dans la recherche (jamais affiché)",
+   "licence": "Conditions d'utilisation de Quran Foundation",
+   "version": "API qdc (relevé du 18/12/2026)",
+   "mention": "Données fournies par Quran Foundation. Texte importé sans modification ; le texte affiché reste celui du mushaf."
   }
  ],
  "fichiers": [
@@ -20111,6 +20135,3644 @@
    "chemin": "tajwid-mots/604.json",
    "url": "https://api.qurancdn.com/api/qdc/verses/by_page/604?words=true&mushaf=19&word_fields=text_uthmani_tajweed&per_page=50",
    "sha256": "0598fde082535209ace6bce0bede3b7ad765c30b7a78dcc535cc45d85d4ecc4b"
+  },
+  {
+   "source": "hadith-ara-bukhari",
+   "chemin": "hadiths/ara-bukhari.json",
+   "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari.json",
+   "sha256": "e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562",
+   "local": "locales/hadiths/ara-bukhari.json"
+  },
+  {
+   "source": "hadith-ara-muslim",
+   "chemin": "hadiths/ara-muslim.json",
+   "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-muslim.json",
+   "sha256": "194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0",
+   "local": "locales/hadiths/ara-muslim.json"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/1.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/1?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "54a99bfdb8c1c2d7e35353bc2b746bb05f3ff01dba87a852192d373c4ef4d5e9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/2.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/2?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d9977e81b789d282a8d126d64f10ab00878df425e0fa58f69d175755b53060a7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/3.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/3?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cd80cc54b37b88496d089eea2aa3e5b21188998e62de0fbe80c843b8259e66d4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/4.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/4?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e0f8fa9076c60b7263c421f4fec5a1bae2a02be9b7630fd86c66f6a7ba103ca5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/5.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/5?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0f7f9b808735f2cd043b849615ba57aa9b2ff351fb6f8358f50f52a3f89357e4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/6.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/6?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "003d95ce245a0564508ca3491ac10e7e2d6bd0b6ad783f1d54f2c3cf99de7492"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/7.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/7?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "254b090e98d1eb32ed42f5d691c9b6d6c20ec2e1dc3eca3fc5bacd9e57508637"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/8.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/8?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9204be200d5a3be81b8bfe7ed30d52f8bc12cd83d01e6c8c6c5f432e0541cc12"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/9.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/9?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0fe66b27d093890b4a5088382b96c32e20ace77c0566dabff6585cc41b0af8dc"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/10.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/10?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "35dea6a363b259343807b49f745cc54dffbba03dab81748311ed0ce7ea0278ef"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/11.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/11?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3cea086041b317f1f1f50967be974de15984203adc3565a094b948f94f2977c5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/12.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/12?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f6ce2bc82bd615f4b9b4871e8c805b9a70fcfc2adaf474d5641ce0e4bc6b4f3a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/13.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/13?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0d2f7083b494d9b7d18ff8b4dfd5d5f46ec2ef8af42d5ae147c4bd806a58a4a6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/14.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/14?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fc52a79b0fd389c4235cf6cb55fea65c93aaaf0a6eb76aee1f46e5ab0616f6ef"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/15.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/15?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e148e101a6b530a10d6175beac26ede9a24a70a9ebc73bbb981441b36cb98e0a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/16.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/16?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8fe5c239049d27ad9a5d7473afc0b86dae3b9ed165c2d4907e8b348beb8ef032"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/17.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/17?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a0a49c8fe3f758e62d74707f4b97afd1c98c9c1a7d2f73dc78dfe18711d4a65b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/18.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/18?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "65d8af65a052ae92114f673cc27a3dd411a2acb41a5dd85f7e0554ba5d6fdc01"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/19.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/19?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5f32472ad6262d69578768d198d122becefda56e270cb369a6cba387a1392a7b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/20.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/20?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cf4988720fbd00f93a0337d4241d444cba827b49396422bd298c987fa09fff17"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/21.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/21?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ad8fea440178271b016f0142d7d46561182ec155322e1cda7e35b36f8ab29f49"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/22.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/22?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7da35a80635582eadad221f94978321e22973d8f20f53bc1dc690afda490984e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/23.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/23?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "33b5e3f0602aeb15d83486cdb4ffdebe52af497ca7f0d70caedda83860103f2a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/24.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/24?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9b47f4045c9ffcc28c84655bd427156b10aa5d761548fa52eb8b3812fdabd25a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/25.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/25?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "128cdf11f0bfe4323044488bb0b383169447c0aca045592c765541cdc68560e4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/26.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/26?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f0e78945107ac73c568323381281f3e4dfdd3bbb51ce8b1dbb120860c11f3a48"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/27.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/27?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fe318b3317de30219cffb3363299043b2e5b023ce9e0f31e1158bed440a50e3c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/28.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/28?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c3187af92518919720071fc5361470d2373c31efdd86a78cd5b893ed3d0b35ab"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/29.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/29?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f6b261dfddef25905a42694ec38dfb58bed794cd672b651ceb655191558bd689"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/30.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/30?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d280fa61d9db5aebfb29a9995ba422d6d0ee4f3e52eaf7daca29a588be4ca2a9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/31.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/31?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e8ca519e541965d13b4eb2c0b1672894543d3f5ae38e5f1e213899e9edd79b93"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/32.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/32?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f6985c3e26c1ad0e9fe6c0581de281430474719a6ff340d1487a0a04e7e71314"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/33.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/33?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "92d6ae32de938c59667dc407efeaf990a1dbb9453b0912f3d0dd315d3c4ef0a5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/34.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/34?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ca14176e0c85b95b20811deea6eed49c8b24242fafe250aea5bb538655b882f6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/35.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/35?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2ee6ef75d3e015bcf19448e679773bda93c1857b1be9581dedba9c17017204d9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/36.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/36?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "bafd10816d9daa38b8aca61bfc664aa8b03404c66ae728fef7700360b99e42e0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/37.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/37?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0e1ed7d31e1b9b916bd20cf5b90d4a2612e6adf2cee58646e7bf6f9a3fa214cb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/38.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/38?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6c9e41d8afbac6b5ae784a7b69e1fc0fda1d2b7ab1be4842c7e8fcaac62d4469"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/39.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/39?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2dddd1aa6c6e351060bd87d485c75e051df01ba14d3aca8c7d5f81c4365df8f5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/40.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/40?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "35bfdc9ae94814fdc5c6d0bbed22ef616bbad1a5d6b2a94ccfdb922f7c423a4c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/41.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/41?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cbfb65fa8629a124e24017baea9e8d21baf93f0028cac6115d7c3cac3b359f68"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/42.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/42?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "088a5553daf21a2a6a5d421238c8fee22bacbbbbb755752334ae57a71a0a0224"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/43.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/43?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2c605179ba008cce1523f3624058bc695acc0fefee2351e96607d5f94bdc0773"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/44.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/44?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "02c0e62315ec2ab1eaa74992a540b674aa4054984681fa127999e9c0e949b30d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/45.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/45?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a99493c49c17f683d1a460b385a51203c352eb425e6a331132a681358b13a3f2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/46.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/46?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d9755d96bb47865a726edd577d478d50a44526fd7bcba3d5925d80d8ec22a7f2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/47.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/47?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8c4adbb5b65cb7ff773c6e86db2077ba64ece1acf5d9478f9c3c5271d5aef06b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/48.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/48?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ca10d893944f881b3820e5c1a29b0b31d3ca5157fab44dae9034dc0e875a00ae"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/49.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/49?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "84329bb7b0c6088410958ee66806d2b62ca44bd02dd8fb83342e348e6581ebf3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/50.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/50?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fb23aa4de5c49dd4f083765f78579e48c99be916ae1a8f347b906b11944eb27f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/51.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/51?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "941e2b3130fbec6068fbb17ad5ee0bc04b743e2192a150c5f2572a70604d08f3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/52.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/52?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "49b3bcc7f6901683adaef9d7ba2b54127918f6323649f1388b488cc38e2fe896"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/53.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/53?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "19bbe5ef74caa177509758354002b772f0398a6dd2d2cdf860f3e2aaba9b75bf"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/54.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/54?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "adf855ab054aa229419301472780a461c6ad6d7106742817ea7645bf6055e126"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/55.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/55?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b2b94e69bf562bdb7ea59017623844e740eabd58dfe5a5902e794e1146195b8f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/56.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/56?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6fc387f904f7557c69042b09b3e9aba906e89af73205a9c420429bd5d91850e6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/57.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/57?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6a3e395021571be0fd9005298b99df7d8c05195a0084392211020c9dd257eb80"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/58.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/58?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "08d23fb47424d1ddaad5d2b680f0d63ec9785e7b418f2e69f8639c1e6f642e94"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/59.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/59?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7a04635be1b19eccd71eac5c03bbe07249f19cb8d425abb524f819b94a78f4b2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/60.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/60?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "13fbe2046d0f77e3006b3676cb0934ee614b0e33547f187df5a4844bcf14fd25"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/61.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/61?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2d4676cf26ba47daafe90ee588a89de81b00018334cfe30a9ecfc5dad921715c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/62.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/62?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9aa78ff3b76c9d72b8196aa97408561fa3d2d5578186a1c031c83ecd2b74b331"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/63.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/63?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "24038ace66a0193ea94a0529efd2169ebce41a7bbcd3af12a811e1236b28c6c0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/64.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/64?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "901fe6a82f43903de4d94bdcc2e8170ff3d9c2e97244352b99087aeb30c33c79"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/65.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/65?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "348eea0160e088cb28c72f79693ac424fe2367b202c91b8dda7727e602869568"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/66.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/66?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "17f76f3306f041a9a5fbf701d099b3784791a94c2859affa4a26b43ce4573882"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/67.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/67?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "930a6e569210c32b8ced3fc5769f0abfc0a58aaf80458bce50544cc3d53660e9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/68.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/68?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5505dd800cdc7c7f4995ad64b74614b5ef9483c74808d114f912ee49873e6965"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/69.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/69?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "15ed1f5f4b5e983c8b42ec13b86777f3e88c96749321b36cf9b2fd486939e4fa"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/70.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/70?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e7206debbad6eb27c15bc4a41f139304199c42c87fbf66d96b4c8b53be9f2843"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/71.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/71?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0a214660e9fb3107abea61c50a9afeeaade3d88cab07dd7de693914517a0ea08"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/72.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/72?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5261e99eca65223f0f2ccc0b9104e4bcbdf74d476e8a788a387dc382d5c4061e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/73.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/73?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3db12aa7fb85dfd0a81e1b2a730bf4cad818898269f33d2d641e93eaeb3bcfa6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/74.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/74?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e09662c642cb4f22f139a2fa78a883144653d553cf4cce4fa1f86b875d131a7a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/75.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/75?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "09a618e20a44443f41a74a303081d030281e47589a0cd3453ec414681b19eebc"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/76.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/76?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4333afcdc0e77d121deae3ea1f5ab18cd299f0832a5cecd89a2ea8609023a81d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/77.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/77?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fa365d4787e85a2cd27a8740e91078a38e3b8e606b8841e90315692a8687a9a4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/78.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/78?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "80a1f8ecb2b3e7f1698ef953f0d48772f65356a752cb326c1b85750ec223aec7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/79.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/79?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "be6f987c4ae3173a9658b446333874b6ab30fe4a7028a59057b9d87dcf451d9f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/80.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/80?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5fd4e32092c62f5ee0a286c7bb6190f16693616a0a39edfa204d00703c07ec43"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/81.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/81?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "98782b745ac6d75d43ad69bf8edb79470311f6538dafe49cc86656997f3f016f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/82.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/82?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9e23fda8e4ac7a5d3ca979ced1ef9d9b1be1cad35c58bca774dcb5086d1c9fb3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/83.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/83?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "820a2d90436d8d080ddda9e71e460deafb95d8fb30ae36ad4be2354b3feef0d5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/84.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/84?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "bec4c82fc889d21190ce827b438ae4ec5f9c57637d245502a365e602720fc863"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/85.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/85?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3e0abf6b6ca346f951af6d9f2c7799bdee2262b085400e841d77817ee7f4c7c5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/86.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/86?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f2487e618a53e9102390e9a081f658ca513699c9f91b05fddaed14a4dae76392"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/87.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/87?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f71f73aba9622a0b4b1ddc155355c50d598c366c4af41bf1032cfaa767f786e2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/88.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/88?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "62281eefcb4713c769910401fd43cda08b7999097b6910e5eae14894746763b1"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/89.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/89?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "44b96f765e072eecb6ceba70fe348c92b33efcc4f761a6b6e9a2e6ee18557015"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/90.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/90?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0bad8f067e4549f6569406832b6bd217e3f2cfa00c23812f4993d6f5461fa289"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/91.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/91?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f100fcc8af4bf562ce61f1f5d38088d46784bfcfd35f157dba1c506d89e57618"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/92.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/92?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f622f04694468359a8450c8f77b289329fa4cc24e68badb18a5ae41a49971775"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/93.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/93?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f9f4325fd83d7c140935687bfd48b1ae2e96cbaa3e9154c1dd3f8a9e143e4680"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/94.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/94?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0033e393a598eac34b6a46fa424edf6aba9136e518700c01e2c4aec44370e97e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/95.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/95?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "577472358d621958854b30d288bcb2297ea411fb0ca9042f348bd9d24116564f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/96.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/96?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f926dccff4a3026bf5bcf4bbb9ba4c36e9ad7af012a24cd4ba41c074fbc6bb81"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/97.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/97?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b9d2e8d116b74c69902a64343841c564b1dc2d445ee4d928f01f6624e9a203e8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/98.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/98?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "396a1a3bba5ead0fed0862d88ca3b477f446a8fb0665fc4076e889339a86d480"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/99.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/99?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e374834a096f3a751eb430c78dfccf6205f363fe7e691f2702ffa6e849f01e30"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/100.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/100?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a9d1259d5f5c1072dafd3a5243eda9184e35979cdf0579f82c6f8f4a5fd41209"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/101.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/101?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "00afb4ed413e76e766197eeab600634966f04d5f98ebb209c4cbc1087ebaa4d8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/102.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/102?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1d27be15d4c5c13807352000bff39ba73e9079ae3ab71fd4f06e55a83a668020"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/103.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/103?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "28fd0d9650594a1571b488ddc9d2dcd1ea8c263ef1cd0ab2756823b5e998b16c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/104.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/104?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c795d9b2c30138c597b85015e83f713da66e53d91765d4c181cad69bea9db431"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/105.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/105?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4c919cb857a3bbe188636dd83cf2bd6a0d289c4a0827aa5404349b534dc45615"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/106.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/106?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "838865a8cbc5578e81b36a56ab30ed3344ccadf7d54abe3a371a43ddbc9a39c4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/107.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/107?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "72a545bc040a92c0f9a83019fd069aa22da6d4cddbe5d8f482b7ba1f1133a7e9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/108.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/108?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c1ec8586f28fe147a313118f88a0064aab7e03e649926cd516652296f1704d5c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/109.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/109?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "85d6e10a786d2afcee54f8898ff8d850d8d465f9f9b5468803d9409339a5b5b6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/110.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/110?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9183876f1418be69681bc5dca7c3887c36fd98515d00ad8e93e4d8ddd0d58c8b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/111.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/111?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fd1526b99a169b548f34ac64685bfd5a43b64966dd9fa3e84f1201bf384da127"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/112.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/112?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e07f33b73c4ce3003dc25c3a36a03bd585e8851c72df7f17e69fd6686081161a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/113.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/113?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5929ff13f6278e78fabbf7bfde219ab6767b875264642ec9a83bcbd487ea90da"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/114.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/114?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1a87bbf08ef6d90c38fd766ceaa09df609b03287cc9a6b84b2a176ec13179747"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/115.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/115?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c239d664699d7dad13af527271d0f06cbd519391a43dfce280c4fe82c9a1962d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/116.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/116?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9599de1055deaecd334f6801aa364a6acdc667a73486e5cef090017df024d207"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/117.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/117?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6577fb0708b1409f60ffdde40822af0546f999a184f1599ef92a57c28bd5a4bc"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/118.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/118?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "510c13b318cd0ad7eb119b356d0d3143e7d7a7507d068ed5fa6834edf671675c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/119.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/119?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d1bedba7375f3df5d5110cf7571323241d50f526dd276766649344936e0f353e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/120.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/120?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "96b37d6969108c47e4f6a087a55f94771427ef3c0ea831e9a1c33a82590449e3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/121.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/121?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f702737fb5b435ef28592be98079afc7ef844d9cba86390e54db7707322c212c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/122.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/122?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4f74358180128257c8f82bb73183a8a2656942371b97de13982056738753c2c0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/123.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/123?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c9f1426bb62c5e931a51b8ae18aefcbcdb620bd12af879f79f77c1a8224e797a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/124.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/124?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3e017c52663de2eeff187961f495fc7a659e34be02f931973d2b6e6bdb77026a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/125.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/125?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a85246ab1cbdf0a57ae22a62db2d188a240387a99cd7e1dd6d1ccd6c1c1e3c3a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/126.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/126?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3492470758c047567905b93d945460b01e1bbf0b435ea2695a59a9f0d7117965"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/127.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/127?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c1a8e49041330da623f140b352c9d8324da5ebd1e1937ee53c71fa3e1114a9a5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/128.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/128?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fc170ce6e5373baf223872246b61db1e9df3848c0dc3208ab7a30186fb4bb8b6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/129.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/129?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "21d71b252f58f9b36feccb42d03fc4f9400e3451e843a734ac6f8500278242af"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/130.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/130?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3807e6e4eb4e5a793d3403234cb4912b29ea84bf91dba373970d226f206b6ff7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/131.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/131?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fc4e3504ce726baa3ad37ca661cbaf479a108bbb246fc1c0f3034089709b5506"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/132.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/132?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "bfd09d0dd350672f89e3bb586739193f7dc6e1348e04af1dcc2ff082b45a83ea"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/133.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/133?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c7626c12c128869bca7454e0728d27cb9e4406da2e4909ab7b32b7f57af63328"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/134.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/134?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2d177c893c7622c87af27d757f28fe968e8653ccb07317cd050fd1a535aab37d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/135.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/135?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "780998356314d99a6b6a57174c46d4127a44a952c8b3dcb94708478dbf83fe1f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/136.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/136?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fe02c2097a89b5f91b4d5fc6c8bed279b5492a449d877a74f21956378f69c5eb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/137.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/137?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "dc0cd5b4270ddbf0daf5a861c750c496a34f0c665b30209103f8ce1cfeb6ced7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/138.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/138?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b9dbc5b9899b00a94589b0843688218433747673e948e4522ffdc90155e68409"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/139.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/139?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "628399935790cdcd0d2ae9a1709a893d381a750e2a701c6fad33f774b5754032"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/140.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/140?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2215e59dcd04c8c3a089f77609273a80d48b5c4b8e3bc357f3c923a7442f591b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/141.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/141?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "60ac2e578a321c5226443cb4a2d0ac3abe1a1e6bcef45baf1cc3528b1b3b6373"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/142.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/142?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c85b7b6798cefb89865526551b91f18691185eb417e00d1e6a2260444aabd764"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/143.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/143?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7b2df1aded8f78ce370dc79c0706b198288a9db162fd96b43fd6c6a71a71a016"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/144.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/144?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d8182781b5cdc5d4e9ef25b966e01ea0f014cf71e3996d10038b322321e87e42"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/145.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/145?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fe8f31a9ea434970bdba76c0fda74aa2b0019a178f3157036a943e2959ee0f52"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/146.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/146?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "446e9fdba250eb3ea39eb56af62781330faa2dcb60483789ec4f630e82316267"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/147.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/147?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e32698a42935174eb0916a5ba2f1ee65b8f2972136683d91381edf54d9c922a9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/148.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/148?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "be26537ee9b06b7db82bcf8fd64f0d9c3f0fe8bcba7d28b0c4c7f59b875355bf"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/149.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/149?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "29e324af6038043061233205fea40517671eb54a4bce2e8afad638558e3f2bed"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/150.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/150?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5875c90736457d489e38c5c35434c12f1b2d5e9286b513cefba3ec344dbc1dd9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/151.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/151?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4115a94493dd605ce44fac273c91cf708f7d365197420adf76448488f0f74523"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/152.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/152?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f3871e2483acf49d228ec26a8d561a0ea660b50242cfd8c00e328594a4c55aba"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/153.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/153?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3ac43006eea5753600c72815982e2c7364bdbe1eaea735624ca7e3c55cdca66d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/154.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/154?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f8e442c876d0b7b818c34fcd6feccc7d8cee607fdfaf9db8f26764836e28648c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/155.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/155?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "85f45d76a4d84b4f33d5be7a1a05299a456555a82e041086644a0fa1444ac700"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/156.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/156?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "60bfd0facde20a0391d92c0d835485d4ee1c0a9e3d3185386bce5f02ce1bef2e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/157.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/157?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "46022f45aba6979e56c698c799e4561252390c01274e8b01c167a99c6d0b514e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/158.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/158?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f747a684470e8ab65575e4524e0ccaa508ad959fc6ba7dcb00916e36df7cda98"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/159.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/159?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c499d0a84d8f364b60328d1c89e6cd4b142560f80c915c7068da53d6c883afcf"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/160.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/160?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "30c75a2f3be4471c3e0425fbbc5d226b143cc4ba51d930515b086c3aef1eec67"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/161.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/161?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "68e36c5af006f67f3c8e0848c6b9216a360b9408f45b16db3ec087400f4a0e59"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/162.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/162?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6a97d4dda46dbd9c6eb690a7c6a245105054b104dda76c091381d4fdc79697e0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/163.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/163?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "419c2d14176ea4ea5c73bfe79986dba4a53d76ba24a5dd344a1442616490e645"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/164.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/164?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1c41500902e595cb562fcf3d719da65cc28544bfa7f895a8a12e133b61ff8eb6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/165.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/165?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "08c30d07ea1a082d4c2710c57ad7a59bbc250304c9e96f785a668c1b179ea8b2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/166.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/166?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7e1c9ddbe7811325afb3f935d727172f1b578b98705c635ffaac7cd30840248c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/167.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/167?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e38e4f38010f56133ea4d1fc25382099e6ac9afccb89655429bc8bd11bcd2ae8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/168.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/168?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a9ca232034435d334ec5a606a452706e846ef02a6e80ce86b43b95e53a58f864"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/169.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/169?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0be5ebf0274b887e8e006dee9ab402694f052082d0f2f65a3a60dab3945c9385"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/170.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/170?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1b5c387b7b2d53fabf58a3096e0d3c8c8d8c2f670ad0f8820b0bc483bbc4c753"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/171.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/171?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6c6cdfb0e5ffe3849a4f30f6ac74fc1252f5c27513fa5e98db7fc935301667dd"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/172.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/172?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "45efc4e8288b29413f6040fc3abe15955a6ea3a85dc5e86f7a71dcfa381681fe"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/173.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/173?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6f46122e8d986cc1114f2fba99bb2a860d55084c7b40762a416fceefc45ea3a0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/174.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/174?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e427fb99308e0e85c8771c07802623dcf3d04375c904af94fd78dab191ba4b7b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/175.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/175?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "63dd8bba4fa79251d8f6d40f5c0d60645218d75c61de2f93619503af45a09f07"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/176.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/176?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c9394f95bb428af5e6a6b77215304a02c243fb988637cf17ef0e1ed8e9cbb0eb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/177.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/177?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "05a14e3a1886c1bfcbe7aa115da526d5b35743325f2750fe158c90e4630406e7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/178.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/178?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3612c5c6ac59ef9b16d4031ce773d20cfc35e7e70a75c146f5814b3cc1dcc2f3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/179.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/179?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8b7fb1ea0aaad13a71c3d3420f20ad5c106e70dab72f29034beff1da07fac60c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/180.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/180?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "aecf66e1f9ad9f45c5569a4e804bbd53416ba91d0a1a316077fee4839ee34542"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/181.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/181?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "286082745362158049c782a30e7e014c8f7cc989d8233eb7b8416aa4aaaffd46"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/182.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/182?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1104f126147c29b19a75ee0de6d5b52859f019c0c489b188d4c6b8874911bab3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/183.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/183?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5a73d4bdcf526d835db2b98f902abbe318bb657e30aeb9c28e8c67661e4cb493"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/184.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/184?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f238f8438acfb9901c1b38274c675b073c8338e64d1b2bad647e51835aa7c8bb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/185.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/185?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d124b827c0d2f7ba5b2d8f50c8746a6920cc28a80d2a1a336de33165b454827a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/186.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/186?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8fc51ad595156b1905d68dba7eb7de3806d43648cfbacad07e62ef1fe6811c7b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/187.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/187?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "dfb2e2081643beeebfb576f6b55908e72926b05b79875678d9b81f1a5fc8933f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/188.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/188?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6ecaeb9b01c497050b2299fd1e4194484844800573c27f30de89674ebdf84b42"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/189.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/189?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b2544ff1f13a20be343476ae08da7e32e44d1af19280e5540a426ced56cd2a43"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/190.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/190?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "736b9ec1f0aad95cf1f316e5cd1bd044059cf919714e81807974e3716b16efac"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/191.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/191?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2992d4181d101a16c5f5f9a4472d7749b6fcb05a22cc9071609801c947797ea1"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/192.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/192?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "995c3e716730d36e8ef55050144613463543abce0e2850db185351ff03025bb2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/193.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/193?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fa8b9962385c995cf5d8fb8b7e07fb65f35eee639637eef3aa5d6a3a4f97da0e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/194.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/194?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1efa319be21fd776931893ac8259eaaf2b97a65a32bbc487a7d5dcac7895b090"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/195.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/195?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a6b360f68629052fe7a6396704b7fa12888e81632003fe0fa489e9688219fe48"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/196.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/196?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f1234522a7d4750b13172ea3ee96bc4a01ca57fd749745c6334c2f42f8a5c86c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/197.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/197?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9a26bb20a15af89b57b6f36e6132ba55589bc15a16e1f2d973e069ad6c4889cc"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/198.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/198?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b92a7399727224a64681a053391be8c2982b5e0d8d1954b2b1f2579690346695"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/199.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/199?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "db9fb74c2998466949d7bfab67a5718696ce07e6c5eb2fd71fcbf11394ac6982"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/200.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/200?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0ca0d184211eaa5edea2adb8535ab0a7a7651555b773b8fdec998441f19d9e94"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/201.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/201?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "608868853951de6fa6fcc70ca7fbc884455e3e54d063e90f149607a804dbc608"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/202.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/202?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3acdf5b3bb0678aa493c7fb020b66e616c99cb8706d0469ffa426da509a77f6a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/203.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/203?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cd9e01f0b00baac6e0cfcf39a34276df24f6877972af279f9dd9555825610d30"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/204.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/204?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "30cfe2e06acff187c4fd19a1dcba8403d02b43a3057ce200d926a6aacf312b38"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/205.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/205?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d3af370c764a2f401b20866ef07df9debf85d5740d964b95eca387dde40ad14b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/206.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/206?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9e2ee31b0e83caa00b3552efb750d4a90be149d94bd912e7a0af86a3e364f708"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/207.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/207?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6cfcaa6f4733e786a8387e5565cb5e78232acf226722b57600c998d099942605"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/208.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/208?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fb3dd9ee1081f4480d4ba8ff408c566a3c4b51bb9b8b1d39985f13652016316a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/209.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/209?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2b684097142f7d687e00873927267d4be1597aa961a5b6c2006812b1aea616da"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/210.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/210?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "02a7c3d32fc45cced1b8229602c61254225c79f6021cb042d5480ded11f7c25f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/211.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/211?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1f02ace20c867c5c55b2cbdc64cb672ff7f5a66318db5118618fb7a11682501b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/212.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/212?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "96e2e73d45ffe49ef65c6df968d1c09145215a80390ed30431c6133dd23eea84"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/213.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/213?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fb2636fff3f87f2f2fa0d8eaf32e67c83ffae1ebc033c5998fcb8a6ea5c56514"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/214.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/214?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c7421a49191c9f672f314f4115ad54dd4d8a72729a8d5d07fb5548d24e9c120d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/215.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/215?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "434f1d68640fd69e98abc6d2455d2657a24384359a17fbf214a5bb53267a6ec5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/216.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/216?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "157db8e1452766d5eb66224523e8a34537f72578b0aeed174c172c3374bddec2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/217.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/217?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "03a9c243aed7c3b0b701efb880026375a557062b1677a5041e09261ef160a254"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/218.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/218?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2d747135dd7fc50a856887ff94e6281452eca03ccc60faa3dd83049e6ec7601f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/219.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/219?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e51f863f7c8398207d3275bce35957690fd4371d712d3d32d95c64308cf4d47c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/220.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/220?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f712b252ebacd90e8b9ca2938f47861b16fe52d78c8a04e5f6b90f784397aede"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/221.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/221?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ef247e13dc4435164b74ae9e74d0a8e63646f148380e807981e3cb2c3648b3a5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/222.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/222?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "248654b71e1394154f41918a525e0f387a1428374ef398c0052a89b0222339b8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/223.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/223?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0082c0b5d8b827e8a58b9417c5abfe90af239533a3e0bde249ef3f3be64e950d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/224.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/224?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8dcdef3687f1602b1423d14a9a3ab2b7e56ffe6f9c66a701783c56e4779143aa"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/225.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/225?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7d2672fb0f5a784540c24a3d89d09ef190d391692d0b5ab958323eb4cb1eb866"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/226.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/226?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5156cbc64609d60c29df3398541ea71f3e80ad56969c025797c09e5b6677c4eb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/227.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/227?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "25a1e8409ccfb829680dc14101801708595de6a5b6e978b215b75cb3c0f9bb36"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/228.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/228?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "bd1ebeabb712232254d7bca01c35dbe6ffacfbdff12bb260f9b81238e07aa023"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/229.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/229?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6f77bafee62cac918d73ac507f9b54a4e54d02dbfdf52e620d4f0566848cbd9d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/230.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/230?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "81cf8978cbee1b9742d61ed7d590783beb20390d31cb8f0ffa278523d4f91d27"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/231.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/231?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8716d6a586b633c1fba64989efebdf549ded91e0a2e4558311aa21f42daf651e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/232.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/232?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c94f492674a386058e6fb12c94cb23fd92af56e4ea9e2f21fff6ebb296e6ea91"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/233.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/233?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f79fe30eb9f91c6f160fe2d4f25fbef6669f75181ce770a898840b1025674400"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/234.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/234?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9796d024c6c210cf15bf6145ebec8a91cc8eda17f5f93cfc706c22ef74530e3a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/235.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/235?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9db8aedc84fa593a086826896a3a1bbd6703fe09d6f2c976ec6040b5ae240dfc"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/236.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/236?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "95b13866f9b1c61aca0416bac581223b8ee70c02c1ac086c3d46a735f45f7971"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/237.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/237?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ed40ac2973e78f0970d329c5046fe2cd8e699f1c8831429746c7700cb741ee5c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/238.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/238?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "062287964d7808924503c0c83d581cfb1da03ece781c9bd4bccde4afe2816f6e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/239.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/239?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "996c5db223348b0b2f94e96efab7b21de92761b43ed60da36293febe5c442c1a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/240.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/240?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4386b5d9da2f5dc009a8a280698fb14358b7b80fafed5a2e77e452a42bd7f779"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/241.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/241?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e9b1fe81a8b0d6b6af736eea809ff3dc2383ed3d7acb01a7951995f5b877f02a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/242.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/242?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "499800ba9c9e59e4b6dc0141d4615b235f75182e00657eb8bd203f6df0885688"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/243.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/243?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "79d536c4d63f92502ef4b84a37fc93282278ac6298d6898d3ded69abdb343239"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/244.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/244?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a0e1f119daa23c881954133bb6e6a318531a825097a41d1fef86e29829593b5c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/245.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/245?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e7680c817965011ad3a51f6a862236f96241fc03cae3cc9ed0d17be362c3df09"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/246.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/246?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5420461b59e16fef11777285cfdde1f830876ea9c62caa51061b08fb22588fff"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/247.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/247?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "077bd11108c0fe0d123989d5e8a060bf21fbd4980180e430d83f58f8a11e77ab"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/248.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/248?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "92f63295b434e165e6eaee164a573463c6a0a42f3399ed9b161f8955eced76e9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/249.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/249?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8dd52331df636b67fc00ffaa925265c2e136ffe71f194b45c07f1053802bb1ed"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/250.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/250?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fe008c16c7ccc0e20e2338e5c0539c5d4030520f1a471b03279af4dfabb7767f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/251.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/251?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3942f0ab19b4d5e15bc7efb13147f3919d434b995764a631ce5100e7ac8c5081"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/252.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/252?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "813f0c6a4e53adb4cbdaec572235cd61e26074b03f2cb9ba5027aa49f435eac1"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/253.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/253?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f76088b3a89a29b6c6a22df8ae9746217eb4717435a84d890c5bdcefbf4b18f4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/254.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/254?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a06c56a02497623284106f96789e04da2dfc93ce4b2c08e9e6834b09efa16e95"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/255.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/255?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9c8f5de6e489020728e1219d96be47f946cd277e92bee35940fea77de18831bb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/256.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/256?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d29a06507511c57a177ee84e01b37bca6a94998d7d69a10a33dd102a493924c2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/257.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/257?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "af0bd3024e2ee5f211c85c39df34536223a59495808f1cbf97a1201a8823926c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/258.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/258?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f9f15e4c982ab6dae687b9716a214130ec186d3e0d588e1287640b9c0d760b92"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/259.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/259?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a5ace8166eb36fbb06e881804ca0bb021234397f56c773cba9ebf681708be4a4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/260.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/260?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fd9531c21bf814abc42d7c736c210cd67f027939d7e7fac3407c4e7475179e29"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/261.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/261?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e613ec0d7af2b857e5833b40a52c712e1d350605d4df3a98a5f119a832e1c189"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/262.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/262?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "96c0d9e1dd1e93ee39c891db37a3f9a39fba9469560b07bb5981d112650889b4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/263.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/263?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f7dafb1b61e92333b27c84c4d7f5584a6d667a8decfb7fed4149a6f55ba675fe"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/264.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/264?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1532e28a7dbf10b3c5bfd11487f99d69973637a249ac52177ff785fc2b540e2e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/265.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/265?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fd8dbdfdc5c6a9744ac062d84b81938150ad071a8a0130a8b1ba3008535a2cc2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/266.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/266?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "15e01bcba7029ff5cf4196ba749f580b6a86c0e9a6c4665112a62c9c2debbc62"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/267.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/267?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "68965db83cf58127bd9ec5763c5d5e794148483b29f08df262c049e1cd792db3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/268.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/268?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "aabd6136f8bb7859cdf885c219f335811d9916eb5c5fa478e23a72eb4b1e144d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/269.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/269?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a0280bfa7cd0744d18c23916d72b8d6eefbc20eace09523c8f11bdb31b04caec"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/270.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/270?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "826525e7d031be396fc314452b45be6c5e134cba3ee768f0db6a7c301921851b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/271.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/271?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7f6a686944411a444b03f8bec27f1551c91968c6aaabc8931e675bdc2c2ec846"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/272.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/272?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4a01a940f815706c70b44d5ee5119e425bf70d8abbbf52ddafea776c5acbeb91"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/273.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/273?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "93acfa3df7812f831842bf3bc7dc067cbf16052804b835d6c7500b14508c2ad6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/274.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/274?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b14474c1ccf13e6d204c13ce8e231b9cc9106f99a280ea0e6245b36c8962dc43"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/275.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/275?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3b544f654fa8995b30d2f3eb8345e86728ace23a21ea038a602c10a19f945f67"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/276.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/276?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c9ff8c0aa81636b5b9950982548a32348100a99e4392b13811e80bc215720a4a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/277.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/277?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2e96f1c87690cb02d3f4fae816709f43d8b0ea67bdc1099d9491c03e6898c982"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/278.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/278?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f8268f731a64920e71b30c135660ab953ec46b7b016f28ff0ad0de51e866b953"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/279.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/279?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5d1845be7312b33974bde76b880f69c7deb5a76f7eb099daf0c88a782a2948ea"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/280.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/280?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3a83fd21acf51ecedc051d2a2a48f86726512ba35eb9f736e5226cabddcfca03"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/281.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/281?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "03da07175e483c1b314835cd21127a4788035dcaab20cf050eee054f0f29a8f6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/282.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/282?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6219c717a2a8cef5538f5e72e88f777b2865a0e8433fc04737976db334fb39bb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/283.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/283?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3689abb9f532190b6fb0cab9ca88ae5c09e0e58f82c79a4dd710e33520129668"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/284.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/284?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "72ccff4607b0b6001269ee811fc9222096fb9bcd9f4b45c53e613dbfe799c7b9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/285.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/285?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "47f6b913c0883950bc19526ecf61d115a555c3e9ffb41552df33f3738825d156"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/286.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/286?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c2fe68c475397adaf21bbbc842d5b6a39cf99ff3fd426233cc3f805412480a8e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/287.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/287?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f471cfabbc313bc99b0ca7d0c72bcd21680a9c5b5e52a5251478c5edcf877e64"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/288.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/288?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "82471437512aabe32e5ebc448c5c0f294150ab0b380c5e77f4958b46ac1a7154"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/289.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/289?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7f94216d0e36c6cb14c2114c19efb7813983e10486e97a1b2785c909cef2b91a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/290.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/290?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f68a8de5a2151622963df80aec1b0f7ba1fdda3a7b64c3fb9ee5fd30fe622d1c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/291.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/291?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f6f2112ac641fb30d33d731a14d243d585ad6b225d104eae6dbb85e798bc139e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/292.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/292?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "92e470a8625f6acf5e78225ee44414521c876e99019872cfb4a34a2ad070c142"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/293.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/293?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7d7c4413cb4557df33523eff8c4bc132d8dc983ae957ae940a402223ed8cfcb9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/294.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/294?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8b6e9d3a67bb1dedb52d9f3a4881bff3d873cb8c705e9d0d9bd15e216303daf6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/295.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/295?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "03729786d85e804bbe3a118a544f263d6204f0d650d4e6931007914146b86ee7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/296.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/296?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d4e51504326b5fd70f46571bed40332695b21919e3bd14289bca6ed72ec8bc31"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/297.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/297?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7c7efaa0ec2319ddad3b44becc1b2a43dffee1b8c63e28cd0558497cb880619c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/298.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/298?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b01d58d89dc49a7c97a1f10cbdacab9524cbc38b3392781253d62080190a7ff2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/299.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/299?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "138a9381b314e5ddf5726e66529110fb73e388c3a70d9fd847ff2314b1ffcd58"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/300.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/300?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e4afd4261fb9d0c020e81f75b50ddc6ebb485ef913d1ee4a7b6107632957b891"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/301.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/301?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c53d6797c968736a2a36cb2310a6107e96af3870a7348fbc93f010f82192e832"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/302.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/302?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "aa8993ca9e10137256b5948807c9446046aed28f8c13d941809de04174288e17"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/303.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/303?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fd4b6fedd082346b27055a4c5eef2ea5019707d3000cb48ea37f66ab11d3731a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/304.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/304?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "123644c15106183ad7a60f6243f87c61c83905a9b76cd8b193751e05c66f1b2c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/305.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/305?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ce2f1ad7a10d2a02a9edbcfe23556d2f614f135021b5d4ccbdde998783e4d935"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/306.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/306?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9cba3da888e9a7ad713410072257ee1933df2eb67bbe64eda955a0b75c18820c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/307.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/307?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "acb3024d7436e0115db7754fe5445c119ba425f98cdb40e457bb4fc55b20b87f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/308.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/308?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "88b9809cd92e21be22606d223ff50290ef178285c7ee9f99f7dbb65a639a2bec"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/309.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/309?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c6d2c1b688a1bdee58621eb2b95836679d06e569fae678d7cc72e3df3a623099"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/310.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/310?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "772fb52341973d3bda30a71c84e39337d3cdac2e297e1f178d51755368bb69db"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/311.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/311?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ae39cd9e4a4090429f3cfe242e0acb4f6f8ed4aa6d4783ac4616ddb3ed64dfb3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/312.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/312?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3324def9f796ca95603c707b5f7baf87d541a1cd6bbf2c38a15350efd36f4630"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/313.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/313?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2ef7d49ebfab088c45ed99db75a628e6ccce7aee87e9a19980341f86126c821c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/314.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/314?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "04807a87d074521777ce8b06bb36aaeae7b9bce4f4f6e05ff76906bb250ee52e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/315.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/315?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cd6814a4fca5810eb2c282696610c28767b4189590bd9b847a30900d200517ca"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/316.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/316?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a67137e5b0a3b54bb7063707f3485b52f92da37f97e54a055c6d2d9706b2055c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/317.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/317?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4c0f0d76adae40b97fd93063181f1ba32a778ba628851834013684bfe4b8ec7e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/318.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/318?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7871e3bebb9d2233460a5b9e1afa39931d21497854b625766ff52870016cef6a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/319.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/319?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d58efe19c6b8f3e0c8e5ebb5931ed655e1db1bb49d0a0b267d4aaae6afdc1876"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/320.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/320?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d0fdc2b51e3ea9171600281a6ac7b001c308dd7d654eb1102d003cbb0d7602d1"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/321.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/321?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9a02a73549c1bfc2f9164e56725c0a76a7d44a4abeffb2af67445b75c70c367f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/322.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/322?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5a9518ef52f5f46b20aa8a7e48372224701323efe0ccde4d1ca82bcca5dc296c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/323.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/323?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9bd793b0f2fc06a23bca66e7b6dd672c2b005d12145f2e516e690ae373a7d84a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/324.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/324?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "af77508c0b41e28370ab42e655445790287aaef2bc7205f2994bac572dd48e6c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/325.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/325?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e2ce71ad4383c554e7b645f134593f0efd494c0d5e061e8b0cd03b4d6b5721b8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/326.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/326?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9776de2f071e83756bb66599b7c55de9552367d85230b61bf5ec5461b126680b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/327.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/327?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2ad1213ba884ef9cd49d0ea56d9efb96248839aa48a34e1b21a134f781b5184b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/328.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/328?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e6d39692f07d2a548f924996c046b7094656e7b5619f8a28ebe0077d7a0d2b6d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/329.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/329?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f43201988f052c61d7dfd103d7fbd1f90b43a0f596798f671d34b34dcc6788f6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/330.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/330?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2377414c8683ab5c54b6891667f628c8d6ac17d103b3c5484806da5f4de28c7a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/331.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/331?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "51f61aef78518f5154430b06461eebf3361e44cdbe3eeb75a58a3892b4847ce4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/332.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/332?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fbbbad9c94514c7625fc809112883e085412f2440d2ce05ac78d90afe5c1454c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/333.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/333?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3dd716eefa8c396d618c9fabead7f2420577bba144545822f80b85826ac2de08"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/334.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/334?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3c68a1c09980ce08ecc22995bceb30b345823de0274c1b40a3668336d58609f7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/335.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/335?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6eaea0ea54cdd3124d76c8521605d366e2dd3f6b509314a96aee5d9a27909f3c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/336.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/336?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b71a6bea27cb3705fc2139596218c3cdd76b924bbf3e942976c77b6ecb1ba946"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/337.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/337?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "630a5bd0a9936cc01fceaa08ed8b4e674869a8625cbc7f7f84066642c549ac6a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/338.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/338?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9bded356ee266c849aa46ac1b98db510f990ed185acf1808258463ed7a184510"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/339.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/339?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "46db006e13f134bc6b9cac8b8d2343ba1a38f710ac2473cc8bc7ec6197bc541e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/340.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/340?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3bea91f08371135e6a4c772d15d64ce908b00f255519032216c6a1c97efc3352"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/341.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/341?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f21d533467471fdbd235dc0522d14565ca00b48e429db080ba46a844611265f2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/342.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/342?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3b3d71dee9f6974a141a219287bf45a384009db928445214b08effdf1accf9cb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/343.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/343?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d1df2e83bd7622bf9f313651aab001549df78e486b758c0d194c51763d1949d5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/344.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/344?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d88da7cb01072d8f358854720ebd7736d1fea0e83fcffa56e2a27db037c3fecf"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/345.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/345?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cd5989b1d9987bafc3a1b2603bc855be1e4add9c2907ede836178db1feeff9b6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/346.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/346?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ca81160fee7fd7dccbf2b8c9f7b72044634306f0740608f88c0f51ef68010177"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/347.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/347?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "57477a0ef4d815d04efaa2bf45d5faea24e4052120cece2bfde64f59e84e7dc4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/348.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/348?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4deebb37e95a11ced96797fd1305675a0b455b8a0623fcec2ca4526c1305d662"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/349.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/349?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "078d7d59ed41653490e79a050125e47a9c71a9a5b0fe7aec1868102483b0bbfe"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/350.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/350?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c9ec4548d866f334f1ede0d48180b89acf79bb6b4c41a3249fcd86f8dcaa75ba"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/351.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/351?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "559cc7192cc67e10d8df26285afd828b00de79956269990bb1e988daf3f9be3a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/352.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/352?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "898dffebcc8112c2f22c7f363271cc87931dee714f7e67ebf66760a1bd9fa780"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/353.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/353?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "00e421f211001ab4e447e775697c17f0836b680aa4dde438f71bca1b9d3c6704"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/354.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/354?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "95e13ab73102a329ef1a7aaa7f8a1bc4f42d1e5007ae664b3334a75f71b2b433"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/355.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/355?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5623665ee4f9d1585c954a835747098455f8ddcf2a7d3c86e6208e604411757c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/356.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/356?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "430e6209203cb1cca62d98b49d8b15b0cadf5cdbab90fc3d274d3ba75284b0f9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/357.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/357?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "94fa11cd7b800dedcd3b72fcc9f18aebace591c1502acb5a99688bcdc1570cc6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/358.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/358?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "00c649c013989b969dde6d4b4e68f3d8f9080abcab71297859c3a4ad15a28b15"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/359.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/359?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4ba16238d9ef4634dca7045bb70fcadd18804af996e1c0fcc74a3bfa3d273204"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/360.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/360?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "643d6ec80f255002928a09c8561e925a003e85060d914cd0a7ccfe2031d4ad18"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/361.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/361?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "105384b1267f86bac16de2b50b4884d8167cad2fc774ef0353ffeae8003da2ef"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/362.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/362?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9d73ad96d2ab870f757dd2fdc2bb6449415df8a73fe12c3eb5e82b19c05e0bc5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/363.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/363?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f0fa54b216e044935634857dd8011fd082ce0e921e40353b954cb76ca55666a5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/364.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/364?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "56e6c313aad58b739ab4d0ad1fdff3081aaee6eddbc2eb33d0c0aa937d43f666"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/365.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/365?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e4472ec238a7caa2c3a2a8507382c0165ea30448661fd649449d99d3816e5c16"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/366.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/366?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "31caaa031f2c418b572bfffc38c675752b0d14d3789a366501c8f2a5c37e16e5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/367.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/367?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "caf0bbd3c7c0dc95d251279795a50a3832c8dee90720baaf3efad83227b72d90"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/368.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/368?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e6433193881c25d747d703cbebfd95ed93149bcd1227a7d52152a47c8617374f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/369.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/369?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e710957a040228dd92847d4dba9ff09f8272b3a566807e2740acedb721b37453"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/370.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/370?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "16ee678e0427a38959371ae6a8a90e4a69bd7bcd070f4863595bdfe1d77a0b7f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/371.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/371?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "06e6f603f21d038fb0193c72cdf5358930c7a9b789dc139750dbf58b31fd6511"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/372.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/372?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ec2623313ac052538128d092f9a5f4e2751559977c65af274a21e2edbfe11fa0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/373.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/373?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9521b9212f6ec890d9de5430bb5c0f3641a95696bfb5d7d06112af1a14c319aa"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/374.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/374?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "eb1b1da926c6d07c1f24d3a8dded49c51f64ba5ce5d81141040a5550b00778d8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/375.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/375?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7cc5e1a7956fc675fbdaf162a13708ffd6219ff1f87ef66b1dface3b2dd195b3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/376.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/376?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f03ca4e2f2b6f2c033db362680ba4d32e4761f58d79da38382fe8f05e05290e4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/377.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/377?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8d0375ce6dbf28b93108148ed28e2da66e286610cb2525c09ffcb84f38762ecc"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/378.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/378?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "71c3c2402757fdcb6eb0266001009689538fa4acf6fb5ad2c2c3edf1cc1f1729"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/379.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/379?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a9dd84d8b3d58592c20e227eb96ef9885539da5bb66a525fcaa3ecfcf91406b7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/380.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/380?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e7039c02ad469d76d9c60272cb4a16eb3b5cf06b782a721d60688e1ba1ec78de"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/381.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/381?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "635c049b5998a1bad57db03f0f5865f98bd9c3264dba3ec1c824a12de4f58b4d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/382.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/382?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "274e0365634ee36b47eb32201352a1e554d2398b6cf0f39f15260f28d9a78a5e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/383.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/383?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e0d95acba87d5a2793c45a9ff0b68d2027e7084fb78926c8fd770d83791d71b4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/384.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/384?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f27060d91e632290e582f2a440ba43f131a18359cb396c43809d586b0f8e05af"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/385.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/385?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "371fa49bc225129abac34815646c3d1964dc8fa75a8e3b85eef5cf84572eb732"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/386.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/386?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "58a35e482ec0de4e6156dad44d77e6db667e1a6bf5394a12b749c56e9bc8a939"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/387.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/387?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "aa6b1a3542d0f5147d3b5c841ebaa6f5153de3152c122f9bebadf25944e15a93"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/388.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/388?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "61c2e618ec6508b175b9a33ded4d772399ae3a53836ab2049e36e06584f0461e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/389.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/389?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "203c89ca0a86ea1680869100fa6914ca8c457cfd67b4374c35f7e123dc0907ee"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/390.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/390?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6dd09737ce84a9bc06029dfae6007f1ea5591f0c63f7a10b7b95d2f368a2108c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/391.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/391?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e1f5fa864425a47df6c745415022a283d8c13624d8c91a6f4395c6b5f986952c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/392.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/392?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "053f8d732c95e9165bc4cc7713e5dab190b7aea5dae4e46650aeeca6ad251285"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/393.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/393?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "be376425b9c3caca9ba9fe44be83c69f696bc2ffc2d91acd5c18dd1f05cf5f04"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/394.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/394?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6175fc83e61da5e328b34c7371778f468abc0fd62292e8c8b520442a51ebfa00"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/395.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/395?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "34f5dd44281c1b703be373f626106db434897fead1b3fb30219ce3073c3ca66e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/396.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/396?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5c5367f44f1fd26c590d06950b7886f2ace020375433e79465d0d8519584ef43"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/397.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/397?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c9b1fef0166c713ca848fcd06d670901d3429310bcfe59cadb15d5f6f25c3899"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/398.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/398?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9a2969c4c1d3a3edd3d6687b41f1780e5556985c30a8728385501fcdeb56a44b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/399.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/399?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b5a95b23d8146296fd10ac88524bc291d7440de443403880e40ae1b3dde420a3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/400.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/400?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9ad62b8a178a0fa03e2f86d514df5dcd6480695e2b7a62078dfd2457012c31db"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/401.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/401?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6f364c52af1ccedf3460edf6cfc99b77ad0c4dafdfc6d6cd20a5c1bde11f3f97"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/402.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/402?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c357368e1a4cfc10b7eedd247899ffd1f0991a48f4fcd6fbfa0b27ff8dde9d40"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/403.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/403?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f9c66a78b55e4c88e6960b7aa56fb96d1d9abf8389743d4fbf013b68c88527ab"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/404.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/404?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "facf97e855dd250dc69bd3f8558146d99d56d42cc1efbb9759c1dc78653a4037"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/405.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/405?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6216145e3256185ea23c4dca4d9b513f6f48883e985ea28571b1cd4399115b18"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/406.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/406?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3f8cbc7f67f5fe15c08f6aa6b7ce794e4905a4f7fb5fddee2a9f046076fe69d3"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/407.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/407?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1a08fd65ac8beb103f0dd5f0deb242173563a077467901a0e8260bddc2f11bc5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/408.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/408?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2308310fb5addd84ae603d3c34b848926f5a3017cf717fa780044258002b362b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/409.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/409?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "759d643467f24dbbf6cce4553e2b180192281d9069f8d1058988e79b71c22984"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/410.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/410?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a14f57057a1bfcf177317767a2f28d1bdc33b9be46c73ffddee89627c9f20465"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/411.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/411?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6d5a35757f7f9c62eeed35de9acbbd47ef976ef2b7505e382d94cc2f435f9e42"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/412.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/412?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9992b4536a8d8c078c8d90ae66a5706fc7dbaff08a5bc3e0e65597d1cc9fb368"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/413.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/413?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cd2eddcc6534805f378bc7b5f094da6eb84c08ab50362a54af66213cccb5f309"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/414.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/414?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3fd6e1a9b2f0a3ebe8f17979be4808e5bb50e9d7fd0a021af6b87cabdfd63c69"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/415.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/415?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c2f4e9596b8177c0b5cba29f2dc4b0b1eccd9a8a9267489ec14622577d465edf"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/416.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/416?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5f512254d1a828ad46fa551f4e5878de85db63155a636f38241bda444d4f20db"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/417.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/417?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5c477d3696cd5b857b47ba970276b1919744efe902090e1e255a88444cb2d8c7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/418.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/418?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "167a9cf7a3be8d41e1236a7869cb499fc89d69eec8617af28829bc0070b7891d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/419.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/419?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b9301ebc3fe6e1ce6a2ce9e9c932f67ea6210eca2352d5cbed1132aba1d263e5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/420.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/420?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0ab167bf51bb3509d8add0032d118f55201bf0345e42d7a3d3a3a9ecf6fd3dfc"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/421.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/421?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0b91580a9b542ca6bced1b7e19837ca92eaac7bdba38ca6a6a0460fea82ded87"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/422.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/422?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "24dbcbe1788576dc221910d97d4f65db98c6ae6b19805d5e560f7a77feff330b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/423.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/423?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d0967e500d4e11faf04b5b863de7cc382f57e663b34fd8c86fe7b6f8c18d2a65"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/424.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/424?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1fbfd618bffa33dc6d936670d5eccf9fac786fd77b2b48c4842492564dcc5f40"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/425.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/425?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d9233bdf5636b8c13ac5c0d495b879556ff12e3664d2eca0efc2ecb345d72dae"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/426.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/426?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ba62dd19edc1b9a2b374d48472c9f0df2d68f82f6771f2d4cd364c2e765b17d6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/427.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/427?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c10d98de52403bbdfeb5f9bc18c8aae786992e43ee269be0f99c20e12f5a6d4f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/428.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/428?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "775dbfc72da6e42a2903f982e8fb46c50360ba9496d542ced6810618ab19b5ac"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/429.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/429?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7ae45c290cb8319ceff4d470be4b6b15fbfd275a49ddd93da2cbd0ff83c39b7d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/430.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/430?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d159549fc5ca04264939e3bded05e13973488226985da9f39441788b57f7a009"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/431.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/431?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c3749e6426ca66a4a0861e062bdb9955ca64035ac3a811448b1d3d813c1fea87"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/432.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/432?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "382666f8a3968a6f7a2f3f139e4a8401b63083bdd888ffd1feae80b407adfdd0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/433.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/433?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "aefe92e49541c35c39fae0496bb885635fa6a676c4e104e732e09841d33174c7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/434.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/434?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2e1f1da0e8c6041b0d477ea4dffb924b82182d78f36f126f7a0650f51976685b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/435.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/435?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e6efb604b921b5ef3f7e838752699b4bc6dd26e1be00ae2f1f206fcaef7a5f71"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/436.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/436?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c25d8b1e091485abc602a6add1edab8d632dbcf8563a36605c749d825743d6b6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/437.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/437?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "bfb3175cc8b84177589842b2b5b9f0ab46f639ccfa1c86f3a70fc52728225eb7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/438.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/438?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c53d9368d7534cb35d2a8afe3f63ddcf3cb77f8d655767b0e3fa1fb9fba4c05c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/439.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/439?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "69d028ebc851ff8b2b8e4281daa0c5f64a0e89bf623e964744213f5b7cc6db5a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/440.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/440?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1384e1de44a1fda0f6adfce5877d7a2880bb436ef8d8218af1e58783d53e69fb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/441.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/441?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f23aa02f60a5ce800d123e8d78cdab3019c4d7e70e29f5c869d4b7bbb53faf1e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/442.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/442?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e4256ef4aaf5e567dc3a58bf83f37a3130ab518ce46569cf2e1b8591dbb243b1"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/443.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/443?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "196d67b2994f93f578c372351a4de0b9e0722ce42b6156fb39097bccc0f4a1e8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/444.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/444?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5cda7ec49356fb91d07c59e1f10392d2a67b3ec28851927f2a0269befbaa2ac2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/445.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/445?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c86aa60dc6b180943816ac46dfdf88fd57fc79132502be0d915c346c20fd6a1d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/446.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/446?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6b5160ef47952be6acc8e6d87b79867f0a465dcf2f70d547ca4bf8a7cc9dff7d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/447.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/447?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "28786a153a92f5a8b8e48268a4540a65f2b474c8f8f22f7ba79bae78fd6caf0d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/448.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/448?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "37242a79e717eb65ff8840e7b49bc694c678ad657c87379dc40aad1ff8bd4d14"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/449.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/449?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "68323aaff4b8e980fc1fe4de45e748d051a6a5c3ce35f57d9862b068454cd7bc"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/450.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/450?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "47217b2ebd49ef2b5fad6ff8a9b0ecd92bcb27099c0bea8a1d3568ec8b8d01d7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/451.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/451?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a100f08555ed9964bc5778d098b1b14315766fa354d6fc57c07c54b27614677a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/452.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/452?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d50192d21ec50aa865c0a5e1e37fc272285e2cbe3e63a16ba78e184e1c626482"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/453.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/453?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "71ed25bf6426bc5c64c485492d5e0d502c36547d2e8b1975768b00c9b2aa2c5d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/454.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/454?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "28a6e440b2dd0e6120a707d7d1edb0723d9b7455817a1d1ce5ac257e7d081ef0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/455.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/455?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "aa38621ec06a65d51446d447a6a9fd6bf4576eea91b67b8113741dfaef1e2c6c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/456.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/456?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "faea69bbfeefc94c645f5690ced3b10ad036e1f10d206666af9ce83d31719e4c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/457.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/457?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "daac9fbce626608ec74fdbeb30b77f13170f22ebf5ddb411295c6ab168a122ba"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/458.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/458?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c836f7a69408f21dd33c1d66c5039fef66b7fa3cfb151d7e43ce6900bfd3d53d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/459.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/459?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8765798e75d65aac0cdcbe0662b0fd06240336d27c13c269e6f5600ead885264"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/460.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/460?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "02e93c289c24255255e33cd0a318b7ff3dc833783440249490a53cebce3af1e6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/461.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/461?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a83246e3dea7bad81550053f417217c664b0efdbcc5604ffc5ebb8412c8df2ff"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/462.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/462?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "63fb905b18757dd4f18b09e0a391799bf41dc78e8b2a77aaeb5beda192faf52c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/463.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/463?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "95a56c63958d94e6fe9e8483aecf74141c380b0f4ccfb5f4cc1c3f6f74903ce8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/464.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/464?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4aac83baf541ae60321587c3438c5c635d828ed1e1af611d810e6b881cec9cd5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/465.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/465?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0cccf1d27559a76f7ac7dca732012692c5ff7f9f18893f22175685fe74092ad6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/466.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/466?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "83eb2cab71bfb75b1e953f340dba273b179ef9f110e599d04a5bd3618ff3f326"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/467.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/467?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "06c901083bc5fda6369d5f5d97d4a8915f04e9dbaf9b5a977eedef4e82defb65"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/468.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/468?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6c346019c2732dc26b3021696ef6ba480f1cbc6f7b0eb4d68b1c5eeea1b2b700"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/469.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/469?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e4777e65054c23bcf69133417a785f7825820d6eba8fb55cb7fff3571769d09f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/470.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/470?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e5740cc0bc287db2355f8ba95440113ceea32d69f7231b4b6e3f412769411242"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/471.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/471?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "18cb010b850ab21d172888f07c0376f6537cf800a0144004fc755f193ab57864"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/472.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/472?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0c6c0475b9abb9c6a936a32493faf3f0ff2ba8c45cd519e0640ae82a2df49e18"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/473.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/473?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "474832605fe431f3f2870fce496539bd6451b7b99565c933e3c0f211419ebf32"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/474.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/474?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7cdf79d5b6029fb4a0bd61ee3363a506aee5856e0206ef02483c28eadcd584f1"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/475.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/475?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cda9e5c814f603cbf45631c965b8b069c3a3125569a745955d12c9bbb35f493d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/476.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/476?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8f2c2ec6b378d9b826fcf5a1be53e1775faacf569ff4ba19f09b48bc5ec6b78c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/477.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/477?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ade3c33eb107162278cfe84e8b864a618ed0b2dd709db4c7d63db9e06c1f8ac8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/478.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/478?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "0b97f6fee4bc66f63c850a2716051769236d664193dea54b9c3f03d6c718da04"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/479.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/479?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cfc71dc9881498d11c7b498316118e257f15e79a307364399f891a5be108e28a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/480.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/480?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "522bfc5641ea58cca74b2495e01cff74c001d358b913136fddd05995bdf84a16"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/481.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/481?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "04df9aa198e07ead6fbffefe494aabb589ab2a762433a02ef5c651152caa54a7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/482.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/482?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a94aeb3bafa688b9bbf3f22cfb3968d81dcbb7260cf9b22ccdecb82c72f766a5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/483.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/483?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f42d7b0f65cd327fe88e8f7da3c7339227337b1ebf81be290c42051357922782"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/484.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/484?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "555255a3bfad9775abe2f4bc9e2b525efcd6249e5fe2aa670e3e5682a41c2355"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/485.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/485?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "aa401748998b0ebc8a8215725fa9ae5bfbaf9e102c4243d11c22d5f0b4c75733"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/486.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/486?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b385fd5849117ee569c3d34f59e972da64adde2ef8d2b81fbe999486cf87e4dd"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/487.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/487?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "83a33d9e18b787e9aa7f6f8c3097109edbea6de236f33ed7631e6f23ceb05993"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/488.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/488?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ac865e5f1784c3daecb7eb56f26fbccc4b1d20c3fc99cd3ad8c82bbc3baab8e5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/489.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/489?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "125bde6c76de14fdbadbdf439de229d98508c54c8fd4b9fa102b629cac5a1876"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/490.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/490?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d4e71d40d1a0723ff5a7a7ad7a0dd4f19789eb612841cde997c58c803252eb44"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/491.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/491?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1b9afc70ccd7d7becafb0c0cdaa918109867bcfd5112bc5250391c7a16e4980b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/492.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/492?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "607082e9535009cc948a906fbab8d55ff31d8bcffe6b09e6b3568ab63b2ab215"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/493.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/493?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "030885a1acc9b711a4350268d090b6d49e6f1459fa1a2d77906ec5a6e8dce1d0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/494.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/494?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "bea89f2dd7a8b5adaaba987b5f0114f4d0e771b6971984e5c2a93ce4a87131b8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/495.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/495?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f6bca708baf36c87de5808c8ab12e4cdf54ab47879d145ebf1ff8734b90808e5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/496.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/496?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cb3b6817f8c044be67f059b66f9f48a53a82b9315e5e66701902b2140dcffb1a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/497.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/497?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "981be5dd43e615d4aec6be620308457e06289ff877a43399a518821bdbba8762"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/498.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/498?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7de10d6da8aa2df01cc2edfa22183e62aac49ad1850dbee72e140d9301091f39"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/499.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/499?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d1e8f9ddded2530ab3b5b92cf509f392339a0ffe4bcd5c5c1206352ee8393bf8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/500.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/500?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9e540553ce09b7b547347425bfdd845e10c55dd567ed321fd720da6cb90fc488"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/501.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/501?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7bf529631bef56e0bdffcfcb322227b32fb23d9f9ae1e5195b28b7ab489b66a0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/502.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/502?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "23507ee37bbc3b4736b61eafe49bf4f85c03f90b525662bae63aecf1259bd4c6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/503.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/503?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3a5a70d404d036280e8e6357e034571d62c813b976c108d1fd8906629a3b6231"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/504.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/504?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c9156af8555a954b3c807cb46d8d4c08b22f603b3928254bacabf6f1cf4241fd"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/505.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/505?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cd3c5f68e90dc85bd461f459303b59a3921bb43a08818fa6a9826ffbf1f19f5b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/506.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/506?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "70172f2e8b0425eef43b176cec443f0cc63ab5378a14568e9487f9e328dc2995"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/507.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/507?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "df686d63df5c36bb197e91ed20ba628fe3f666f2030549e4a08f58737a61b63d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/508.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/508?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "125ed1ea9bd8b5d640f83e2f57155bab3555e7946855bcbe165f82500c717cb7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/509.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/509?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ed0ef14a07da19caf5d42201af55b1c5d3c163cd6918203c36be936f572ebd05"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/510.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/510?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ec769d4b4d745ca33b583f171deea2686aa9acea9086ceae93062da4779d0c27"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/511.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/511?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "84ba4ec05eac57759cd6de18c561bb79f6aa02df0a2d28a3455eaf9d8f6aec5c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/512.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/512?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e94bbbf5df63ebbce375b3212a3289c071964c2188672ef16bc09d278b9b01cf"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/513.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/513?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "10cba6176dc064131c831bcd1e24c36a867b8024d95a62410c7f90f9d66a7808"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/514.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/514?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a73027aff88fdc6c6acc27b9ce516fb95e4b0744cb69ec4c8c54794fee8ac1be"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/515.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/515?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d69f6f77dcda57ed4215f16b7979e783998de103a5d3f5ee2344bb754edc6ac9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/516.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/516?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f010479b4e8e1527609cf91ff4cd1da44f11a1f2bad001d55132d1a7e2f1240f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/517.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/517?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d156b04d39fbf732a1d856123bef07eb6d4193c67ff1de9bcd13d35ab5fe5760"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/518.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/518?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fa5bbdad15b6dc795169bd91af8a6b7877c7a863fff2dac3f9db5094124c4e5e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/519.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/519?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "00c2ce049d0a45b18e5f37b889a23f7a752e05e8782831a8fe264d0062ebc81f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/520.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/520?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b1900c78ba664960f60d22162d9968134901c53ab53b491db722f71f023c30a9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/521.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/521?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "44940e72943cd66a230193c5aa0d3a1e2615a0e63aaa9d7b6043aef47938a2f4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/522.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/522?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ccea94fd86aa0f5d7a5be2140ddf5924f6dab1ad9d0817829de072d47e0a52f4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/523.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/523?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cc2b4e7c75928716b4a78b68423cb8cc3df562402793f121991ed7a3b7756827"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/524.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/524?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fd8a899c392566cc4382e938bf82ea82af75f1533e120bd8f8e2b077e4bc85b1"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/525.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/525?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "38b676d4e5afefa95a54d56a290cb9de0cbb00a8913c1582b516aa835ac0cd79"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/526.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/526?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "02720dca4c97f1ca0ee0252863dfd1d23c9c2fdc243c7eb34c9283c82b477bef"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/527.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/527?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4a67893f36ad9ce041013efda89a04a9ce82585357ec495f55ce76ee6f60d392"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/528.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/528?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d45bc771aa93a3ceba3cb75925b261709b34ba61cfececca36f1214b2dbe0903"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/529.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/529?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "54d5a815738bfa6cd36a9b18b4095270d35540493392bf9e814bd71396d49494"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/530.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/530?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "da4cfa0eec3351e228aa59d602e2d2a009638f9b357fddaa24566a9905c1980a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/531.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/531?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "55b1c071118bd11e158520629e0433c9294f8ffb95f143ef71eed74ec0a91c0d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/532.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/532?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "75101038db9ba3be55ce144e3624c0efc5aaef61d2b3397fd2e6827dcf9ac6d9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/533.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/533?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "dc1e3f52994ba9ab3f874bd50e3031ee62c3e890d085540c3d9110f722021772"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/534.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/534?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1696cf12d937029fdf7de201cf7582ae739ddd3112a340183c05326ede75f48f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/535.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/535?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a1e82920b2bfb15dc040a1cc7228d898b7695e7dca47233253b5f29475e5107c"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/536.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/536?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "65b47871cd90fd041cd213557a84aa0761003c5ed7505e91a458b5662f132983"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/537.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/537?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "db5e16502f0e507950ed0a6f626f4a4d9c90f36bab6a95965b6c75008fc95a18"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/538.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/538?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f69d2cf05f63cb6a72ecfc201444941ebb09fac3ff3c18de90427ab7bdf95853"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/539.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/539?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ecdc1c53f037e2d83db3391ef86d97e6384f7d75c6e65a12541209e4c7892422"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/540.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/540?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3474012b0ddfc0d5c12412ad53802e38dd22f150f35be34cda40978993b79e34"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/541.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/541?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "03466ba2bebe96ba76670530d247c8a2cae5333502dd2c29a665629797c39065"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/542.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/542?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "85ced46d6ea7bde16465ef5f05fe17c3e5fc7fe0e2fc12508a72a80340cb27fc"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/543.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/543?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d6f34442f06809842e10dc67845d198e81b0c710a99b61e76f7bd443fa5dd1f0"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/544.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/544?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c3ae478c631937825301360a10dc255a1cadac01f2f79fd5fac9f5949da0917d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/545.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/545?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c5fbf4c68d2a8888b85d0a8fdb1d0c65d4dc2cc2be65e056fdbafce685e257e6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/546.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/546?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9dfa42490c543de6b19ab705c80fdd305529815f371575512bcffafa7fc4c5fd"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/547.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/547?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e13801be2cfd9668cbd00a66ec0f8c5a4af6ebdc4c44c132ca5187d378c3d472"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/548.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/548?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a43e0d5e15d2b6f241dbdf7a1ef3de018f82294c78660065a33719a50fe1bec6"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/549.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/549?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "3cb593c6a2505907c12a278445f33a5b945cf51dcb7440c690970237eb2aec8f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/550.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/550?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "809ed1aee9ddad3b3967e7dedd1f5d3aeaaf54326989198364c98c94efd4c922"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/551.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/551?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1a9568f2667afb3a64757ecad21fd60a59c902591094b247349718810cb4728a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/552.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/552?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "635595299aff9aa68973425b8e47cc9e81a8a9b72193965b72d94f541ffb8dd5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/553.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/553?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "aee999c01bcc37aff10df1f82a12c7bd83004dc38eb404f82066e2dd102b9b6e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/554.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/554?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "023c0c9bf03e12356d8f9b5dd0d7c46fac57742e98d5915398ba7f78a46a8d42"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/555.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/555?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "ac7d7335e1521f0a323251159b6382678b27fabf0023f75bbf189266e1309f3b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/556.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/556?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f455ce47d03e643ac232c5d5687d51cbd8e203ed68714250b85010090a286faa"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/557.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/557?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "680f185c19684ee98c2ead300d9ca127651a2d38aed6023b13a11cbbaa332484"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/558.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/558?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c7fe969f8fd0a04bd8f4285c58a99ed20824ec0b97750dd1900af07206b35446"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/559.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/559?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b37dba8ba7be17b5849122e98328c4f8ada20daf9ecbd651fd6fb935a8a1288e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/560.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/560?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "54dd38796e0f7c6dec713695262ae928f611e0b5780bb28dc3cefbc01aeaeac5"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/561.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/561?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "beabc418352d07f3c50f7bdc35da8995b0f175fe5d151daa6b5cd51c3925abce"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/562.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/562?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cdc4794e669b912f9199f4c9ba8e13400ff125acc5c0e04ba32a7e76dfa8f400"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/563.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/563?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "32c138f08b84644c1b9fdf5de95ae978252ae191aed1ac22e512e6ed14c67300"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/564.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/564?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cf61dfc84b568c7723d0aaaf35dca46c42b730c1bd65cfbdb7b1b6fb0dbf092a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/565.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/565?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d389df50306fd9607fb50951059d54a8ab71004b716058101be90f053bd9c5e2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/566.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/566?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "73a927340af4e18a6861573265e0a8e111babe49a94fcbe4a39aef7345026c3f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/567.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/567?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b56df45dcfa2b30f75c67af73ed0c20d1a31fb1c207edf4d9908a7ee104f43e7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/568.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/568?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "6732a27ec1a67d8b6bdad94f4b73053da246e7250d3cef78a20b84e28ec3c9b2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/569.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/569?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "afc68c8ae6b851ce1a63e06377c7f93368c143add3a2c85bb2d84edbce7b1df9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/570.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/570?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "713702f2831a39b09dd61c0fd760b1c6205eafad247f249d5d82c79cc927f646"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/571.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/571?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "5cb667e4aa7bcb5aa7e675045051f7b84c73fe46d7b7ec7e6f586ec033de528b"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/572.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/572?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a1659aa7854b9e263a651cfb646c194c73a072db50dbce35a38cb41dc6a7e891"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/573.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/573?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "74ae72b91fed585f3d0f5e173b2081bb4fb3e5fbb7aed13cf7212f58f2962ec2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/574.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/574?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e95822ba7d7c9ead669fe6cc7128f4ee338e234ed5736db2501b925814e39747"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/575.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/575?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "14629645df9444b32acce438bdab4d5a4b63dfcd87f591203a88a8cba3aeedbb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/576.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/576?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f35242e5defb8eb0712cbab0b5c1a7588c3441424cb34e9ce46f0be83871b414"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/577.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/577?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8025e1a7b7b56601ddd9466d4f4c88ef0737ae41a8afbaab686055745816cb68"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/578.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/578?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "f80ab9a5616bc70bdcc33e285d3d781a1c98f7082af46cb2c36d5ebe5d25876f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/579.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/579?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "aee4fd11a67b2c3f3bf2da4ae3f5a1d1bca493a2e302e1ee4b740fa78dc6aa1d"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/580.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/580?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "245c59872d1c8dc472be25ddccb2ef408a4f7b9b8bf0208e9e365edc80251fa2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/581.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/581?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "47e887157f3ff7825266f7400f2c4a508a7ff333664695f143256cee679ac582"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/582.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/582?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "85dffe4a3a33df5d488ef7070909c39b6f49738df1524a9f6597b588c3c0d2d9"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/583.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/583?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "1f8801c3913593d65532ce92f3ee7c3f8de35d640b8c0543a71cc15611be33a4"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/584.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/584?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "56cdd9d6bf67ea9f5be935dd1955748e94a00a6d413b2a9c30a61fc779fb9db2"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/585.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/585?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c03150e23499955ecd329cab49d170388245ab00f3436cb55c633f1a1aca3abb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/586.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/586?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "a71bbe1857610157b8ef15c9c472919663c1e0a3be4e87a94606cc9bc7622f73"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/587.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/587?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "653efb3f157cb63f4c3524a4be17cecb893b5901a073da6c87b5567eb5ca1a66"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/588.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/588?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b01b2e34e66f18b1420633abe71770a12a42be26142711941fba83eb97d78af8"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/589.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/589?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "c88116b9983f0d977bc57f769f88ab2ab157383533617d935dc761ca953d5840"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/590.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/590?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "4e7856f26299fa6933cd0b7e3cb1d250e0fcc4ec8863391a2bfaaaacd827c5d7"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/591.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/591?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "8cf31cdd1e70e2c96f45222e5ef60dc164dc44de2f82e1ff5b2e838cde968a84"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/592.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/592?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "cd7820c2d6d8e932d39740cca6b083f07838efb8c4a329cb06c11f66a4820887"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/593.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/593?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "e69b93dca0fe75071a361339c91a825dd4d17d584d6dbf81efb4bddcd7c4a9e1"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/594.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/594?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "18ed83d5d27753c5abbf1f11a438ec0740812c6b2ec5aa6d4b8938127ceca5ad"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/595.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/595?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "fe8048c6ffbb23956cbaea67ef3ee4e2b669f36e6c2988e5f7bf6e7b5701964f"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/596.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/596?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "42f07eb74ddb6467329ad90336694eda8227dd1fd32e11499c934cd4bdf3439a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/597.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/597?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "d267e7196b9e1c425499d532090d53ca0245b04c0af6c7b0f36ac10f069b5b87"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/598.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/598?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "7c14b2fcc7a42ddb4dab1e046902afbac0f610b10e65b344ce19d678aacb6015"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/599.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/599?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "19cbb6c4ad48aa640b264e7939eb791f81e85c1430cfacb90ecdbe06250398bb"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/600.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/600?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "374cdcfb2ecae0d9cdbf0093d2d5d491491460e7feeeafa7c810ffe7cfc72fec"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/601.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/601?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "b11749a71041c2f7430f3eba653fd7439da81544cff16021c4274bc658e3168a"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/602.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/602?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "9c02b500a38ac82f89dd554fbda04c8ecdfd99f7d7e67d55705d3b4fab37223e"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/603.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/603?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "42b9bb4fbe061b8891d5c54066d8b2794de3f88798f2990b3fa2145e496be5ae"
+  },
+  {
+   "source": "qf-imlaei",
+   "chemin": "imlaei/604.json",
+   "url": "https://api.qurancdn.com/api/qdc/verses/by_page/604?words=true&per_page=50&fields=text_imlaei_simple&word_fields=text_imlaei_simple",
+   "sha256": "2c21f2ae43ce00a2053644208f59506feeeb7e46c8d465bdc89079087c5d8204"
   }
  ]
 }

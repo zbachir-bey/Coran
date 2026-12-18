@@ -85,3 +85,9 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - **Décision de Patrick** : « exactement comme Muslim Pro », à partir du prototype (balises `text_uthmani_tajweed`). Vaut accord pour l'option B (règle exacte via les balises de Quran Foundation), malgré leur origine probablement algorithmique : risque noté dans `etape-3-tajwid-cliquable.md`.
 - Aucune explication ajoutée : textes Mawaqit seulement. Aucune mention de source dans la fenêtre au clic (crédits dans Sources).
 - **À trancher** : table classe → règle, regroupement « Règles d'arrêt », audio ▶ (verset entier, compte développeur Quran Foundation), 15 empreintes de polices V4 qui ont changé. Détail : `etape-3-tajwid-cliquable.md`.
+
+## 7. Étape 5 : recherche et hadiths (18/12/2026)
+
+- Bukhari en français : édition de Houdas et Marçais (4 tomes, 1903-1914), seule édition complète trouvée sur archive.org. OCR trop imparfait pour afficher du texte : **images de page + recherche à la page** (choix de Patrick, option A).
+- Hadiths en arabe : hadith-api (Bukhari, Muslim), d'après sunnah.com ; Patrick ne souhaite pas être consulté sur les droits de ce texte.
+- Muslim en français : non disponible. Détails, contrôles et points à décider : [etape-5.md](etape-5.md).

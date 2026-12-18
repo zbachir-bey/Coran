@@ -168,3 +168,15 @@ export function lireBalises(t: string | undefined): Balise[] {
   t = t?.replace(/<rule class=custom-[a-z-]+>([^<]*)<\/rule>/g, '$1');
   return t ? [...t.matchAll(/<rule class=([a-z_]+)>([^<]*)<\/rule>/g)].map((m) => ({ cls: m[1], texte: m[2] })) : [];
 }
+
+// Pages du livre de Houdas (Bukhari en français) : images, chargées après vérification de l'empreinte.
+const imagesHoudas = new Map<string, Promise<string | null>>();
+export function imageHoudas(tome: number, page: number): Promise<string | null> {
+  const k = `${tome}:${page}`;
+  let p = imagesHoudas.get(k);
+  if (!p) {
+    p = chargerVerifie(`houdas/t${tome}/${page}.webp`).then((buf) => (buf ? URL.createObjectURL(new Blob([buf], { type: 'image/webp' })) : null));
+    imagesHoudas.set(k, p);
+  }
+  return p;
+}

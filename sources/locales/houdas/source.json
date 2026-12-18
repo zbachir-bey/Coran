@@ -1,0 +1,37 @@
+{
+  "titre": "Les traditions islamiques (El-Bokhâri)",
+  "traducteurs": "Octave Houdas et William Marçais (tomes 1-2), Octave Houdas (tomes 3-4)",
+  "editeur": "Imprimerie nationale, Ernest Leroux, Paris",
+  "annees": "1903-1914",
+  "tomes": {
+    "1": {
+      "archive": "lestraditionsisl01muamuoft",
+      "fichier": "lestraditionsisl01muamuoft.pdf",
+      "sha256": "b8e138e465a911a74ba358217179102a85632e9a8b1482a9259e5a7a4c17d9d1",
+      "pages": 728
+    },
+    "2": {
+      "archive": "lestraditionsisl02muamuoft",
+      "fichier": "lestraditionsisl02muamuoft.pdf",
+      "sha256": "900a021b3bfd401afeb3b9096373abb3689c3604fd8d419b73c1bf481340f313",
+      "pages": 666
+    },
+    "3": {
+      "archive": "lestraditionsisl03muamuoft",
+      "fichier": "lestraditionsisl03muamuoft.pdf",
+      "sha256": "26325c58baeaf7f8759b2914b0b3fd5c05c0572d6ed14910558e1b1cd4809458",
+      "pages": 716
+    },
+    "4": {
+      "archive": "lestraditionsisl04muamuoft",
+      "fichier": "lestraditionsisl04muamuoft.pdf",
+      "sha256": "ecfd7ba2f8a71beccdfe747e762d502c9c0e3789c46c93b76c85420b6e4c1d82",
+      "pages": 696
+    }
+  },
+  "rendu": {
+    "dpi": 100,
+    "format": "WebP gris, qualité 40"
+  },
+  "date": "2026-12-18"
+}
