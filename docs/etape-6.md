@@ -58,8 +58,8 @@ Essais faits avec des récitants professionnels (Alafasy, Husary) sur Al-Fatiha,
 - Calcul : `src/lib/logmel.js` (spectrogramme, identique à la version Python à 0,00005 près, test `tester-logmel.mjs`) et `src/lib/voyelles.js` (lecture du modèle, alignement, découpage en segments ; test `tester-voyelles.mjs`). Tout tourne dans le Worker, donc sans figer la page ; l'audio reste sur l'appareil.
 
 **Mesures.**
-- Banc (Node, positions réelles de Tilawa, 4 récitants professionnels, 15 sourates courtes, 328 versets, une voyelle changée dans le script attendu) : environ 91 % des voyelles changées vues, 0 fausse alerte sur les 328 versets corrects. Réglage retenu : 2,6 s avant le premier mot du segment et 1,5 s après le dernier.
-- Après correction de l'alignement (une voyelle entendue différemment était parfois glissée sur le son suivant et passait inaperçue) : Husary + Alafasy 149/164 vues, 0 fausse alerte.
+- Banc (Node, positions réelles de Tilawa, 4 récitants professionnels, 15 sourates courtes, 328 versets, une voyelle changée dans le script attendu) : environ 91 % des voyelles changées vues avant la correction de l'alignement (chiffre définitif ci-dessous). Réglage retenu : 2,6 s avant le premier mot du segment et 1,5 s après le dernier.
+- Après correction de l'alignement (une voyelle entendue différemment était parfois glissée sur le son suivant et passait inaperçue), relevé complet : Husary + Alafasy 149/164 vues, 0 fausse alerte ; Hudhaify + As-Sudais 162/164 vues, 1 fausse alerte (As-Sudais, 1:7, mot 9 « الضّالّين », mot long). Total : 311/328 vues (95 %), 1 fausse alerte sur 328 versets corrects.
 - Navigateur (Chromium, micro simulé avec Husary, Al-Fatiha) : 0,4 à 1,1 s de calcul par verset, aucun blocage de la page ; avec la voyelle de « المستقيم » modifiée dans le script attendu, la différence est signalée (verset 1:6, mot 3).
 - Apprenants non arabophones (jeu public RetaSy, 57 enregistrements notés « correct ») : 2 enregistrements (4 %) ont reçu au moins une alerte ; sur 78 notés « incorrect » : 9 (12 %). Petit échantillon, notes données par des volontaires : indicatif seulement.
 
