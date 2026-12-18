@@ -54,7 +54,7 @@
     <button class:actif={etat.theme === 'sombre'} onclick={() => etat.changerTheme('sombre')}>Sombre</button>
   </div>
   <h2>Couleur des mots appris</h2>
-  <p>Dans le mode Vocabulaire, les mots normaux restent noirs : seuls les mots que tu connais prennent cette couleur.</p>
+  <p>Pendant la lecture (modes Lecture et Vocabulaire), les mots normaux restent noirs : seuls les mots que tu connais prennent cette couleur. En mode Tajwid, la couleur du tajwid garde toujours la priorité.</p>
   <div class="ligne">
     {#each ['#1b7f3b', '#2f6fb0', '#b5541c', '#8a3fa0', '#c0392b'] as c}
       <button class:actif={etat.couleurAppris === c} style:border-color={c} style:color={c} onclick={() => etat.changerCouleurAppris(c)} aria-label={`Couleur ${c}`}>●</button>

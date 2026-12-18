@@ -1,7 +1,7 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
   import { chargerPage, chargerPageV4, policePage, policePageV4, policeNomsSourates, chargerTajwid, chargerTajwidMots, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots } from '../lib/donnees';
-  import { chargerLemmes, chargerVocabPage, type Lemme, type MotVocab } from '../lib/vocabulaire';
+  import { motsAppris } from '../lib/motsAppris.svelte';
   import type { Selection } from '../lib/selection';
   import { selectionMot } from '../lib/toucher';
 
@@ -16,22 +16,9 @@
   let balisesPage = $state<TajwidMots | null>(null);
   let basmala = $state<Mot[] | null>(null);
   let policesOk = $state(false);
-  const modeVocab = $derived(etat.mode === 'vocabulaire');
-  let lemmes = $state<Lemme[] | null>(null);
-  let vocab = $state<Record<string, MotVocab> | null>(null);
-  $effect(() => {
-    if (!modeVocab) return;
-    const courante = page;
-    chargerLemmes().then((d) => (lemmes = d));
-    vocab = null;
-    chargerVocabPage(courante).then((d) => { if (courante === page) vocab = d; });
-  });
-  /** Couleur d'un mot : seulement s'il fait partie d'un lemme appris (les autres mots restent normaux). */
-  function couleurMot(m: Mot): string | null {
-    if (!modeVocab || !lemmes || !vocab) return null;
-    const v = vocab[`${m.v}:${m.i}`];
-    return v && v[0] >= 0 && lemmes[v[0]] && etat.connait(lemmes[v[0]].k) ? etat.couleurAppris : null;
-  }
+  // Mots appris en couleur en modes Lecture et Vocabulaire ; en mode Tajwid, la couleur du tajwid garde la priorité.
+  $effect(() => { motsAppris.demander(page); });
+  const couleurMot = (m: Mot) => motsAppris.couleur(m);
   const modeTajwid = $derived(etat.mode === 'tajwid');
   const prefixe = $derived(modeTajwid ? 't' : 'p');
 
