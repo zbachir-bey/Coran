@@ -5,6 +5,8 @@ export type Affichage = 'mushaf' | 'verset' | 'livre' | 'defilement';
 export type Mode = 'lecture' | 'tajwid' | 'vocabulaire';
 /** Un lemme appris : boîte de révision (0 à 4), date d'apprentissage et prochaine révision (ms). */
 export type Appris = { date: number; boite: number; prochaine: number; bon: number; faux: number };
+/** Traduction personnelle d'un lemme sans sens français publié : écrite par la personne, jamais une source. */
+export type Perso = { texte: string; date: number };
 export type Marque = { page: number; verset?: string; date: number };
 
 class Etat {
@@ -13,6 +15,7 @@ class Etat {
   mode = $state<Mode>('lecture');
   couleurAppris = $state('#1b7f3b'); // couleur des mots appris (mode Vocabulaire)
   appris = $state<Record<string, Appris>>({}); // clé = lemme du corpus de Leeds
+  perso = $state<Record<string, Perso>>({}); // clé = lemme ; sur l'appareil seulement
   marques = $state<Marque[]>([]);
   reprise = $state<{ page: number } | null>(null);
   pret = $state(false);
@@ -25,6 +28,7 @@ class Etat {
     if (reglages.mode === 'tajwid' || reglages.mode === 'vocabulaire') this.mode = reglages.mode;
     if (reglages.couleurAppris) this.couleurAppris = reglages.couleurAppris;
     this.appris = await lire<Record<string, Appris>>('vocabulaire', {});
+    this.perso = await lire<Record<string, Perso>>('traductions-perso', {});
     this.marques = await lire<Marque[]>('marques', []);
     this.reprise = await lire('reprise', null);
     this.pret = true;
@@ -48,6 +52,13 @@ class Etat {
     const { [cle]: _, ...reste } = this.appris;
     this.appris = reste;
     this.sauverVocabulaire();
+  }
+  /** Traduction personnelle : texte vide = suppression. L'appelant vérifie qu'aucun sens français n'est publié. */
+  definirPerso(cle: string, texte: string) {
+    const t = texte.trim().slice(0, 200);
+    const { [cle]: _, ...reste } = this.perso;
+    this.perso = t ? { ...reste, [cle]: { texte: t, date: Date.now() } } : reste;
+    ecrire('traductions-perso', $state.snapshot(this.perso));
   }
   /** Résultat d'une révision : bonne réponse = boîte suivante, erreur = retour à la première boîte. */
   noterReponse(cle: string, juste: boolean, intervallesJours: number[]) {
