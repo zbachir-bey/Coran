@@ -2,10 +2,10 @@
 // Importe « Les traditions islamiques » (Sahih al-Bukhari, traduction française d'O. Houdas et W. Marçais, Imprimerie nationale,
 // Paris, 1903-1914, 4 tomes) à partir des PDF numérisés d'archive.org (identifiants lestraditionsisl01muamuoft … 04).
 // AUCUN texte n'est affiché à partir de ces fichiers : chaque page est seulement rendue en image (gris, WebP), jamais modifiée.
-// Le texte de la couche OCR d'archive.org (non relu, avec des erreurs) sert uniquement à retrouver la page pour la recherche.
+// Le texte des hadiths est lu à part, sur les images, par scripts/ocr-houdas.py et scripts/extraire-houdas.mjs.
 //   node scripts/importer-houdas.mjs <dossier contenant t1.pdf t2.pdf t3.pdf t4.pdf>
-// Prérequis : pdftoppm, pdftotext (poppler) et convert (ImageMagick avec WebP).
-// Résultat : sources/locales/houdas/t{1..4}/{n}.webp, ocr-t{1..4}.json, source.json
+// Prérequis : pdftoppm (poppler) et convert (ImageMagick avec WebP).
+// Résultat : sources/locales/houdas/t{1..4}/{n}.webp, source.json
 import { createHash } from 'node:crypto';
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
@@ -27,11 +27,6 @@ for (let t = 1; t <= 4; t++) {
   const pages = Number(/Pages:\s+(\d+)/.exec((await exec('pdfinfo', [pdf])).stdout)?.[1]);
   sources[t] = { archive: `lestraditionsisl0${t}muamuoft`, fichier: `lestraditionsisl0${t}muamuoft.pdf`, sha256: sha, pages };
   await mkdir(join(sortie, `t${t}`), { recursive: true });
-  // Couche OCR : une chaîne par page (séparateur \f de pdftotext). Stockée telle quelle, jamais affichée.
-  const txt = (await exec('pdftotext', [pdf, '-'], { maxBuffer: 1 << 28 })).stdout.split('\f');
-  if (txt.length && txt[txt.length - 1] === '') txt.pop();
-  if (txt.length !== pages) { console.error(`tome ${t} : ${txt.length} pages de texte pour ${pages} pages`); process.exit(1); }
-  await writeFile(join(sortie, `ocr-t${t}.json`), JSON.stringify(txt));
   const file = Array.from({ length: pages }, (_, i) => i + 1);
   await Promise.all(Array.from({ length: 4 }, async () => {
     for (let n; (n = file.shift());) {

@@ -3,7 +3,7 @@
 // texte arabe de hadith-api, image de la page de Houdas). Les formes normalisées (sans voyelles, sans accents) ne servent qu'à comparer.
 import { copyFile, mkdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { normaliserArabe, normaliserFrancais } from '../src/lib/normalise.js';
+import { normaliserArabe } from '../src/lib/normalise.js';
 
 export async function preparerRecherche({ racine, brut, sortie, lireJson, ecrireJson, echec }) {
   // ---- 1. Coran : texte des mots (mushaf), texte comparé (orthographe usuelle de Quran Foundation), racines (corpus de Leeds) ----
@@ -68,34 +68,37 @@ export async function preparerRecherche({ racine, brut, sortie, lireJson, ecrire
     console.log(`recherche : ${nom} : ${h.length} entrées dont ${vides} sans texte (« non disponible »), ${livres.size} livres`);
   }
 
-  // ---- 3. Houdas : index par page à partir de la couche OCR (non relue, jamais affichée) + images ----
+  // ---- 3. Houdas : images des pages + hadiths lus sur les images (scripts/ocr-houdas.py, extraire-houdas.mjs) ----
   const dossier = join(racine, 'sources', 'locales', 'houdas');
   const src = JSON.parse(await readFile(join(dossier, 'source.json'), 'utf8'));
-  const tomes = [], mots = new Map();
-  let global = 0;
+  let pagesTotal = 0;
   for (let t = 1; t <= 4; t++) {
-    const ocr = JSON.parse(await readFile(join(dossier, `ocr-t${t}.json`), 'utf8'));
-    if (ocr.length !== src.tomes[t].pages) echec(`Houdas tome ${t} : ${ocr.length} pages de texte pour ${src.tomes[t].pages} pages`);
-    tomes.push(ocr.length);
     await mkdir(join(sortie, 'houdas', `t${t}`), { recursive: true });
-    for (let n = 1; n <= ocr.length; n++) {
+    for (let n = 1; n <= src.tomes[t].pages; n++) {
       try { await copyFile(join(dossier, `t${t}`, `${n}.webp`), join(sortie, 'houdas', `t${t}`, `${n}.webp`)); } catch { echec(`image Houdas manquante : tome ${t}, page ${n}`); }
-      const vus = new Set(normaliserFrancais(ocr[n - 1]).split(' ').filter((w) => /^[a-z]{3,}$/.test(w)));
-      for (const w of vus) { let l = mots.get(w); if (!l) mots.set(w, (l = [])); l.push(global); }
-      global++;
+      pagesTotal++;
     }
   }
-  const delta = (l) => l.map((x, i) => (i ? x - l[i - 1] : x)).join(',');
-  await ecrireJson('recherche/houdas.json', { tomes, mots: Object.fromEntries([...mots].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(([w, l]) => [w, delta(l)])) });
-  console.log(`recherche : Houdas ${global} pages, ${mots.size} mots distincts dans l'OCR`);
+  const dossierTexte = join(racine, 'sources', 'locales', 'houdas-texte');
+  const hadithsH = JSON.parse(await readFile(join(dossierTexte, 'hadiths.json'), 'utf8'));
+  const rapportH = JSON.parse(await readFile(join(dossierTexte, 'rapport.json'), 'utf8'));
+  if (hadithsH.length !== rapportH.hadiths) echec(`Houdas : ${hadithsH.length} hadiths pour ${rapportH.hadiths} annoncés par rapport.json`);
+  for (const h of hadithsH) {
+    if (!(h.p >= 1 && h.p <= src.tomes[h.tome].pages && h.pf >= h.p && h.pf <= src.tomes[h.tome].pages)) echec(`Houdas : hadith ${h.id} : page hors du tome`);
+    if (!h.t.trim()) echec(`Houdas : hadith ${h.id} vide`);
+  }
+  await ecrireJson('houdas/hadiths.json', hadithsH);
+  const pcMots = (100 * (1 - rapportH.motsDouteux / rapportH.motsTotal)).toFixed(1);
+  const pcHadiths = (100 * rapportH.hadithsSansMotDouteux / rapportH.hadiths).toFixed(1);
+  console.log(`recherche : Houdas ${pagesTotal} pages, ${hadithsH.length} hadiths lus, ${pcMots} % des mots sans doute, ${pcHadiths} % des hadiths sans aucun mot douteux`);
 
   return {
     sources: [{
       id: 'houdas', nom: 'El-Bokhâri, « Les traditions islamiques » : traduction française d\'O. Houdas et W. Marçais, Imprimerie nationale, Paris, 1903-1914, 4 tomes',
-      usage: 'Traduction française du Sahih al-Bukhari : pages du livre (images) et recherche par page',
+      usage: 'Traduction française du Sahih al-Bukhari : pages du livre (images) et recherche par hadith',
       licence: 'Domaine public d\'après archive.org (« NOT_IN_COPYRIGHT »), non confirmé juridiquement pour William Marçais († 1956)',
       version: `scans de la bibliothèque de l\'université de Toronto sur archive.org (${Object.values(src.tomes).map((x) => x.archive).join(', ')}) ; SHA-256 des PDF dans sources/locales/houdas/source.json`,
-      mention: 'Pages du livre reproduites en images, sans modification. La recherche s\'appuie sur le texte lu automatiquement par archive.org (reconnaissance de caractères, non relu, avec des erreurs) : ce texte n\'est jamais affiché, il sert seulement à retrouver la page.',
+      mention: `Pages du livre reproduites en images, sans modification. Texte des hadiths : lecture automatique (tesseract, images à 400 dpi), non relue et non corrigée ; ${rapportH.hadiths} hadiths retrouvés, ${pcMots} % des mots sans doute ; les mots douteux sont soulignés en orange, le lien « Voir la page » ouvre l\'image d\'origine. Introductions, notes de bas de page et tables sont exclues.`,
     }],
     absentes: [
       { id: 'muslim-fr', nom: 'Sahih Muslim : traduction française', raison: 'non disponible : aucune traduction française complète, publiée et d\'origine vérifiée n\'a été trouvée' },
