@@ -9,17 +9,21 @@ Onglet **Recherche** : une barre de recherche, en arabe (avec ou sans voyelles) 
 | Coran, arabe | Mushaf de Quran Foundation (texte inchangé) | comparaison avec le champ `text_imlaei_simple` de Quran Foundation (orthographe usuelle) |
 | Coran, français | Hamidullah (QUL 227) | verset par verset |
 | Hadiths, arabe (Bukhari 7 589 entrées, Muslim 7 563) | texte arabe voyellé du projet hadith-api (d'après sunnah.com), copie dans `sources/locales/hadiths/`, empreintes au manifeste | 9 entrées vides chez Bukhari et 203 chez Muslim : « non disponible » |
-| Bukhari, français | **Images des pages** du livre de Houdas et Marçais (4 tomes, 2 806 pages) | recherche **à la page** seulement (voir limites) |
+| Bukhari, français | Livre de Houdas et Marçais (4 tomes, 2 806 pages) : **texte relu par OCR (Tesseract) sur les images, découpé en hadiths**, avec l'image de la page à côté | mots douteux soulignés en orange, rien n'est corrigé (voir `docs/controle-houdas.md`) |
 | Muslim, français | aucune | « non disponible » |
 
 La visionneuse du livre de Houdas (`#/houdas/<tome>/<page>`) permet de feuilleter les pages, avec zoom.
 
-## Pourquoi la recherche française de Bukhari ne se fait qu'à la page
+## Bukhari en français : relecture par OCR, hadith par hadith
 
-Le texte lu automatiquement par archive.org dans les scans de Houdas contient des erreurs à chaque page (« gagru^e » pour gagnée, « Aïclia » pour Aïcha, « ihn-omar »…). Il n'est donc **jamais affiché** : il sert uniquement à trouver la page, dont l'image d'origine est affichée sans modification. Conséquences, écrites aussi dans l'application :
+Le texte lu par archive.org contient des erreurs à chaque page : il n'est pas utilisé. Les images des 2 806 pages (400 dpi) sont relues avec Tesseract (`scripts/ocr-houdas.py`), puis découpées en hadiths (`scripts/extraire-houdas.mjs`). Règles :
 
-- une occurrence mal lue par la machine peut manquer ; une case « Tolérer les erreurs de lecture » accepte une lettre d'écart (mots de 5 lettres ou plus) ;
-- on obtient des pages, pas des hadiths, et pas de lien automatique avec le hadith arabe correspondant (Houdas numérote par chapitre).
+- aucune correction ni devinette : un mot dont la lecture est incertaine (hors dictionnaire, confiance faible, chiffre ou signe étrange dans le mot) est **souligné en orange** ; les seules transformations sont mécaniques (retrait des appels de note, recollage d'un mot coupé en fin de ligne quand le mot entier est au dictionnaire) ;
+- introductions, préfaces, notes de bas de page, index et tables sont exclus ;
+- un hadith très douteux s'affiche quand même, avec ses mots signalés et le lien vers la page ;
+- la recherche tolère une lettre d'écart (mots de 5 lettres ou plus) pour retrouver les mots mal lus ;
+- l'image de la page peut s'afficher à côté du texte ;
+- chiffres et limites : `docs/controle-houdas.md`. Pas de lien automatique avec le hadith arabe (Houdas numérote par chapitre).
 
 ## Contrôles automatiques (à chaque `npm run donnees`)
 

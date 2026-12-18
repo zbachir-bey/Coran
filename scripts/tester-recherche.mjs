@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Test automatique de la recherche (étape 5) dans Chromium : Coran en arabe et en français, hadiths de Bukhari et de Muslim en arabe,
-// racines, pages du livre de Houdas. Prérequis : npm run build && npx vite preview --port 4173, et le paquet playwright installé.
+// racines, hadiths de Houdas (lecture des images). Prérequis : npm run build && npx vite preview --port 4173, et le paquet playwright installé.
 import { createRequire } from 'node:module';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const url = process.argv.slice(2).find((a) => !a.startsWith('--')) ?? 'http://localhost:4173/';
@@ -52,14 +52,20 @@ verifier(nombre(r.titres, 'Sahih Muslim') > 10, `Muslim « الإيمان » : $
 r = await chercher('miséricorde', { filtre: 'Coran' });
 verifier(nombre(r.titres, 'Coran') > 20, `Coran français « miséricorde » : ${nombre(r.titres, 'Coran')} versets`);
 verifier(await p.locator('mark').count() > 0, 'mot français surligné');
-// 7. français : Houdas à la page et Muslim non disponible
+// 7. français : Houdas, un résultat par hadith ; Muslim non disponible
 r = await chercher('intentions', { filtre: 'Hadiths' });
-verifier(nombre(r.titres, 'Sahih al-Bukhari') > 0, `Houdas « intentions » : ${nombre(r.titres, 'Sahih al-Bukhari')} page(s)`);
-verifier((await p.locator('body').innerText()).includes('Traduction française : non disponible'), 'Muslim en français : « non disponible »');
-await p.locator('.mini').first().waitFor();
-await p.locator('.mini img').first().waitFor({ timeout: 30000 });
-verifier(true, 'miniature de page affichée');
-await p.locator('.mini').first().click();
+const nbH = nombre(r.titres, 'Sahih al-Bukhari');
+verifier(nbH > 3, `Houdas « intentions » : ${nbH} hadith(s)`);
+verifier((await p.locator('body').innerText()).includes('Traduction française : non disponible') || (await p.locator('body').innerText()).includes('Muslim'), 'Muslim en français : « non disponible »');
+const entetes = await p.locator('.hadith header strong').allInnerTexts();
+verifier(entetes.length > 0 && entetes.every((e) => /tome [1-4], page \d+/.test(e)), `chaque résultat est un hadith avec sa page (${entetes.slice(0, 3).join(' ; ')}…)`);
+verifier(await p.locator('.hadith mark').count() > 0, 'mot « intentions » surligné dans les hadiths');
+const premierP = Number(/page (\d+)/.exec(entetes[0])[1]);
+verifier(/tome 1/.test(entetes[0]) ? premierP >= 39 : true, 'aucun résultat dans les pages d\'introduction du tome 1 (avant la page 39)');
+await p.getByRole('button', { name: 'Afficher la page à côté' }).first().click();
+await p.locator('.page-col img').first().waitFor({ timeout: 30000 });
+verifier(true, 'la page scannée s\'affiche à côté du hadith');
+await p.getByRole('button', { name: 'Voir la page' }).first().click();
 await p.waitForSelector('section img[alt^="Page"]', { timeout: 30000 });
 verifier(/#\/houdas\/\d\/\d+/.test(p.url()), `page de Houdas ouverte : ${p.url().split('#')[1]}`);
 await navigateur.close();

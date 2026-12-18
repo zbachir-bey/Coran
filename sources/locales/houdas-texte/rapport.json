@@ -1,0 +1,17 @@
+{
+ "pages": 2806,
+ "pagesSansLecture": 0,
+ "pagesDuLivre": 2567,
+ "pagesHorsLivre": 239,
+ "lignesDeNotesEcartees": 3949,
+ "chapitres": 3871,
+ "hadiths": 7035,
+ "hadithsSansMotDouteux": 92,
+ "hadithsDebutIncertain": 650,
+ "motsTotal": 841228,
+ "motsDouteux": 73433,
+ "renvoisRetires": 5360,
+ "motsRecolles": 4201,
+ "chapitresSansNumero": 733,
+ "numerosSauts": 437
+}

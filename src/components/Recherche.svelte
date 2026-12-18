@@ -2,11 +2,11 @@
   import { route } from '../lib/route.svelte';
   import { estArabe } from '../lib/normalise.js';
   import {
-    chargerCoran, chargerHadiths, chargerHamidullahIndex, chargerHoudas, chargerNomsLivres, chercherArabe, chercherFrancais, chercherHoudas,
-    pageHoudas, surlignerCoran, surlignerFrancais, type Corpus, type ModeArabe, type ModeFrancais,
+    chargerCoran, chargerHadiths, chargerHamidullahIndex, chargerHoudas, chargerNomsLivres, chercherArabe, chercherFrancais,
+    surlignerCoran, surlignerFrancais, type Corpus, type ModeArabe, type ModeFrancais,
   } from '../lib/recherche';
   import Hadith from './Hadith.svelte';
-  import MiniatureHoudas from './MiniatureHoudas.svelte';
+  import HadithHoudas from './HadithHoudas.svelte';
 
   type Filtre = 'tout' | 'coran' | 'hadiths';
   let saisie = $state('');
@@ -21,7 +21,7 @@
   type Groupe =
     | { type: 'coran'; titre: string; ids: number[]; trouves: Set<string>; langue: 'ar' | 'fr'; vus: number; notes: string[] }
     | { type: 'hadith'; titre: string; corpus: Corpus; ids: number[]; trouves: Set<string>; vus: number; notes: string[] }
-    | { type: 'houdas'; titre: string; ids: number[]; vus: number; notes: string[] }
+    | { type: 'houdas'; titre: string; ids: number[]; trouves: Set<string>; vus: number; notes: string[] }
     | { type: 'info'; titre: string; texte: string };
   let groupes = $state<Groupe[]>([]);
   let erreur = $state<string | null>(null);
@@ -69,7 +69,7 @@
           if (bukhari) {
             houdas ??= await chargerHoudas();
             if (!houdas) g.push({ type: 'info', titre: 'Bukhari (Houdas)', texte: 'Index du livre de Houdas non disponible (fichier absent ou altéré).' });
-            else g.push({ type: 'houdas', titre: 'Sahih al-Bukhari, traduction de Houdas : pages du livre', ids: chercherHoudas(q, modeFr, approche, houdas), vus: 12, notes: [] });
+            else { const r = chercherFrancais(q, modeFr, houdas.idx, approche); g.push({ type: 'houdas', titre: 'Sahih al-Bukhari, traduction de Houdas (lecture automatique des pages)', ids: r.ids, trouves: r.surligner, vus: PAS, notes: r.notes }); }
           }
           if (muslim) g.push({ type: 'info', titre: 'Sahih Muslim', texte: 'Traduction française : non disponible (aucune traduction française complète et d\'origine vérifiée n\'a été trouvée). Cherche en arabe pour trouver les hadiths de Muslim.' });
         }
@@ -78,7 +78,7 @@
     } catch { erreur = 'La recherche a échoué (données non disponibles).'; }
     occupe = false;
   }
-  const plus = (g: Groupe) => { if (g.type !== 'info') g.vus += g.type === 'houdas' ? 12 : PAS; };
+  const plus = (g: Groupe) => { if (g.type !== 'info') g.vus += PAS; };
   const arabe = $derived(estArabe(saisie));
   const livreDe = (g: Extract<Groupe, { type: 'hadith' }>, i: number) => had[g.corpus]!.d.l[i];
   const numDe = (g: Extract<Groupe, { type: 'hadith' }>, i: number) => had[g.corpus]!.d.n[i];
@@ -112,13 +112,13 @@
       {#if filtre !== 'coran' && bukhari}<label><input type="checkbox" bind:checked={approche} /> Tolérer les erreurs de lecture du livre (une lettre)</label>{/if}
     {/if}
   </div>
-  <p class="aide"><small>En arabe : voyelles ignorées. « Même racine » utilise les racines publiées par le corpus de Leeds (formes présentes dans le Coran) ; sur les hadiths, seules les formes qui existent aussi dans le Coran sont retrouvées. Sur Bukhari en français, la recherche se fait <strong>à la page</strong> (livre de Houdas) : le texte lu automatiquement contient des erreurs, des occurrences peuvent manquer.</small></p>
+  <p class="aide"><small>En arabe : voyelles ignorées. « Même racine » utilise les racines publiées par le corpus de Leeds (formes présentes dans le Coran) ; sur les hadiths, seules les formes qui existent aussi dans le Coran sont retrouvées. Sur Bukhari en français (livre de Houdas), le texte est lu automatiquement sur les images des pages : il peut contenir des erreurs (mots douteux soulignés en orange) et des occurrences peuvent manquer ; la page d'origine est toujours consultable.</small></p>
 
   <p><button type="button" onclick={() => route.aller('/houdas/1/1')}>Parcourir le livre de Houdas (Bukhari en français)</button></p>
 
   {#if erreur}<p class="indispo">{erreur}</p>{/if}
   {#each groupes as g}
-    <h2>{g.titre}{g.type !== 'info' ? ` : ${g.ids.length} ${g.type === 'houdas' ? 'page(s)' : 'résultat(s)'}` : ''}</h2>
+    <h2>{g.titre}{g.type !== 'info' ? ` : ${g.ids.length} ${g.type === 'houdas' ? 'hadith(s)' : 'résultat(s)'}` : ''}</h2>
     {#if g.type === 'info'}<p class="indispo">{g.texte}</p>
     {:else}
       {#each g.notes as n}<p class="indispo"><small>{n}</small></p>{/each}
@@ -144,11 +144,10 @@
           {/each}
         </ul>
       {:else}
-        <p class="indispo"><small>Recherche à la page : le mot est dans le texte lu automatiquement de ces pages ; ouvre la page pour le lire dans le livre.</small></p>
-        <ul class="vignettes">
+        <p class="indispo"><small>Texte lu automatiquement sur les images des pages, non relu et non corrigé : les mots douteux sont soulignés en orange. Les introductions, notes de bas de page et tables ne sont pas cherchées.</small></p>
+        <ul>
           {#each g.ids.slice(0, g.vus) as i}
-            {@const p = pageHoudas(houdas!.tomes, i)}
-            <li><MiniatureHoudas tome={p.tome} page={p.page} /></li>
+            <li><HadithHoudas h={houdas!.h[i]} trouves={g.trouves} /></li>
           {/each}
         </ul>
       {/if}
@@ -172,7 +171,6 @@
   .lien { min-height: 36px; font-size: .85rem; }
   .texte { font-size: 1.35rem; line-height: 2.1; margin: .5rem 0; }
   .discret { color: var(--discret); }
-  .vignettes { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
   mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: inherit; border-radius: 3px; }
   h2 { font-size: 1.05rem; margin: 1.2rem 0 .4rem; }
 </style>

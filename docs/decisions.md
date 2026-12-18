@@ -88,6 +88,6 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 
 ## 7. Étape 5 : recherche et hadiths (18/12/2026)
 
-- Bukhari en français : édition de Houdas et Marçais (4 tomes, 1903-1914), seule édition complète trouvée sur archive.org. OCR trop imparfait pour afficher du texte : **images de page + recherche à la page** (choix de Patrick, option A).
+- Bukhari en français : édition de Houdas et Marçais (4 tomes, 1903-1914), seule édition complète trouvée sur archive.org. OCR d'archive.org inutilisable ; relecture par OCR Tesseract des images, **recherche hadith par hadith**, mots douteux soulignés, image de la page à côté (demande de Patrick du 18/12, comme Tawbah).
 - Hadiths en arabe : hadith-api (Bukhari, Muslim), d'après sunnah.com ; Patrick ne souhaite pas être consulté sur les droits de ce texte.
 - Muslim en français : non disponible. Détails, contrôles et points à décider : [etape-5.md](etape-5.md).

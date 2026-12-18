@@ -143,31 +143,23 @@ export function ecartMax1(a: string, b: string): boolean {
   return d > 0 ? a.slice(i + 1) === b.slice(i) : b.slice(i + 1) === a.slice(i);
 }
 
-// ---- Houdas (français, à la page) ----
-type HoudasBrut = { tomes: number[]; mots: Record<string, string> };
-let houdasP: Promise<{ tomes: number[]; postings: Map<string, number[]> } | null> | null = null;
-export const chargerHoudas = () => (houdasP ??= chargerJson<HoudasBrut>('recherche/houdas.json').then((b) => {
-  if (!b) return null;
-  const postings = new Map<string, number[]>();
-  for (const [w, s] of Object.entries(b.mots)) { let a = 0; postings.set(w, s.split(',').map((x, i) => (a = i ? a + Number(x) : Number(x)))); }
-  return { tomes: b.tomes, postings };
+// ---- Houdas : hadiths lus sur les images des pages (texte non corrigé ; mots douteux entre ⟦ ⟧) ----
+export type HadithHoudas = { id: number; tome: number; p: number; pf: number; ch: string | null; n: number | null; s: string; t: string; d: number; w: number };
+export const TOMES_HOUDAS = [728, 666, 716, 696]; // pages numérisées de chaque tome (contrôlé à la préparation des données)
+/** Texte sans les marques ⟦ ⟧ des mots douteux : sert seulement à comparer. */
+export const sansMarques = (t: string) => t.replace(/[⟦⟧]/g, '');
+let houdasP: Promise<{ h: HadithHoudas[]; idx: IndexMots } | null> | null = null;
+export const chargerHoudas = () => (houdasP ??= chargerJson<Omit<HadithHoudas, 'id'>[]>('houdas/hadiths.json').then((d) => {
+  if (!d) return null;
+  const h = d.map((x, i) => ({ ...x, id: i }));
+  return { h, idx: new IndexMots(h.map((x) => normaliserFrancais(sansMarques(x.t)))) };
 }));
-export function pageHoudas(tomes: number[], global: number): { tome: number; page: number } {
-  let g = global;
-  for (let t = 0; t < tomes.length; t++) { if (g < tomes[t]) return { tome: t + 1, page: g + 1 }; g -= tomes[t]; }
-  return { tome: tomes.length, page: tomes[tomes.length - 1] };
-}
-export function chercherHoudas(requete: string, mode: ModeFrancais, approche: boolean, h: { postings: Map<string, number[]> }): number[] {
-  const mots = normaliserFrancais(requete).split(' ').filter((w) => w.length >= 3);
-  let ids: number[] | null = null;
-  for (const w of mots) {
-    const s = new Set<number>();
-    for (const [x, l] of h.postings) if ((mode === 'debut' ? x.startsWith(w) : x === w) || (approche && w.length >= 5 && ecartMax1(x, w))) for (const i of l) s.add(i);
-    const e = [...s];
-    ids = ids ? inter(ids, e) : e;
-    if (!ids.length) break;
-  }
-  return (ids ?? []).sort((a, b) => a - b);
+
+/** Découpe un texte lu en morceaux : douteux (entre ⟦ ⟧) ou non. */
+export function morceauxDouteux(texte: string): { texte: string; douteux: boolean }[] {
+  const r: { texte: string; douteux: boolean }[] = [];
+  for (const [i, m] of texte.split(/⟦([^⟧]*)⟧/).entries()) if (m) r.push({ texte: m, douteux: i % 2 === 1 });
+  return r;
 }
 
 // ---- Surlignage : on découpe le texte publié en mots et on repère ceux dont la forme normalisée a été trouvée ----
