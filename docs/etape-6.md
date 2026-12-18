@@ -47,3 +47,20 @@ Essais faits avec des récitants professionnels (Alafasy, Husary) sur Al-Fatiha,
 - Conséquence : on garde pour Tilawa les voyelles, la shadda et les lettres proches (sauf ث/س), et on retire lourd/léger, qalqalah, ghunna et madd. La détection fiable des voyelles est confiée à `tajweed-v2` (étape suivante).
 
 **tajweed-v2 (Python, hors application, pour mesure).** 126 versets (Alafasy, Husary, 13 sourates courtes) : une voyelle changée par verset dans le script phonétique attendu : 126/126 vues, 0 voyelle différente sur récitation correcte, idem avec bruit et bande téléphone. Mesure sur récitants professionnels, pas sur des apprenants.
+
+## 6b ter : contrôle des voyelles par tajweed-v2 (18/12)
+
+**Principe.** Pendant « Vérifier un passage », l'application suit les mots avec Tilawa (position, ordre, mots oubliés). Dès qu'un verset est terminé, le modèle `tajweed-v2` (HisnLabs, Apache-2.0) écoute l'audio de ce verset et écrit les sons entendus (lettres et voyelles courtes). Cette suite est comparée à celle attendue pour le verset. Seule une voyelle courte attendue (a, ou, i) entendue comme une **autre voyelle courte** est signalée, avec le verset et le mot. Une voyelle non entendue ou un son flou n'est jamais signalé (pas de fausse alerte par prudence).
+
+**Fichiers.**
+- Modèle : `onnx/model-int8.onnx` (23 173 931 octets) et `config.json`, révision `b3b0503d32b4d9a8a0447880b4564fd3e9d69c15` de https://huggingface.co/Hisnlabs/tajweed-v2 ; hébergés avec l'application (`public/recitation/tajweed-v2/`), taille et SHA-256 vérifiés au build (`sources/recitation.json`, rubrique `externes`) puis dans le navigateur avant usage ; licence Apache-2.0 copiée avec eux.
+- Sons attendus : `sources/locales/sons-attendus.json` (6 236 versets, mot par mot), calculé **automatiquement** par `scripts/generer-sons-attendus.py` à partir du texte du Coran avec `quran-transcript` (MIT) et `imam.py` de tajweed-v2 (Apache-2.0, empreinte contrôlée). Rien n'est écrit à la main. Le nombre de mots de chaque verset est contrôlé contre la référence de Tilawa à chaque build (`controle-mots-recitation.mjs`). **À valider par Patrick** (règle n°1) : c'est un calcul automatique, pas une source publiée.
+- Calcul : `src/lib/logmel.js` (spectrogramme, identique à la version Python à 0,00005 près, test `tester-logmel.mjs`) et `src/lib/voyelles.js` (lecture du modèle, alignement, découpage en segments ; test `tester-voyelles.mjs`). Tout tourne dans le Worker, donc sans figer la page ; l'audio reste sur l'appareil.
+
+**Mesures.**
+- Banc (Node, positions réelles de Tilawa, 4 récitants professionnels, 15 sourates courtes, 328 versets, une voyelle changée dans le script attendu) : environ 91 % des voyelles changées vues, 0 fausse alerte sur les 328 versets corrects. Réglage retenu : 2,6 s avant le premier mot du segment et 1,5 s après le dernier.
+- Après correction de l'alignement (une voyelle entendue différemment était parfois glissée sur le son suivant et passait inaperçue) : Husary + Alafasy 149/164 vues, 0 fausse alerte.
+- Navigateur (Chromium, micro simulé avec Husary, Al-Fatiha) : 0,4 à 1,1 s de calcul par verset, aucun blocage de la page ; avec la voyelle de « المستقيم » modifiée dans le script attendu, la différence est signalée (verset 1:6, mot 3).
+- Apprenants non arabophones (jeu public RetaSy, 57 enregistrements notés « correct ») : 2 enregistrements (4 %) ont reçu au moins une alerte ; sur 78 notés « incorrect » : 9 (12 %). Petit échantillon, notes données par des volontaires : indicatif seulement.
+
+**Limites à afficher.** Le contrôle porte sur les voyelles courtes uniquement ; il se fait verset par verset avec un léger retard ; il peut rater une erreur (≈ 1 sur 10 chez des récitants professionnels) ou signaler à tort (voix d'apprenant, bruit) ; non évalué sur téléphone ni sur voix d'enfant. Il ne remplace pas un enseignant.
