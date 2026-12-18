@@ -213,6 +213,7 @@
                 {#each sensLemme as b}{#each b.defs.slice(0, 3) as d}<li>{d} <small>({b.cat})</small></li>{/each}{/each}
               </ul>
             {:else}<p>Sens du dictionnaire : <span class="indispo">{NON_DISPO}</span></p>{/if}
+            {#if etat.perso[lemme.k]?.texte}<p class="perso"><strong>Ma traduction (personnelle) :</strong> {etat.perso[lemme.k].texte}</p>{/if}
             <label class="connais"><input type="checkbox" checked={etat.connait(lemme.k)} onchange={(e) => (e.currentTarget.checked ? etat.apprendre(lemme.k) : etat.oublier(lemme.k))} /> Je connais ce mot <small>(tous les mots de ce lemme prennent la couleur du mode Vocabulaire)</small></label>
           {:else}
             <p>Lemme et sens du dictionnaire : <span class="indispo">{NON_DISPO}</span> <small>(le corpus de Leeds ne donne pas de lemme pour ce mot)</small></p>
@@ -260,6 +261,7 @@
   .limite { margin-top: .8rem; }
   .vocab { border-bottom: 1px solid var(--bord); padding-bottom: .5rem; }
   .son { min-height: 36px; padding: 0 .5rem; margin-inline-start: .3rem; }
+  .perso { margin: .4rem 0; padding: .3rem .6rem; border-inline-start: 3px solid var(--accent); }
   .sens { margin: .2rem 0; padding-inline-start: 1.2rem; }
   .connais { display: flex; gap: .5rem; align-items: center; min-height: 44px; }
   .connais input { width: 1.4rem; height: 1.4rem; flex: none; }
