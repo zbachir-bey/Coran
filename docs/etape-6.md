@@ -26,3 +26,13 @@ Le module signale mal les versets inversés (il y voit une reprise après correc
 ## Limites
 
 Essais faits avec des récitants professionnels (Alafasy, Husary) sur Al-Fatiha, dans Chromium sur un serveur. Aucun essai sur iPhone ni Android. Voix d'enfants non évaluées. Récitation très rapide non évaluée. Le module peut se tromper dans les deux sens.
+
+## 6b : bouton micro et voyelles
+
+- **Bouton micro** 🎤 visible sur toutes les pages (en bas à droite). Il ouvre une feuille en bas de l'écran ; la première fois, elle explique les règles et les limites (« J'ai compris » est retenu sur l'appareil).
+- **Trouver ma page** : écoute libre ; dès que le suivi est sûr, la page du mushaf s'ouvre sur le mot récité ; si le passage existe à plusieurs endroits, la liste des possibilités avec un lien vers chaque page.
+- **Vérifier un passage** : sourate et versets au choix ; le mode prononciation du module est **activé** : voyelles courtes ou longues, shadda, madd obligatoire trop court, lettres proches (ص/س, ح/ه…), lourd/léger, ghunna, qalqalah, en plus des mots oubliés, ajoutés, différents et de l'ordre des versets. Seules les erreurs confirmées sont affichées (le « doute » interne du module n'est pas fait pour être montré).
+- Cause du retour d'essai « les voyelles ne sont pas vues » : le mode prononciation était éteint dans la page d'essai (il l'est par défaut dans le module).
+- Mesures faites : récitations correctes (Alafasy, Husary, avec bruit) avec le mode prononciation : 0 faute signalée, dans Node et dans le navigateur avec un micro simulé.
+- Limites annoncées par les auteurs (à afficher) : voyelles fausses détectées ≈ 96 %, une fausse alerte pour ≈ 100 mots corrects ; lettres proches échangées ≈ 59 % ; qalqalah ≈ 61 % ; un madd naturel raccourci et une voyelle courte allongée ne sont pas jugés ; essais d'apprenants peu nombreux.
+- Non fait (6c) : page effacée avec mots qui apparaissent au fil de la récitation.
