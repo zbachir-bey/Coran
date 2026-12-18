@@ -33,6 +33,12 @@
     return r;
   });
 
+  // Traduction personnelle : seulement pour un mot sans sens français publié (dictionnaire).
+  let edition = $state<string | null>(null);
+  let brouillon = $state('');
+  const ouvrirEdition = (k: string) => { edition = k; brouillon = etat.perso[k]?.texte ?? ''; };
+  const enregistrer = (k: string) => { etat.definirPerso(k, brouillon); edition = null; };
+
   const dateFr = (t: number) => new Date(t).toLocaleDateString('fr-FR');
 </script>
 
@@ -56,6 +62,22 @@
             <button onclick={() => etat.oublier(l.k)} aria-label="Retirer ce mot">Retirer</button></div>
           <p>{premierSens(id) ?? ''}{#if !premierSens(id)}<span class="indispo">Sens du dictionnaire : {NON_DISPO}</span>{/if}</p>
           {#if l.g}<p><small>Anglais, dans « {l.m} » ({l.w}) : {l.g}</small></p>{/if}
+          {#if !premierSens(id)}
+            {#if edition === l.k}
+              <form class="perso" onsubmit={(e) => { e.preventDefault(); enregistrer(l.k); }}>
+                <label>Ma traduction (personnelle)
+                  <textarea bind:value={brouillon} maxlength="200" rows="2" lang="fr"></textarea></label>
+                <div class="ligne"><button type="submit">Enregistrer</button><button type="button" onclick={() => (edition = null)}>Annuler</button></div>
+              </form>
+            {:else if etat.perso[l.k]}
+              <p class="perso"><strong>Ma traduction (personnelle) :</strong> {etat.perso[l.k].texte}
+                <button onclick={() => ouvrirEdition(l.k)}>Modifier</button>
+                <button onclick={() => etat.definirPerso(l.k, '')}>Supprimer</button></p>
+              <small>Écrite par toi, enregistrée sur cet appareil. Ce n'est pas une source : les quiz ne l'utilisent pas.</small>
+            {:else}
+              <button onclick={() => ouvrirEdition(l.k)}>Ajouter ma traduction</button>
+            {/if}
+          {/if}
           <small>{categorie(l.p)}{l.r ? ` · racine ${[...l.r].join(' ')}` : ''} · {l.n} fois · appris le {dateFr(a.date)} · prochaine révision {dateFr(a.prochaine)} (boîte {a.boite + 1}/{INTERVALLES_JOURS.length})</small>
         </li>
       {/each}
@@ -90,5 +112,7 @@
   .gros { font-size: 1.6rem; }
   .coche { display: inline-flex; gap: .4rem; align-items: center; min-height: 44px; }
   .coche input { width: 1.3rem; height: 1.3rem; }
+  .perso { display: grid; gap: .3rem; }
+  .perso textarea { width: 100%; font: inherit; }
   small { color: var(--discret); }
 </style>
