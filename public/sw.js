@@ -1,11 +1,14 @@
 // Service worker minimal : met en cache l'application et les données déjà consultées.
-const CACHE = 'coran-v5';
+const CACHE = 'coran-v6';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())
 ));
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  // Récitation : le modèle et le texte de référence sont gardés par le module lui-même (cache « tilawa-models »), pas ici.
+  // Le moteur de calcul (dossier runtime/) reste géré comme le reste du site, pour fonctionner hors connexion.
+  { const c = new URL(e.request.url).pathname; if (c.includes('/recitation/') && !c.includes('/runtime/')) return; }
   // La page d'accueil est demandée d'abord au réseau : une nouvelle version s'affiche dès le rechargement.
   // Hors ligne, la copie en cache est utilisée.
   if (e.request.mode === 'navigate') {

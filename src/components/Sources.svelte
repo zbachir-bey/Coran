@@ -20,6 +20,8 @@
     </ul>
     {#each absentes as a}<p class="indispo">{a.nom} : {a.raison}</p>{/each}
   {/if}
+  <h2>Récitation au micro (essai)</h2>
+  <p><strong>Tilawa</strong> — suivi de la récitation sur l'appareil (modèles et moteur copiés sur ce site).<br /><small>Licence MIT, https://github.com/yazinsai/tilawa · version 2.5.1 · modèles entraînés notamment sur tarteel-ai/tlog (CC-BY-4.0), everyayah et d'autres jeux sous licences libres ; texte de référence interne d'après Tanzil. Licence et mentions complètes : fichiers TILAWA-LICENSE et TILAWA-NOTICE.md dans le dossier recitation/v3 du site. Le texte affiché vient toujours du mushaf ci-dessus.</small></p>
   <p><small>Application sous licence GPL-3.0.</small></p>
 </section>
 
