@@ -9,6 +9,7 @@
   import Mots from './components/Mots.svelte';
   import Recherche from './components/Recherche.svelte';
   import Houdas from './components/Houdas.svelte';
+  import RecitationTest from './components/RecitationTest.svelte';
 
   $effect(() => { document.documentElement.dataset.theme = etat.theme === 'sombre' ? 'sombre' : ''; });
   etat.charger();
@@ -25,11 +26,12 @@
       {:else if route.chemin === '/regles'}<Regles />
       {:else if route.chemin === '/mots'}<Mots />
       {:else if route.chemin === '/recherche'}<Recherche />
+      {:else if route.chemin === '/recitation-test'}<RecitationTest />
       {:else if route.houdas}<Houdas tome={route.houdas.tome} page={route.houdas.page} />
       {:else}<Lecture page={pageCourante} />{/if}
     </main>
     <nav aria-label="Navigation principale">
-      <a href="#/" class:actif={!['/marques','/reglages','/sources','/regles','/mots','/recherche'].includes(route.chemin) && !route.houdas}>Lecture</a>
+      <a href="#/" class:actif={!['/marques','/reglages','/sources','/regles','/mots','/recherche','/recitation-test'].includes(route.chemin) && !route.houdas}>Lecture</a>
       <a href="#/marques" class:actif={route.chemin === '/marques'}>Marque-pages</a>
       <a href="#/reglages" class:actif={route.chemin === '/reglages'}>Réglages</a>
       <a href="#/recherche" class:actif={route.chemin === '/recherche' || !!route.houdas}>Recherche</a>

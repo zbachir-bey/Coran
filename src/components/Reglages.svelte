@@ -72,6 +72,9 @@
   <p>Télécharge toutes les pages du livre (environ 57 Mo) pour les lire sans réseau. Sur iPhone, installe d'abord l'application sur l'écran d'accueil.</p>
   <div class="ligne"><button onclick={telechargerLivre}>Télécharger le livre</button></div>
   {#if livre}<p role="status">{livre}</p>{/if}
+  <h2>Récitation au micro (essai)</h2>
+  <p>Version d'essai : récite au micro et vois où tu en es et si un mot est faux ou oublié. Elle peut se tromper et ne remplace pas un enseignant.</p>
+  <div class="ligne"><a class="bouton" href="#/recitation-test">Ouvrir l'essai de la récitation</a></div>
   <h2>Mes données</h2>
   <p>Tout reste sur cet appareil. Exporte un fichier pour sauvegarder ou changer d'appareil.</p>
   <div class="ligne">

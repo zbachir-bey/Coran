@@ -22,6 +22,10 @@ jobs:
       # Télécharge chaque source et compare son empreinte SHA-256 à sources/manifest.json : un écart arrête tout.
       - run: node scripts/fetch-sources.mjs
       - run: npm run donnees
+      # Copie les fichiers de la récitation (Tilawa) et vérifie leurs empreintes (sources/recitation.json).
+      - run: node scripts/preparer-recitation.mjs
+      - run: node scripts/controle-mots-recitation.mjs
+      - run: node scripts/tester-ordre-recitation.mjs
       - run: npm run check
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
