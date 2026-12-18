@@ -8,6 +8,11 @@ class Route {
     const m = /\?mot=(\d+:\d+:\d+)$/.exec(this.chemin);
     return m ? m[1] : null;
   }
+  /** Livre de Houdas : #/houdas/2/150 (tome 2, page numérisée 150) */
+  get houdas(): { tome: number; page: number } | null {
+    const m = /^\/houdas\/([1-4])\/(\d+)$/.exec(this.chemin);
+    return m ? { tome: Number(m[1]), page: Number(m[2]) } : null;
+  }
   get page(): number | null {
     const m = /^\/page\/(\d+)(?:\?.*)?$/.exec(this.chemin);
     if (!m) return null;

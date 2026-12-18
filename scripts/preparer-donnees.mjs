@@ -11,6 +11,7 @@ import { preparerClasses } from './preparer-classes.mjs';
 import { preparerTafsir } from './preparer-tafsir.mjs';
 import { preparerTajwid } from './preparer-tajwid.mjs';
 import { preparerVocabulaire } from './preparer-vocabulaire.mjs';
+import { preparerRecherche } from './preparer-recherche.mjs';
 import { fileURLToPath } from 'node:url';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -68,6 +69,7 @@ await preparerTajwid({ racine, brut, sortie, lireJson, ecrireJson, echec });
 await preparerRegles({ racine, sortie, ecrireJson, echec });
 await preparerClasses({ racine, brut, sortie, ecrireJson, echec });
 await preparerVocabulaire({ racine, brut, sortie, lireJson, ecrireJson, echec, rapport: process.argv.includes('--rapport') });
+const recherche = await preparerRecherche({ racine, brut, sortie, lireJson, ecrireJson, echec });
 // Pages françaises du livre Tawbah : images déjà rendues par importer-tawbah.mjs, copiées sans modification.
 {
   const dossier = join(racine, 'sources', 'locales', 'tawbah');
@@ -103,7 +105,7 @@ if (hamidullah) {
 const vocabSource = JSON.parse(await readFile(join(racine, 'sources', 'locales', 'vocabulaire', 'source.json'), 'utf8'));
 const tawbah = JSON.parse(await readFile(join(racine, 'sources', 'locales', 'tawbah', 'source.json'), 'utf8'));
 await ecrireJson('sources.json', {
-  sources: [...manifeste.sources, {
+  sources: [...manifeste.sources, ...recherche.sources, {
     id: 'legende-tajwid-qf', nom: 'Légende des couleurs du tajwid (Quran Foundation, « Color Key » de la police QCF V4 Tajweed)',
     usage: 'Nom de la règle affiché au clic sur une partie colorée (mode Tajwid), en anglais comme dans la source',
     licence: 'Documentation de Quran Foundation', version: 'relevé du 15/12/2026 (sources/locales/legende-tajwid-qf.json)',
@@ -149,6 +151,7 @@ await ecrireJson('sources.json', {
     version: `QUL, ressource 227, archive vérifiée (MD5 54b9d893848e8a66aa9ace035cbb8c57), fichier extrait MD5 ${md5Hamidullah}`, mention: 'Traduction du sens des versets. Fournie par Quranic Universal Library (qul.tarteel.ai). Fichier non modifié.',
   }] : [])],
   absentes: [
+    ...recherche.absentes,
     { id: 'sens-mots-rares', nom: 'Sens français des mots dont le lemme n\'a pas de page sûre dans le Wiktionnaire', raison: 'non disponible : seule la glose anglaise publiée est affichée (Abdel Nour et GTAF non intégrés)' },
     { id: 'explications-symboles', nom: 'Explications des symboles du mushaf (arrêts, prosternation, etc.) en français', raison: 'non disponible : aucune source française publiée et autorisée trouvée pour l\'instant (seul le nom officiel Unicode des symboles est affiché)' },
     ...(hamidullah ? [] : [{ id: 'hamidullah', nom: 'Traduction du sens des versets : Muhammad Hamidullah (révision du Complexe du Roi Fahd)', raison: 'non disponible : fichier QUL 227 pas encore importé' }]),
