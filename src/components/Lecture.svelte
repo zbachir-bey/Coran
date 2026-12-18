@@ -62,7 +62,7 @@
 {#if etat.mode === 'vocabulaire'}<Progression {page} />{/if}
 
 <section class="corps" class:avec-feuille={selection}>
-  {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
+  {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
 </section>
 
 {#if selection}<InfoMot {selection} {page} onfermer={() => (selection = null)} />{/if}
