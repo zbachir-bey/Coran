@@ -92,6 +92,9 @@
     <label class="bouton">Importer<input type="file" accept="application/json" onchange={importer} hidden /></label>
   </div>
   {#if message}<p role="status">{message}</p>{/if}
+  <h2>Sources et crédits</h2>
+  <p>D'où viennent le texte, la traduction, le tajwid, les polices et les icônes.</p>
+  <div class="ligne"><a class="bouton" href="#/sources">Voir les sources</a></div>
 </section>
 
 <style>

@@ -1,10 +1,12 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
   import { route } from '../lib/route.svelte';
+  // Dans l'Accueil, le titre « Marque-pages » devient un sous-titre.
+  let { sousTitre = false }: { sousTitre?: boolean } = $props();
 </script>
 
 <section>
-  <h1>Marque-pages</h1>
+  {#if sousTitre}<h2>Marque-pages</h2>{:else}<h1>Marque-pages</h1>{/if}
   {#if etat.reprise}
     <p><button onclick={() => route.aller(`/page/${etat.reprise!.page}`)}>Reprendre la lecture (page {etat.reprise.page})</button></p>
   {/if}

@@ -22,6 +22,8 @@
   --verre-bord: rgba(255, 255, 255, .20);
   --verre-flou: 22px;
   --verre-ombre: 0 10px 30px rgba(0, 0, 0, .28);
+  /* Hauteur réservée à la barre flottante du bas (barre + marge + zone de sécurité de l'iPhone) */
+  --barre-h: calc(4.6rem + env(safe-area-inset-bottom));
   /* Mouvements */
   --duree-courte: .18s; --duree: .35s; --courbe: cubic-bezier(.22, .8, .24, 1);
 }
