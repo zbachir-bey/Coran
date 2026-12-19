@@ -84,7 +84,7 @@
             <span class="mot" class:masque={etatMemo === 'masque'} class:faute={etatMemo === 'faute'} data-indice={etatMemo === 'masque' ? memo.lettre(m.v, m.i) : null}
                   title={etatMemo === 'faute' ? memo.fautes[`${m.v}:${m.i}`] : null}
                   role="button" tabindex={etatMemo === 'masque' ? -1 : 0} style:font-family={`${prefixe}${m.f}`}
-                  style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null} style:color={couleurMot(m)}
+                  style:font-palette={modeTajwid ? `--t${m.f}-${etat.themeEffectif}` : null} style:color={couleurMot(m)}
                   data-verset={m.v} data-pos={m.i}
                   onclick={(e) => { if (etatMemo !== 'masque') toucher(e, m); }} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>
           {/each}
@@ -93,7 +93,7 @@
         <button class="titre" onclick={() => onselection({ type: 'sourate', sourate: r.sourate })} aria-label={`Sourate ${r.sourate}`}><span class="nom">{`surah${String(r.sourate).padStart(3, '0')}`}</span></button>
       {:else}
         <div class="ligne centre basmala">
-          {#if basmala}{#each basmala as m}<span class="mot" style:font-family={`${prefixe}1`} style:font-palette={modeTajwid ? `--t1-${etat.theme}` : null}>{m.c}</span>{/each}{/if}
+          {#if basmala}{#each basmala as m}<span class="mot" style:font-family={`${prefixe}1`} style:font-palette={modeTajwid ? `--t1-${etat.themeEffectif}` : null}>{m.c}</span>{/each}{/if}
         </div>
       {/if}
     {/each}

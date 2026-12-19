@@ -140,7 +140,7 @@
       <small class="num">{cle} · p. {v.pages.join('–')}</small>
       {#if motsParVerset[cle]}
         <p class="arabe" dir="rtl" lang="ar">
-          {#each motsParVerset[cle] as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null} style:color={motsAppris.couleur(m)}
+          {#each motsParVerset[cle] as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.themeEffectif}` : null} style:color={motsAppris.couleur(m)}
             data-verset={m.v} data-pos={m.i} title={m.u}
             onclick={(e) => toucher(e, m)} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>{' '}{/each}
         </p>

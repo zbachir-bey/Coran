@@ -13,8 +13,9 @@
   import Ecoute from './components/Ecoute.svelte';
   import MiniLecteur from './components/MiniLecteur.svelte';
   import { ecoute } from './lib/ecoute.svelte';
+  import { appliquerPalette } from './lib/palette';
 
-  $effect(() => { document.documentElement.dataset.theme = etat.theme === 'sombre' ? 'sombre' : ''; });
+  $effect(() => { appliquerPalette(etat.palette, etat.theme === 'sombre'); });
   etat.charger();
 
   let microOuvert = $state(false);

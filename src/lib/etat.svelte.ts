@@ -1,4 +1,5 @@
 import { lire, ecrire } from './db';
+import { PALETTE_DEFAUT, PALETTES, paletteValide } from './palette';
 
 export type Theme = 'clair' | 'sombre';
 export type Affichage = 'mushaf' | 'verset' | 'livre' | 'defilement';
@@ -13,20 +14,24 @@ class Etat {
   theme = $state<Theme>('clair');
   affichage = $state<Affichage>('mushaf');
   mode = $state<Mode>('lecture');
+  palette = $state(PALETTE_DEFAUT); // palette de couleurs de l'application (src/lib/palettes.js)
   couleurAppris = $state('#1b7f3b'); // couleur des mots appris (mode Vocabulaire)
   appris = $state<Record<string, Appris>>({}); // clé = lemme du corpus de Leeds
   perso = $state<Record<string, Perso>>({}); // clé = lemme ; sur l'appareil seulement
   marques = $state<Marque[]>([]);
   reprise = $state<{ page: number } | null>(null);
   pret = $state(false);
+  /** Thème réellement affiché : une palette sombre (Nuit) est sombre quel que soit le réglage Clair / Sombre. Sert au choix des couleurs du tajwid. */
+  get themeEffectif(): Theme { return this.palette === PALETTE_DEFAUT ? this.theme : PALETTES.find((x) => x.id === this.palette)?.sombre ? 'sombre' : 'clair'; }
 
   async charger() {
-    const reglages = await lire<{ theme?: Theme; affichage?: Affichage; mode?: Mode; couleurInconnu?: string; couleurAppris?: string }>('reglages', {});
+    const reglages = await lire<{ theme?: Theme; affichage?: Affichage; mode?: Mode; couleurInconnu?: string; couleurAppris?: string; palette?: string }>('reglages', {});
     if (reglages.theme) this.theme = reglages.theme;
     else if (matchMedia('(prefers-color-scheme: dark)').matches) this.theme = 'sombre';
     if (reglages.affichage === 'mushaf' || reglages.affichage === 'verset' || reglages.affichage === 'livre' || reglages.affichage === 'defilement') this.affichage = reglages.affichage;
     if (reglages.mode === 'tajwid' || reglages.mode === 'vocabulaire') this.mode = reglages.mode;
     if (reglages.couleurAppris) this.couleurAppris = reglages.couleurAppris;
+    if (paletteValide(reglages.palette)) this.palette = reglages.palette;
     this.appris = await lire<Record<string, Appris>>('vocabulaire', {});
     this.perso = await lire<Record<string, Perso>>('traductions-perso', {});
     this.marques = await lire<Marque[]>('marques', []);
@@ -34,11 +39,12 @@ class Etat {
     this.pret = true;
   }
   sauverReglages() {
-    ecrire('reglages', { theme: this.theme, affichage: this.affichage, mode: this.mode, couleurAppris: this.couleurAppris });
+    ecrire('reglages', { theme: this.theme, affichage: this.affichage, mode: this.mode, couleurAppris: this.couleurAppris, palette: this.palette });
   }
   changerTheme(t: Theme) { this.theme = t; this.sauverReglages(); }
   changerAffichage(a: Affichage) { this.affichage = a; this.sauverReglages(); }
   changerMode(m: Mode) { this.mode = m; this.sauverReglages(); }
+  changerPalette(p: string) { if (paletteValide(p)) { this.palette = p; this.sauverReglages(); } }
   changerCouleurAppris(c: string) { this.couleurAppris = c; this.sauverReglages(); }
   connait(cle: string) { return cle in this.appris; }
   /** « Je connais ce mot » : tous les mots du même lemme prennent la couleur. */

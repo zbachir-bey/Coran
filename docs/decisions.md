@@ -91,3 +91,10 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Bukhari en français : édition de Houdas et Marçais (4 tomes, 1903-1914), seule édition complète trouvée sur archive.org. OCR d'archive.org inutilisable ; relecture par OCR Tesseract des images, **recherche hadith par hadith**, mots douteux soulignés, image de la page à côté (demande de Patrick du 18/12, comme Tawbah).
 - Hadiths en arabe : hadith-api (Bukhari, Muslim), d'après sunnah.com ; Patrick ne souhaite pas être consulté sur les droits de ce texte.
 - Muslim en français : non disponible. Détails, contrôles et points à décider : [etape-5.md](etape-5.md).
+
+## 10. Refonte du design (19/12/2026)
+
+- **Décisions de Patrick** : aucune fonction retirée ; un seul jeu d'icônes (Lucide, traits arrondis) ; police d'interface Manrope (le texte coranique, la traduction et le tajwid ne changent pas) ; 6 palettes en plus de « Classique » (Bleu, Rose, Vert, Violet, Beige, Nuit) qui ne changent que le fond, le papier et le verre teinté, jamais le texte arabe ni les couleurs du tajwid ; livres 3D en bibliothèque (étagère, couverture, ouverture) sans rotation libre ; comptes Supabase en phase 9, chaque action sur Supabase après son accord.
+- Phase 0 (fondations) : détail dans [refonte/phase-0.md](refonte/phase-0.md).
+- **À signaler** : les couleurs du tajwid gris, orange, or, vert et bleu clair ont un contraste inférieur à 3:1 sur tous les papiers clairs, y compris sur « Classique » aujourd'hui ([refonte/contraste-palettes.md](refonte/contraste-palettes.md)). Les couleurs du tajwid ne sont pas modifiées.
+- Crédits ajoutés dans Sources : Manrope (OFL 1.1), Lucide (ISC), planche de cadres de @asmaamahmoudart (à ajouter en phase 5 avec les cadres).

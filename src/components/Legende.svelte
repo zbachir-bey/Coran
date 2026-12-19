@@ -7,7 +7,7 @@
   const v = $derived(tajwid ? tajwid.variantes[0] : null);
   const NOMS: Record<string, string> = { gris: 'Gris', 'rouge-fonce': 'Rouge foncé', rouge: 'Rouge', orange: 'Orange', or: 'Or', vert: 'Vert', 'bleu-fonce': 'Bleu foncé', 'bleu-clair': 'Bleu clair' };
   const lignes = $derived(v && regles ? Object.entries(regles.familles).map(([f, idx]) => ({
-    nom: NOMS[f], couleur: v.palettes[etat.theme === 'sombre' ? 1 : 0][idx[0]],
+    nom: NOMS[f], couleur: v.palettes[etat.themeEffectif === 'sombre' ? 1 : 0][idx[0]],
     regles: regles!.regles.filter((r) => r.couleurs.length === 1 && r.couleurs[0] === f).map((r) => r.nom),
   })) : []);
 </script>

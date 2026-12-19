@@ -8,7 +8,7 @@
   let classes = $state<ClassesRegles | null>(null);
   let onglet = $state<'tout' | 'regles' | 'arret'>('tout');
   $effect(() => { chargerTajwid().then((d) => (tajwid = d)); chargerReglesTajwid().then((d) => (donnees = d)); chargerClassesRegles().then((d) => (classes = d)); });
-  const pal = $derived(tajwid ? tajwid.variantes[0].palettes[etat.theme === 'sombre' ? 1 : 0] : null);
+  const pal = $derived(tajwid ? tajwid.variantes[0].palettes[etat.themeEffectif === 'sombre' ? 1 : 0] : null);
   const couleur = (f: string) => (f === 'noir' ? null : pal && donnees ? pal[donnees.familles[f][0]] : null);
   const voir = (cle: string, page: number) => { etat.changerMode('tajwid'); etat.changerAffichage('mushaf'); route.aller(`/page/${page}?mot=${cle}`); };
   // « Règles d'arrêt » : les entrées dont le texte parle de l'arrêt (liste dans classes-qf-regles.json) ; « Règles » : toutes les autres.

@@ -32,7 +32,7 @@
   <button class="son" onclick={ecouter} aria-label={joue ? 'Arrêter' : `Écouter le verset ${versetCle}`}>{joue ? '■' : '▶'}</button>
   {#if mot === undefined}<span class="mot-ex">…</span>
   {:else if mot && police}
-    <span class="mot-ex" dir="rtl" style:font-family={`t${mot.f}`} style:font-palette={`--t${mot.f}-${etat.theme}`}>{mot.c}</span>
+    <span class="mot-ex" dir="rtl" style:font-family={`t${mot.f}`} style:font-palette={`--t${mot.f}-${etat.themeEffectif}`}>{mot.c}</span>
   {:else}<span class="indispo">exemple : non disponible</span>{/if}
   <button class="ref" onclick={() => onvoir(cle, page)}>{cle}</button>
 </div>
