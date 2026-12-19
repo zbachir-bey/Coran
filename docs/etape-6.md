@@ -64,3 +64,12 @@ Essais faits avec des récitants professionnels (Alafasy, Husary) sur Al-Fatiha,
 - Apprenants non arabophones (jeu public RetaSy, 57 enregistrements notés « correct ») : 2 enregistrements (4 %) ont reçu au moins une alerte ; sur 78 notés « incorrect » : 9 (12 %). Petit échantillon, notes données par des volontaires : indicatif seulement.
 
 **Limites à afficher.** Le contrôle porte sur les voyelles courtes uniquement ; il se fait verset par verset avec un léger retard ; il peut rater une erreur (≈ 1 sur 10 chez des récitants professionnels) ou signaler à tort (voix d'apprenant, bruit) ; non évalué sur téléphone ni sur voix d'enfant. Il ne remplace pas un enseignant.
+
+## 6b quater : réglage des voyelles de fin de mot (19/12)
+
+Cause d'un défaut vu avec les enregistrements de Patrick (Balad : « faqurraqabi », « al-aqami » non signalés) : quand la voyelle fausse est en fin de mot, la comparaison la prenait pour une voyelle absente. Réglage : une voyelle absente coûte un peu plus cher à l'alignement qu'une voyelle différente au même endroit ; au début d'un segment, la lettre qui porte la voyelle doit en plus avoir été entendue (le début peut contenir la fin du verset précédent).
+
+Mesure avant/après, mêmes enregistrements :
+- Enregistrements de Patrick (téléphone) : « Fatiha juste » et « Ikhlas juste » : 0 fausse alerte avant et après. « Balad erreur » : 2 fautes de plus vues (90:11 et 90:13), les 2 autres signalements inchangés. « Fatiha erreur » : 4 voyelles vues avant, 5 après (mais 1:7 mot 1 et 1:6 mot 1, signalés avant, ne le sont plus à cause du garde-fou).
+- Récitants professionnels (328 versets, une voyelle changée par verset) : Husary + Alafasy 149 → 151 sur 164, Hudhaify + As-Sudais 162 → 161 sur 164 ; fausses alertes : 0 et 1 avant, 0 et 1 après (la même, As-Sudais 1:7 mot 9). Total 311 → 312 sur 328.
+- Non corrigé : une voyelle ajoutée en fin de mot là où la lecture s'arrête sans voyelle (« alayhimu »), les lettres proches (ط/ت, ق/ك, ر emphatique), qui produisent trop de fausses différences quand on les compare (15 sur une récitation juste de la Fatiha).

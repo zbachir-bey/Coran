@@ -17,6 +17,10 @@ assert.deepEqual(voyellesDifferentes(att, `ال${att}ال`), []);
 assert.deepEqual(voyellesDifferentes(att, `ب${K}سم${D}`), []); // voyelle absente : pas une « voyelle différente »
 assert.deepEqual(voyellesDifferentes(att, `ب${F}`), []); // audio trop court : rien d'inventé
 assert.equal(aligner('abc', 'abc').join(''), 'abc');
+// Voyelle fausse en fin de mot (cas réel : « رقبة » dit « رقبِ ») : signalée, au lieu d'être prise pour une voyelle absente.
+assert.deepEqual(voyellesDifferentes('فَككُرَقَبَه', 'ءَمَءَدَركَمَلَقُمَاافَقرَقَبِۦۦ'), [{ i: 10, attendu: F, entendu: K }]);
+// Garde-fou du début de segment : une voyelle comparée à un son venu du verset précédent n'est pas signalée.
+assert.deepEqual(voyellesDifferentes(`ص${K}ر${F}`, `ت${F}ر${F}`, 3), []);
 // Mots
 const et = [[0, 3], [4, 8], [9, 12]];
 assert.equal(motDePosition(et, 0), 1); assert.equal(motDePosition(et, 5), 2); assert.equal(motDePosition(et, 3), 1); assert.equal(motDePosition(et, 11), 3);
