@@ -40,7 +40,7 @@ export function aligner(attendu, entendu) {
   const sub = (a, b) => a === b ? 0 : (VOYELLES.includes(a) !== VOYELLES.includes(b) ? 3 : 2);
   for (let i = 1; i <= n; i++) { D[i * W] = 2 * i; B[i * W] = 1; }
   for (let i = 1; i <= n; i++) for (let j = 1; j <= m; j++) {
-    const c = D[(i - 1) * W + j - 1] + sub(attendu[i - 1], entendu[j - 1]), s = D[(i - 1) * W + j] + 2, ins = D[i * W + j - 1] + 2;
+    const c = D[(i - 1) * W + j - 1] + sub(attendu[i - 1], entendu[j - 1]), s = D[(i - 1) * W + j] + (VOYELLES.includes(attendu[i - 1]) ? 3 : 2), ins = D[i * W + j - 1] + 2;
     let v = c, b = 0;
     if (s < v) { v = s; b = 1; }
     if (ins < v) { v = ins; b = 2; }
@@ -59,11 +59,19 @@ export function aligner(attendu, entendu) {
   return al;
 }
 
+/** Vrai si la lettre qui porte la voyelle « i » (la dernière lettre avant elle, signes mis à part) a été entendue telle quelle au même endroit. */
+function lettreEntendue(attendu, al, i) {
+  let k = i - 1;
+  while (k >= 0 && /[\u064b-\u0652\u0670]/.test(attendu[k])) k--;
+  return k >= 0 && al[k] === attendu[k];
+}
+
 /** Voyelles courtes attendues qui ont été entendues comme une autre voyelle courte : [{ i, attendu, entendu }]. */
-export function voyellesDifferentes(attendu, entendu) {
+export function voyellesDifferentes(attendu, entendu, gardeJusqua = 0) {
   const al = aligner(attendu, entendu), r = [];
   for (let i = 0; i < attendu.length; i++) {
-    if (VOYELLES.includes(attendu[i]) && al[i] && VOYELLES.includes(al[i]) && al[i] !== attendu[i]) r.push({ i, attendu: attendu[i], entendu: al[i] });
+    // Garde-fou, au début du segment seulement (là, le son entendu peut encore venir du verset précédent) : la lettre qui porte la voyelle doit aussi avoir été entendue au même endroit.
+    if (VOYELLES.includes(attendu[i]) && al[i] && VOYELLES.includes(al[i]) && al[i] !== attendu[i] && (i >= gardeJusqua || lettreEntendue(attendu, al, i))) r.push({ i, attendu: attendu[i], entendu: al[i] });
   }
   return r;
 }
@@ -107,7 +115,7 @@ export async function verifierVerset(executer, audio, d, vus, phonemes) {
     const x = audio.subarray(Math.max(0, Math.floor(g.debutMs * 16)), Math.min(audio.length, Math.floor(g.finMs * 16)));
     if (x.length < 1600) continue;
     const H = await entendre(executer, x, phonemes);
-    for (const z of voyellesDifferentes(d.p.slice(deb, fin), H)) trouves.push({ mot: motDePosition(d.e, z.i + deb), attendu: z.attendu, entendu: z.entendu });
+    for (const z of voyellesDifferentes(d.p.slice(deb, fin), H, d.e[g.premier - 1][1] - deb)) trouves.push({ mot: motDePosition(d.e, z.i + deb), attendu: z.attendu, entendu: z.entendu });
   }
   return trouves;
 }
