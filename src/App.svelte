@@ -35,6 +35,7 @@
   };
   const ongletActif = $derived<Onglet>(route.houdas ? 'rechercher' : ONGLET_DE[route.chemin] ?? 'lire');
   // Dans le lecteur, un toucher dans le vide masque aussi la barre des onglets (et les boutons ronds).
+  $effect(() => { barres.feuille = microOuvert || ecoute.panneauOuvert; });
   const barresMasquees = $derived(ongletActif === 'lire' && !barres.visibles);
   const ONGLETS: { id: Onglet; href: string; nom: string }[] = [
     { id: 'accueil', href: '#/accueil', nom: 'Accueil' },

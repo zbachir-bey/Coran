@@ -13,7 +13,7 @@ const nomsSite = {
   utilisateur: 'user', connexion: 'log-in', deconnexion: 'log-out', info: 'info', langues: 'languages', palette: 'palette',
   bibliotheque: 'library', plus: 'plus', moins: 'minus', corbeille: 'trash-2', telecharger: 'download', envoyer: 'upload',
   son: 'volume-2', liste: 'list', main: 'hand', nuage: 'cloud', horsLigne: 'cloud-off', lune: 'moon', soleil: 'sun', menu: 'ellipsis',
-  actualiser: 'rotate-cw',
+  actualiser: 'rotate-cw', arret: 'square', alerte: 'triangle-alert',
 };
 const pkg = JSON.parse(await readFile(join(racine, 'node_modules', 'lucide-static', 'package.json'), 'utf8'));
 const sortie = {};

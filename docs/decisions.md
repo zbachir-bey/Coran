@@ -104,3 +104,4 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Phase 4 (accueil, versets connus) : [refonte/phase-4.md](refonte/phase-4.md). Donnée « versets connus » séparée des mots appris, incluse dans l'export.
 - Phase 5 (bibliothèque 3D) : [refonte/phase-5.md](refonte/phase-5.md). Deux livres seulement (Tawbah, Mushaf), pas de rotation libre, lecteur toujours en HTML.
 - Phase 6 (feuilletage PC, capsule Tawbah, texte arabe sans cadre) : [refonte/phase-6.md](refonte/phase-6.md). Feuilletage en CSS, texte toujours en HTML.
+- Phase 7 (mémorisation) : [refonte/phase-7.md](refonte/phase-7.md). Barre Erreurs / œil / arrêt ; versets sans erreur marqués « connus » seulement sur geste, jamais automatiquement.
