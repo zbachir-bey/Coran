@@ -3,6 +3,7 @@
   import { etat } from '../lib/etat.svelte';
   import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, type RegleTajwid, chargerSymboles, chargerSajda, chargerJson, chargerClassesRegles, type ClassesRegles, type Balise, type Tajwid } from '../lib/donnees';
   import Exemple from './Exemple.svelte';
+  import Icone from './Icone.svelte';
   import { ecoute } from '../lib/ecoute.svelte';
   import type { Selection } from '../lib/selection';
 
@@ -104,6 +105,14 @@
   // Un signe combinant est affiché sur un petit cercle pour rester visible seul.
   const affiche = (c: string) => (/\p{Mn}/u.test(c) ? '\u25cc' + c : c);
   const NON_DISPO = 'non disponible';
+
+  // Sections repliables : une seule ouverte à la fois. À l'ouverture : Tajwid en mode Tajwid, sinon Sens du mot ; Verset pour le chiffre de fin.
+  let ouverte = $state<string | null>(null);
+  const basculer = (id: string) => { ouverte = ouverte === id ? null : id; };
+  $effect(() => {
+    cleMot; // un autre mot est touché : on repart de la section par défaut
+    ouverte = selection.type !== 'mot' ? null : selection.mot.t === 'e' ? (etat.mode === 'tajwid' ? 'tajwid' : 'verset') : etat.mode === 'tajwid' ? 'tajwid' : 'sens';
+  });
 </script>
 
 {#snippet carte(r: RegleTajwid)}
@@ -154,8 +163,8 @@
   {/if}
 {/snippet}
 
-<div class="feuille" role="dialog" aria-label="Détail" aria-live="polite">
-  <button class="fermer" onclick={onfermer} aria-label="Fermer">✕</button>
+<div class="feuille verre" role="dialog" aria-label="Détail" aria-live="polite">
+  <button class="fermer" onclick={onfermer} aria-label="Fermer"><Icone nom="fermer" taille={20} /></button>
 
   {#if selection.type === 'sourate'}
     {#if sourate}
@@ -164,94 +173,156 @@
     {:else}<p class="indispo">Sourate : {NON_DISPO}.</p>{/if}
   {:else}
     {@const m = selection.mot}
-    <h2>{m.t === 'e' ? `Fin du verset ${m.v}` : `Mot ${m.i} du verset ${m.v}`}</h2>
-    <p class="arabe texte-mot">{m.u}</p>
-    <div class="ecoute-verset">
-      <button onclick={() => ecoute.jouerSeul(m.v)} aria-label={ecoute.joueSeul(m.v) ? 'Arrêter le verset' : `Écouter le verset ${m.v} seulement`}>{ecoute.joueSeul(m.v) ? '■ Arrêter' : '▶ Écouter ce verset'}</button>
-      <button onclick={() => { const [s, v] = m.v.split(':').map(Number); ecoute.ouvrirPanneau(s, v); onfermer(); }}>🔁 Boucle…</button>
+    <div class="entete">
+      <h2>{m.t === 'e' ? `Fin du verset ${m.v}` : `Mot ${m.i} du verset ${m.v}`}</h2>
+      <p class="arabe texte-mot">{m.u}</p>
     </div>
 
-    {#if m.t === 'e'}
-      <p>Le chiffre marque la fin du verset {m.v}.</p>
-      {#if sajda && sajda[m.v]}<p>Quran Foundation signale ce verset comme verset de prosternation (n° {sajda[m.v]}). Explication : <span class="indispo">{NON_DISPO}</span>.</p>{/if}
-    {/if}
-
-    {#if etat.mode === 'tajwid'}
-      {#if !variante}<p class="indispo">Couleurs : {NON_DISPO}.</p>
-      {:else if fiches.touchee || fiches.autres.length || tousGroupes.length}
-        {#if fiches.touchee}
-          {#if groupesTouches.length}{#each groupesTouches as g (g.cls)}{@render groupe(g, true)}{/each}
-          {:else if divergents.some((g) => fiches.touchee && g.familles.includes(fiches.touchee.famille ?? ''))}
-            <p><strong>{NOMS[fiches.touchee.famille ?? ''] ?? 'Couleur'}</strong> : règle <span class="indispo">{NON_DISPO}</span> <small>(la balise de Quran Foundation et la couleur de la police ne s'accordent pas)</small></p>
-          {:else}{@render parCouleur(fiches.touchee.famille)}{/if}
-        {/if}
-        {#if divergences}
-          <p class="doute"><small>Règle non disponible pour {divergences > 1 ? `${divergences} parties` : 'une partie'} de ce mot : la balise de Quran Foundation et la couleur de la police ne s'accordent pas.</small></p>
-        {/if}
-        {#if groupesAutres.length}
-          <details open={!fiches.touchee}>
-            <summary>{fiches.touchee ? 'Autres règles de ce mot' : 'Règles de ce mot'} ({groupesAutres.length})</summary>
-            {#each groupesAutres as g (g.cls)}{@render groupe(g, false)}{/each}
-          </details>
-        {:else if !groupes.length && fiches.autres.length}
-          <h3 class="titre-sec">{fiches.touchee ? 'Autres couleurs de ce mot' : 'Couleurs de ce mot'}</h3>
-          {#each fiches.autres as f (f.n)}{@render parCouleur(f.famille)}{/each}
-        {/if}
-      {:else if m.t !== 'e'}<p>Aucune couleur de tajwid dans ce mot.</p>{/if}
-    {:else if m.t !== 'e'}
-      <p><small>Passe en mode Tajwid pour voir les couleurs des règles.</small></p>
-    {/if}
-
-    {#if m.t !== 'e'}
-      <div class="vocab">
-        <h3>Mot</h3>
-        {#if !vocab || !lemmes}<p><small>Chargement…</small></p>
-        {:else if !entreeVocab}<p>Glose, lemme et sens : <span class="indispo">{NON_DISPO}</span>.</p>
-        {:else}
-          <p>Sens publié (anglais) : {#if entreeVocab[1]}<strong>{entreeVocab[1]}</strong>{:else}<span class="indispo">{NON_DISPO}</span>{/if}
-            {#if entreeVocab[2]}<small> · {entreeVocab[2]}</small>{/if}
-            {#if entreeVocab[3]}<button class="son" onclick={() => ecouter(entreeVocab![3]!)} aria-label="Écouter le mot">🔊</button>{/if}</p>
-          {#if lemme}
-            <p>Lemme : <span class="arabe">{sensLemme ? sensLemme[0].titre : lemme.m}</span> <small>({categorie(lemme.p)}{lemme.r ? ` · racine ${[...lemme.r].join(' ')}` : ''} · {lemme.n} fois dans le Coran)</small></p>
-            {#if sensLemme}
-              <ul class="sens">
-                {#each sensLemme as b}{#each b.defs.slice(0, 3) as d}<li>{d} <small>({b.cat})</small></li>{/each}{/each}
-              </ul>
-            {:else}<p>Sens du dictionnaire : <span class="indispo">{NON_DISPO}</span></p>{/if}
-            {#if etat.perso[lemme.k]?.texte}<p class="perso"><strong>Ma traduction (personnelle) :</strong> {etat.perso[lemme.k].texte}</p>{/if}
-            <label class="connais"><input type="checkbox" checked={etat.connait(lemme.k)} onchange={(e) => (e.currentTarget.checked ? etat.apprendre(lemme.k) : etat.oublier(lemme.k))} /> Je connais ce mot <small>(tous les mots de ce lemme prennent la couleur du mode Vocabulaire)</small></label>
-          {:else}
-            <p>Lemme et sens du dictionnaire : <span class="indispo">{NON_DISPO}</span> <small>(le corpus de Leeds ne donne pas de lemme pour ce mot)</small></p>
+    <!-- Sections repliables : une seule ouverte à la fois. -->
+    <div class="sections">
+      {#if m.t !== 'e'}
+        <section class="sec">
+          <button class="sec-titre" aria-expanded={ouverte === 'sens'} onclick={() => basculer('sens')}>Sens du mot <span class="chev" class:ouvert={ouverte === 'sens'}><Icone nom="suivant" taille={18} /></span></button>
+          {#if ouverte === 'sens'}
+            <div class="sec-corps">
+              {#if !vocab || !lemmes}<p><small>Chargement…</small></p>
+              {:else if !entreeVocab}<p>Glose, lemme et sens : <span class="indispo">{NON_DISPO}</span>.</p>
+              {:else}
+                <p>Sens publié (anglais) : {#if entreeVocab[1]}<strong>{entreeVocab[1]}</strong>{:else}<span class="indispo">{NON_DISPO}</span>{/if}
+                  {#if entreeVocab[2]}<small> · {entreeVocab[2]}</small>{/if}
+                  {#if entreeVocab[3]}<button class="son" onclick={() => ecouter(entreeVocab![3]!)} aria-label="Écouter le mot"><Icone nom="son" taille={18} /></button>{/if}</p>
+                {#if lemme}
+                  {#if sensLemme}
+                    <ul class="sens">
+                      {#each sensLemme as b}{#each b.defs.slice(0, 3) as d}<li>{d} <small>({b.cat})</small></li>{/each}{/each}
+                    </ul>
+                  {:else}<p>Sens du dictionnaire : <span class="indispo">{NON_DISPO}</span></p>{/if}
+                  {#if etat.perso[lemme.k]?.texte}<p class="perso"><strong>Ma traduction (personnelle) :</strong> {etat.perso[lemme.k].texte}</p>{/if}
+                {/if}
+              {/if}
+            </div>
           {/if}
+        </section>
+        <section class="sec">
+          <button class="sec-titre" aria-expanded={ouverte === 'racine'} onclick={() => basculer('racine')}>Racine et lemme <span class="chev" class:ouvert={ouverte === 'racine'}><Icone nom="suivant" taille={18} /></span></button>
+          {#if ouverte === 'racine'}
+            <div class="sec-corps">
+              {#if !vocab || !lemmes}<p><small>Chargement…</small></p>
+              {:else if !entreeVocab}<p>Glose, lemme et sens : <span class="indispo">{NON_DISPO}</span>.</p>
+              {:else if lemme}
+                <p>Lemme : <span class="arabe">{sensLemme ? sensLemme[0].titre : lemme.m}</span> <small>({categorie(lemme.p)}{#if lemme.r}{' '}· racine <bdi class="arabe">{[...lemme.r].join(' ')}</bdi>{/if} · {lemme.n} fois dans le Coran)</small></p>
+              {:else}
+                <p>Lemme et sens du dictionnaire : <span class="indispo">{NON_DISPO}</span> <small>(le corpus de Leeds ne donne pas de lemme pour ce mot)</small></p>
+              {/if}
+            </div>
+          {/if}
+        </section>
+      {/if}
+
+      {#if etat.mode === 'tajwid' || m.t !== 'e'}
+        <section class="sec">
+          <button class="sec-titre" aria-expanded={ouverte === 'tajwid'} onclick={() => basculer('tajwid')}>Tajwid <span class="chev" class:ouvert={ouverte === 'tajwid'}><Icone nom="suivant" taille={18} /></span></button>
+          {#if ouverte === 'tajwid'}
+            <div class="sec-corps">
+            {#if etat.mode === 'tajwid'}
+              {#if !variante}<p class="indispo">Couleurs : {NON_DISPO}.</p>
+              {:else if fiches.touchee || fiches.autres.length || tousGroupes.length}
+                {#if fiches.touchee}
+                  {#if groupesTouches.length}{#each groupesTouches as g (g.cls)}{@render groupe(g, true)}{/each}
+                  {:else if divergents.some((g) => fiches.touchee && g.familles.includes(fiches.touchee.famille ?? ''))}
+                    <p><strong>{NOMS[fiches.touchee.famille ?? ''] ?? 'Couleur'}</strong> : règle <span class="indispo">{NON_DISPO}</span> <small>(la balise de Quran Foundation et la couleur de la police ne s'accordent pas)</small></p>
+                  {:else}{@render parCouleur(fiches.touchee.famille)}{/if}
+                {/if}
+                {#if divergences}
+                  <p class="doute"><small>Règle non disponible pour {divergences > 1 ? `${divergences} parties` : 'une partie'} de ce mot : la balise de Quran Foundation et la couleur de la police ne s'accordent pas.</small></p>
+                {/if}
+                {#if groupesAutres.length}
+                  <details open={!fiches.touchee}>
+                    <summary>{fiches.touchee ? 'Autres règles de ce mot' : 'Règles de ce mot'} ({groupesAutres.length})</summary>
+                    {#each groupesAutres as g (g.cls)}{@render groupe(g, false)}{/each}
+                  </details>
+                {:else if !groupes.length && fiches.autres.length}
+                  <h3 class="titre-sec">{fiches.touchee ? 'Autres couleurs de ce mot' : 'Couleurs de ce mot'}</h3>
+                  {#each fiches.autres as f (f.n)}{@render parCouleur(f.famille)}{/each}
+                {/if}
+              {:else if m.t !== 'e'}<p>Aucune couleur de tajwid dans ce mot.</p>{/if}
+            {:else if m.t !== 'e'}
+              <p><small>Passe en mode Tajwid pour voir les couleurs des règles.</small></p>
+            {/if}
+            </div>
+          {/if}
+        </section>
+      {/if}
+
+      {#if symbolesDuMot.length}
+        <section class="sec">
+          <button class="sec-titre" aria-expanded={ouverte === 'symboles'} onclick={() => basculer('symboles')}>Symboles du mushaf <span class="chev" class:ouvert={ouverte === 'symboles'}><Icone nom="suivant" taille={18} /></span></button>
+          {#if ouverte === 'symboles'}
+            <div class="sec-corps">
+              {#each symbolesDuMot as s (s.c)}
+                <div class="symbole">
+                  <span class="arabe glyphe">{affiche(s.c)}</span>
+                  <div>
+                    <p><strong>{s.nom}</strong> <small>({s.u}, nom officiel Unicode, en anglais)</small></p>
+                    <p>Explication : <span class="indispo">{NON_DISPO}</span></p>
+                  </div>
+                </div>
+              {/each}
+            </div>
+          {/if}
+        </section>
+      {/if}
+
+      <section class="sec">
+        <button class="sec-titre" aria-expanded={ouverte === 'verset'} onclick={() => basculer('verset')}>Verset {m.v} <span class="chev" class:ouvert={ouverte === 'verset'}><Icone nom="suivant" taille={18} /></span></button>
+        {#if ouverte === 'verset'}
+          <div class="sec-corps">
+            <div class="ecoute-verset">
+              <button onclick={() => ecoute.jouerSeul(m.v)} aria-label={ecoute.joueSeul(m.v) ? 'Arrêter le verset' : `Écouter le verset ${m.v} seulement`}><Icone nom={ecoute.joueSeul(m.v) ? 'pause' : 'lecture'} taille={18} /> {ecoute.joueSeul(m.v) ? 'Arrêter' : 'Écouter ce verset'}</button>
+              <button onclick={() => { const [s, v] = m.v.split(':').map(Number); ecoute.ouvrirPanneau(s, v); onfermer(); }}><Icone nom="boucle" taille={18} /> Boucle…</button>
+            </div>
+            {#if m.t === 'e'}
+              <p>Le chiffre marque la fin du verset {m.v}.</p>
+              {#if sajda && sajda[m.v]}<p>Quran Foundation signale ce verset comme verset de prosternation (n° {sajda[m.v]}). Explication : <span class="indispo">{NON_DISPO}</span>.</p>{/if}
+            {/if}
+          </div>
+        {/if}
+      </section>
+    </div>
+
+    <!-- Toujours visible, quelle que soit la section ouverte. -->
+    {#if (m.t !== 'e' && lemme) || (etat.mode === 'tajwid' && variante)}
+      <div class="pied">
+        {#if m.t !== 'e' && lemme}
+          <label class="connais"><input type="checkbox" checked={etat.connait(lemme.k)} onchange={(e) => (e.currentTarget.checked ? etat.apprendre(lemme.k) : etat.oublier(lemme.k))} /> Je connais ce mot <small>(tous les mots de ce lemme prennent la couleur du mode Vocabulaire)</small></label>
+        {/if}
+        {#if etat.mode === 'tajwid' && variante}
+          <p class="limite"><small>Fiabilité non vérifiée. Cela ne remplace pas un enseignant.</small></p>
         {/if}
       </div>
-    {/if}
-
-
-    {#if symbolesDuMot.length}
-      <h3>Symboles du mushaf dans ce mot</h3>
-      {#each symbolesDuMot as s (s.c)}
-        <div class="symbole">
-          <span class="arabe glyphe">{affiche(s.c)}</span>
-          <div>
-            <p><strong>{s.nom}</strong> <small>({s.u}, nom officiel Unicode, en anglais)</small></p>
-            <p>Explication : <span class="indispo">{NON_DISPO}</span></p>
-          </div>
-        </div>
-      {/each}
-    {/if}
-    {#if etat.mode === 'tajwid' && variante}
-      <p class="limite"><small>Fiabilité non vérifiée. Cela ne remplace pas un enseignant.</small></p>
     {/if}
   {/if}
 </div>
 
 <style>
-  .feuille { position: fixed; left: 0; right: 0; bottom: 0; max-height: 45vh; overflow: auto; z-index: 20;
-             background: var(--carte); border-top: 2px solid var(--accent); padding: .8rem 1rem 1.2rem;
-             box-shadow: 0 -4px 16px rgb(0 0 0 / .2); }
+  .feuille { position: fixed; left: 0; right: 0; bottom: 0; max-height: 58vh; z-index: 20; display: flex; flex-direction: column;
+             border-radius: var(--r-grand) var(--r-grand) 0 0; border-bottom: 0; padding: .8rem 1rem calc(.4rem + env(safe-area-inset-bottom));
+             background: color-mix(in srgb, var(--carte) 92%, transparent); }
+  .entete { flex: none; display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding-inline-end: 3rem; margin-bottom: .2rem; }
+  .entete h2 { margin: 0; }
+  .entete .texte-mot { margin: 0; font-size: 1.7rem; line-height: 1.6; }
+  .sections { flex: 1; overflow: auto; min-height: 0; }
+  .sec { border-top: 1px solid var(--bord); }
+  .sec-titre { display: flex; width: 100%; align-items: center; justify-content: space-between; background: transparent; border: 0; border-radius: 0;
+               font-weight: 600; padding: .4rem 0; min-height: 44px; text-align: left; }
+  .chev { display: inline-flex; transition: transform var(--duree-courte); color: var(--discret); }
+  .chev.ouvert { transform: rotate(90deg); }
+  .sec-corps { padding: 0 0 .6rem; }
+  .pied { flex: none; border-top: 1px solid var(--bord); padding-top: .3rem; }
+  .pied .limite { margin: 0 0 .2rem; }
   .ecoute-verset { display: flex; gap: .5rem; flex-wrap: wrap; margin: .3rem 0 .6rem; }
-  .fermer { position: absolute; top: .3rem; inset-inline-end: .3rem; width: 44px; padding: 0; }
+  .ecoute-verset button { display: inline-flex; align-items: center; gap: .4rem; }
+  .fermer { position: absolute; top: .3rem; inset-inline-end: .3rem; width: 44px; padding: 0; display: inline-flex; align-items: center; justify-content: center; z-index: 1; }
   h2 { margin: 0 2.5rem .3rem 0; font-size: 1.05rem; }
   h3 { margin: .8rem 0 .3rem; font-size: .9rem; color: var(--discret); }
   p { margin: .2rem 0; }
@@ -265,11 +336,11 @@
   .doute { margin-top: .5rem; }
   summary { cursor: pointer; min-height: 36px; }
   .limite { margin-top: .8rem; }
-  .vocab { border-bottom: 1px solid var(--bord); padding-bottom: .5rem; }
-  .son { min-height: 36px; padding: 0 .5rem; margin-inline-start: .3rem; }
+  .son { min-height: 36px; padding: 0 .5rem; margin-inline-start: .3rem; vertical-align: middle; display: inline-flex; align-items: center; }
   .perso { margin: .4rem 0; padding: .3rem .6rem; border-inline-start: 3px solid var(--accent); }
   .sens { margin: .2rem 0; padding-inline-start: 1.2rem; }
-  .connais { display: flex; gap: .5rem; align-items: center; min-height: 44px; }
+  .connais { display: flex; flex-wrap: wrap; gap: .1rem .5rem; align-items: center; min-height: 44px; }
+  .connais small { flex-basis: 100%; padding-inline-start: 1.9rem; }
   .connais input { width: 1.4rem; height: 1.4rem; flex: none; }
   small { color: var(--discret); }
 </style>
