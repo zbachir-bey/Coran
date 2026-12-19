@@ -15,6 +15,7 @@
   import { SuiviOrdre, motMushaf } from '../lib/ordre.js';
   import { route } from '../lib/route.svelte';
   import { lire, ecrire } from '../lib/db';
+  import { memo } from '../lib/memorisation.svelte';
 
   let { panneau = false, fermer = () => {} }: { panneau?: boolean; fermer?: () => void } = $props();
 
@@ -31,7 +32,10 @@
   let indice: Indice | null = indicePartage;
   let moteur = moteurPartage;
 
-  let mode = $state<'libre' | 'memo'>('libre');
+  let mode = $state<'libre' | 'memo' | 'memorisation'>('libre');
+  type Bilan = { date: string; sourate: number; de: number; a: number; mots: number; justes: number; fautes: { cle: string; mot: number; texte: string }[] };
+  let bilan = $state<Bilan | null>(null);
+  let deOrigine = 1;
   let sourate = $state(1), de = $state(1), a = $state(7);
   let enCours = $state(false);
   let niveau = $state(-100);
@@ -43,6 +47,8 @@
   let desabonner: (() => void) | null = null;
 
   if (panneau) lire<boolean>('recitation-regles-vues', false).then((v) => (reglesVues = v));
+  lire<boolean>('memo-indice', false).then((v) => (memo.indice = v));
+  const basculerIndice = () => { memo.indice = !memo.indice; ecrire('memo-indice', memo.indice); };
   const reglesCompris = () => { reglesVues = true; ecrire('recitation-regles-vues', true); };
 
   const paires: Record<string, string> = { h_ha: 'ه / ح', ain_hamza: 'ع / ء', sad_sin: 'ص / س', dad_dal: 'ض / د', ta_ta: 'ط / ت', qaf_kaf: 'ق / ك', dhal_zay: 'ذ / ز', tha_sin: 'ث / س', zha_dhal: 'ظ / ذ', kha_ha: 'خ / ح', shin_sin: 'ش / س' };
@@ -104,6 +110,14 @@
     progression = '';
   }
 
+  // Garde le mot qui vient d'apparaître au milieu de l'écran (la page s'affiche un instant après le changement de page).
+  function montrerMot(k: string, w: number) {
+    let essais = 0;
+    const t = setInterval(() => {
+      const el = document.querySelector(`.mot[data-verset="${k}"][data-pos="${w}"]`);
+      if (el) { clearInterval(t); el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } else if (++essais > 20) clearInterval(t);
+    }, 100);
+  }
   function surEvenement(e: Ev) {
     if (e.type === 'position') {
       const o = e.observed?.[0];
@@ -116,14 +130,32 @@
         const p = page(k);
         if (p && p !== dernierePage) { dernierePage = p; route.aller(`/page/${p}?mot=${k}:${motMushaf(k, o.word.word)}`); }
       }
-      if (mode === 'memo' && suivi && e.state === 'locked') {
+      if (mode !== 'libre' && suivi && e.state === 'locked') {
         const ecart = suivi.observer(k, o.word.word);
-        if (ecart) noter('ordre', ecart.genre === 'hors-passage' ? `Verset ${ecart.entendu} entendu, hors du passage choisi.` : `Ordre des versets : attendu ${ecart.attendu}, entendu ${ecart.entendu} (${ecart.genre === 'saut' ? 'un verset a été sauté ou déplacé' : 'retour en arrière'}).`);
+        if (ecart) {
+          noter('ordre', ecart.genre === 'hors-passage' ? `Verset ${ecart.entendu} entendu, hors du passage choisi.` : `Ordre des versets : attendu ${ecart.attendu}, entendu ${ecart.entendu} (${ecart.genre === 'saut' ? 'un verset a été sauté ou déplacé' : 'retour en arrière'}).`);
+          if (mode === 'memorisation' && ecart.genre === 'saut' && ecart.attendu) { memo.faute(ecart.attendu, 1, 'verset sauté'); void arreter(); return; }
+        }
+      }
+      if (mode === 'memorisation' && enCours && e.state === 'locked') {
+        // Les mots du verset jusqu'à celui qui vient d'être entendu apparaissent ; la page suit le verset en cours.
+        const w = motMushaf(k, o.word.word);
+        for (let i = 1; i <= w; i++) if (!memo.fautes[`${k}:${i}`]) memo.reveler(k, i);
+        const p = page(k);
+        if (p && p !== dernierePage) { dernierePage = p; route.aller(`/page/${p}`); }
+        montrerMot(k, w);
       }
     } else if (e.type === 'checker' && e.location) {
       const k = cle(e.location);
       const quoi = `${etiquette(e.errorClass ?? '')}, verset ${k}, mot ${motMushaf(k, e.location.word)} « ${mot(k, e.location.word)} »`;
-      if (e.state === 'confirmed') noter('faute', `Erreur : ${quoi}`);
+      if (e.state === 'confirmed') {
+        noter('faute', `Erreur : ${quoi}`);
+        if (mode === 'memorisation' && enCours) {
+          const premier = e.errorClass === 'omitted_word' && e.location.word === 1;
+          memo.faute(k, motMushaf(k, e.location.word), premier ? 'premier mot du verset non entendu : verset sauté ou oublié' : etiquette(e.errorClass ?? ''));
+          void arreter();
+        }
+      }
       else if (e.state === 'resolved') noter('ok', `Corrigé par toi : ${quoi}`);
       else if (e.state === 'uncertain') noter('doute', `Non évalué (audio trop flou) : ${quoi}`);
       else if (!panneau) noter('doute', `Doute : ${quoi}`);
@@ -135,26 +167,35 @@
   function surVoyelles(m: { cle: string; differences: { mot: number; attendu: string; entendu: string }[]; ms: number }) {
     for (const d of m.differences) {
       const w = motMushaf(m.cle, d.mot);
+      const texte = `voyelle différente : attendu « ${NOM_VOYELLE[d.attendu] ?? '?'} », entendu « ${NOM_VOYELLE[d.entendu] ?? '?'} »`;
       noter('faute', `Voyelle différente : verset ${m.cle}, mot ${w} « ${indice ? (indice.t[rang(m.cle)]?.[w - 1] ?? '') : ''} » : attendu « ${NOM_VOYELLE[d.attendu] ?? '?'} », entendu « ${NOM_VOYELLE[d.entendu] ?? '?'} ».`);
+      if (mode === 'memorisation') memo.faute(m.cle, w, texte);
     }
+    if (mode === 'memorisation' && m.differences.length && enCours) void arreter();
     if (!panneau) noter('info', `Voyelles du verset ${m.cle} contrôlées en ${(m.ms / 1000).toFixed(1)} s${m.differences.length ? '' : ' : aucune différence'}.`);
   }
 
   // À appeler directement dans le geste du doigt : indispensable sur iPhone pour ouvrir le micro.
-  async function demarrer() {
+  async function demarrer(reprise = false) {
     if (!moteur || enCours) return;
-    journal = []; position = null; candidats = []; erreur = ''; dernierePage = 0;
+    journal = []; position = null; candidats = []; erreur = ''; dernierePage = 0; bilan = null;
     let flux: Promise<MediaStream>;
     try { flux = moteur.preparerMicro(); } catch (e) { erreur = (e as Error).message; return; }
     try {
       let passage: { surah: number; fromAyah: number; toAyah: number } | null = null;
-      if (mode === 'memo') {
+      if (mode !== 'libre') {
         const cles = indice!.c.filter((k) => { const [s, v] = k.split(':').map(Number); return s === sourate && v >= de && v <= a; });
         if (!cles.length) { moteur.liberer(); erreur = 'Passage vide : vérifie la sourate et les versets.'; return; }
         suivi = new SuiviOrdre(cles, (k) => indice!.t[rang(k)].length);
         passage = { surah: sourate, fromAyah: de, toAyah: a };
+        if (mode === 'memorisation') {
+          if (!reprise) { memo.demarrer({}); deOrigine = de; } else memo.actif = true;
+          const lettres: Record<string, string[]> = {};
+          for (const k of indice!.c) { const [s, v] = k.split(':').map(Number); if (s === sourate && v >= 1 && v <= a) lettres[k] = indice!.t[rang(k)].map((x) => [...x].find((c) => !/[\u064b-\u065f\u0670\u06d6-\u06ed]/.test(c)) ?? ''); }
+          memo.lettres = lettres;
+        } else memo.fin();
         if (panneau) { const p = page(cles[0]); if (p) route.aller(`/page/${p}`); }
-      } else suivi = null;
+      } else { suivi = null; memo.fin(); }
       desabonner?.();
       desabonner = moteur.abonner((m) => {
         if (m.t === 'ev') surEvenement(m.e as Ev);
@@ -169,20 +210,47 @@
       erreur = nom === 'NotAllowedError' || nom === 'PermissionDeniedError' ? 'Micro refusé : autorise-le dans les réglages du navigateur.' : `${nom} : ${(e as Error).message}`;
     }
   }
+  function faireBilan() {
+    if (mode !== 'memorisation') return;
+    let mots = 0, justes = 0;
+    for (const k of indice!.c) { const [s, v] = k.split(':').map(Number); if (s !== sourate || v < deOrigine || v > a) continue; const n = indice!.t[rang(k)].length; mots += n; for (let i = 1; i <= n; i++) if (memo.revele[`${k}:${i}`] && !memo.fautes[`${k}:${i}`]) justes++; }
+    const fautes = Object.entries(memo.fautes).map(([c, texte]) => { const x = c.split(':'); return { cle: `${x[0]}:${x[1]}`, mot: Number(x[2]), texte }; });
+    bilan = { date: new Date().toISOString(), sourate, de: deOrigine, a, mots, justes, fautes };
+    lire<Bilan[]>('memo-bilans', []).then((l) => ecrire('memo-bilans', [bilan!, ...l].slice(0, 50)));
+  }
+  /** Reprend la récitation au verset de la première faute : les mots de ce verset et des suivants sont de nouveau cachés. */
+  function reprendre() {
+    const premiere = Object.keys(memo.fautes).map((c) => c.split(':').map(Number)).sort((x, y) => x[1] - y[1] || x[2] - y[2])[0];
+    de = premiere ? premiere[1] : de;
+    memo.effacerDepuis(sourate, de);
+    void demarrer(true);
+  }
+  /** « Je ne sais plus » : montre les mots restants du verset en cours ; compte comme un oubli. */
+  function montrer() {
+    const k = position?.cle ?? Object.keys(memo.fautes)[0]?.split(':').slice(0, 2).join(':');
+    if (!k) return;
+    const n = memo.lettres[k]?.length ?? 0;
+    for (let i = 1; i <= n; i++) if (!memo.revele[`${k}:${i}`]) memo.faute(k, i, 'montré : oublié');
+    if (enCours) void arreter();
+  }
   async function arreter() {
+    if (!enCours) return;
     enCours = false;
     try { await moteur?.arreter(); } catch { /* déjà arrêté */ }
     desabonner?.(); desabonner = null; niveau = -100;
     noter('info', 'Arrêté.');
+    faireBilan();
   }
-  async function fermerPanneau() { if (enCours) await arreter(); fermer(); }
+  async function fermerPanneau() { if (enCours) await arreter(); memo.fin(); fermer(); }
   $effect(() => () => { desabonner?.(); moteur?.liberer(); });
   $effect(() => { if (sourate && indice) { const n = nbVersets(sourate); if (n) { de = Math.min(Math.max(1, de), n); a = Math.min(Math.max(de, a), n); } } });
 
+  // Pendant la mémorisation, la feuille se réduit pour laisser voir la page effacée.
+  const compact = $derived(mode === 'memorisation' && (enCours || !!bilan));
   const libelle = (etat: string) => etat === 'locked' ? 'Suivi' : etat === 'ambiguous' ? 'Plusieurs possibilités' : etat === 'acquiring' ? 'Recherche…' : 'Perdu';
 </script>
 
-<section class:feuille={panneau}>
+<section class:feuille={panneau} class:compact>
   {#if panneau}<div class="entete"><h2>Récitation au micro</h2><button onclick={fermerPanneau} aria-label="Fermer">Fermer</button></div>{:else}<h1>Essai de la récitation</h1>{/if}
 
   {#if panneau && reglesVues === null}
@@ -193,6 +261,7 @@
       <li>Touche <strong>Commencer</strong> et récite à voix normale, dans un endroit calme.</li>
       <li><strong>Trouver ma page</strong> : l'application reconnaît ce que tu récites et ouvre la page du mushaf. Si le passage existe à plusieurs endroits, elle te propose les possibilités.</li>
       <li><strong>Vérifier un passage</strong> : tu choisis la sourate et les versets, tu récites par cœur. Elle signale les mots oubliés, ajoutés ou différents, les voyelles changées, quelques règles de prononciation et l'ordre des versets.</li>
+      <li><strong>Mémoriser (page effacée)</strong> : la page du mushaf s'efface ; chaque mot réapparaît quand il a été entendu. À la première erreur, l'écoute s'arrête et le mot est entouré. Un bilan est gardé sur l'appareil.</li>
     </ol>
     <p class="aviso"><strong>Limites.</strong> Elle peut se tromper dans les deux sens : signaler une faute qui n'en est pas une, ou en laisser passer. Elle ne remplace pas un enseignant. Elle est prévue pour une voix d'adulte, en récitation Hafs, dans un endroit calme ; elle ne juge pas tout le tajwid (par exemple un madd naturel raccourci). Les voyelles courtes (a, ou, i) sont contrôlées verset par verset, avec un léger retard : mesuré sur des récitants professionnels (environ 9 fois sur 10, sans fausse alerte sur 328 versets corrects) ; sur des apprenants, de rares fausses alertes sont possibles. Ta voix reste sur ton appareil : rien n'est enregistré ni envoyé.</p>
     <div class="ligne"><button class="actif" onclick={reglesCompris}>J'ai compris</button></div>
@@ -224,21 +293,27 @@
 
     {#if etatChargement === 'pret'}
       {#if !panneau}<h2>2. Réciter</h2>{/if}
-      <div class="ligne">
+      {#if !compact}<div class="ligne">
         <button class:actif={mode === 'libre'} disabled={enCours} onclick={() => (mode = 'libre')}>Trouver ma page</button>
         <button class:actif={mode === 'memo'} disabled={enCours} onclick={() => (mode = 'memo')}>Vérifier un passage</button>
-      </div>
-      {#if mode === 'memo'}
+        <button class:actif={mode === 'memorisation'} disabled={enCours} onclick={() => (mode = 'memorisation')}>Mémoriser (page effacée)</button>
+      </div>{/if}
+      {#if mode !== 'libre' && !compact}
         <div class="ligne">
           <label>Sourate <input type="number" min="1" max="114" bind:value={sourate} disabled={enCours} /></label>
           <label>Du verset <input type="number" min="1" max={nbVersets(sourate)} bind:value={de} disabled={enCours} /></label>
           <label>au verset <input type="number" min="1" max={nbVersets(sourate)} bind:value={a} disabled={enCours} /></label>
         </div>
-      {:else if !enCours}
+      {:else if !enCours && mode === 'libre'}
         <p class="discret">Récite n'importe quel passage : la page du mushaf s'ouvre toute seule.</p>
       {/if}
+      {#if mode === 'memorisation'}
+        {#if !compact}<label class="case"><input type="checkbox" checked={memo.indice} onchange={basculerIndice} /> Indice : première lettre de chaque mot</label>{/if}
+        {#if !enCours && !bilan}<p class="discret">La page s'efface. Récite le passage : chaque mot apparaît quand il a été entendu. À la première erreur, l'écoute s'arrête et le mot est entouré. Le contrôle des voyelles se fait à la fin de chaque verset.</p>{/if}
+      {/if}
       <div class="ligne">
-        {#if !enCours}<button class="actif" onclick={demarrer}>🎤 Commencer</button>{:else}<button onclick={arreter}>⏹ Arrêter</button>{/if}
+        {#if !enCours}<button class="actif" onclick={() => demarrer()}>🎤 Commencer</button>{:else}<button onclick={arreter}>⏹ Arrêter</button>{/if}
+        {#if mode === 'memorisation' && memo.actif && (enCours || bilan)}<button onclick={montrer}>Je ne sais plus : montrer le verset</button>{/if}
         {#if enCours}<meter min="-80" max="0" value={niveau} aria-label="Niveau du micro"></meter>{/if}
       </div>
       {#if position}
@@ -249,7 +324,19 @@
         <p>Passage présent à plusieurs endroits, choisis :</p>
         <ul>{#each candidats as c}<li>Sourate {c.cle.replace(':', ', verset ')} {#if lien(c.cle, c.mot)}— <a href={lien(c.cle, c.mot)}>ouvrir la page {page(c.cle)}</a>{/if}</li>{/each}</ul>
       {/if}
-      {#if journal.length}
+      {#if bilan}
+        <div class="bilan" role="status">
+          <h3>Bilan</h3>
+          <p>{bilan.justes} mot{bilan.justes > 1 ? 's' : ''} récité{bilan.justes > 1 ? 's' : ''} sans erreur sur {bilan.mots} du passage (sourate {bilan.sourate}, versets {bilan.de} à {bilan.a}).</p>
+          {#if bilan.fautes.length}
+            <ul>{#each bilan.fautes as f}<li>Verset {f.cle}, mot {f.mot} : {f.texte}</li>{/each}</ul>
+            <div class="ligne"><button class="actif" onclick={reprendre}>Reprendre au verset de l'erreur</button></div>
+          {:else}<p>Aucune erreur signalée. Le contrôle peut en laisser passer : il ne remplace pas un enseignant.</p>{/if}
+          <div class="ligne"><button onclick={() => { memo.fin(); bilan = null; }}>Réafficher la page</button></div>
+          <p class="discret">Bilan gardé sur cet appareil seulement.</p>
+        </div>
+      {/if}
+      {#if journal.length && !compact}
         <h3>Journal</h3>
         <ul class="journal">{#each journal as j}<li class={j.type}>{j.texte}</li>{/each}</ul>
       {/if}
@@ -261,6 +348,7 @@
 <style>
   section { padding: 1rem; max-width: 40rem; margin: 0 auto; }
   section.feuille { max-width: none; margin: 0; padding: .6rem 1rem; border-top: 2px solid var(--accent); background: var(--carte); max-height: 52dvh; overflow-y: auto; }
+  section.feuille.compact { max-height: 34dvh; padding-top: .3rem; }
   .entete { display: flex; justify-content: space-between; align-items: center; }
   .entete h2 { margin: 0; font-size: 1.1rem; }
   .ligne { display: flex; gap: .6rem; flex-wrap: wrap; align-items: end; margin: .6rem 0; }
@@ -270,6 +358,9 @@
   .regles { padding-left: 1.2rem; }
   .discret { color: var(--discret); font-size: .9rem; }
   .limites { margin: .4rem 0 0; font-size: .8rem; }
+  .case { flex-direction: row; align-items: center; gap: .5rem; }
+  .bilan { border: 1px solid var(--accent); border-radius: 8px; padding: .4rem .8rem; }
+  .bilan h3 { margin: .3rem 0; }
   .verdict { border-left: 4px solid var(--accent); padding-left: .6rem; }
   .infos { font-size: .85rem; color: var(--discret); }
   .position { font-size: 1.1rem; }

@@ -73,3 +73,12 @@ Mesure avant/après, mêmes enregistrements :
 - Enregistrements de Patrick (téléphone) : « Fatiha juste » et « Ikhlas juste » : 0 fausse alerte avant et après. « Balad erreur » : 2 fautes de plus vues (90:11 et 90:13), les 2 autres signalements inchangés. « Fatiha erreur » : 4 voyelles vues avant, 5 après (mais 1:7 mot 1 et 1:6 mot 1, signalés avant, ne le sont plus à cause du garde-fou).
 - Récitants professionnels (328 versets, une voyelle changée par verset) : Husary + Alafasy 149 → 151 sur 164, Hudhaify + As-Sudais 162 → 161 sur 164 ; fausses alertes : 0 et 1 avant, 0 et 1 après (la même, As-Sudais 1:7 mot 9). Total 311 → 312 sur 328.
 - Non corrigé : une voyelle ajoutée en fin de mot là où la lecture s'arrête sans voyelle (« alayhimu »), les lettres proches (ط/ت, ق/ك, ر emphatique), qui produisent trop de fausses différences quand on les compare (15 sur une récitation juste de la Fatiha).
+
+## 6c : mode mémorisation à page effacée (19/12)
+
+- Onglet **Mémoriser (page effacée)** dans la feuille du micro : sourate et versets au choix ; la page du mushaf s'efface (chaque mot est recouvert, les numéros de verset, le bandeau de sourate et la basmala d'en-tête restent). Chaque mot réapparaît quand le suivi l'a entendu ; la page suit le verset en cours (`src/lib/memorisation.svelte.ts`, `PageMushaf.svelte`, `Recitation.svelte`). Le texte affiché est celui du mushaf importé ; le mot est seulement caché puis montré.
+- **Arrêt à la première erreur** : mot oublié, mot faux, mot ajouté, lettre proche ou voyelle signalés par le module de récitation, ou verset sauté (contrôle d'ordre). Le mot est entouré en rouge avec l'explication (au toucher). Voyelles : contrôlées à la fin du verset (limite du contrôle verset par verset) ; l'arrêt a donc lieu juste après.
+- **Indice** facultatif : première lettre de chaque mot (tirée du texte du mushaf), préférence gardée sur l'appareil.
+- **« Je ne sais plus »** : montre les mots restants du verset ; compte comme un oubli. **Reprendre au verset de l'erreur** : les mots à partir de ce verset sont recachés.
+- **Bilan** : mots récités sans erreur sur le total, liste des fautes ; gardé dans l'appareil (IndexedDB `memo-bilans`, 50 derniers), sans note ni classement.
+- Essais (Chromium, micro simulé) : « Fatiha juste » : tous les mots réapparaissent un à un, 0 faute ; « Fatiha erreur » : arrêt au verset 1 mot 3 pour une voyelle changée, mot entouré, bilan affiché. Non essayé sur téléphone.
