@@ -1,6 +1,6 @@
 <script lang="ts">
   import PageMushaf from './PageMushaf.svelte';
-  import { imageLivre } from '../lib/donnees';
+  import { imageLivre, diagnostic } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
 
   let { page, onselection }: { page: number; onselection: (s: Selection | null) => void } = $props();
@@ -25,7 +25,7 @@
     <div class="arabe-cote"><PageMushaf {page} {onselection} /></div>
     <div class="fr-cote">
       {#if url === undefined}<p>Chargement de la page du livre…</p>
-      {:else if url === null}<p class="indispo">Page du livre non disponible : fichier absent ou altéré (contrôle d'intégrité).</p>
+      {:else if url === null}<p class="indispo">Page du livre non disponible : fichier absent ou altéré (contrôle d'intégrité). <small>{diagnostic()}</small></p>
       {:else}<div class="cadre"><button class="zoom" onclick={() => (zoom = !zoom)} aria-pressed={zoom}>{zoom ? 'Réduire' : 'Agrandir'}</button><div class="defile"><img class:grand={zoom} src={url} alt={`Page ${page} du livre : traduction, exégèse et annotations en français`} /></div></div>{/if}
       <p class="mention">Le Coran et la traduction du sens de ses versets, Éditions Tawbah (4e éd., 2022). Traduction : Nabil Aliouane. Page reproduite sans modification.</p>
     </div>

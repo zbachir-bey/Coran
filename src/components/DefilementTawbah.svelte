@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { chargerPage, chargerPageV4, chargerJson, chargerTawbahTexte, chargerTajwid, chargerTajwidMots, policePage, policePageV4, type TawbahSourate, type TawbahNote, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots } from '../lib/donnees';
+  import { chargerPage, chargerPageV4, chargerJson, chargerTawbahTexte, chargerTajwid, chargerTajwidMots, policePage, policePageV4, type TawbahSourate, type TawbahNote, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
   import { untrack } from 'svelte';
   import { etat } from '../lib/etat.svelte';
   import { route } from '../lib/route.svelte';
@@ -130,7 +130,7 @@
 {/if}
 
 {#if donnees === undefined}<p>Chargement du texte du livre…</p>
-{:else if donnees === null}<p class="indispo">Texte du livre non disponible : fichier absent ou altéré (contrôle d'intégrité).</p>
+{:else if donnees === null}<p class="indispo">Texte du livre non disponible : fichier absent ou altéré (contrôle d'intégrité). <small>{diagnostic()}</small></p>
 {:else}
   <p class="mention haut">Texte du livre lu automatiquement sur les images des pages (reconnaissance de caractères). Les mots dont la lecture est incertaine sont <mark class="douteux">soulignés</mark> : la page du livre en image fait foi.</p>
   {#each cles(donnees) as num (num)}

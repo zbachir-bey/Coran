@@ -1,5 +1,5 @@
 // Service worker minimal : met en cache l'application et les données déjà consultées.
-const CACHE = 'coran-v8';
+const CACHE = 'coran-v9';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())
@@ -21,7 +21,10 @@ self.addEventListener('fetch', (e) => {
   // Une demande « reload » (nouvel essai après un écart d'empreinte) ignore aussi la copie en cache.
   if (/\/data\/integrite\.json$/.test(e.request.url) || e.request.cache === 'reload') {
     e.respondWith(
-      caches.open(CACHE).then((c) => fetch(e.request).then((r) => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => c.match(e.request)))
+      caches.open(CACHE).then((c) => fetch(e.request).then(async (r) => {
+        if (r.ok) { c.put(e.request, r.clone()); return r; }
+        return (await c.match(e.request)) || r; // réponse en erreur du réseau : la copie gardée vaut mieux que rien
+      }).catch(() => c.match(e.request)))
     );
     return;
   }

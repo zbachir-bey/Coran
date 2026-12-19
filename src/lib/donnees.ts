@@ -9,9 +9,21 @@ export async function sha256Hex(buf: ArrayBuffer): Promise<string> {
 }
 
 let integrite: Promise<Record<string, string> | null> | null = null;
-function empreintes() {
-  integrite ??= fetch(base + 'integrite.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+/** Dernière raison d'un échec de chargement (affichée à côté du message « non disponible » pour aider au dépannage). */
+let dernierEchec = '';
+export const diagnostic = () => dernierEchec;
+
+function lireEmpreintes(force: boolean) {
+  integrite = fetch(base + 'integrite.json', force ? { cache: 'reload' } : undefined)
+    .then((r) => { if (r.ok) return r.json(); dernierEchec = `integrite.json : réponse ${r.status}`; return null; })
+    .catch(() => { dernierEchec = 'integrite.json : réseau indisponible'; return null; });
   return integrite;
+}
+/** Les empreintes attendues. Un échec n'est pas gardé en mémoire : le prochain appel retente. */
+async function empreintes(force = false) {
+  const e = await (force || !integrite ? lireEmpreintes(force) : integrite);
+  if (!e) integrite = null;
+  return e;
 }
 
 /** Liste des fichiers de données (d'après integrite.json) : ceux dont le chemin commence par l'un des préfixes, et les petits fichiers communs à la racine. */
@@ -23,19 +35,25 @@ export async function listerFichiers(prefixes: string[]): Promise<string[]> {
 /** Télécharge un fichier et le renvoie seulement si son empreinte est celle attendue. */
 export async function chargerVerifie(chemin: string): Promise<ArrayBuffer | null> {
   try {
-    const [rep, attendues] = await Promise.all([fetch(base + chemin), empreintes()]);
-    if (!attendues || !attendues[chemin]) return null;
+    const [rep, premieres] = await Promise.all([fetch(base + chemin), empreintes()]);
+    // integrite.json absent : un nouvel essai depuis le réseau (copie en cache ou coupure passagère).
+    let attendues = premieres ?? (await empreintes(true));
+    if (!attendues) return null;
+    if (!attendues[chemin]) { dernierEchec = `${chemin} : absent de integrite.json`; return null; }
     if (rep.ok) {
       const buf = await rep.arrayBuffer();
       if ((await sha256Hex(buf)) === attendues[chemin]) return buf;
     }
-    // Écart : la copie gardée par l'appareil est peut-être celle d'une ancienne version. Un seul nouvel essai, depuis le réseau.
-    // L'empreinte est revérifiée de la même façon : le contrôle n'est jamais contourné.
+    // Écart : la copie gardée par l'appareil est peut-être celle d'une ancienne version (fichier ou liste d'empreintes).
+    // Un seul nouvel essai, fichier et empreintes redemandés au réseau. L'empreinte est revérifiée de la même façon : le contrôle n'est jamais contourné.
     const rep2 = await fetch(base + chemin, { cache: 'reload' });
-    if (!rep2.ok) return null;
+    if (!rep2.ok) { dernierEchec = `${chemin} : réponse ${rep2.status}`; return null; }
     const buf2 = await rep2.arrayBuffer();
-    return (await sha256Hex(buf2)) === attendues[chemin] ? buf2 : null;
-  } catch { return null; }
+    attendues = (await empreintes(true)) ?? attendues;
+    if ((await sha256Hex(buf2)) === attendues[chemin]) return buf2;
+    dernierEchec = `${chemin} : empreinte différente de celle attendue`;
+    return null;
+  } catch { dernierEchec = `${chemin} : erreur réseau`; return null; }
 }
 
 export async function chargerJson<T>(chemin: string): Promise<T | null> {
