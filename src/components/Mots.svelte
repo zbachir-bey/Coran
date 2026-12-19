@@ -1,10 +1,12 @@
 <script lang="ts">
+  import { untrack } from 'svelte';
   import { etat } from '../lib/etat.svelte';
   import { chargerLemmes, chargerSens, categorie, INTERVALLES_JOURS, type Lemme, type Sens } from '../lib/vocabulaire';
   import Quiz from './Quiz.svelte';
 
   type Onglet = 'appris' | 'importants' | 'reviser';
-  let onglet = $state<Onglet>('appris');
+  let { onglet: ongletDepart = 'appris' }: { onglet?: Onglet } = $props();
+  let onglet = $state<Onglet>(untrack(() => ongletDepart));
   let lemmes = $state<Lemme[] | null | undefined>(undefined);
   let sens = $state<Record<string, Sens[]> | null | undefined>(undefined);
   $effect(() => { chargerLemmes().then((d) => (lemmes = d)); chargerSens().then((d) => (sens = d)); });

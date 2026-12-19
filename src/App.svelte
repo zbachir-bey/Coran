@@ -30,7 +30,7 @@
   const ONGLET_DE: Record<string, Onglet> = {
     '/accueil': 'accueil', '/marques': 'accueil', '/bibliotheque': 'lire',
     '/recherche': 'rechercher',
-    '/apprendre': 'apprendre', '/mots': 'apprendre', '/regles': 'apprendre',
+    '/apprendre': 'apprendre', '/mots': 'apprendre', '/quiz': 'apprendre', '/regles': 'apprendre',
     '/reglages': 'reglages', '/sources': 'reglages', '/recitation-test': 'reglages',
   };
   const ongletActif = $derived<Onglet>(route.houdas ? 'rechercher' : ONGLET_DE[route.chemin] ?? 'lire');
@@ -57,6 +57,7 @@
       {:else if route.chemin === '/sources'}<Sources />
       {:else if route.chemin === '/regles'}<Regles />
       {:else if route.chemin === '/mots'}<Mots />
+      {:else if route.chemin === '/quiz'}<Mots onglet="reviser" />
       {:else if route.chemin === '/recherche'}<Recherche />
       {:else if route.chemin === '/recitation-test'}<Recitation />
       {:else if route.houdas}<Houdas tome={route.houdas.tome} page={route.houdas.page} />

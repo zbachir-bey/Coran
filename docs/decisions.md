@@ -105,3 +105,4 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Phase 5 (bibliothèque 3D) : [refonte/phase-5.md](refonte/phase-5.md). Deux livres seulement (Tawbah, Mushaf), pas de rotation libre, lecteur toujours en HTML.
 - Phase 6 (feuilletage PC, capsule Tawbah, texte arabe sans cadre) : [refonte/phase-6.md](refonte/phase-6.md). Feuilletage en CSS, texte toujours en HTML.
 - Phase 7 (mémorisation) : [refonte/phase-7.md](refonte/phase-7.md). Barre Erreurs / œil / arrêt ; versets sans erreur marqués « connus » seulement sur geste, jamais automatiquement.
+- Phase 8 (Apprendre) : [refonte/phase-8.md](refonte/phase-8.md). Page d'entrée avec compteurs et accès direct au quiz (#/quiz) ; pages Mots, Règles, Écoute inchangées.
