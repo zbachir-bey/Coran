@@ -155,7 +155,8 @@
       }
     } else if (e.type === 'checker' && e.location) {
       const k = cle(e.location);
-      const quoi = `${etiquette(e.errorClass ?? '')}, verset ${k}, mot ${motMushaf(k, e.location.word)} « ${mot(k, e.location.word)} »`;
+      const premierMot = e.errorClass === 'omitted_word' && e.location.word === 1;
+      const quoi = `${premierMot ? 'premier mot du verset non entendu : verset sauté ou oublié' : etiquette(e.errorClass ?? '')}, verset ${k}, mot ${motMushaf(k, e.location.word)} « ${mot(k, e.location.word)} »`;
       if (e.state === 'confirmed') {
         noter('faute', `Erreur : ${quoi}`);
         if (mode === 'memorisation' && enCours) {
@@ -271,7 +272,7 @@
       <li><strong>Vérifier un passage</strong> : tu choisis la sourate et les versets, tu récites par cœur. Elle signale les mots oubliés, ajoutés ou différents, les voyelles changées, quelques règles de prononciation et l'ordre des versets.</li>
       <li><strong>Mémoriser (page effacée)</strong> : la page du mushaf s'efface ; chaque mot réapparaît quand il a été entendu. À la première erreur, l'écoute s'arrête et le mot est entouré. Un bilan est gardé sur l'appareil.</li>
     </ol>
-    <p class="aviso"><strong>Limites.</strong> Elle peut se tromper dans les deux sens : signaler une faute qui n'en est pas une, ou en laisser passer. Elle ne remplace pas un enseignant. Elle est prévue pour une voix d'adulte, en récitation Hafs, dans un endroit calme ; elle ne juge pas tout le tajwid (par exemple un madd naturel raccourci). Les voyelles courtes (a, ou, i) sont contrôlées verset par verset, avec un léger retard : mesuré sur des récitants professionnels (environ 9 fois sur 10, sans fausse alerte sur 328 versets corrects) ; sur des apprenants, de rares fausses alertes sont possibles. Ta voix reste sur ton appareil : rien n'est enregistré ni envoyé.</p>
+    <p class="aviso"><strong>Limites.</strong> Elle peut se tromper dans les deux sens : signaler une faute qui n'en est pas une, ou en laisser passer. Elle ne remplace pas un enseignant. <strong>Seuls les mots, l'ordre des versets et les voyelles courtes sont contrôlés : le reste du tajwid (madd, ghunna, qalqalah, lettres proches) ne l'est pas.</strong> Elle est prévue pour une voix d'adulte, en récitation Hafs, dans un endroit calme ; elle ne juge pas tout le tajwid (par exemple un madd naturel raccourci). Les voyelles courtes (a, ou, i) sont contrôlées verset par verset, avec un léger retard : mesuré sur des récitants professionnels (environ 9 fois sur 10, sans fausse alerte sur 328 versets corrects) ; sur des apprenants, de rares fausses alertes sont possibles. Ta voix reste sur ton appareil : rien n'est enregistré ni envoyé.</p>
     <div class="ligne"><button class="actif" onclick={reglesCompris}>J'ai compris</button></div>
   {:else}
     {#if !panneau}
@@ -349,7 +350,7 @@
         <h3>Journal</h3>
         <ul class="journal">{#each journal as j}<li class={j.type}>{j.texte}</li>{/each}</ul>
       {/if}
-      {#if panneau}<p class="discret limites">Peut se tromper dans les deux sens ; ne remplace pas un enseignant.</p>{/if}
+      {#if panneau}<p class="discret limites">Contrôlés : les mots, l'ordre des versets et les voyelles courtes. Le reste du tajwid (madd, ghunna, qalqalah, lettres proches) n'est pas contrôlé. Peut se tromper dans les deux sens ; ne remplace pas un enseignant.</p>{/if}
     {/if}
   {/if}
 </section>
