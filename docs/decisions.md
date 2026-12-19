@@ -106,3 +106,4 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Phase 6 (feuilletage PC, capsule Tawbah, texte arabe sans cadre) : [refonte/phase-6.md](refonte/phase-6.md). Feuilletage en CSS, texte toujours en HTML.
 - Phase 7 (mémorisation) : [refonte/phase-7.md](refonte/phase-7.md). Barre Erreurs / œil / arrêt ; versets sans erreur marqués « connus » seulement sur geste, jamais automatiquement.
 - Phase 8 (Apprendre) : [refonte/phase-8.md](refonte/phase-8.md). Page d'entrée avec compteurs et accès direct au quiz (#/quiz) ; pages Mots, Règles, Écoute inchangées.
+- Phase 9 (comptes) : [refonte/phase-9.md](refonte/phase-9.md), guide [comptes-supabase.md](comptes-supabase.md). Supabase option B : projet « coran » (Paris), connexion par code à 6 chiffres, seule la progression est synchronisée, fusion sans suppression, appels directs à l'API (aucune bibliothèque).
