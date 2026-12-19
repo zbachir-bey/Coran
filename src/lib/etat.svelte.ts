@@ -1,4 +1,5 @@
 import { lire, ecrire } from './db';
+import type { Progression } from './synchro';
 import { PALETTE_DEFAUT, PALETTES, paletteValide } from './palette';
 
 export type Theme = 'clair' | 'sombre';
@@ -19,7 +20,7 @@ class Etat {
   appris = $state<Record<string, Appris>>({}); // clé = lemme du corpus de Leeds
   perso = $state<Record<string, Perso>>({}); // clé = lemme ; sur l'appareil seulement
   marques = $state<Marque[]>([]);
-  reprise = $state<{ page: number } | null>(null);
+  reprise = $state<{ page: number; date?: number } | null>(null);
   /** Versets que la personne connaît ou a mémorisés (clé « sourate:verset » → date). Donnée à part des mots appris ; incluse dans l'export. */
   versets = $state<Record<string, number>>({});
   pret = $state(false);
@@ -88,7 +89,17 @@ class Etat {
     ecrire('versets-connus', $state.snapshot(this.versets));
   }
   sauverVocabulaire() { ecrire('vocabulaire', $state.snapshot(this.appris)); }
-  noterPage(page: number) { this.reprise = { page }; ecrire('reprise', { page }); }
+  noterPage(page: number) { const r = { page, date: Date.now() }; this.reprise = r; ecrire('reprise', r); }
+  /** Instantané de la progression (ce qui peut être synchronisé avec un compte). */
+  progression(): Progression {
+    return { version: 1, vocabulaire: $state.snapshot(this.appris), versets: $state.snapshot(this.versets), marques: $state.snapshot(this.marques), reprise: $state.snapshot(this.reprise), perso: $state.snapshot(this.perso) };
+  }
+  /** Remplace la progression de l'appareil (après fusion ou « récupérer depuis le compte ») et l'enregistre. */
+  appliquerProgression(p: Progression) {
+    this.appris = p.vocabulaire; this.versets = p.versets; this.marques = p.marques; this.reprise = p.reprise; this.perso = p.perso;
+    ecrire('vocabulaire', $state.snapshot(this.appris)); ecrire('versets-connus', $state.snapshot(this.versets));
+    ecrire('marques', $state.snapshot(this.marques)); ecrire('reprise', $state.snapshot(this.reprise)); ecrire('traductions-perso', $state.snapshot(this.perso));
+  }
   estMarquee(page: number) { return this.marques.some((m) => m.page === page); }
   basculerMarque(page: number) {
     this.marques = this.estMarquee(page)

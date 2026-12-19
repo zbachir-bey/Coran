@@ -19,9 +19,11 @@
   import { ecoute } from './lib/ecoute.svelte';
   import { appliquerPalette } from './lib/palette';
   import { barres } from './lib/barres.svelte';
+  import { demarrerSynchro } from './lib/compte.svelte';
+  import Compte from './components/Compte.svelte';
 
   $effect(() => { appliquerPalette(etat.palette, etat.theme === 'sombre'); });
-  etat.charger();
+  etat.charger().then(demarrerSynchro);
 
   let microOuvert = $state(false);
   const pageCourante = $derived(route.page ?? etat.reprise?.page ?? 1);
@@ -31,7 +33,7 @@
     '/accueil': 'accueil', '/marques': 'accueil', '/bibliotheque': 'lire',
     '/recherche': 'rechercher',
     '/apprendre': 'apprendre', '/mots': 'apprendre', '/quiz': 'apprendre', '/regles': 'apprendre',
-    '/reglages': 'reglages', '/sources': 'reglages', '/recitation-test': 'reglages',
+    '/reglages': 'reglages', '/sources': 'reglages', '/compte': 'reglages', '/recitation-test': 'reglages',
   };
   const ongletActif = $derived<Onglet>(route.houdas ? 'rechercher' : ONGLET_DE[route.chemin] ?? 'lire');
   // Dans le lecteur, un toucher dans le vide masque aussi la barre des onglets (et les boutons ronds).
@@ -55,6 +57,7 @@
       {:else if route.chemin === '/marques'}<Marques />
       {:else if route.chemin === '/reglages'}<Reglages />
       {:else if route.chemin === '/sources'}<Sources />
+      {:else if route.chemin === '/compte'}<Compte />
       {:else if route.chemin === '/regles'}<Regles />
       {:else if route.chemin === '/mots'}<Mots />
       {:else if route.chemin === '/quiz'}<Mots onglet="reviser" />

@@ -1,6 +1,7 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
   import { toutExporter, toutImporter } from '../lib/db';
+  import { compte } from '../lib/compte.svelte';
   import { chargerVerifie, listerFichiers } from '../lib/donnees';
   import { PALETTES } from '../lib/palette';
 
@@ -94,6 +95,9 @@
   <h2>Récitation au micro (essai)</h2>
   <p>Version d'essai : récite au micro et vois où tu en es et si un mot est faux ou oublié. Elle peut se tromper et ne remplace pas un enseignant.</p>
   <div class="ligne"><a class="bouton" href="#/recitation-test">Ouvrir l'essai de la récitation</a></div>
+  <h2>Compte et synchronisation</h2>
+  <p>Retrouve ta progression (mots appris, versets connus, marque-pages, reprise) sur tes autres appareils. Facultatif : sans compte, tout reste sur cet appareil.</p>
+  <div class="ligne"><a class="bouton" href="#/compte">{compte.connecte ? `Connecté : ${compte.session?.email}` : 'Se connecter'}</a></div>
   <h2>Mes données</h2>
   <p>Tout reste sur cet appareil. Exporte un fichier pour sauvegarder ou changer d'appareil.</p>
   <div class="ligne">
