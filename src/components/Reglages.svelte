@@ -39,6 +39,15 @@
     a.click();
     URL.revokeObjectURL(a.href);
   }
+  // Dépannage : efface les copies gardées par l'appareil (fichiers de l'application et des données) puis recharge.
+  // Les mots appris, marque-pages et réglages sont ailleurs (IndexedDB) : ils ne sont pas touchés.
+  async function viderCache() {
+    try {
+      for (const r of await navigator.serviceWorker?.getRegistrations?.() ?? []) await r.unregister();
+      for (const k of await caches.keys()) await caches.delete(k);
+    } catch { /* rien à effacer */ }
+    location.reload();
+  }
   async function importer(e: Event) {
     const f = (e.currentTarget as HTMLInputElement).files?.[0];
     if (!f) return;
@@ -92,6 +101,9 @@
     <label class="bouton">Importer<input type="file" accept="application/json" onchange={importer} hidden /></label>
   </div>
   {#if message}<p role="status">{message}</p>{/if}
+  <h2>Dépannage</h2>
+  <p>Si une page indique « fichier absent ou altéré » alors que tu es en ligne : efface les copies gardées par l'appareil. Tes mots appris, marque-pages et réglages ne sont pas effacés ; le mushaf hors connexion devra être retéléchargé.</p>
+  <div class="ligne"><button onclick={viderCache}>Vider le cache et recharger</button></div>
   <h2>Sources et crédits</h2>
   <p>D'où viennent le texte, la traduction, le tajwid, les polices et les icônes.</p>
   <div class="ligne"><a class="bouton" href="#/sources">Voir les sources</a></div>

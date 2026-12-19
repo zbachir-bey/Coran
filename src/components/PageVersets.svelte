@@ -1,6 +1,6 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
-  import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, policePage, policePageV4, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots } from '../lib/donnees';
+  import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, policePage, policePageV4, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
   import { selectionMot } from '../lib/toucher';
   import { motsAppris } from '../lib/motsAppris.svelte';
@@ -58,7 +58,7 @@
 </script>
 
 {#if donnees === undefined}<p>Chargement…</p>
-{:else if donnees === null}<p class="indispo">Page non disponible : fichier absent ou altéré (contrôle d'intégrité).</p>
+{:else if donnees === null}<p class="indispo">Page non disponible : fichier absent ou altéré (contrôle d'intégrité). <small>{diagnostic()}</small></p>
 {:else if !policesOk}<p>Chargement de la police de la page…</p>
 {:else}
   {#each versets(donnees) as v (v.cle)}
