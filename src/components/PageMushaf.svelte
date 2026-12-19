@@ -4,6 +4,7 @@
   import { motsAppris } from '../lib/motsAppris.svelte';
   import type { Selection } from '../lib/selection';
   import { selectionMot } from '../lib/toucher';
+  import { memo } from '../lib/memorisation.svelte';
 
   type Rang =
     | { type: 'texte'; n: number; mots: Mot[] }
@@ -79,10 +80,13 @@
       {#if r.type === 'texte'}
         <div class="ligne">
           {#each r.mots as m (m.v + ':' + m.i)}
-            <span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`}
+            {@const etatMemo = m.t === 'm' ? memo.etat(m.v, m.i) : 'montre'}
+            <span class="mot" class:masque={etatMemo === 'masque'} class:faute={etatMemo === 'faute'} data-indice={etatMemo === 'masque' ? memo.lettre(m.v, m.i) : null}
+                  title={etatMemo === 'faute' ? memo.fautes[`${m.v}:${m.i}`] : null}
+                  role="button" tabindex={etatMemo === 'masque' ? -1 : 0} style:font-family={`${prefixe}${m.f}`}
                   style:font-palette={modeTajwid ? `--t${m.f}-${etat.theme}` : null} style:color={couleurMot(m)}
                   data-verset={m.v} data-pos={m.i}
-                  onclick={(e) => toucher(e, m)} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>
+                  onclick={(e) => { if (etatMemo !== 'masque') toucher(e, m); }} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>
           {/each}
         </div>
       {:else if r.type === 'titre'}
@@ -108,4 +112,9 @@
   .nom { font-family: 'noms-sourates'; font-size: 1.1em; line-height: 1; }
   .mot { display: inline-block; cursor: pointer; scroll-margin-top: 1rem; -webkit-tap-highlight-color: transparent; }
   .mot:focus-visible { outline: 2px solid var(--accent); }
+  /* Mode mémorisation : le mot est recouvert (valable aussi pour les polices à couleurs du tajwid) ; l'indice est la première lettre du texte du mushaf. */
+  .mot.masque { position: relative; color: transparent; pointer-events: none; }
+  .mot.masque::after { content: attr(data-indice); position: absolute; inset: 8% -2px 8% -2px; display: flex; align-items: center; justify-content: center;
+                       background: var(--page, var(--carte)); border-bottom: 2px dotted var(--discret); color: var(--discret); font-family: system-ui, 'Noto Naskh Arabic', serif; font-size: .8em; }
+  .mot.faute { outline: 2px solid var(--alerte); outline-offset: 1px; border-radius: 4px; background: color-mix(in srgb, var(--alerte) 18%, transparent); }
 </style>
