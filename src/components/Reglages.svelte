@@ -2,6 +2,7 @@
   import { etat } from '../lib/etat.svelte';
   import { toutExporter, toutImporter } from '../lib/db';
   import { chargerVerifie, listerFichiers } from '../lib/donnees';
+  import { PALETTES } from '../lib/palette';
 
   let message = $state('');
   let livre = $state('');
@@ -53,6 +54,15 @@
     <button class:actif={etat.theme === 'clair'} onclick={() => etat.changerTheme('clair')}>Clair</button>
     <button class:actif={etat.theme === 'sombre'} onclick={() => etat.changerTheme('sombre')}>Sombre</button>
   </div>
+  <h2>Couleurs de l'application</h2>
+  <p>Seuls le fond, les cartes et l'accent changent. Le texte arabe, les couleurs du tajwid et tous les textes restent exactement les mêmes. « Classique » garde le thème Clair ou Sombre ci-dessus ; les autres palettes le remplacent (Nuit est sombre).</p>
+  <div class="ligne" role="group" aria-label="Palette de couleurs">
+    {#each PALETTES as p}
+      <button class="palette" class:actif={etat.palette === p.id} aria-pressed={etat.palette === p.id} onclick={() => etat.changerPalette(p.id)}>
+        <span class="pastille" style:background={p.pastille}></span>{p.nom}
+      </button>
+    {/each}
+  </div>
   <h2>Couleur des mots appris</h2>
   <p>Pendant la lecture (modes Lecture et Vocabulaire), les mots normaux restent noirs : seuls les mots que tu connais prennent cette couleur. En mode Tajwid, la couleur du tajwid garde toujours la priorité.</p>
   <div class="ligne">
@@ -87,6 +97,9 @@
 <style>
   section { padding: 1rem; }
   .ligne { display: flex; gap: .5rem; flex-wrap: wrap; }
+  .palette { display: inline-flex; align-items: center; gap: .5rem; }
+  .pastille { width: 1.1rem; height: 1.1rem; border-radius: 50%; border: 1.5px solid var(--bord); flex: none; }
+  .palette.actif .pastille { border-color: var(--fond); }
   .bouton { border: 1px solid var(--bord); border-radius: 8px; padding: .5rem .8rem; min-height: 44px;
             display: inline-flex; align-items: center; background: var(--carte); cursor: pointer; }
 </style>

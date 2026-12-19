@@ -42,7 +42,7 @@
   });
 
   const variante = $derived(selection.type === 'mot' && selection.variante !== null && tajwid ? tajwid.variantes[selection.variante] : null);
-  const idxTheme = $derived(etat.theme === 'sombre' ? 1 : 0);
+  const idxTheme = $derived(etat.themeEffectif === 'sombre' ? 1 : 0);
 
   const NOMS: Record<string, string> = { gris: 'Gris', 'rouge-fonce': 'Rouge foncé', rouge: 'Rouge', orange: 'Orange', or: 'Or', vert: 'Vert', 'bleu-fonce': 'Bleu foncé', 'bleu-clair': 'Bleu clair' };
   type Fiche = { n: number; couleur: string; famille: string | null };

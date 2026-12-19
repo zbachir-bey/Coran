@@ -12,7 +12,7 @@
 html, body { margin: 0; height: 100%; }
 body {
   background: var(--fond); color: var(--texte);
-  font: 16px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font: 16px/1.5 var(--police-texte);
   -webkit-text-size-adjust: 100%;
 }
 button { font: inherit; color: inherit; background: var(--carte); border: 1px solid var(--bord);
@@ -23,3 +23,6 @@ select { font: inherit; color: inherit; background: var(--carte); border: 1px so
   border-radius: 8px; padding: .5rem; min-height: 44px; }
 .indispo { color: var(--alerte); font-style: italic; }
 .arabe { font-family: 'Amiri Quran', 'Scheherazade New', 'Noto Naskh Arabic', serif; direction: rtl; }
+/* Police de l'interface (titres, boutons, barres, formulaires) ; le texte courant garde la police du système. */
+h1, h2, h3, button, select, input, summary, nav, label { font-family: var(--police-ui); }
+button { font-family: var(--police-ui); }

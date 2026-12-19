@@ -1,0 +1,43 @@
+/* Fondations du design : police de l'interface, espacements, arrondis, « verre dépoli », mouvements.
+   Les couleurs de l'application sont dans src/lib/palettes.js (palette choisie dans Réglages). */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('../assets/polices/manrope-latin-wght-normal.woff2') format('woff2-variations');
+}
+:root {
+  /* Police de l'interface : titres, boutons, barres. Le texte courant (dont la traduction de Hamidullah) garde la police actuelle. */
+  --police-ui: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --police-texte: system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Espacements (échelle de 4) */
+  --e1: .25rem; --e2: .5rem; --e3: .75rem; --e4: 1rem; --e5: 1.5rem; --e6: 2rem;
+  /* Arrondis */
+  --r-petit: 8px; --r-moyen: 14px; --r-grand: 22px; --r-pilule: 999px;
+  /* Verre dépoli : la même recette partout (barre du bas, boutons ronds, bulles, menus) */
+  --verre-fond: rgba(255, 255, 255, .10);
+  --verre-fond-fort: rgba(255, 255, 255, .17);
+  --verre-bord: rgba(255, 255, 255, .20);
+  --verre-flou: 22px;
+  --verre-ombre: 0 10px 30px rgba(0, 0, 0, .28);
+  /* Mouvements */
+  --duree-courte: .18s; --duree: .35s; --courbe: cubic-bezier(.22, .8, .24, 1);
+}
+/* Recette « verre dépoli », à appliquer avec class="verre". Sans prise en charge du flou, un fond plein prend le relais. */
+.verre {
+  background: var(--verre-fond-repli, color-mix(in srgb, var(--carte) 82%, transparent));
+  border: 1px solid var(--verre-bord-repli, var(--bord));
+  box-shadow: var(--verre-ombre);
+}
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .verre {
+    background: var(--verre-fond-repli, color-mix(in srgb, var(--carte) 62%, transparent));
+    -webkit-backdrop-filter: blur(var(--verre-flou)) saturate(1.5);
+    backdrop-filter: blur(var(--verre-flou)) saturate(1.5);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --duree-courte: .01s; --duree: .01s; }
+}
