@@ -166,7 +166,7 @@
 
   {#if selection}<InfoMot {selection} {page} onfermer={() => (selection = null)} />{/if}
 
-  <footer class="barre-pages verre" class:masquee={!barres.visibles}>
+  <footer class="barre-pages verre" class:masquee={!barres.visibles || barres.feuille}>
     <!-- Le mushaf se lit de droite à gauche : « suivante » est à gauche -->
     <button class="rond" onclick={() => aller(page + 1)} disabled={page >= 604} aria-label="Page suivante"><Icone nom="precedent" /></button>
     <span>Page {page} / 604</span>

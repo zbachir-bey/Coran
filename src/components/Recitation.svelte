@@ -16,6 +16,8 @@
   import { route } from '../lib/route.svelte';
   import { lire, ecrire } from '../lib/db';
   import { memo } from '../lib/memorisation.svelte';
+  import { etat } from '../lib/etat.svelte';
+  import Icone from './Icone.svelte';
 
   let { panneau = false, fermer = () => {} }: { panneau?: boolean; fermer?: () => void } = $props();
 
@@ -33,8 +35,9 @@
   let moteur = moteurPartage;
 
   let mode = $state<'libre' | 'memo' | 'memorisation'>('libre');
-  type Bilan = { date: string; sourate: number; de: number; a: number; mots: number; justes: number; fautes: { cle: string; mot: number; texte: string }[] };
+  type Bilan = { date: string; sourate: number; de: number; a: number; mots: number; justes: number; fautes: { cle: string; mot: number; texte: string }[]; surs?: string[] };
   let bilan = $state<Bilan | null>(null);
+  let marques = $state<number | null>(null);
   let deOrigine = 1;
   let sourate = $state(1), de = $state(1), a = $state(7);
   let enCours = $state(false);
@@ -222,11 +225,25 @@
   function faireBilan() {
     if (mode !== 'memorisation') return;
     let mots = 0, justes = 0;
-    for (const k of indice!.c) { const [s, v] = k.split(':').map(Number); if (s !== sourate || v < deOrigine || v > a) continue; const n = indice!.t[rang(k)].length; mots += n; for (let i = 1; i <= n; i++) if (memo.revele[`${k}:${i}`] && !memo.fautes[`${k}:${i}`]) justes++; }
+    const surs: string[] = [];
+    for (const k of indice!.c) {
+      const [s, v] = k.split(':').map(Number); if (s !== sourate || v < deOrigine || v > a) continue;
+      const n = indice!.t[rang(k)].length; mots += n;
+      let tous = 0;
+      for (let i = 1; i <= n; i++) if (memo.revele[`${k}:${i}`] && !memo.fautes[`${k}:${i}`]) { justes++; tous++; }
+      if (n && tous === n) surs.push(k);
+    }
     const fautes = Object.entries(memo.fautes).map(([c, texte]) => { const x = c.split(':'); return { cle: `${x[0]}:${x[1]}`, mot: Number(x[2]), texte }; });
-    bilan = { date: new Date().toISOString(), sourate, de: deOrigine, a, mots, justes, fautes };
+    bilan = { date: new Date().toISOString(), sourate, de: deOrigine, a, mots, justes, fautes, surs }; marques = null;
     lire<Bilan[]>('memo-bilans', []).then((l) => ecrire('memo-bilans', [bilan!, ...l].slice(0, 50)));
   }
+  /** Marque comme « connus » les versets récités en entier sans aucune erreur (donnée de l'accueil). */
+  function marquerSurs() {
+    if (!bilan?.surs?.length) return;
+    etat.definirVersets(bilan.surs, true);
+    marques = bilan.surs.length;
+  }
+  const nbErreurs = $derived(mode === 'memorisation' ? Object.keys(memo.fautes).length : journal.filter((j) => j.type === 'faute').length);
   /** Reprend la récitation au verset de la première faute : les mots de ce verset et des suivants sont de nouveau cachés. */
   function reprendre() {
     const premiere = Object.keys(memo.fautes).map((c) => c.split(':').map(Number)).sort((x, y) => x[1] - y[1] || x[2] - y[2])[0];
@@ -259,7 +276,7 @@
   const libelle = (etat: string) => etat === 'locked' ? 'Suivi' : etat === 'ambiguous' ? 'Plusieurs possibilités' : etat === 'acquiring' ? 'Recherche…' : 'Perdu';
 </script>
 
-<section class:feuille={panneau} class:compact>
+<section class:feuille={panneau} class:verre={panneau} class:compact>
   {#if panneau}<div class="entete"><h2>Récitation au micro</h2><button onclick={fermerPanneau} aria-label="Fermer">Fermer</button></div>{:else}<h1>Essai de la récitation</h1>{/if}
 
   {#if panneau && reglesVues === null}
@@ -321,10 +338,20 @@
         {#if !compact}<label class="case"><input type="checkbox" checked={memo.indice} onchange={basculerIndice} /> Indice : première lettre de chaque mot</label>{/if}
         {#if !enCours && !bilan}<p class="discret">La page s'efface. Récite le passage : chaque mot apparaît quand il a été entendu. À la première erreur, l'écoute s'arrête et le mot est entouré. Le contrôle des voyelles se fait à la fin de chaque verset.</p>{/if}
       {/if}
+      {#if enCours && mode !== 'libre'}
+        <div class="barre-tarteel" role="group" aria-label="Contrôle de la récitation">
+          <span class="erreurs" class:ko={nbErreurs > 0} role="status"><Icone nom="alerte" taille={18} /> Erreurs <strong>{nbErreurs}</strong></span>
+          {#if mode === 'memorisation'}
+            <button class="rond" aria-pressed={memo.apercu} aria-label={memo.apercu ? 'Cacher de nouveau la page' : 'Coup d\'œil : voir la page'} onclick={() => (memo.apercu = !memo.apercu)}><Icone nom={memo.apercu ? 'oeilBarre' : 'oeil'} taille={22} /></button>
+          {/if}
+          <meter min="-80" max="0" value={niveau} aria-label="Niveau du micro"></meter>
+          <button class="rond arret" onclick={arreter} aria-label="Arrêter"><Icone nom="arret" taille={22} /></button>
+        </div>
+      {/if}
       <div class="ligne">
-        {#if !enCours}<button class="actif" onclick={() => demarrer()}>🎤 Commencer</button>{:else}<button onclick={arreter}>⏹ Arrêter</button>{/if}
+        {#if !enCours}<button class="actif bouton-micro" onclick={() => demarrer()}><Icone nom="micro" taille={20} /> Commencer</button>{:else if mode === 'libre'}<button onclick={arreter}><Icone nom="arret" taille={18} /> Arrêter</button>{/if}
         {#if mode === 'memorisation' && memo.actif && (enCours || bilan)}<button onclick={montrer}>Je ne sais plus : montrer le verset</button>{/if}
-        {#if enCours}<meter min="-80" max="0" value={niveau} aria-label="Niveau du micro"></meter>{/if}
+        {#if enCours && mode === 'libre'}<meter min="-80" max="0" value={niveau} aria-label="Niveau du micro"></meter>{/if}
       </div>
       {#if position}
         <p class="position" role="status">{libelle(position.etat)} : sourate {position.cle.replace(':', ', verset ')}, mot {motMushaf(position.cle, position.mot)} « {mot(position.cle, position.mot)} »
@@ -342,6 +369,9 @@
             <ul>{#each bilan.fautes as f}<li>Verset {f.cle}, mot {f.mot} : {f.texte}</li>{/each}</ul>
             <div class="ligne"><button class="actif" onclick={reprendre}>Reprendre au verset de l'erreur</button></div>
           {:else}<p>Aucune erreur signalée. Le contrôle peut en laisser passer : il ne remplace pas un enseignant.</p>{/if}
+          {#if bilan.surs?.length}
+            <div class="ligne"><button class="actif" onclick={marquerSurs} disabled={marques !== null}>{marques === null ? `Marquer ${bilan.surs.length} verset${bilan.surs.length > 1 ? 's' : ''} sans erreur comme connu${bilan.surs.length > 1 ? 's' : ''}` : `${marques} verset${marques > 1 ? 's' : ''} marqué${marques > 1 ? 's' : ''} comme connu${marques > 1 ? 's' : ''}`}</button></div>
+          {/if}
           <div class="ligne"><button onclick={() => { memo.fin(); bilan = null; }}>Réafficher la page</button></div>
           <p class="discret">Bilan gardé sur cet appareil seulement.</p>
         </div>
@@ -350,14 +380,14 @@
         <h3>Journal</h3>
         <ul class="journal">{#each journal as j}<li class={j.type}>{j.texte}</li>{/each}</ul>
       {/if}
-      {#if panneau}<p class="discret limites">Contrôlés : les mots, l'ordre des versets et les voyelles courtes. Le reste du tajwid (madd, ghunna, qalqalah, lettres proches) n'est pas contrôlé. Peut se tromper dans les deux sens ; ne remplace pas un enseignant.</p>{/if}
+      {#if panneau && !compact}<p class="discret limites">Contrôlés : les mots, l'ordre des versets et les voyelles courtes. Le reste du tajwid (madd, ghunna, qalqalah, lettres proches) n'est pas contrôlé. Peut se tromper dans les deux sens ; ne remplace pas un enseignant.</p>{/if}
     {/if}
   {/if}
 </section>
 
 <style>
   section { padding: 1rem; max-width: 40rem; margin: 0 auto; }
-  section.feuille { max-width: none; margin: 0; padding: .6rem 1rem; border-top: 2px solid var(--accent); background: var(--carte); max-height: 52dvh; overflow-y: auto; }
+  section.feuille { max-width: none; margin: 0 .6rem .5rem; padding: .6rem 1rem; border-radius: 22px; max-height: 52dvh; overflow-y: auto; }
   section.feuille.compact { max-height: 34dvh; padding-top: .3rem; }
   .entete { display: flex; justify-content: space-between; align-items: center; }
   .entete h2 { margin: 0; font-size: 1.1rem; }
@@ -369,6 +399,14 @@
   .discret { color: var(--discret); font-size: .9rem; }
   .limites { margin: .4rem 0 0; font-size: .8rem; }
   .case { flex-direction: row; align-items: center; gap: .5rem; }
+  .bouton-micro { display: inline-flex; align-items: center; gap: .4rem; }
+  .barre-tarteel { background: var(--fond); border: 1px solid var(--bord); display: flex; align-items: center; gap: .6rem; padding: .35rem .5rem .35rem .9rem; border-radius: 999px; margin: .4rem 0; }
+  .barre-tarteel .erreurs { display: inline-flex; align-items: center; gap: .35rem; font-size: .95rem; color: var(--discret); margin-right: auto; }
+  .barre-tarteel .erreurs.ko { color: var(--alerte); }
+  .barre-tarteel meter { width: 4.5rem; }
+  .barre-tarteel .rond { width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; }
+  .barre-tarteel .rond.arret { background: var(--accent); color: var(--fond); border-color: var(--accent); }
+  .barre-tarteel .rond[aria-pressed='true'] { background: var(--accent); color: var(--fond); border-color: var(--accent); }
   .bilan { border: 1px solid var(--accent); border-radius: 8px; padding: .4rem .8rem; }
   .bilan h3 { margin: .3rem 0; }
   .verdict { border-left: 4px solid var(--accent); padding-left: .6rem; }
