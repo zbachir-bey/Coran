@@ -101,3 +101,4 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Phase 1 (coque) : barre flottante à 5 onglets ; tableau « avant / maintenant » dans [refonte/phase-1.md](refonte/phase-1.md). Les écrans ouvrent toujours sur la lecture jusqu'à la phase 4 (accueil).
 - Phase 2 (lecteur plein écran) : tableau « avant / maintenant » dans [refonte/phase-2.md](refonte/phase-2.md).
 - Phase 3 (bulle du mot en sections) : tableau « avant / maintenant » dans [refonte/phase-3.md](refonte/phase-3.md).
+- Phase 4 (accueil, versets connus) : [refonte/phase-4.md](refonte/phase-4.md). Donnée « versets connus » séparée des mots appris, incluse dans l'export.

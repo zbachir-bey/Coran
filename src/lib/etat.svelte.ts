@@ -20,6 +20,8 @@ class Etat {
   perso = $state<Record<string, Perso>>({}); // clé = lemme ; sur l'appareil seulement
   marques = $state<Marque[]>([]);
   reprise = $state<{ page: number } | null>(null);
+  /** Versets que la personne connaît ou a mémorisés (clé « sourate:verset » → date). Donnée à part des mots appris ; incluse dans l'export. */
+  versets = $state<Record<string, number>>({});
   pret = $state(false);
   /** Thème réellement affiché : une palette sombre (Nuit) est sombre quel que soit le réglage Clair / Sombre. Sert au choix des couleurs du tajwid. */
   get themeEffectif(): Theme { return this.palette === PALETTE_DEFAUT ? this.theme : PALETTES.find((x) => x.id === this.palette)?.sombre ? 'sombre' : 'clair'; }
@@ -36,6 +38,7 @@ class Etat {
     this.perso = await lire<Record<string, Perso>>('traductions-perso', {});
     this.marques = await lire<Marque[]>('marques', []);
     this.reprise = await lire('reprise', null);
+    this.versets = await lire<Record<string, number>>('versets-connus', {});
     this.pret = true;
   }
   sauverReglages() {
@@ -73,6 +76,16 @@ class Etat {
     const boite = juste ? Math.min(a.boite + 1, intervallesJours.length - 1) : 0;
     this.appris = { ...this.appris, [cle]: { ...a, boite, prochaine: Date.now() + intervallesJours[boite] * 86400000, bon: a.bon + (juste ? 1 : 0), faux: a.faux + (juste ? 0 : 1) } };
     this.sauverVocabulaire();
+  }
+  /** Versets connus (mémorisés) : progression de l'accueil. */
+  connaitVerset(cle: string) { return cle in this.versets; }
+  /** Marque ou retire un ensemble de versets d'un coup (un verset, une page). */
+  definirVersets(cles: string[], connu: boolean) {
+    const copie = { ...this.versets };
+    const maintenant = Date.now();
+    for (const c of cles) { if (connu) copie[c] ??= maintenant; else delete copie[c]; }
+    this.versets = copie;
+    ecrire('versets-connus', $state.snapshot(this.versets));
   }
   sauverVocabulaire() { ecrire('vocabulaire', $state.snapshot(this.appris)); }
   noterPage(page: number) { this.reprise = { page }; ecrire('reprise', { page }); }

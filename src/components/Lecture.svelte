@@ -2,6 +2,7 @@
   import { etat } from '../lib/etat.svelte';
   import { route } from '../lib/route.svelte';
   import { barres } from '../lib/barres.svelte';
+  import { chargerIndexVersets, type IndexVersets } from '../lib/donnees';
   import Icone from './Icone.svelte';
   import Interrupteur from './Interrupteur.svelte';
   import Navigation from './Navigation.svelte';
@@ -42,6 +43,12 @@
     return () => clearInterval(t);
   });
   const aller = (n: number) => { if (n >= 1 && n <= 604) route.aller(`/page/${n}`); };
+
+  // Versets de la page (d'après l'index du Coran) : sert à marquer toute la page « connue » pour la progression de l'accueil.
+  let index = $state<IndexVersets | null>(null);
+  $effect(() => { chargerIndexVersets().then((d) => (index = d)); });
+  const clesPage = $derived(index ? index.cles.filter((_, k) => index!.page[k] === page) : []);
+  const pageConnue = $derived(clesPage.length > 0 && clesPage.every((c) => etat.connaitVerset(c)));
 
   // Panneaux ouverts depuis l'en-tête (un seul à la fois) ; ils se ferment au changement de page.
   let panneau = $state<'aller' | 'reglages' | null>(null);
@@ -85,6 +92,11 @@
         <Interrupteur actif={etat.mode === 'vocabulaire'} libelle="Vocabulaire" detail="Mots appris en couleur ; touche un mot pour le sens"
                       onchange={(v) => etat.changerMode(v ? 'vocabulaire' : 'lecture')} />
         <p class="note">Un seul des deux à la fois : les couleurs du tajwid et celles du vocabulaire se mélangeraient.</p>
+        {#if clesPage.length}
+          <h2>Progression</h2>
+          <Interrupteur actif={pageConnue} libelle="Versets de cette page connus" detail={`Marque les ${clesPage.length} versets qui commencent sur cette page`}
+                        onchange={(v) => etat.definirVersets(clesPage, v)} />
+        {/if}
         <h2>Affichage</h2>
         <div class="choix" role="group" aria-label="Affichage">
           <button class:actif={etat.affichage === 'mushaf'} aria-pressed={etat.affichage === 'mushaf'} onclick={() => etat.changerAffichage('mushaf')}>Mushaf</button>
