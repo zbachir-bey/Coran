@@ -14,7 +14,7 @@ for (const largeur of largeurs) {
   const p = await navigateur.newPage({ viewport: { width: largeur, height: 800 } });
   const bandeaux = new Set();
   await p.goto(url);
-  if (tajwid) { await p.goto(url + '#/page/1'); await p.getByRole('button', { name: 'Tajwid' }).click(); }
+  if (tajwid) { await p.goto(url + '#/page/1'); await p.getByRole('button', { name: 'Réglages de lecture' }).click(); await p.getByRole('switch', { name: /^Tajwid/ }).click(); await p.getByRole('button', { name: 'Réglages de lecture' }).click(); }
   for (let n = 1; n <= 604; n++) {
     await p.evaluate((n) => { location.hash = `#/page/${n}`; }, n);
     try { await p.waitForFunction(([n, t]) => document.querySelector(`.page[data-page="${n}"][data-mode="${t}"]`), [n, tajwid ? 'tajwid' : 'lecture'], { timeout: 15000 }); }

@@ -99,3 +99,4 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - **À signaler** : les couleurs du tajwid gris, orange, or, vert et bleu clair ont un contraste inférieur à 3:1 sur tous les papiers clairs, y compris sur « Classique » aujourd'hui ([refonte/contraste-palettes.md](refonte/contraste-palettes.md)). Les couleurs du tajwid ne sont pas modifiées.
 - Crédits ajoutés dans Sources : Manrope (OFL 1.1), Lucide (ISC), planche de cadres de @asmaamahmoudart (à ajouter en phase 5 avec les cadres).
 - Phase 1 (coque) : barre flottante à 5 onglets ; tableau « avant / maintenant » dans [refonte/phase-1.md](refonte/phase-1.md). Les écrans ouvrent toujours sur la lecture jusqu'à la phase 4 (accueil).
+- Phase 2 (lecteur plein écran) : tableau « avant / maintenant » dans [refonte/phase-2.md](refonte/phase-2.md).
