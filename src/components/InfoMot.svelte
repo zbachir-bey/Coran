@@ -4,6 +4,7 @@
   import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, type RegleTajwid, chargerSymboles, chargerSajda, chargerJson, chargerClassesRegles, type ClassesRegles, type Balise, type Tajwid } from '../lib/donnees';
   import Exemple from './Exemple.svelte';
   import Icone from './Icone.svelte';
+  import Interrupteur from './Interrupteur.svelte';
   import { ecoute } from '../lib/ecoute.svelte';
   import type { Selection } from '../lib/selection';
 
@@ -277,6 +278,8 @@
         <button class="sec-titre" aria-expanded={ouverte === 'verset'} onclick={() => basculer('verset')}>Verset {m.v} <span class="chev" class:ouvert={ouverte === 'verset'}><Icone nom="suivant" taille={18} /></span></button>
         {#if ouverte === 'verset'}
           <div class="sec-corps">
+            <Interrupteur actif={etat.connaitVerset(m.v)} libelle="Je connais ce verset" detail="Compté dans la progression de l'accueil"
+                          onchange={(v) => etat.definirVersets([m.v], v)} />
             <div class="ecoute-verset">
               <button onclick={() => ecoute.jouerSeul(m.v)} aria-label={ecoute.joueSeul(m.v) ? 'Arrêter le verset' : `Écouter le verset ${m.v} seulement`}><Icone nom={ecoute.joueSeul(m.v) ? 'pause' : 'lecture'} taille={18} /> {ecoute.joueSeul(m.v) ? 'Arrêter' : 'Écouter ce verset'}</button>
               <button onclick={() => { const [s, v] = m.v.split(':').map(Number); ecoute.ouvrirPanneau(s, v); onfermer(); }}><Icone nom="boucle" taille={18} /> Boucle…</button>

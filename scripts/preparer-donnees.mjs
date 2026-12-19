@@ -28,6 +28,7 @@ const { chapters } = await lireJson('chapitres.json');
 if (chapters.length !== 114) echec('114 sourates attendues');
 
 const cles = new Set();
+const indexVersets = { cles: [], juz: [], page: [] }; // structure du Coran (aucun texte) : sert aux progressions par juz et par sourate
 const premierePageJuz = new Map();
 const compteSourate = new Map();
 for (let p = 1; p <= 604; p++) {
@@ -43,6 +44,7 @@ for (let p = 1; p <= 604; p++) {
     compteSourate.set(s, (compteSourate.get(s) ?? 0) + 1);
     if (!premierePageJuz.has(v.juz_number)) premierePageJuz.set(v.juz_number, p);
     versets.push({ cle: v.verse_key, juz: v.juz_number, sajda: v.sajdah_number ?? undefined });
+    indexVersets.cles.push(v.verse_key); indexVersets.juz.push(v.juz_number); indexVersets.page.push(p);
     for (const m of v.words) {
       if (!m.code_v2 || !m.line_number) echec(`mot sans glyphe ou sans ligne : ${v.verse_key}:${m.position}`);
       if (!lignes.has(m.line_number)) lignes.set(m.line_number, []);
@@ -64,6 +66,7 @@ await copyFile(join(brut, 'polices', 'sura_names.woff2'), join(sortie, 'polices'
 await ecrireJson('sourates.json', chapters.map((c) => ({
   id: c.id, nom: `${c.name_simple} · ${c.translated_name.name}`, arabe: c.name_arabic, page: c.pages[0], basmala: c.bismillah_pre,
 })));
+await ecrireJson('versets.json', indexVersets);
 await ecrireJson('juz.json', [...premierePageJuz.entries()].sort((a, b) => a[0] - b[0]).map(([id, page]) => ({ id, nom: `Juz ${id}`, page })));
 await preparerTajwid({ racine, brut, sortie, lireJson, ecrireJson, echec });
 await preparerRegles({ racine, sortie, ecrireJson, echec });

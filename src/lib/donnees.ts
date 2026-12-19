@@ -115,6 +115,9 @@ export function chargerPageV4(n: number): Promise<PageV4 | null> {
 }
 export const chargerTajwid = () => chargerJson<Tajwid>('tajwid.json');
 export const chargerSymboles = () => chargerJson<Record<string, { u: string; nom: string }>>('symboles.json');
+/** Structure du Coran (clés des 6 236 versets dans l'ordre du mushaf, juz et page de chacun) : aucun texte. */
+export type IndexVersets = { cles: string[]; juz: number[]; page: number[] };
+export const chargerIndexVersets = () => chargerJson<IndexVersets>('versets.json');
 export const chargerSajda = () => chargerJson<Record<string, number>>('sajda.json');
 
 // Palettes de couleurs de la police : une règle CSS par page et par thème (0 = clair, 1 = sombre dans la police).
