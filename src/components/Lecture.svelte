@@ -1,5 +1,6 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
+  import { untrack } from 'svelte';
   import { route } from '../lib/route.svelte';
   import { barres } from '../lib/barres.svelte';
   import { chargerIndexVersets, type IndexVersets } from '../lib/donnees';
@@ -42,13 +43,47 @@
     }, 150);
     return () => clearInterval(t);
   });
-  const aller = (n: number) => { if (n >= 1 && n <= 604) route.aller(`/page/${n}`); };
+  const aller = (n: number) => { if (n >= 1 && n <= 604) { sens = n > page ? 1 : -1; route.aller(`/page/${n}`); } };
 
   // Versets de la page (d'après l'index du Coran) : sert à marquer toute la page « connue » pour la progression de l'accueil.
   let index = $state<IndexVersets | null>(null);
   $effect(() => { chargerIndexVersets().then((d) => (index = d)); });
   const clesPage = $derived(index ? index.cles.filter((_, k) => index!.page[k] === page) : []);
   const pageConnue = $derived(clesPage.length > 0 && clesPage.every((c) => etat.connaitVerset(c)));
+
+  // --- Grand écran avec souris : le livre se feuillette ---
+  // Un clic dans le vide à droite = page suivante, à gauche = page précédente (le livre se lit comme une double page) ;
+  // les flèches du clavier font de même ; les barres se masquent d'elles-mêmes quand la souris ne bouge plus.
+  const pc = matchMedia('(min-width: 900px) and (hover: hover)');
+  const feuilletable = $derived(pc.matches && (etat.affichage === 'mushaf' || etat.affichage === 'livre'));
+  let sens = $state(1); // sens du dernier changement de page : sert à l'animation du feuillet
+  let precedente = untrack(() => page);
+  $effect(() => { sens = page >= precedente ? 1 : -1; precedente = page; });
+  function tourner(noeud: Element, { sens: dir }: { sens: number }) {
+    const duree = pc.matches && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 480 : 0;
+    return {
+      duration: duree,
+      css: (t: number, u: number) => `transform-origin: ${dir > 0 ? 'right' : 'left'} center; transform: rotateY(${(dir > 0 ? 1 : -1) * u * 100}deg); filter: brightness(${1 - u * 0.35}); opacity: ${t < 0.2 ? t / 0.2 : 1}; z-index: 2; backface-visibility: hidden;`,
+    };
+  }
+  function clavier(e: KeyboardEvent) {
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
+    if ((e.target as Element)?.closest?.('input, select, textarea')) return;
+    if (e.key === 'ArrowLeft') aller(page + 1); // le mushaf se lit de droite à gauche
+    else if (e.key === 'ArrowRight') aller(page - 1);
+  }
+  $effect(() => {
+    addEventListener('keydown', clavier);
+    return () => removeEventListener('keydown', clavier);
+  });
+  $effect(() => {
+    if (!pc.matches) return;
+    let t: ReturnType<typeof setTimeout>;
+    const bouger = () => { barres.visibles = true; clearTimeout(t); t = setTimeout(() => { if (!panneau && !selection) barres.visibles = false; }, 3500); };
+    addEventListener('mousemove', bouger);
+    bouger();
+    return () => { removeEventListener('mousemove', bouger); clearTimeout(t); };
+  });
 
   // Panneaux ouverts depuis l'en-tête (un seul à la fois) ; ils se ferment au changement de page.
   let panneau = $state<'aller' | 'reglages' | null>(null);
@@ -61,6 +96,7 @@
     if (cible.closest('.mot, button, a, input, select, label, [role="button"], [role="switch"], .panneau, .barre-haut, .barre-pages, .feuille')) return;
     if (getSelection()?.toString()) return; // appui long : sélection de texte en cours
     if (panneau) { panneau = null; return; }
+    if (feuilletable && !selection) { aller(e.clientX > innerWidth / 2 ? page + 1 : page - 1); return; }
     barres.basculer();
   }
 </script>
@@ -69,6 +105,13 @@
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 <div class="lecteur" onclick={toucherVide}>
   <header class="barre-haut verre" class:masquee={!barres.visibles}>
+    {#if etat.affichage === 'livre' || etat.affichage === 'defilement'}
+      <!-- Livre Tawbah : « pages » (page du livre) ou « défilement » (texte versets par versets avec notes) -->
+      <span class="capsule" role="group" aria-label="Présentation du livre Tawbah">
+        <button class:actif={etat.affichage === 'livre'} aria-pressed={etat.affichage === 'livre'} aria-label="Pages du livre" onclick={() => etat.changerAffichage('livre')}><Icone nom="livre" taille={20} /></button>
+        <button class:actif={etat.affichage === 'defilement'} aria-pressed={etat.affichage === 'defilement'} aria-label="Défilement" onclick={() => etat.changerAffichage('defilement')}><Icone nom="defilement" taille={20} /></button>
+      </span>
+    {/if}
     <button class="titre-page" aria-expanded={panneau === 'aller'} aria-label="Aller à une sourate, un juz ou une page" onclick={() => ouvrir('aller')}>
       <Icone nom="liste" taille={20} /><span>Page {page} / 604</span>
     </button>
@@ -112,7 +155,13 @@
   {#if etat.mode === 'vocabulaire'}<Progression {page} />{/if}
 
   <section class="corps" class:avec-feuille={selection}>
-    {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
+    <div class="feuillets">
+      {#key page}
+        <div class="feuillet" class:mushaf={etat.affichage === 'mushaf'} out:tourner={{ sens }}>
+          {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
+        </div>
+      {/key}
+    </div>
   </section>
 
   {#if selection}<InfoMot {selection} {page} onfermer={() => (selection = null)} />{/if}
@@ -131,12 +180,20 @@
   :global(.mot) { scroll-margin-top: 4.6rem; }
   .lecteur { min-height: 100%; padding-top: calc(4.2rem + env(safe-area-inset-top)); }
   .corps { padding: .5rem .5rem 5rem; }
+  /* Les pages sont superposées pendant le tour de page : l'ancienne tourne par-dessus la nouvelle. */
+  .feuillets { display: grid; perspective: 2200px; }
+  .feuillet { grid-area: 1 / 1; min-width: 0; justify-self: center; width: 100%; background: var(--fond); }
+  .feuillet.mushaf { max-width: 34rem; }
   .corps.avec-feuille { padding-bottom: 62vh; }
   .barre-haut { position: fixed; z-index: 8; top: calc(.5rem + env(safe-area-inset-top)); left: 50%; width: min(calc(100% - 1.2rem), 640px);
                 display: flex; align-items: center; gap: var(--e2); padding: .3rem; border-radius: var(--r-pilule);
                 transform: translateX(-50%); transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s; }
   .barre-haut.masquee { transform: translate(-50%, -150%); opacity: 0; visibility: hidden; transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s var(--duree); }
-  .titre-page { flex: 1; display: flex; align-items: center; gap: .5rem; justify-content: flex-start; border: 0; background: transparent;
+  .capsule { display: inline-flex; padding: 2px; border-radius: var(--r-pilule); background: color-mix(in srgb, var(--discret) 22%, transparent); }
+  .capsule button { width: 40px; height: 40px; min-height: 40px; padding: 0; border-radius: 50%; border: 0; background: transparent; display: inline-flex; align-items: center; justify-content: center; }
+  .capsule button.actif { background: var(--accent); color: var(--fond); }
+  .titre-page span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .titre-page { flex: 1; min-width: 0; display: flex; align-items: center; gap: .5rem; justify-content: flex-start; border: 0; background: transparent;
                 border-radius: var(--r-pilule); padding: 0 .9rem; min-height: 44px; font-weight: 600; }
   .rond { width: 44px; height: 44px; padding: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
           background: transparent; border: 0; color: var(--texte); }
