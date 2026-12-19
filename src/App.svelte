@@ -10,6 +10,9 @@
   import Recherche from './components/Recherche.svelte';
   import Houdas from './components/Houdas.svelte';
   import Recitation from './components/Recitation.svelte';
+  import Ecoute from './components/Ecoute.svelte';
+  import MiniLecteur from './components/MiniLecteur.svelte';
+  import { ecoute } from './lib/ecoute.svelte';
 
   $effect(() => { document.documentElement.dataset.theme = etat.theme === 'sombre' ? 'sombre' : ''; });
   etat.charger();
@@ -19,7 +22,7 @@
 </script>
 
 {#if etat.pret}
-  <div class="coque">
+  <div class="coque" style:--decalage={ecoute.etat !== 'arret' ? '4.4rem' : '0rem'}>
     <main>
       {#if route.chemin === '/marques'}<Marques />
       {:else if route.chemin === '/reglages'}<Reglages />
@@ -33,9 +36,13 @@
     </main>
     {#if microOuvert}
       <Recitation panneau fermer={() => (microOuvert = false)} />
+    {:else if ecoute.panneauOuvert}
+      <Ecoute fermer={() => (ecoute.panneauOuvert = false)} />
     {:else if route.chemin !== '/recitation-test'}
-      <button class="micro" onclick={() => (microOuvert = true)} aria-label="Récitation au micro">🎤</button>
+      <button class="micro ecouter" onclick={() => ecoute.ouvrirPanneau()} aria-label="Écouter le Coran">🎧</button>
+      <button class="micro" onclick={() => { ecoute.panneauOuvert = false; microOuvert = true; }} aria-label="Récitation au micro">🎤</button>
     {/if}
+    <MiniLecteur />
     <nav aria-label="Navigation principale">
       <a href="#/" class:actif={!['/marques','/reglages','/sources','/regles','/mots','/recherche','/recitation-test'].includes(route.chemin) && !route.houdas}>Lecture</a>
       <a href="#/marques" class:actif={route.chemin === '/marques'}>Marque-pages</a>
@@ -51,8 +58,9 @@
 <style>
   .coque { display: flex; flex-direction: column; height: 100dvh; }
   main { flex: 1; overflow-y: auto; }
-  .micro { position: fixed; right: 1rem; bottom: calc(4.6rem + env(safe-area-inset-bottom)); width: 56px; height: 56px; border-radius: 50%;
+  .micro { position: fixed; right: 1rem; bottom: calc(4.6rem + var(--decalage, 0rem) + env(safe-area-inset-bottom)); width: 56px; height: 56px; border-radius: 50%;
            font-size: 1.5rem; padding: 0; background: var(--accent); color: var(--fond); border-color: var(--accent); box-shadow: 0 2px 8px #0004; z-index: 5; }
+  .micro.ecouter { bottom: calc(4.6rem + 64px + var(--decalage, 0rem) + env(safe-area-inset-bottom)); }
   nav { display: flex; border-top: 1px solid var(--bord); background: var(--carte);
         padding-bottom: env(safe-area-inset-bottom); }
   nav a { flex: 1; text-align: center; padding: .8rem .2rem; color: var(--discret);
