@@ -3,6 +3,7 @@
   import { etat } from '../lib/etat.svelte';
   import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, type RegleTajwid, chargerSymboles, chargerSajda, chargerJson, chargerClassesRegles, type ClassesRegles, type Balise, type Tajwid } from '../lib/donnees';
   import Exemple from './Exemple.svelte';
+  import { ecoute } from '../lib/ecoute.svelte';
   import type { Selection } from '../lib/selection';
 
   import { chargerLemmes, chargerSens, chargerVocabPage, categorie, urlAudio, type Lemme, type Sens, type MotVocab } from '../lib/vocabulaire';
@@ -165,6 +166,10 @@
     {@const m = selection.mot}
     <h2>{m.t === 'e' ? `Fin du verset ${m.v}` : `Mot ${m.i} du verset ${m.v}`}</h2>
     <p class="arabe texte-mot">{m.u}</p>
+    <div class="ecoute-verset">
+      <button onclick={() => ecoute.jouerSeul(m.v)} aria-label={ecoute.joueSeul(m.v) ? 'Arrêter le verset' : `Écouter le verset ${m.v} seulement`}>{ecoute.joueSeul(m.v) ? '■ Arrêter' : '▶ Écouter ce verset'}</button>
+      <button onclick={() => { const [s, v] = m.v.split(':').map(Number); ecoute.ouvrirPanneau(s, v); onfermer(); }}>🔁 Boucle…</button>
+    </div>
 
     {#if m.t === 'e'}
       <p>Le chiffre marque la fin du verset {m.v}.</p>
@@ -245,6 +250,7 @@
   .feuille { position: fixed; left: 0; right: 0; bottom: 0; max-height: 45vh; overflow: auto; z-index: 20;
              background: var(--carte); border-top: 2px solid var(--accent); padding: .8rem 1rem 1.2rem;
              box-shadow: 0 -4px 16px rgb(0 0 0 / .2); }
+  .ecoute-verset { display: flex; gap: .5rem; flex-wrap: wrap; margin: .3rem 0 .6rem; }
   .fermer { position: absolute; top: .3rem; inset-inline-end: .3rem; width: 44px; padding: 0; }
   h2 { margin: 0 2.5rem .3rem 0; font-size: 1.05rem; }
   h3 { margin: .8rem 0 .3rem; font-size: .9rem; color: var(--discret); }

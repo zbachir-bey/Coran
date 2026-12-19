@@ -126,10 +126,15 @@ await ecrireJson('sources.json', {
     licence: 'Table établie par le dépôt, non publiée par une source ; à faire relire', version: 'sources/locales/classes-qf-regles.json',
     mention: 'Les balises de Quran Foundation semblent produites par un algorithme : leur fiabilité n\'est pas vérifiée. Voir docs/etape-3-tajwid-cliquable.md.',
   }, {
-    id: 'qf-audio-verset', nom: 'Quran Foundation : enregistrement du verset (Mishari Alafasy), bouton ▶ des exemples de tajwid',
-    usage: 'Écoute du verset d\'un exemple de règle, en streaming depuis verses.quran.foundation (rien n\'est copié dans l\'application)',
+    id: 'qf-audio-verset', nom: 'Quran Foundation : enregistrement du verset (Mishari Alafasy)',
+    usage: 'Écoute du Coran (verset seul, boucle, passage, écran verrouillé) et bouton ▶ des exemples de tajwid, en streaming depuis verses.quran.foundation (rien n\'est copié dans l\'application)',
     licence: 'Conditions d\'utilisation de Quran Foundation', version: 'relevé du 17/12/2026',
     mention: 'Audio fourni par Quran Foundation. Récitant : Mishari Alafasy.',
+  }, {
+    id: 'everyayah-ali-jaber', nom: 'EveryAyah.com : enregistrement verset par verset (Ali Jaber, 64 kbps)',
+    usage: 'Écoute du Coran avec le récitant Ali Jaber, en streaming depuis everyayah.com (rien n\'est copié dans l\'application)',
+    licence: 'Non précisée par le site : à confirmer', version: 'fichiers Ali_Jaber_64kbps, relevé du 19/12/2026',
+    mention: 'Audio fourni par EveryAyah.com. Récitant : Ali Jaber. Aucune modification de l\'enregistrement.',
   }, {
     id: 'tawbah', nom: 'Le Coran et la traduction du sens de ses versets (Éditions Tawbah, 4e éd. 2022, ISBN 978-2-916457-38-3) : pages françaises',
     usage: 'Mode livre : page française (traduction, exégèse et annotations) face à la page arabe correspondante du mushaf',

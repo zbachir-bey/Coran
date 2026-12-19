@@ -4,6 +4,7 @@
   import type { Selection } from '../lib/selection';
   import { selectionMot } from '../lib/toucher';
   import { motsAppris } from '../lib/motsAppris.svelte';
+  import { ecoute } from '../lib/ecoute.svelte';
 
   type Verset = { cle: string; mots: Mot[] };
   let { page, onselection }: { page: number; onselection: (s: Selection) => void } = $props();
@@ -72,6 +73,7 @@
       {:else if traduction && traduction[v.cle]}<p lang="fr">{traduction[v.cle]}</p>
       {:else}<p class="indispo">Traduction non disponible</p>{/if}
       <div class="boutons">
+        <button onclick={() => ecoute.jouerSeul(v.cle)} aria-pressed={ecoute.joueSeul(v.cle)} aria-label={ecoute.joueSeul(v.cle) ? `Arrêter le verset ${v.cle}` : `Écouter le verset ${v.cle} seulement`}>{ecoute.joueSeul(v.cle) ? '■' : '▶'}</button>
         <button class:actif={ouvert[v.cle]} aria-pressed={!!ouvert[v.cle]} onclick={() => basculer(v.cle)}>Tafsir</button>
       </div>
       {#if ouvert[v.cle]}

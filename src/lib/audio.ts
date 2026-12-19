@@ -1,20 +1,12 @@
-// Écoute d'un verset en streaming depuis Quran Foundation (rien n'est copié dans l'application ni dans le dépôt).
-// Récitant : Mishari Alafasy, enregistrement publié par Quran Foundation.
-export const RECITANT = 'Mishari Alafasy';
-let lecteur: HTMLAudioElement | null = null;
-let enCours: string | null = null;
+// Écoute d'un verset isolé (bouton ▶ des exemples de tajwid) : passe par le lecteur commun (src/lib/ecoute.svelte.ts).
+import { ecoute, RECITANTS } from './ecoute.svelte';
 
-export const urlVerset = (cle: string) => {
-  const [s, a] = cle.split(':').map(Number);
-  return `https://verses.quran.foundation/Alafasy/mp3/${String(s).padStart(3, '0')}${String(a).padStart(3, '0')}.mp3`;
-};
+export const RECITANT = RECITANTS.alafasy.nom;
+export const urlVerset = (cle: string) => { const [s, a] = cle.split(':').map(Number); return RECITANTS.alafasy.url(s, a); };
 
 /** Joue le verset « sourate:verset » ; un second appel avec le même verset l'arrête. Renvoie false si la lecture échoue (hors connexion). */
 export async function basculerVerset(cle: string, fin: () => void): Promise<boolean> {
-  lecteur?.pause();
-  if (enCours === cle) { enCours = null; lecteur = null; fin(); return true; }
-  enCours = cle;
-  lecteur = new Audio(urlVerset(cle));
-  lecteur.onended = () => { enCours = null; fin(); };
-  try { await lecteur.play(); return true; } catch { enCours = null; fin(); return false; }
+  if (ecoute.joueSeul(cle)) { ecoute.arreter(); fin(); return true; }
+  ecoute.jouerSeul(cle, fin);
+  return true;
 }
