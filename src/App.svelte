@@ -17,6 +17,7 @@
   import MiniLecteur from './components/MiniLecteur.svelte';
   import { ecoute } from './lib/ecoute.svelte';
   import { appliquerPalette } from './lib/palette';
+  import { barres } from './lib/barres.svelte';
 
   $effect(() => { appliquerPalette(etat.palette, etat.theme === 'sombre'); });
   etat.charger();
@@ -32,6 +33,8 @@
     '/reglages': 'reglages', '/sources': 'reglages', '/recitation-test': 'reglages',
   };
   const ongletActif = $derived<Onglet>(route.houdas ? 'rechercher' : ONGLET_DE[route.chemin] ?? 'lire');
+  // Dans le lecteur, un toucher dans le vide masque aussi la barre des onglets (et les boutons ronds).
+  const barresMasquees = $derived(ongletActif === 'lire' && !barres.visibles);
   const ONGLETS: { id: Onglet; href: string; nom: string }[] = [
     { id: 'accueil', href: '#/accueil', nom: 'Accueil' },
     { id: 'lire', href: '#/', nom: 'Lire' },
@@ -42,7 +45,7 @@
 </script>
 
 {#if etat.pret}
-  <div class="coque" style:--decalage={ecoute.etat !== 'arret' ? '4.4rem' : '0rem'}>
+  <div class="coque" class:plein={barresMasquees} style:--decalage={ecoute.etat !== 'arret' ? '4.4rem' : '0rem'}>
     <main>
       {#if route.chemin === '/accueil'}<Accueil />
       {:else if route.chemin === '/apprendre'}<Apprendre />
@@ -61,11 +64,11 @@
     {:else if ecoute.panneauOuvert}
       <Ecoute fermer={() => (ecoute.panneauOuvert = false)} />
     {:else if route.chemin !== '/recitation-test'}
-      <button class="micro ecouter" onclick={() => ecoute.ouvrirPanneau()} aria-label="Écouter le Coran">🎧</button>
-      <button class="micro" onclick={() => { ecoute.panneauOuvert = false; microOuvert = true; }} aria-label="Récitation au micro">🎤</button>
+      <button class="micro ecouter" class:masquee={barresMasquees} onclick={() => ecoute.ouvrirPanneau()} aria-label="Écouter le Coran"><Icone nom="ecouter" taille={26} /></button>
+      <button class="micro" class:masquee={barresMasquees} onclick={() => { ecoute.panneauOuvert = false; microOuvert = true; }} aria-label="Récitation au micro"><Icone nom="micro" taille={26} /></button>
     {/if}
     <MiniLecteur />
-    <nav class="verre" aria-label="Navigation principale">
+    <nav class="verre" class:masquee={barresMasquees} aria-label="Navigation principale">
       {#each ONGLETS as o}
         <a href={o.href} class:actif={ongletActif === o.id} aria-current={ongletActif === o.id ? 'page' : undefined}>
           <Icone nom={o.id} taille={22} />
@@ -78,14 +81,19 @@
 
 <style>
   .coque { display: flex; flex-direction: column; height: 100dvh; padding-bottom: var(--barre-h); }
+  .coque.plein { padding-bottom: 0; }
   main { flex: 1; overflow-y: auto; }
   .micro { position: fixed; right: 1rem; bottom: calc(var(--barre-h) + .6rem + var(--decalage, 0rem)); width: 56px; height: 56px; border-radius: 50%;
-           font-size: 1.5rem; padding: 0; background: var(--accent); color: var(--fond); border-color: var(--accent); box-shadow: 0 2px 8px #0004; z-index: 5; }
+           padding: 0; display: flex; align-items: center; justify-content: center; background: var(--accent); color: var(--fond); border-color: var(--accent); box-shadow: 0 2px 8px #0004; z-index: 5; }
   .micro.ecouter { bottom: calc(var(--barre-h) + .6rem + 64px + var(--decalage, 0rem)); }
   /* Barre flottante : pilule en verre dépoli, au-dessus du bas de l'écran (marge de sécurité de l'iPhone comprise). */
   nav { position: fixed; left: 50%; transform: translateX(-50%); z-index: 10;
         bottom: calc(.6rem + env(safe-area-inset-bottom)); width: min(calc(100% - 1.2rem), 460px);
         display: flex; gap: var(--e1); padding: .3rem; border-radius: var(--r-pilule); }
+  .micro { transition: opacity var(--duree), visibility 0s; }
+  .micro.masquee { opacity: 0; visibility: hidden; transition: opacity var(--duree), visibility 0s var(--duree); }
+  nav { transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s; }
+  nav.masquee { transform: translate(-50%, 200%); opacity: 0; visibility: hidden; transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s var(--duree); }
   nav a { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 52px; min-width: 44px;
           border-radius: var(--r-pilule); color: var(--discret); text-decoration: none; font-size: .68rem; font-weight: 500;
           transition: background var(--duree-courte), color var(--duree-courte); }

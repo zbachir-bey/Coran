@@ -1,6 +1,9 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
   import { route } from '../lib/route.svelte';
+  import { barres } from '../lib/barres.svelte';
+  import Icone from './Icone.svelte';
+  import Interrupteur from './Interrupteur.svelte';
   import Navigation from './Navigation.svelte';
   import PageMushaf from './PageMushaf.svelte';
   import PageVersets from './PageVersets.svelte';
@@ -39,49 +42,104 @@
     return () => clearInterval(t);
   });
   const aller = (n: number) => { if (n >= 1 && n <= 604) route.aller(`/page/${n}`); };
+
+  // Panneaux ouverts depuis l'en-tête (un seul à la fois) ; ils se ferment au changement de page.
+  let panneau = $state<'aller' | 'reglages' | null>(null);
+  const ouvrir = (p: 'aller' | 'reglages') => { panneau = panneau === p ? null : p; };
+  $effect(() => { page; panneau = null; });
+  // Le lecteur est toujours ouvert avec les barres visibles.
+  $effect(() => { barres.visibles = true; return () => { barres.visibles = true; }; });
+  function toucherVide(e: MouseEvent) {
+    const cible = e.target as Element;
+    if (cible.closest('.mot, button, a, input, select, label, [role="button"], [role="switch"], .panneau, .barre-haut, .barre-pages, .feuille')) return;
+    if (getSelection()?.toString()) return; // appui long : sélection de texte en cours
+    if (panneau) { panneau = null; return; }
+    barres.basculer();
+  }
 </script>
 
-<header>
-  <Navigation {page} />
-  <div class="actions">
-    <span class="groupe" role="group" aria-label="Mode">
-      <button class:actif={etat.mode === 'lecture'} onclick={() => etat.changerMode('lecture')}>Lecture</button>
-      <button class:actif={etat.mode === 'tajwid'} onclick={() => etat.changerMode('tajwid')}>Tajwid</button>
-      <button class:actif={etat.mode === 'vocabulaire'} onclick={() => etat.changerMode('vocabulaire')}>Vocabulaire</button>
-    </span>
-    <button class:actif={etat.affichage === 'mushaf'} onclick={() => etat.changerAffichage('mushaf')}>Mushaf</button>
-    <button class:actif={etat.affichage === 'verset'} onclick={() => etat.changerAffichage('verset')}>Arabe + français</button>
-    <button class:actif={etat.affichage === 'livre'} onclick={() => etat.changerAffichage('livre')}>Livre (Tawbah)</button>
-    <button class:actif={etat.affichage === 'defilement'} onclick={() => etat.changerAffichage('defilement')}>Défilement (Tawbah)</button>
-    <button aria-pressed={etat.estMarquee(page)} onclick={() => etat.basculerMarque(page)}>
-      {etat.estMarquee(page) ? '★ Marquée' : '☆ Marquer'}
+<!-- Lecteur plein écran : un toucher dans le vide masque ou rappelle les barres ; un mot, un bouton ou un lien garde son action. -->
+<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
+<div class="lecteur" onclick={toucherVide}>
+  <header class="barre-haut verre" class:masquee={!barres.visibles}>
+    <button class="titre-page" aria-expanded={panneau === 'aller'} aria-label="Aller à une sourate, un juz ou une page" onclick={() => ouvrir('aller')}>
+      <Icone nom="liste" taille={20} /><span>Page {page} / 604</span>
     </button>
-  </div>
-</header>
-{#if etat.mode === 'tajwid'}<Legende />{/if}
-{#if etat.mode === 'vocabulaire'}<Progression {page} />{/if}
+    <button class="rond etoile" class:on={etat.estMarquee(page)} aria-pressed={etat.estMarquee(page)}
+            aria-label={etat.estMarquee(page) ? 'Retirer le marque-page' : 'Marquer la page'} onclick={() => etat.basculerMarque(page)}>
+      <Icone nom="etoile" taille={21} />
+    </button>
+    <button class="rond" aria-expanded={panneau === 'reglages'} aria-label="Réglages de lecture" onclick={() => ouvrir('reglages')}>
+      <Icone nom="reglages" taille={21} />
+    </button>
+  </header>
 
-<section class="corps" class:avec-feuille={selection}>
-  {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
-</section>
+  {#if panneau && barres.visibles}
+    <div class="panneau verre" role="dialog" aria-label={panneau === 'aller' ? 'Aller à' : 'Réglages de lecture'}>
+      {#if panneau === 'aller'}
+        <Navigation {page} />
+      {:else}
+        <h2>Pendant la lecture</h2>
+        <Interrupteur actif={etat.mode === 'tajwid'} libelle="Tajwid" detail="Couleurs des règles ; touche une couleur pour la règle"
+                      onchange={(v) => etat.changerMode(v ? 'tajwid' : 'lecture')} />
+        <Interrupteur actif={etat.mode === 'vocabulaire'} libelle="Vocabulaire" detail="Mots appris en couleur ; touche un mot pour le sens"
+                      onchange={(v) => etat.changerMode(v ? 'vocabulaire' : 'lecture')} />
+        <p class="note">Un seul des deux à la fois : les couleurs du tajwid et celles du vocabulaire se mélangeraient.</p>
+        <h2>Affichage</h2>
+        <div class="choix" role="group" aria-label="Affichage">
+          <button class:actif={etat.affichage === 'mushaf'} aria-pressed={etat.affichage === 'mushaf'} onclick={() => etat.changerAffichage('mushaf')}>Mushaf</button>
+          <button class:actif={etat.affichage === 'verset'} aria-pressed={etat.affichage === 'verset'} onclick={() => etat.changerAffichage('verset')}>Arabe + français</button>
+          <button class:actif={etat.affichage === 'livre'} aria-pressed={etat.affichage === 'livre'} onclick={() => etat.changerAffichage('livre')}>Livre (Tawbah)</button>
+          <button class:actif={etat.affichage === 'defilement'} aria-pressed={etat.affichage === 'defilement'} onclick={() => etat.changerAffichage('defilement')}>Défilement (Tawbah)</button>
+        </div>
+      {/if}
+    </div>
+  {/if}
 
-{#if selection}<InfoMot {selection} {page} onfermer={() => (selection = null)} />{/if}
+  {#if etat.mode === 'tajwid'}<Legende />{/if}
+  {#if etat.mode === 'vocabulaire'}<Progression {page} />{/if}
 
-<footer>
-  <!-- Le mushaf se lit de droite à gauche : « suivante » est à gauche -->
-  <button onclick={() => aller(page + 1)} disabled={page >= 604}>← Page suivante</button>
-  <span>Page {page} / 604</span>
-  <button onclick={() => aller(page - 1)} disabled={page <= 1}>Page précédente →</button>
-</footer>
+  <section class="corps" class:avec-feuille={selection}>
+    {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
+  </section>
+
+  {#if selection}<InfoMot {selection} {page} onfermer={() => (selection = null)} />{/if}
+
+  <footer class="barre-pages verre" class:masquee={!barres.visibles}>
+    <!-- Le mushaf se lit de droite à gauche : « suivante » est à gauche -->
+    <button class="rond" onclick={() => aller(page + 1)} disabled={page >= 604} aria-label="Page suivante"><Icone nom="precedent" /></button>
+    <span>Page {page} / 604</span>
+    <button class="rond" onclick={() => aller(page - 1)} disabled={page <= 1} aria-label="Page précédente"><Icone nom="suivant" /></button>
+  </footer>
+</div>
 
 <style>
   :global(.mot.exemple) { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
-  header { padding: .5rem; border-bottom: 1px solid var(--bord); display: grid; gap: .5rem; }
-  .actions { display: flex; gap: .4rem; flex-wrap: wrap; }
-  .corps { padding: .5rem; }
+  /* Quand on remonte un mot touché, il ne doit pas passer sous l'en-tête. */
+  :global(.mot) { scroll-margin-top: 4.6rem; }
+  .lecteur { min-height: 100%; padding-top: calc(4.2rem + env(safe-area-inset-top)); }
+  .corps { padding: .5rem .5rem 5rem; }
   .corps.avec-feuille { padding-bottom: 48vh; }
-  .groupe { display: inline-flex; gap: .2rem; }
-  footer { display: flex; justify-content: space-between; align-items: center; gap: .4rem;
-           padding: .5rem; position: sticky; bottom: 0; background: var(--fond); border-top: 1px solid var(--bord); }
-  footer span { color: var(--discret); font-size: .85rem; }
+  .barre-haut { position: fixed; z-index: 8; top: calc(.5rem + env(safe-area-inset-top)); left: 50%; width: min(calc(100% - 1.2rem), 640px);
+                display: flex; align-items: center; gap: var(--e2); padding: .3rem; border-radius: var(--r-pilule);
+                transform: translateX(-50%); transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s; }
+  .barre-haut.masquee { transform: translate(-50%, -150%); opacity: 0; visibility: hidden; transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s var(--duree); }
+  .titre-page { flex: 1; display: flex; align-items: center; gap: .5rem; justify-content: flex-start; border: 0; background: transparent;
+                border-radius: var(--r-pilule); padding: 0 .9rem; min-height: 44px; font-weight: 600; }
+  .rond { width: 44px; height: 44px; padding: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+          background: transparent; border: 0; color: var(--texte); }
+  .rond:disabled { opacity: .35; }
+  .etoile.on { color: var(--accent); }
+  .etoile.on :global(svg) { fill: currentColor; }
+  .panneau { position: fixed; z-index: 9; top: calc(4rem + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%);
+             width: min(calc(100% - 1.2rem), 640px); max-height: calc(100dvh - 9rem); overflow: auto; padding: .8rem 1rem; border-radius: var(--r-grand); }
+  .panneau h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--discret); margin: .6rem 0 .2rem; }
+  .panneau h2:first-child { margin-top: 0; }
+  .note { font-size: .8rem; color: var(--discret); margin: .2rem 0; }
+  .choix { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
+  .barre-pages { position: fixed; z-index: 9; left: 50%; transform: translateX(-50%); bottom: calc(var(--barre-h) + .1rem);
+                 display: flex; align-items: center; gap: var(--e3); padding: .2rem; border-radius: var(--r-pilule);
+                 transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s; }
+  .barre-pages span { color: var(--discret); font-size: .85rem; min-width: 6.5rem; text-align: center; }
+  .barre-pages.masquee { transform: translate(-50%, 200%); opacity: 0; visibility: hidden; transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s var(--duree); }
 </style>
