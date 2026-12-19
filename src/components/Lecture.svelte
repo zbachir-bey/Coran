@@ -119,7 +119,7 @@
   :global(.mot) { scroll-margin-top: 4.6rem; }
   .lecteur { min-height: 100%; padding-top: calc(4.2rem + env(safe-area-inset-top)); }
   .corps { padding: .5rem .5rem 5rem; }
-  .corps.avec-feuille { padding-bottom: 48vh; }
+  .corps.avec-feuille { padding-bottom: 62vh; }
   .barre-haut { position: fixed; z-index: 8; top: calc(.5rem + env(safe-area-inset-top)); left: 50%; width: min(calc(100% - 1.2rem), 640px);
                 display: flex; align-items: center; gap: var(--e2); padding: .3rem; border-radius: var(--r-pilule);
                 transform: translateX(-50%); transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s; }
