@@ -46,6 +46,12 @@
   let dernierePage = 0;
   let desabonner: (() => void) | null = null;
 
+  // Une fois le modèle installé sur l'appareil, il se charge tout seul à l'ouverture (aucun bouton de téléchargement).
+  let installee = $state<'auto' | 'lite' | 'full' | null | undefined>(moteurPartage ? 'auto' : undefined);
+  lire<'auto' | 'lite' | 'full' | null>('recitation-installee', null).then((v) => { if (installee === undefined) installee = v; });
+  $effect(() => {
+    if (installee && reglesVues && etatChargement === 'attente') { version = installee; void charger(true); }
+  });
   if (panneau) lire<boolean>('recitation-regles-vues', false).then((v) => (reglesVues = v));
   lire<boolean>('memo-indice', false).then((v) => (memo.indice = v));
   const basculerIndice = () => { memo.indice = !memo.indice; ecrire('memo-indice', memo.indice); };
@@ -71,7 +77,7 @@
   const lien = (k: string, w: number) => { const p = page(k); return p ? `#/page/${p}?mot=${k}:${motMushaf(k, w)}` : null; };
   function noter(type: string, texte: string) { journal = [{ type, texte }, ...journal].slice(0, 80); }
 
-  async function charger() {
+  async function charger(auto = false) {
     erreur = ''; infos = []; vitesse = null; etatChargement = 'charge';
     const t0 = performance.now();
     try {
@@ -92,10 +98,12 @@
       moteur = moteurPartage = m; indicePartage = indice; infosPartagees = infos;
       progression = '';
       etatChargement = 'pret';
+      installee = version; ecrire('recitation-installee', version); // plus de bouton de téléchargement aux ouvertures suivantes
     } catch (e) {
       progression = '';
       erreur = `${(e as Error).name ?? 'Erreur'} : ${(e as Error).message ?? e}`;
       etatChargement = 'erreur';
+      if (auto) { installee = null; ecrire('recitation-installee', null); }
     }
   }
 
@@ -269,7 +277,7 @@
     {#if !panneau}
       <p class="aviso"><strong>Version d'essai.</strong> Elle peut se tromper dans les deux sens (fausse alerte, erreur non vue) et ne remplace pas un enseignant. Prévue pour une voix d'adulte, en récitation Hafs, dans un endroit calme. Le calcul se fait sur cet appareil ; ta voix n'est ni enregistrée ni envoyée.</p>
     {/if}
-    {#if etatChargement !== 'pret'}
+    {#if etatChargement !== 'pret' && (installee === null || etatChargement === 'erreur')}
       {#if !panneau}<h2>1. Préparer</h2>{/if}
       <div class="ligne">
         <label>Version
@@ -279,10 +287,11 @@
             <option value="full">Complète (environ 107 Mo)</option>
           </select>
         </label>
-        <button class="actif" onclick={charger} disabled={etatChargement === 'charge'}>Télécharger et préparer</button>
+        <button class="actif" onclick={() => charger()} disabled={etatChargement === 'charge'}>Télécharger et préparer</button>
       </div>
       <p class="discret">Le téléchargement n'a lieu qu'une fois ; ensuite tout marche sans réseau. Préfère le wifi.</p>
     {/if}
+    {#if installee && etatChargement === 'charge' && !progression}<p role="status">Préparation sur l'appareil…</p>{/if}
     {#if progression}<p role="status">{progression}</p>{/if}
     {#if erreur}<p class="indispo" role="alert">{erreur}</p>{/if}
     {#if !panneau}
