@@ -82,3 +82,7 @@ Mesure avant/après, mêmes enregistrements :
 - **« Je ne sais plus »** : montre les mots restants du verset ; compte comme un oubli. **Reprendre au verset de l'erreur** : les mots à partir de ce verset sont recachés.
 - **Bilan** : mots récités sans erreur sur le total, liste des fautes ; gardé dans l'appareil (IndexedDB `memo-bilans`, 50 derniers), sans note ni classement.
 - Essais (Chromium, micro simulé) : « Fatiha juste » : tous les mots réapparaissent un à un, 0 faute ; « Fatiha erreur » : arrêt au verset 1 mot 3 pour une voyelle changée, mot entouré, bilan affiché. Non essayé sur téléphone.
+
+## Installation une seule fois (19/12)
+
+Après le premier « Télécharger et préparer », l'application retient (IndexedDB `recitation-installee`) que le modèle est sur l'appareil. Aux ouvertures suivantes, le micro charge le modèle tout seul depuis le cache de l'appareil, sans bouton de téléchargement ; si le cache a été vidé, le bouton revient. Essai (Chromium, micro simulé) : 2e visite hors ligne, pas de bouton, prêt en 3,3 s.
