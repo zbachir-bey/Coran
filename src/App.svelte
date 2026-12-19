@@ -10,6 +10,7 @@
   import Recherche from './components/Recherche.svelte';
   import Accueil from './components/Accueil.svelte';
   import Apprendre from './components/Apprendre.svelte';
+  import Bibliotheque from './components/Bibliotheque.svelte';
   import Icone from './components/Icone.svelte';
   import Houdas from './components/Houdas.svelte';
   import Recitation from './components/Recitation.svelte';
@@ -27,7 +28,7 @@
   // Onglet de la barre du bas pour chaque écran : les écrans existants sont rangés sous les 5 onglets, aucun n'est retiré.
   type Onglet = 'accueil' | 'lire' | 'rechercher' | 'apprendre' | 'reglages';
   const ONGLET_DE: Record<string, Onglet> = {
-    '/accueil': 'accueil', '/marques': 'accueil',
+    '/accueil': 'accueil', '/marques': 'accueil', '/bibliotheque': 'lire',
     '/recherche': 'rechercher',
     '/apprendre': 'apprendre', '/mots': 'apprendre', '/regles': 'apprendre',
     '/reglages': 'reglages', '/sources': 'reglages', '/recitation-test': 'reglages',
@@ -37,7 +38,7 @@
   const barresMasquees = $derived(ongletActif === 'lire' && !barres.visibles);
   const ONGLETS: { id: Onglet; href: string; nom: string }[] = [
     { id: 'accueil', href: '#/accueil', nom: 'Accueil' },
-    { id: 'lire', href: '#/', nom: 'Lire' },
+    { id: 'lire', href: '#/bibliotheque', nom: 'Lire' },
     { id: 'rechercher', href: '#/recherche', nom: 'Rechercher' },
     { id: 'apprendre', href: '#/apprendre', nom: 'Apprendre' },
     { id: 'reglages', href: '#/reglages', nom: 'Réglages' },
@@ -48,6 +49,7 @@
   <div class="coque" class:plein={barresMasquees} style:--decalage={ecoute.etat !== 'arret' ? '4.4rem' : '0rem'}>
     <main>
       {#if route.chemin === '/accueil'}<Accueil />
+      {:else if route.chemin === '/bibliotheque'}<Bibliotheque />
       {:else if route.chemin === '/apprendre'}<Apprendre />
       {:else if route.chemin === '/marques'}<Marques />
       {:else if route.chemin === '/reglages'}<Reglages />
@@ -63,7 +65,7 @@
       <Recitation panneau fermer={() => (microOuvert = false)} />
     {:else if ecoute.panneauOuvert}
       <Ecoute fermer={() => (ecoute.panneauOuvert = false)} />
-    {:else if route.chemin !== '/recitation-test'}
+    {:else if route.chemin !== '/recitation-test' && route.chemin !== '/bibliotheque'}
       <button class="micro ecouter" class:masquee={barresMasquees} onclick={() => ecoute.ouvrirPanneau()} aria-label="Écouter le Coran"><Icone nom="ecouter" taille={26} /></button>
       <button class="micro" class:masquee={barresMasquees} onclick={() => { ecoute.panneauOuvert = false; microOuvert = true; }} aria-label="Récitation au micro"><Icone nom="micro" taille={26} /></button>
     {/if}

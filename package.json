@@ -17,6 +17,7 @@
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^5.0.0",
+    "@types/three": "^0.170.0",
     "dictionary-fr": "^3.0.0",
     "lucide-static": "^1.94.0",
     "nspell": "^2.1.5",
@@ -28,6 +29,7 @@
   },
   "dependencies": {
     "@tilawa/core": "2.5.1",
-    "onnxruntime-web": "1.30.0"
+    "onnxruntime-web": "1.30.0",
+    "three": "^0.170.0"
   }
 }

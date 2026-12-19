@@ -25,6 +25,8 @@
   <h2>Interface</h2>
   <p><strong>Manrope</strong> — police des titres et des boutons.<br /><small>Licence SIL Open Font 1.1, https://github.com/sharanda/manrope (paquet @fontsource-variable/manrope 5.3.2). Le texte arabe et la traduction n'utilisent pas cette police.</small></p>
   <p><strong>Lucide</strong> — icônes de l'interface, dessins inchangés.<br /><small>Licence ISC, https://lucide.dev (paquet lucide-static 1.94.0).</small></p>
+  <p><strong>three.js</strong> — affichage 3D de la bibliothèque (étagère, couvertures).<br /><small>Licence MIT, https://threejs.org (paquet three 0.170).</small></p>
+  <p><strong>Couvertures</strong> — illustrations d'après les livres de Patrick (Mushaf et Éditions Tawbah) ; ce ne sont pas des éditions officielles.</p>
   <p><small>Application sous licence GPL-3.0.</small></p>
 </section>
 
