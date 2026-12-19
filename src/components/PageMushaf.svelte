@@ -103,7 +103,7 @@
 <style>
   .page { container-type: inline-size; max-width: 34rem; margin: 0 auto; padding: 1.5cqw 2cqw;
           display: flex; flex-direction: column; justify-content: center;
-          border: 1px solid var(--bord); border-radius: 6px; background: var(--page, var(--carte)); }
+          background: transparent; }
   .ligne { display: flex; justify-content: space-between; align-items: center; height: 1.9em; white-space: nowrap;
            font-size: 5.3cqw; line-height: 1; }
   .ligne.centre { justify-content: center; gap: .3em; }
@@ -115,6 +115,6 @@
   /* Mode mémorisation : le mot est recouvert (valable aussi pour les polices à couleurs du tajwid) ; l'indice est la première lettre du texte du mushaf. */
   .mot.masque { position: relative; color: transparent; pointer-events: none; }
   .mot.masque::after { content: attr(data-indice); position: absolute; inset: 8% -2px 8% -2px; display: flex; align-items: center; justify-content: center;
-                       background: var(--page, var(--carte)); border-bottom: 2px dotted var(--discret); color: var(--discret); font-family: system-ui, 'Noto Naskh Arabic', serif; font-size: .8em; }
+                       background: var(--fond); border-bottom: 2px dotted var(--discret); color: var(--discret); font-family: system-ui, 'Noto Naskh Arabic', serif; font-size: .8em; }
   .mot.faute { outline: 2px solid var(--alerte); outline-offset: 1px; border-radius: 4px; background: color-mix(in srgb, var(--alerte) 18%, transparent); }
 </style>

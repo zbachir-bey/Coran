@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Icone from './Icone.svelte';
   import { chargerPage, chargerPageV4, chargerJson, chargerTawbahTexte, chargerTajwid, chargerTajwidMots, policePage, policePageV4, type TawbahSourate, type TawbahNote, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
   import { untrack } from 'svelte';
   import { etat } from '../lib/etat.svelte';
@@ -177,7 +178,7 @@
 
 {#if noteOuverte}
   <div class="feuille" role="dialog" aria-label="Note de bas de page">
-    <button class="fermer" aria-label="Fermer la note" onclick={() => (noteOuverte = null)}>✕</button>
+    <button class="fermer" aria-label="Fermer la note" onclick={() => (noteOuverte = null)}><Icone nom="fermer" taille={20} /></button>
     <h3>Note {noteOuverte.id.split(':')[1]} <small>(page {noteOuverte.id.split(':')[0]} du livre)</small></h3>
     {#if noteOuverte.note?.texte}
       {#if !noteOuverte.note.sur}<p class="alerte">Cette note contient des mots dont la lecture est incertaine (soulignés) : vérifier sur la page du livre.</p>{/if}
@@ -199,8 +200,10 @@
   .mot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .mot:focus-visible { outline: 2px solid var(--accent); }
   .texte, .note { line-height: 1.7; margin: .3rem 0; }
-  .renvoi { display: inline-block; vertical-align: super; font-size: .7rem; line-height: 1; min-width: 1.35rem; min-height: 1.35rem; padding: 0 .2rem; margin: 0 .1rem;
+  /* Zone tactile d'au moins 44 px autour de la petite pastille (sans l'agrandir à l'écran) */
+  .renvoi { position: relative; display: inline-block; vertical-align: super; font-size: .7rem; line-height: 1; min-width: 1.35rem; min-height: 1.35rem; padding: 0 .2rem; margin: 0 .1rem;
             border-radius: 50%; border: 1px solid var(--accent); color: var(--accent); background: var(--carte); cursor: pointer; }
+  .renvoi:not(.sans)::after { content: ''; position: absolute; inset: -13px; }
   .renvoi.sans { border-style: dashed; color: var(--discret); text-align: center; border-radius: 50%; cursor: default; }
   mark.douteux { background: color-mix(in srgb, orange 30%, transparent); color: inherit; text-decoration: underline wavy orange; text-underline-offset: 3px; border-radius: 2px; }
   .alerte { font-size: .85rem; color: var(--discret); border-inline-start: 3px solid orange; padding-inline-start: .5rem; margin: .2rem 0; }
@@ -209,5 +212,5 @@
   .feuille { position: fixed; left: 0; right: 0; bottom: 0; max-height: 50vh; overflow: auto; z-index: 20;
              background: var(--carte); border-top: 2px solid var(--accent); padding: .8rem 1rem 1.2rem; box-shadow: 0 -4px 16px rgb(0 0 0 / .2); }
   .feuille h3 { margin: 0 2.5rem .3rem 0; font-size: 1rem; }
-  .fermer { position: absolute; top: .3rem; inset-inline-end: .3rem; width: 44px; padding: 0; }
+  .fermer { position: absolute; top: .3rem; inset-inline-end: .3rem; width: 44px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
 </style>
