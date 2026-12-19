@@ -1,0 +1,12 @@
+export const VOYELLES: string;
+export type Executer = (mel: Float32Array, T: number) => Promise<{ donnees: Float32Array; trames: number; classes: number }>;
+export type EntreeVerset = { m: number; p: string; e: [number, number][] };
+export type Vu = { mot: number; t: number };
+export type Difference = { mot: number; attendu: string; entendu: string };
+export function decoderCTC(logprobs: Float32Array, trames: number, classes: number, phonemes: string[]): string;
+export function entendre(executer: Executer, audio: Float32Array, phonemes: string[]): Promise<string>;
+export function aligner(attendu: string, entendu: string): string[];
+export function voyellesDifferentes(attendu: string, entendu: string): { i: number; attendu: string; entendu: string }[];
+export function motDePosition(etendues: [number, number][], i: number): number;
+export function segmenter(vus: Vu[], nbMots: number, maxS?: number, avant?: number, apres?: number): { premier: number; dernier: number; debutMs: number; finMs: number }[];
+export function verifierVerset(executer: Executer, audio: Float32Array, d: EntreeVerset, vus: Vu[], phonemes: string[]): Promise<Difference[]>;

@@ -22,6 +22,13 @@ for (const a of ref.ayahs) {
   const n = mushaf.get(cle);
   if (n !== a.w.length && !(connus.has(cle) && n === a.w.length - 1)) ecarts.push(`${cle}\tmushaf=${n ?? 'absent'}\treference=${a.w.length}`);
 }
+// Sons attendus (contrôle des voyelles) : même nombre de mots que la référence pour chaque verset.
+const sons = JSON.parse(await readFile(join(racine, 'sources/locales/sons-attendus.json'), 'utf8')).versets;
+if (Object.keys(sons).length !== ref.ayahs.length) ecarts.push(`sons-attendus : ${Object.keys(sons).length} versets pour ${ref.ayahs.length}`);
+for (const a of ref.ayahs) {
+  const d = sons[`${a.s}:${a.a}`];
+  if (!d || d.m !== a.w.length || d.e.length !== d.m) ecarts.push(`${a.s}:${a.a}\tsons-attendus : ${d ? d.m + ' mots' : 'absent'} pour ${a.w.length}`);
+}
 console.log(`Versets de la référence : ${ref.ayahs.length} ; versets du mushaf : ${mushaf.size} ; écarts : ${ecarts.length}`);
 if (ecarts.length) console.log(ecarts.join('\n'));
 process.exit(ecarts.length ? 1 : 0);
