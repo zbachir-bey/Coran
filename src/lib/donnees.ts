@@ -118,6 +118,8 @@ export const chargerSymboles = () => chargerJson<Record<string, { u: string; nom
 /** Structure du Coran (clés des 6 236 versets dans l'ordre du mushaf, juz et page de chacun) : aucun texte. */
 export type IndexVersets = { cles: string[]; juz: number[]; page: number[] };
 export const chargerIndexVersets = () => chargerJson<IndexVersets>('versets.json');
+export type SignesPause = { source: { nom: string; mention: string; releve: string; note: string }; signes: { code: string; marque: string; titre: string; desc: string | null; exemple: string }[] };
+export const chargerSignesPause = () => chargerJson<SignesPause>('signes-pause.json');
 export const chargerSajda = () => chargerJson<Record<string, number>>('sajda.json');
 
 // Palettes de couleurs de la police : une règle CSS par page et par thème (0 = clair, 1 = sombre dans la police).

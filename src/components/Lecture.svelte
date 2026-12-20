@@ -14,6 +14,7 @@
   import InfoMot from './InfoMot.svelte';
   import Legende from './Legende.svelte';
   import Progression from './Progression.svelte';
+  import BandePages from './BandePages.svelte';
   import type { Selection } from '../lib/selection';
 
   let { page }: { page: number } = $props();
@@ -63,7 +64,7 @@
     const duree = pc.matches && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 480 : 0;
     return {
       duration: duree,
-      css: (t: number, u: number) => `transform-origin: ${dir > 0 ? 'right' : 'left'} center; transform: rotateY(${(dir > 0 ? 1 : -1) * u * 100}deg); filter: brightness(${1 - u * 0.35}); opacity: ${t < 0.2 ? t / 0.2 : 1}; z-index: 2; backface-visibility: hidden;`,
+      css: (t: number, u: number) => `transform-origin: ${dir > 0 ? 'right' : 'left'} center; transform: perspective(2200px) rotateY(${(dir > 0 ? 1 : -1) * u * 100}deg); filter: brightness(${1 - u * 0.35}); opacity: ${t < 0.2 ? t / 0.2 : 1}; z-index: 2; backface-visibility: hidden;`,
     };
   }
   function clavier(e: KeyboardEvent) {
@@ -85,6 +86,38 @@
     return () => { removeEventListener('mousemove', bouger); clearTimeout(t); };
   });
 
+  // --- Balayage (téléphone) : vers la droite = page suivante, comme on tourne un livre arabe ; vers la gauche = page précédente ---
+  // Livre Tawbah sur téléphone : une feuille à la fois, l'arabe puis le français de la même page, puis la page suivante.
+  let coteLivre = $state<'arabe' | 'francais'>('arabe');
+  const deuxCotes = matchMedia('(min-width: 900px)');
+  function feuilleSuivante(dir: 1 | -1) {
+    if (etat.affichage === 'livre' && !deuxCotes.matches) {
+      if (dir > 0) { if (coteLivre === 'arabe') coteLivre = 'francais'; else if (page < 604) { coteLivre = 'arabe'; aller(page + 1); } }
+      else if (coteLivre === 'francais') coteLivre = 'arabe';
+      else if (page > 1) { coteLivre = 'francais'; aller(page - 1); }
+      return;
+    }
+    aller(page + dir);
+  }
+  let depart: { x: number; y: number } | null = null;
+  function toucheDebut(e: TouchEvent) {
+    const cible = e.target as Element;
+    depart = null;
+    if (e.touches.length !== 1 || selection || panneau || barres.feuille) return;
+    if (cible.closest('.panneau, .barre-haut, .barre-pages, .feuille, input, select, textarea')) return;
+    const defile = cible.closest<HTMLElement>('.defile');
+    if (defile && defile.scrollWidth > defile.clientWidth) return; // image agrandie : le geste fait défiler l'image
+    depart = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+  }
+  function toucheFin(e: TouchEvent) {
+    const d = depart; depart = null;
+    if (!d || e.changedTouches.length !== 1) return;
+    if (getSelection()?.toString()) return; // appui long : sélection de texte en cours
+    const dx = e.changedTouches[0].clientX - d.x, dy = e.changedTouches[0].clientY - d.y;
+    if (Math.abs(dx) < 60 || Math.abs(dy) > Math.abs(dx) * 0.6) return; // geste court ou plutôt vertical : c'est un défilement
+    feuilleSuivante(dx > 0 ? 1 : -1);
+  }
+
   // Panneaux ouverts depuis l'en-tête (un seul à la fois) ; ils se ferment au changement de page.
   let panneau = $state<'aller' | 'reglages' | null>(null);
   const ouvrir = (p: 'aller' | 'reglages') => { panneau = panneau === p ? null : p; };
@@ -103,7 +136,7 @@
 
 <!-- Lecteur plein écran : un toucher dans le vide masque ou rappelle les barres ; un mot, un bouton ou un lien garde son action. -->
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
-<div class="lecteur" onclick={toucherVide}>
+<div class="lecteur" onclick={toucherVide} ontouchstart={toucheDebut} ontouchend={toucheFin}>
   <header class="barre-haut verre" class:masquee={!barres.visibles}>
     {#if etat.affichage === 'livre' || etat.affichage === 'defilement'}
       <!-- Livre Tawbah : « pages » (page du livre) ou « défilement » (texte versets par versets avec notes) -->
@@ -113,8 +146,14 @@
       </span>
     {/if}
     <button class="titre-page" aria-expanded={panneau === 'aller'} aria-label="Aller à une sourate, un juz ou une page" onclick={() => ouvrir('aller')}>
-      <Icone nom="liste" taille={20} /><span>Page {page} / 604</span>
+      <Icone nom="liste" taille={20} /><span>Page {page}</span>
     </button>
+    {#if etat.affichage === 'verset'}
+      <!-- Ouvert depuis une sourate : « arabe + français » ; un bouton pour ne garder que l'arabe (la page du mushaf) -->
+      <button class="bascule" onclick={() => { barres.depuisSourate = true; etat.changerAffichage('mushaf'); }}>Arabe seul</button>
+    {:else if etat.affichage === 'mushaf' && barres.depuisSourate}
+      <button class="bascule" onclick={() => etat.changerAffichage('verset')}>Arabe + français</button>
+    {/if}
     <button class="rond etoile" class:on={etat.estMarquee(page)} aria-pressed={etat.estMarquee(page)}
             aria-label={etat.estMarquee(page) ? 'Retirer le marque-page' : 'Marquer la page'} onclick={() => etat.basculerMarque(page)}>
       <Icone nom="etoile" taille={21} />
@@ -135,30 +174,23 @@
         <Interrupteur actif={etat.mode === 'vocabulaire'} libelle="Vocabulaire" detail="Mots appris en couleur ; touche un mot pour le sens"
                       onchange={(v) => etat.changerMode(v ? 'vocabulaire' : 'lecture')} />
         <p class="note">Un seul des deux à la fois : les couleurs du tajwid et celles du vocabulaire se mélangeraient.</p>
+        {#if etat.mode === 'tajwid'}<Legende />{/if}
+        {#if etat.mode === 'vocabulaire'}<Progression {page} />{/if}
+        <p class="note"><a href="#/signes">Que veulent dire les petits signes au-dessus des mots ?</a></p>
         {#if clesPage.length}
           <h2>Progression</h2>
           <Interrupteur actif={pageConnue} libelle="Versets de cette page connus" detail={`Marque les ${clesPage.length} versets qui commencent sur cette page`}
                         onchange={(v) => etat.definirVersets(clesPage, v)} />
         {/if}
-        <h2>Affichage</h2>
-        <div class="choix" role="group" aria-label="Affichage">
-          <button class:actif={etat.affichage === 'mushaf'} aria-pressed={etat.affichage === 'mushaf'} onclick={() => etat.changerAffichage('mushaf')}>Mushaf</button>
-          <button class:actif={etat.affichage === 'verset'} aria-pressed={etat.affichage === 'verset'} onclick={() => etat.changerAffichage('verset')}>Arabe + français</button>
-          <button class:actif={etat.affichage === 'livre'} aria-pressed={etat.affichage === 'livre'} onclick={() => etat.changerAffichage('livre')}>Livre (Tawbah)</button>
-          <button class:actif={etat.affichage === 'defilement'} aria-pressed={etat.affichage === 'defilement'} onclick={() => etat.changerAffichage('defilement')}>Défilement (Tawbah)</button>
-        </div>
       {/if}
     </div>
   {/if}
-
-  {#if etat.mode === 'tajwid'}<Legende />{/if}
-  {#if etat.mode === 'vocabulaire'}<Progression {page} />{/if}
 
   <section class="corps" class:avec-feuille={selection}>
     <div class="feuillets">
       {#key page}
         <div class="feuillet" class:mushaf={etat.affichage === 'mushaf'} out:tourner={{ sens }}>
-          {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
+          {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} bind:cote={coteLivre} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
         </div>
       {/key}
     </div>
@@ -166,12 +198,7 @@
 
   {#if selection}<InfoMot {selection} {page} onfermer={() => (selection = null)} />{/if}
 
-  <footer class="barre-pages verre" class:masquee={!barres.visibles || barres.feuille}>
-    <!-- Le mushaf se lit de droite à gauche : « suivante » est à gauche -->
-    <button class="rond" onclick={() => aller(page + 1)} disabled={page >= 604} aria-label="Page suivante"><Icone nom="precedent" /></button>
-    <span>Page {page} / 604</span>
-    <button class="rond" onclick={() => aller(page - 1)} disabled={page <= 1} aria-label="Page précédente"><Icone nom="suivant" /></button>
-  </footer>
+  <BandePages {page} {aller} masquee={!barres.visibles || barres.feuille} />
 </div>
 
 <style>
@@ -179,9 +206,9 @@
   /* Quand on remonte un mot touché, il ne doit pas passer sous l'en-tête. */
   :global(.mot) { scroll-margin-top: 4.6rem; }
   .lecteur { min-height: 100%; padding-top: calc(4.2rem + env(safe-area-inset-top)); }
-  .corps { padding: .5rem .5rem 5rem; }
+  .corps { padding: .5rem .5rem 10rem; }
   /* Les pages sont superposées pendant le tour de page : l'ancienne tourne par-dessus la nouvelle. */
-  .feuillets { display: grid; perspective: 2200px; }
+  .feuillets { display: grid; } /* la perspective est dans la transformation du feuillet qui tourne : un parent en perspective emprisonnerait les feuilles du bas (notes, page du livre) */
   .feuillet { grid-area: 1 / 1; min-width: 0; justify-self: center; width: 100%; background: var(--fond); }
   .feuillet.mushaf { max-width: 34rem; }
   .corps.avec-feuille { padding-bottom: 62vh; }
@@ -205,10 +232,5 @@
   .panneau h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--discret); margin: .6rem 0 .2rem; }
   .panneau h2:first-child { margin-top: 0; }
   .note { font-size: .8rem; color: var(--discret); margin: .2rem 0; }
-  .choix { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
-  .barre-pages { position: fixed; z-index: 9; left: 50%; transform: translateX(-50%); bottom: calc(var(--barre-h) + .1rem);
-                 display: flex; align-items: center; gap: var(--e3); padding: .2rem; border-radius: var(--r-pilule);
-                 transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s; }
-  .barre-pages span { color: var(--discret); font-size: .85rem; min-width: 6.5rem; text-align: center; }
-  .barre-pages.masquee { transform: translate(-50%, 200%); opacity: 0; visibility: hidden; transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s var(--duree); }
+  .bascule { flex: none; min-height: 40px; padding: 0 .8rem; border-radius: var(--r-pilule); border: 1px solid var(--bord); background: color-mix(in srgb, var(--discret) 16%, transparent); color: var(--texte); font-size: .85rem; white-space: nowrap; }
 </style>

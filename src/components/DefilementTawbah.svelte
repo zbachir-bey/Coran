@@ -7,6 +7,7 @@
   import type { Selection } from '../lib/selection';
   import { selectionMot } from '../lib/toucher';
   import { motsAppris } from '../lib/motsAppris.svelte';
+  import VoirPageLivre from './VoirPageLivre.svelte';
 
   // Mode défilement du livre Tawbah : les versets défilent (texte français du livre), un clic sur le petit numéro
   // en exposant ouvre la note de bas de page dans une petite fenêtre. Le texte vient d'une lecture automatique du PDF :
@@ -107,7 +108,10 @@
       return n === '?' ? { t: 'sans-note' } : { t: 'renvoi', id: m[1], n };
     });
   }
-  const voirPage = (p: number) => { etat.changerAffichage('livre'); route.aller(`/page/${p}`); };
+  // « Voir la page » : l'image de la page s'ouvre par-dessus le texte, sans quitter le défilement
+  let pageVue = $state<number | null>(null);
+  const voirPage = (p: number) => { pageVue = p; };
+  const douteux = (t?: string | null) => !!t && t.includes('⟦d|');
   // Sourate voisine : on change de sourate ici même (plusieurs petites sourates partagent une page)
   const sourateVoisine = (d: number) => {
     const s = (sourate ?? 1) + d;
@@ -150,6 +154,7 @@
         {#if v.delimitation?.length}<p class="alerte">Début ou fin de ce verset incertain : le texte ci-dessous peut contenir des mots des versets voisins (numéro de verset non lu).
           <button class="lien" onclick={() => voirPage(v.pages[0])}>Voir la page {v.pages[0]} du livre</button></p>{/if}
         <p lang="fr" class="texte">{@render rendu(v.texte, true)}</p>
+        {#if douteux(v.texte)}<p class="voir">{#each v.pages as pg}<button class="lien petit" onclick={() => voirPage(pg)}>Voir la page{v.pages.length > 1 ? ` ${pg}` : ''}</button>{/each}</p>{/if}
       {:else}
         <p class="indispo">Verset non disponible : texte non lu.
           <button class="lien" onclick={() => voirPage(v.pages[0])}>Voir la page {v.pages[0]} du livre</button></p>
@@ -176,6 +181,8 @@
   <p class="mention">Le Coran et la traduction du sens de ses versets, Éditions Tawbah (4e éd., 2022). Traduction : Nabil Aliouane. Notes de bas de page du livre. Texte reconnu automatiquement : peut contenir des fautes, signalées par un soulignement ; en cas de doute, voir la page en image.</p>
 {/if}
 
+{#if pageVue !== null}<VoirPageLivre page={pageVue} onfermer={() => (pageVue = null)} />{/if}
+
 {#if noteOuverte}
   <div class="feuille" role="dialog" aria-label="Note de bas de page">
     <button class="fermer" aria-label="Fermer la note" onclick={() => (noteOuverte = null)}><Icone nom="fermer" taille={20} /></button>
@@ -200,14 +207,16 @@
   .mot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .mot:focus-visible { outline: 2px solid var(--accent); }
   .texte, .note { line-height: 1.7; margin: .3rem 0; }
-  /* Zone tactile d'au moins 44 px autour de la petite pastille (sans l'agrandir à l'écran) */
-  .renvoi { position: relative; display: inline-block; vertical-align: super; font-size: .7rem; line-height: 1; min-width: 1.35rem; min-height: 1.35rem; padding: 0 .2rem; margin: 0 .1rem;
-            border-radius: 50%; border: 1px solid var(--accent); color: var(--accent); background: var(--carte); cursor: pointer; }
-  .renvoi:not(.sans)::after { content: ''; position: absolute; inset: -13px; }
-  .renvoi.sans { border-style: dashed; color: var(--discret); text-align: center; border-radius: 50%; cursor: default; }
+  /* Renvoi de note : un simple numéro en exposant, de la couleur d'accent (zone tactile d'au moins 44 px, sans agrandir le numéro) */
+  .renvoi { position: relative; display: inline; vertical-align: super; font-size: .75rem; line-height: 1; font-weight: 700; padding: 0 .15rem; margin: 0 .05rem;
+            border: 0; border-radius: 0; background: none; min-height: 0; min-width: 0; color: var(--accent); cursor: pointer; }
+  .renvoi:not(.sans)::after { content: ''; position: absolute; inset: -16px -12px; }
+  .renvoi.sans { color: var(--discret); cursor: default; }
   mark.douteux { background: color-mix(in srgb, orange 30%, transparent); color: inherit; text-decoration: underline wavy orange; text-underline-offset: 3px; border-radius: 2px; }
   .alerte { font-size: .85rem; color: var(--discret); border-inline-start: 3px solid orange; padding-inline-start: .5rem; margin: .2rem 0; }
   .lien { min-height: 36px; padding: 0 .3rem; background: none; border: 0; font: inherit; color: var(--accent); text-decoration: underline; }
+  .voir { margin: 0 0 .2rem; display: flex; gap: .6rem; }
+  .lien.petit { min-height: 32px; font-size: .8rem; }
   .autres { margin: .2rem 0 .2rem 1rem; padding: 0; }
   .feuille { position: fixed; left: 0; right: 0; bottom: 0; max-height: 50vh; overflow: auto; z-index: 20;
              background: var(--carte); border-top: 2px solid var(--accent); padding: .8rem 1rem 1.2rem; box-shadow: 0 -4px 16px rgb(0 0 0 / .2); }

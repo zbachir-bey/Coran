@@ -1,7 +1,7 @@
 <script lang="ts">
   import { route } from '../lib/route.svelte';
   import { etat } from '../lib/etat.svelte';
-  import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, type RegleTajwid, chargerSymboles, chargerSajda, chargerJson, chargerClassesRegles, type ClassesRegles, type Balise, type Tajwid } from '../lib/donnees';
+  import { chargerTajwid, chargerReglesTajwid, type ReglesTajwid, type RegleTajwid, chargerSymboles, chargerSignesPause, type SignesPause, chargerSajda, chargerJson, chargerClassesRegles, type ClassesRegles, type Balise, type Tajwid } from '../lib/donnees';
   import Exemple from './Exemple.svelte';
   import Icone from './Icone.svelte';
   import Interrupteur from './Interrupteur.svelte';
@@ -32,6 +32,8 @@
   let classesRegles = $state<ClassesRegles | null>(null);
   let reglesTajwid = $state<ReglesTajwid | null>(null);
   let symboles = $state<Record<string, { u: string; nom: string }> | null>(null);
+  let signesPause = $state<SignesPause | null>(null);
+  const pauseDe = (u: string) => signesPause?.signes.find((x) => x.code === u);
   let sajda = $state<Record<string, number> | null>(null);
   let sourates = $state<{ id: number; nom: string; arabe: string }[] | null>(null);
   $effect(() => {
@@ -39,6 +41,7 @@
     chargerClassesRegles().then((d) => (classesRegles = d));
     chargerReglesTajwid().then((d) => (reglesTajwid = d));
     chargerSymboles().then((d) => (symboles = d));
+    chargerSignesPause().then((d) => (signesPause = d));
     chargerSajda().then((d) => (sajda = d));
     chargerJson<{ id: number; nom: string; arabe: string }[]>('sourates.json').then((d) => (sourates = d));
   });
@@ -265,10 +268,17 @@
                   <span class="arabe glyphe">{affiche(s.c)}</span>
                   <div>
                     <p><strong>{s.nom}</strong> <small>({s.u}, nom officiel Unicode, en anglais)</small></p>
-                    <p>Explication : <span class="indispo">{NON_DISPO}</span></p>
+                    {#if pauseDe(s.u)}
+                      {@const sp = pauseDe(s.u)!}
+                      <p>Signe d'arrêt « <span lang="ar">{sp.marque}</span> » : <strong lang="en">{sp.titre}</strong>{#if sp.desc}<span lang="en"> : {sp.desc}</span>{/if} <small>(en anglais, source : Tanzil)</small></p>
+                      <p>Version française : <span class="indispo">{NON_DISPO}</span></p>
+                    {:else}
+                      <p>Explication : <span class="indispo">{NON_DISPO}</span></p>
+                    {/if}
                   </div>
                 </div>
               {/each}
+              <p><a href="#/signes">Tous les signes du mushaf</a></p>
             </div>
           {/if}
         </section>

@@ -114,6 +114,10 @@ const sonsAttendus = JSON.parse(await readFile(join(racine, 'sources', 'locales'
 if (Object.keys(sonsAttendus.versets).length !== 6236) echec('sons-attendus.json : 6 236 versets attendus');
 await mkdir(join(sortie, 'recitation'), { recursive: true });
 await copyFile(join(racine, 'sources', 'locales', 'sons-attendus.json'), join(sortie, 'recitation', 'sons-attendus.json'));
+// Signes d'arrêt (Tanzil / Glossaire du Complexe du Roi Fahd) : copiés tels quels.
+const signesPause = JSON.parse(await readFile(join(racine, 'sources', 'locales', 'signes-pause-tanzil.json'), 'utf8'));
+if (signesPause.signes.length !== 6) echec('signes-pause-tanzil.json : 6 signes attendus');
+await copyFile(join(racine, 'sources', 'locales', 'signes-pause-tanzil.json'), join(sortie, 'signes-pause.json'));
 await ecrireJson('sources.json', {
   sources: [...manifeste.sources, ...recherche.sources, {
     id: 'legende-tajwid-qf', nom: 'Légende des couleurs du tajwid (Quran Foundation, « Color Key » de la police QCF V4 Tajweed)',
@@ -130,6 +134,11 @@ await ecrireJson('sources.json', {
     usage: 'Choisit la règle affichée au clic sur une partie colorée (mode Tajwid). Quand plusieurs règles sont possibles, toutes sont montrées',
     licence: 'Table établie par le dépôt, non publiée par une source ; à faire relire', version: 'sources/locales/classes-qf-regles.json',
     mention: 'Les balises de Quran Foundation semblent produites par un algorithme : leur fiabilité n\'est pas vérifiée. Voir docs/etape-3-tajwid-cliquable.md.',
+  }, {
+    id: 'signes-pause-tanzil', nom: 'Signes d\'arrêt du mushaf (Tanzil, d\'après le Glossaire du Complexe du Roi Fahd)',
+    usage: 'Page « Signes du mushaf » et section « Symboles du mushaf » au clic sur un mot : description des six signes d\'arrêt, en anglais comme dans la source',
+    licence: 'Non vérifiée : documentation de Tanzil (tanzil.net)', version: 'relevé du 20/12/2026 (sources/locales/signes-pause-tanzil.json)',
+    mention: 'Texte recopié sans modification, en anglais ; pas de version française publiée trouvée.',
   }, {
     id: 'qf-audio-verset', nom: 'Quran Foundation : enregistrement du verset (Mishari Alafasy)',
     usage: 'Écoute du Coran (verset seul, boucle, passage, écran verrouillé) et bouton ▶ des exemples de tajwid, en streaming depuis verses.quran.foundation (rien n\'est copié dans l\'application)',
@@ -174,7 +183,7 @@ await ecrireJson('sources.json', {
   absentes: [
     ...recherche.absentes,
     { id: 'sens-mots-rares', nom: 'Sens français des mots dont le lemme n\'a pas de page sûre dans le Wiktionnaire', raison: 'non disponible : seule la glose anglaise publiée est affichée (Abdel Nour et GTAF non intégrés)' },
-    { id: 'explications-symboles', nom: 'Explications des symboles du mushaf (arrêts, prosternation, etc.) en français', raison: 'non disponible : aucune source française publiée et autorisée trouvée pour l\'instant (seul le nom officiel Unicode des symboles est affiché)' },
+    { id: 'explications-symboles', nom: 'Explications en français des symboles du mushaf (arrêts, prosternation, etc.)', raison: 'non disponible : aucune source française publiée et autorisée trouvée pour l\'instant. Les six signes d\'arrêt ont une description en anglais (Tanzil) ; les autres signes n\'ont que leur nom officiel Unicode' },
     ...(hamidullah ? [] : [{ id: 'hamidullah', nom: 'Traduction du sens des versets : Muhammad Hamidullah (révision du Complexe du Roi Fahd)', raison: 'non disponible : fichier QUL 227 pas encore importé' }]),
   ],
 });

@@ -1,0 +1,16 @@
+{
+  "source": {
+    "nom": "Tanzil, page « Pause Marks » (tanzil.net/docs/pause_marks)",
+    "mention": "Six signes d'arrêt du mushaf de Médine. Texte recopié sans modification, en anglais. Référence citée par Tanzil : Glossary of Qur'an-Related Terms, King Fahd Complex for the Printing of the Holy Qur'an.",
+    "releve": "20/12/2026",
+    "note": "Le rapprochement entre chaque signe et son code Unicode (champ « code ») est fait par le dépôt d'après le nom officiel Unicode du signe ; il n'est pas dans la page de Tanzil."
+  },
+  "signes": [
+    { "code": "U+06D8", "marque": "م", "titre": "Compulsory Pause", "desc": null, "exemple": "36:76" },
+    { "code": "U+06D9", "marque": "لا", "titre": "Impermissible Pause", "desc": null, "exemple": "16:57" },
+    { "code": "U+06DA", "marque": "ج", "titre": "Permissible Pause", "desc": "It is equally permissible to make pause or continue", "exemple": "2:45" },
+    { "code": "U+06D7", "marque": "قلى", "titre": "Permissible Pause", "desc": "It is preferred to make pause", "exemple": "16:17" },
+    { "code": "U+06D6", "marque": "صلى", "titre": "Permissible Pause", "desc": "It is preferred to continue", "exemple": "16:21" },
+    { "code": "U+06DB", "marque": "∴", "titre": "Interchangeable Pause", "desc": "You can pause on any of the two pause marks, not on both", "exemple": "2:2" }
+  ]
+}

@@ -162,6 +162,10 @@ export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], o
     const m = new THREE.Mesh(suivre(new THREE.PlaneGeometry(W * 1.6, bk.T * 4.2)), suivre(new THREE.MeshBasicMaterial({ map: shTex, transparent: true, depthWrite: false })));
     m.rotation.x = -Math.PI / 2; m.position.y = -H / 2 + 0.002; etagere.add(m); bk.shadow = m;
   });
+  // Fond clair : le plateau est teinté de sombre pour rester visible ; fond sombre : il reste en verre clair.
+  const lum = (() => { const c = new THREE.Color(options.papier || '#f4f2ee'); return 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b; })();
+  const fondClair = lum > 0.5;
+  if (fondClair) { (plank.material as THREE.MeshStandardMaterial).color.set(0x24342c); (lip.material as THREE.MeshBasicMaterial).color.set(0x24342c); }
   const etagereEtat = { o: 1 };
 
   // --- mouvements ---
@@ -317,7 +321,11 @@ export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], o
       sh.scale.set(bk.pos.s * (1 + sp * ((bk.T * 2.4) / (W * 1.6) - 1)), bk.pos.s * (1 + sp * ((W * 1.5) / (bk.T * 4.2) - 1)), 1);
     });
     etagere.visible = etagereEtat.o > 0.02;
-    (plank.material as THREE.MeshStandardMaterial).opacity = 0.12 * etagereEtat.o; (lip.material as THREE.MeshBasicMaterial).opacity = 0.3 * etagereEtat.o;
+    // Simple plateau où l'on pose les livres : il tient toujours en entier dans l'image (jamais coupé sur les côtés).
+    const visible = 2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * cam.d * camera.aspect;
+    const largeurPlateau = Math.min(9, visible * 0.62);
+    plank.scale.set(largeurPlateau / 9, 1, 0.6); lip.scale.x = largeurPlateau / 9; lip.position.z = 0.85 * 0.6;
+    (plank.material as THREE.MeshStandardMaterial).opacity = (fondClair ? 0.16 : 0.2) * etagereEtat.o; (lip.material as THREE.MeshBasicMaterial).opacity = (fondClair ? 0.5 : 0.45) * etagereEtat.o;
     camera.position.set(cam.x, cam.y, cam.d); camera.lookAt(cam.x, cam.ly, 0);
     renderer.render(scene, camera);
     if (!stop) raf = requestAnimationFrame(boucle);

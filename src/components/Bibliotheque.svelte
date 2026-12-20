@@ -1,6 +1,7 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
   import { route } from '../lib/route.svelte';
+  import { barres } from '../lib/barres.svelte';
   import { chargerJson, chargerIndexVersets, type IndexVersets } from '../lib/donnees';
   import type { Bibliotheque, LivreDef, Vue } from '../lib/biblio3d';
   import Icone from './Icone.svelte';
@@ -57,9 +58,30 @@
   });
   const lieuFr = (l?: string) => (l === 'makkah' ? 'Mecquoise' : l === 'madinah' ? 'Médinoise' : null);
 
+  // Repères des juz (bande à droite) : toucher ou glisser sur la bande fait défiler la liste jusqu'au juz.
+  let rail = $state<HTMLElement | null>(null);
+  let juzActif = $state<number | null>(null);
+  function allerAuJuz(j: number) {
+    juzActif = j;
+    // Un juz sans sourate affichée (recherche) n'existe pas dans la liste : on prend le plus proche après lui.
+    for (let k = j; k <= 30; k++) {
+      const el = document.getElementById(`juz-${k}`);
+      if (el) { el.scrollIntoView({ block: 'start', behavior: 'instant' }); return; }
+    }
+  }
+  function reperePointer(e: PointerEvent) {
+    if (!rail) return;
+    if (e.type === 'pointerdown') rail.setPointerCapture(e.pointerId);
+    const r = rail.getBoundingClientRect();
+    const j = Math.min(30, Math.max(1, Math.floor(((e.clientY - r.top) / r.height) * 30) + 1));
+    if (j !== juzActif) allerAuJuz(j);
+  }
+  const repereFin = () => { setTimeout(() => (juzActif = null), 600); };
+
   // Une sourate : lecture verset par verset (arabe + français) à partir de sa page.
   function ouvrirSourate(page: number) {
     etat.changerAffichage('verset');
+    barres.depuisSourate = true;
     route.aller(`/page/${page}`);
   }
 
@@ -72,6 +94,7 @@
   // Ouvre le livre dans le lecteur, à la page de reprise (ou à la page 1).
   function lire(i: number) {
     etat.changerAffichage(LIVRES[i].affichage);
+    barres.depuisSourate = false;
     route.aller(`/page/${etat.reprise?.page ?? 1}`);
   }
 
@@ -149,7 +172,7 @@
       <button class="verset" onclick={() => ouvrirSourate(verset.page)}>Aller au verset {verset.cle} (page {verset.page})</button>
     {/if}
     {#each groupes as g}
-      <h2 class="juz">Juz {g.juz}</h2>
+      <h2 class="juz" id={`juz-${g.juz}`}>Juz {g.juz}</h2>
       <ul class="liste">
         {#each g.items as s}
           <li>
@@ -168,6 +191,17 @@
       <p class="discret">Aucune sourate ne correspond.</p>
     {/each}
   {/if}
+
+  {#if sourates && index && !recherche.trim()}
+    <!-- Repères : un trait par juz. On glisse le doigt le long des traits pour aller directement au juz voulu. -->
+    <nav class="repere" aria-label="Aller directement à un juz" bind:this={rail}
+         onpointerdown={reperePointer} onpointermove={(e) => { if (e.buttons || e.pointerType === 'touch') reperePointer(e); }} onpointerup={repereFin} onpointercancel={repereFin} onlostpointercapture={repereFin}>
+      {#each Array.from({ length: 30 }, (_, k) => k + 1) as j (j)}
+        <button class="trait" class:actif={juzActif === j} class:cinq={j % 5 === 0} tabindex="-1" aria-label={`Juz ${j}`} onclick={() => allerAuJuz(j)}><span></span></button>
+      {/each}
+      {#if juzActif}<span class="bulle" style:top={`${((juzActif - 0.5) / 30) * 100}%`} aria-hidden="true">Juz {juzActif}</span>{/if}
+    </nav>
+  {/if}
 </section>
 
 <style>
@@ -185,13 +219,13 @@
   .choix { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
   .titre { display: grid; margin-bottom: .5rem; }
   small { color: var(--discret); }
-  .mention { text-align: center; margin: .3rem 0 1rem; }
+  .mention { text-align: center; margin: .3rem 1.5rem 1rem 0; }
   .mention span { display: inline-block; background: #000; color: #fff; border-radius: var(--r-pilule); padding: .2rem .8rem; font-size: .75rem; }
-  .recherche { display: flex; align-items: center; gap: .6rem; padding: 0 .9rem; border: 1px solid var(--bord); border-radius: var(--r-pilule); background: var(--carte); color: var(--discret); }
+  .recherche { margin-inline-end: 1.5rem; display: flex; align-items: center; gap: .6rem; padding: 0 .9rem; border: 1px solid var(--bord); border-radius: var(--r-pilule); background: var(--carte); color: var(--discret); }
   .recherche input { flex: 1; min-height: 48px; border: 0; background: transparent; color: var(--texte); font: inherit; outline: none; }
   .verset { margin: .8rem 0 0; width: 100%; }
-  .juz { margin: 1.2rem 0 .4rem; text-align: end; font-size: .95rem; color: var(--discret); text-decoration: underline; text-underline-offset: 3px; }
-  .liste { list-style: none; margin: 0; padding: 0; border: 1px solid var(--bord); border-radius: var(--r-moyen); background: var(--carte); overflow: hidden; }
+  .juz { margin: 1.2rem 1.5rem .4rem 0; scroll-margin-top: .6rem; text-align: end; font-size: .95rem; color: var(--discret); text-decoration: underline; text-underline-offset: 3px; }
+  .liste { list-style: none; margin: 0 1.5rem 0 0; padding: 0; border: 1px solid var(--bord); border-radius: var(--r-moyen); background: var(--carte); overflow: hidden; }
   .liste li + li { border-top: 1px solid var(--bord); }
   .sourate { display: flex; align-items: center; gap: .8rem; width: 100%; min-height: 64px; padding: .5rem .8rem; border: 0; border-radius: 0; background: transparent; color: var(--texte); text-align: start; font: inherit; cursor: pointer; }
   .num { flex: none; display: grid; place-items: center; min-width: 2.4rem; height: 2.4rem; border-radius: 10px; background: color-mix(in srgb, var(--accent) 12%, var(--fond)); font-size: .95rem; }
@@ -203,4 +237,11 @@
   .cartes li { display: flex; align-items: center; gap: .8rem; padding: .6rem; border: 1px solid var(--bord); border-radius: var(--r-moyen); background: var(--carte); }
   .cartes img { width: 64px; border-radius: 4px; }
   .cartes li div { flex: 1; display: grid; }
+  /* Bande des juz : fixée au bord droit, au-dessus des boutons ronds */
+  .repere { position: fixed; z-index: 8; right: .1rem; top: 5.5rem; bottom: calc(var(--barre-h) + 9.8rem); width: 30px; display: flex; flex-direction: column; touch-action: none; user-select: none; }
+  .trait { flex: 1; min-height: 0; padding: 0; border: 0; background: transparent; display: flex; align-items: center; justify-content: flex-end; padding-inline-end: 4px; border-radius: 0; }
+  .trait span { display: block; width: 10px; height: 2px; border-radius: 2px; background: color-mix(in srgb, var(--discret) 70%, transparent); transition: width .12s, background .12s; }
+  .trait.cinq span { width: 15px; }
+  .trait.actif span { width: 24px; height: 3px; background: var(--accent); }
+  .bulle { position: absolute; right: 34px; transform: translateY(-50%); padding: .25rem .7rem; border-radius: var(--r-pilule); background: var(--accent); color: var(--fond); font-size: .85rem; font-weight: 600; white-space: nowrap; pointer-events: none; }
 </style>
