@@ -36,7 +36,9 @@
   .fr-cote img { width: 100%; height: auto; display: block; background: #fff; border: 1px solid var(--bord); }
   .fr-cote img.grand { width: 190%; max-width: none; }
   .defile { overflow-x: auto; }
-  .zoom { margin: 0 .5rem .3rem; min-height: 36px; }
+  /* Le bouton est posé sur la marge haute de la page : la colonne ne commence plus plus bas que le texte arabe en face. */
+  .cadre { position: relative; }
+  .zoom { position: absolute; top: .4rem; left: 50%; transform: translateX(-50%); z-index: 1; min-height: 36px; padding: .2rem .6rem; font-size: .85rem; background: color-mix(in srgb, var(--carte) 88%, transparent); }
   .mention { color: var(--discret); font-size: .8rem; padding: .3rem .5rem; }
   /* Téléphone : un seul côté visible */
   .livre[data-cote='arabe'] .fr-cote, .livre[data-cote='francais'] .arabe-cote { display: none; }
@@ -48,5 +50,7 @@
     .onglets { display: none; }
     .double { display: flex; flex-direction: row-reverse; gap: 1rem; align-items: flex-start; justify-content: center; }
     .livre .arabe-cote, .livre .fr-cote { display: block !important; flex: 1 1 0; max-width: 560px; }
+    /* La première ligne arabe commence à la hauteur du haut de la page blanche du livre (la ligne a un peu d'air au-dessus du texte). */
+    .livre .arabe-cote { margin-top: clamp(-2.2rem, -2.8vw, -1.2rem); }
   }
 </style>
