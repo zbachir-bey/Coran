@@ -11,6 +11,8 @@ export type EtapeTuto = {
   chemin?: string;
   /** Élément à entourer (sélecteur CSS). Absent ou introuvable : carte au centre, sans repère. */
   cible?: string;
+  /** Panneau de la barre du lecteur à ouvrir pour cette étape (il se referme à l'étape suivante qui n'en demande pas). */
+  panneau?: 'reglages';
 };
 
 export const ETAPES: EtapeTuto[] = [
@@ -22,16 +24,26 @@ export const ETAPES: EtapeTuto[] = [
     texte: 'L\'onglet Lire montre les livres sur l\'étagère (Tawbah et Mushaf) : touche un livre, puis « Ouvrir ». En dessous, tu peux aussi choisir une sourate dans la liste.' },
   { titre: 'Se déplacer dans le livre', chemin: '/page/1', cible: 'button[aria-label="Aller à une sourate, un juz ou une page"]',
     texte: 'Ce bouton ouvre le sommaire : sourate, juz ou numéro de page. Pour tourner les pages, balaie l\'écran ou touche la bande de pages en bas. L\'étoile ajoute un marque-page.' },
-  { titre: 'Réglages de lecture', chemin: '/page/1', cible: 'button[aria-label="Réglages de lecture"]',
-    texte: 'Ici tu choisis le mode : Tajwid (couleurs des règles) ou Vocabulaire (tes mots appris en couleur). Un seul à la fois, pour que les couleurs ne se mélangent pas.' },
-  { titre: 'Toucher un mot', chemin: '/page/1',
-    texte: 'Touche un mot du texte : une fenêtre s\'ouvre avec son sens, sa racine et, en mode Tajwid, la règle de chaque couleur. La case « Je connais ce mot » le retient.' },
+  { titre: 'Le bouton Réglages de lecture', chemin: '/page/1', cible: 'button[aria-label="Réglages de lecture"]',
+    texte: 'En haut à droite de la page, ce bouton (la roue) ouvre les réglages de lecture. C\'est là que tu choisis le mode Tajwid ou Vocabulaire.' },
+  { titre: 'Le bouton Tajwid', chemin: '/page/1', panneau: 'reglages', cible: '.panneau button[role="switch"]:nth-of-type(1)',
+    texte: 'Active Tajwid : le texte se colore selon les règles de récitation. Touche ensuite une partie colorée pour voir le nom de la règle, son explication et sa prononciation.' },
+  { titre: 'Le bouton Vocabulaire', chemin: '/page/1', panneau: 'reglages', cible: '.panneau button[role="switch"]:nth-of-type(2)',
+    texte: 'Active Vocabulaire : les mots que tu as marqués « Je connais ce mot » prennent ta couleur partout où ils apparaissent. Le Coran se remplit de couleurs au fil de ton apprentissage.' },
+  { titre: 'Pas les deux à la fois', chemin: '/page/1', panneau: 'reglages', cible: '.panneau .note',
+    texte: 'On ne peut pas activer Tajwid et Vocabulaire en même temps : leurs couleurs se mélangeraient. Activer l\'un désactive l\'autre. Désactivés tous les deux, le texte reste simple (mode Lecture).' },
   { titre: 'Écouter et réciter', chemin: '/page/1', cible: 'button[aria-label="Écouter le Coran"]',
     texte: 'Ce bouton lance l\'écoute (répétition d\'un verset possible). Juste en dessous, le bouton micro sert à réciter : l\'essai peut se tromper et ne remplace pas un enseignant.' },
   { titre: 'Rechercher', chemin: '/recherche', cible: 'nav a[href="#/recherche"]',
     texte: 'Cherche un mot en arabe ou en français dans le Coran et dans les hadiths. Tu peux filtrer (Tout, Coran, Hadiths) et chercher le mot exact ou le début du mot.' },
   { titre: 'Apprendre', chemin: '/apprendre', cible: 'nav a[href="#/apprendre"]',
-    texte: 'Tes mots appris (où tu peux aussi ajouter ta propre traduction d\'un mot), les quiz et révisions, les règles du tajwid et les signes du mushaf.' },
+    texte: 'L\'onglet Apprendre rassemble tout ce qui sert à progresser : quiz, mots appris, règles du tajwid et signes du mushaf.' },
+  { titre: 'Mots appris et quiz', chemin: '/apprendre', cible: 'a[href="#/mots"]',
+    texte: 'Ici tu retrouves la liste des mots que tu as appris, où tu peux aussi ajouter ta propre traduction d\'un mot. Juste au-dessus, « Quiz et révisions » te fait réviser les mots au bon moment.' },
+  { titre: 'Règles du tajwid', chemin: '/apprendre', cible: 'a[href="#/regles"]',
+    texte: 'Toutes les règles du tajwid sont ici, chacune avec une explication et un exemple que tu peux ouvrir dans le mushaf. Pas besoin d\'entrer maintenant : tu y reviendras quand tu voudras.' },
+  { titre: 'Les signes d\'arrêt', chemin: '/regles', cible: '[role="tab"]:nth-of-type(4)',
+    texte: 'Dans les règles du tajwid, l\'onglet « Signes d\'arrêt » montre les petits signes du mushaf qui indiquent s\'il faut s\'arrêter ou continuer. Touche un signe pour voir un exemple dans le texte.' },
   { titre: 'Réglages', chemin: '/reglages', cible: 'nav a[href="#/reglages"]',
     texte: 'Thèmes clairs et sombres, couleur de tes mots appris, sauvegarde et import de ta progression, compte facultatif, et téléchargement hors connexion. Tu peux revoir ce tutoriel depuis cette page.' },
 ];
