@@ -21,8 +21,9 @@ export type Bibliotheque = {
   presenter(i: number): void;
   /** Remet tous les livres sur l'étagère. */
   etagere(): void;
-  /** Ouvre la couverture du livre présenté ; `fini` est appelé quand elle est ouverte. */
-  ouvrir(fini: () => void): void;
+  /** Ouvre la couverture du livre présenté, puis zoome sur la page de droite ; `fini` est appelé quand elle remplit l'écran.
+   *  `aspectFinal` = largeur / hauteur de la zone qui sera occupée à la fin (l'écran entier). */
+  ouvrir(fini: () => void, aspectFinal: number): void;
   detruire(): void;
 };
 
@@ -30,15 +31,21 @@ const H = 1.34, W = 0.9, C = 0.018;
 const PW = W - 0.053, PH = H - 0.07;
 const GAP = 0.05, GAPC = 0.16, ZC = 0.34;
 const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const easeOut = (t: number) => 1 - Math.pow(1 - t, 3);
 const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v));
 
 type Livre = {
   def: LivreDef; T: number; root: THREE.Group; body: THREE.Group; pivot: THREE.Group; spine: THREE.Mesh;
   bloc: THREE.Mesh; shadow: THREE.Mesh;
-  pos: { x: number; y: number; z: number; s: number; ry: number; rx: number }; p: number; vis: number; hov: number;
+  pos: { x: number; y: number; z: number; s: number; ry: number; rx: number }; p: number; vis: number; hov: number; lift: number;
 };
 
-export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], onVue: (v: Vue, i: number) => void): Bibliotheque {
+export type Options = {
+  /** Couleur du papier des pages (celle du fond du lecteur) : la page qui remplit l'écran se confond avec lui. */
+  papier?: string;
+};
+
+export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], onVue: (v: Vue, i: number) => void, options: Options = {}): Bibliotheque {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
   renderer.setClearColor(0x000000, 0);
   const scene = new THREE.Scene();
@@ -66,23 +73,50 @@ export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], o
   function dos(d: LivreDef) {
     const w = 176, h = 1072, c = mk(w, h), g = c.getContext('2d')!;
     const t = canvasTex(c);
-    const peindre = (img: HTMLImageElement | null) => {
-      g.fillStyle = d.fondDos; g.fillRect(0, 0, w, h);
-      g.fillStyle = '#c9a24a';
-      for (const y of [54, 68, h - 68, h - 54]) g.fillRect(0, y, w, 3);
-      if (img) {
-        const iw = d.genreDos === 'tawbah' ? 104 : 120, ih = (iw * img.height) / img.width, y0 = d.genreDos === 'tawbah' ? 150 : 240;
-        g.drawImage(img, (w - iw) / 2, y0, iw, ih);
-        g.fillRect(0, y0 + ih + (d.genreDos === 'tawbah' ? 34 : 36), w, 2); g.fillRect(0, y0 + ih + (d.genreDos === 'tawbah' ? 46 : 48), w, 2);
-      }
+    const arrondi = () => {
       // arrondi du dos : bords plus sombres, léger reflet
       const gr = g.createLinearGradient(0, 0, w, 0);
       gr.addColorStop(0, 'rgba(0,0,0,.5)'); gr.addColorStop(0.28, 'rgba(0,0,0,0)'); gr.addColorStop(0.42, 'rgba(255,255,255,.07)'); gr.addColorStop(0.6, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,.5)');
       g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    };
+    const peindre = (img: HTMLImageElement | null, couv: HTMLImageElement | null) => {
+      g.fillStyle = d.fondDos; g.fillRect(0, 0, w, h);
+      if (d.genreDos === 'mushaf' && couv) {
+        // Dos du Mushaf, comme sur le vrai livre : cuir bleu nuit, deux bandes d'arabesques dorées (bande de la couverture, recopiée telle quelle)
+        // le long des bords, et le médaillon au centre.
+        const sx = 28, sw = 78, sy = 34, sh = 976; // bande verticale gauche de la couverture (en pixels de l'image)
+        const bw = 34, bh = (bw / sw) * sh;          // largeur d'une bande sur le dos, et sa hauteur à cette échelle
+        for (let y = 0, k = 0; y < h; y += bh, k++) {
+          for (const droite of [false, true]) {
+            g.save();
+            const x0 = droite ? w - 8 - bw : 8;
+            if (k % 2) { g.translate(0, y + bh); g.scale(1, -1); g.drawImage(couv, sx, sy, sw, sh, x0, 0, bw, bh); }
+            else g.drawImage(couv, sx, sy, sw, sh, x0, y, bw, bh);
+            g.restore();
+          }
+        }
+        g.fillStyle = d.fondDos; g.fillRect(8 + bw + 4, 0, w - 2 * (8 + bw + 4), h); // centre uni
+        g.fillStyle = '#c9a24a';
+        g.fillRect(8 + bw + 3, 0, 2, h); g.fillRect(w - 8 - bw - 5, 0, 2, h);
+        if (img) {
+          const iw = 76, ih = (iw * img.height) / img.width, y0 = (h - ih) / 2;
+          g.drawImage(img, (w - iw) / 2, y0, iw, ih);
+        }
+      } else {
+        g.fillStyle = '#c9a24a';
+        for (const y of [54, 68, h - 68, h - 54]) g.fillRect(0, y, w, 3);
+        if (img) {
+          const iw = 104, ih = (iw * img.height) / img.width, y0 = 150;
+          g.drawImage(img, (w - iw) / 2, y0, iw, ih);
+          g.fillRect(0, y0 + ih + 34, w, 2); g.fillRect(0, y0 + ih + 46, w, 2);
+        }
+      }
+      arrondi();
       t.needsUpdate = true;
     };
-    peindre(null);
-    const i = new Image(); i.onload = () => peindre(i); i.src = d.ornementDos;
+    peindre(null, null);
+    const charger = (url: string) => new Promise<HTMLImageElement>((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = url; });
+    Promise.all([charger(d.ornementDos), d.genreDos === 'mushaf' ? charger(d.couverture) : Promise.resolve(null)]).then(([i, c2]) => peindre(i, c2)).catch(() => {});
     return t;
   }
   function arriere(couleur: string) {
@@ -107,11 +141,11 @@ export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], o
     const spine = new THREE.Mesh(suivre(new THREE.BoxGeometry(0.03, H, T)), [bord, spineMat, bord, bord, bord, bord]);
     body.add(spine);
     const tranche = [0, 1, 2, 3].map(() => suivre(new THREE.MeshStandardMaterial({ map: EDGE, roughness: 0.95 })));
-    const papier = suivre(new THREE.MeshStandardMaterial({ color: 0xf4f2ee, roughness: 0.95, emissive: 0x444444 }));
+    const papier = suivre(new THREE.MeshBasicMaterial({ color: new THREE.Color(options.papier || '#f4f2ee') }));
     const bloc = new THREE.Mesh(suivre(new THREE.BoxGeometry(PW, PH, 1)), [tranche[0], tranche[1], tranche[2], tranche[3], papier, papier]);
     body.add(bloc);
     scene.add(root);
-    return { def, T, root, body, pivot, spine, bloc, shadow: null as unknown as THREE.Mesh, pos: { x: 0, y: 0, z: 0, s: 1, ry: Math.PI / 2, rx: 0 }, p: 0, vis: 1, hov: 0 };
+    return { def, T, root, body, pivot, spine, bloc, shadow: null as unknown as THREE.Mesh, pos: { x: 0, y: 0, z: 0, s: 1, ry: Math.PI / 2, rx: 0 }, p: 0, vis: 1, hov: 0, lift: 0 };
   });
 
   // étagère en verre et ombres
@@ -131,12 +165,12 @@ export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], o
   const etagereEtat = { o: 1 };
 
   // --- mouvements ---
-  type Tw = { o: Record<string, number>; k: string; from: number; to: number; t0: number; dur: number; done?: () => void };
+  type Tw = { o: Record<string, number>; k: string; from: number; to: number; t0: number; dur: number; done?: () => void; e: (t: number) => number };
   const tweens: Tw[] = [];
-  function tween(o: object, k: string, to: number, dur = 900, done?: () => void) {
+  function tween(o: object, k: string, to: number, dur = 900, done?: () => void, e: (t: number) => number = ease) {
     const obj = o as Record<string, number>;
     for (let i = tweens.length - 1; i >= 0; i--) if (tweens[i].o === obj && tweens[i].k === k) tweens.splice(i, 1);
-    tweens.push({ o: obj, k, from: obj[k], to, t0: performance.now(), dur, done });
+    tweens.push({ o: obj, k, from: obj[k], to, t0: performance.now(), dur, done, e });
   }
   const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -144,9 +178,9 @@ export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], o
   let focus = 0;
   const largeur = () => canvas.clientWidth || 1, hauteur = () => canvas.clientHeight || 1;
   const aspect = () => largeur() / Math.max(1, hauteur());
-  const fitDist = (wNeeded: number, hNeeded: number) => {
+  const fitDist = (wNeeded: number, hNeeded: number, asp = aspect()) => {
     const t = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-    return Math.max(wNeeded / (2 * t * aspect()), hNeeded / (2 * t));
+    return Math.max(wNeeded / (2 * t * asp), hNeeded / (2 * t));
   };
   const etroit = () => aspect() < 1;
   const dureeFacteur = () => (reduit ? 0.05 : 1);
@@ -163,28 +197,18 @@ export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], o
     const off = W / 2 + GAPC + bk.T / 2;
     return { x: i < f ? -off : off, y: 0, z: 0, s: 1, ry: Math.PI / 2, rx: 0 };
   }
-  function mettreEnPlace(anim = true, dd = 950) {
-    const dur = (anim ? dd : 1) * dureeFacteur();
-    if (vue === 'etagere' || vue === 'couverture') {
-      const cov = vue === 'couverture';
-      const total = livres.reduce((a, l) => a + l.T + GAP, 0);
-      const d = (cov ? (etroit() ? fitDist(W * 1.3, H * 1.7) : fitDist(W * 3.2, H * 1.62)) : (etroit() ? fitDist(Math.max(1, total + 0.3), H * 1.25) : fitDist(2.0, H * 1.25))) + W / 2;
-      tween(cam, 'd', d, dur); tween(cam, 'y', 0.08, dur); tween(cam, 'ly', cov ? -0.06 : -0.08, dur); tween(cam, 'x', 0, dur);
-      livres.forEach((bk, i) => {
-        const t = cible(i, cov);
-        for (const k of Object.keys(t) as (keyof typeof t)[]) tween(bk.pos, k, t[k], k === 'ry' ? dur * 0.9 : dur);
-        tween(bk, 'vis', 1, 1);
-      });
-      tween(etagereEtat, 'o', 1, 700 * dureeFacteur());
-    } else {
-      // couverture ouverte : le livre se centre et les autres s'écartent
-      const bk = livres[focus];
-      const d = fitDist(W * 2.03, H * 1.2);
-      tween(cam, 'd', d, dur); tween(cam, 'y', 0, dur); tween(cam, 'ly', 0, dur); tween(cam, 'x', 0, dur);
-      tween(bk.pos, 'x', 0, dur); tween(bk.pos, 'y', 0, dur); tween(bk.pos, 'z', 0, dur); tween(bk.pos, 'ry', 0, dur); tween(bk.pos, 'rx', -0.04, dur);
-      livres.forEach((o) => { if (o !== bk) { tween(o.pos, 'x', o.pos.x + (o.pos.x >= 0 ? 3 : -3), 800 * dureeFacteur()); tween(o, 'vis', 0, 700 * dureeFacteur()); } });
-      tween(etagereEtat, 'o', 0, 600 * dureeFacteur());
-    }
+  /** Étagère ou couverture : la caméra ne bouge presque pas entre les deux, pour que le livre qui sort du rang se suive à l'œil. */
+  function mettreEnPlace(anim = true) {
+    const dur = (anim ? 820 : 1) * dureeFacteur();
+    const cov = vue === 'couverture';
+    const d = (etroit() ? fitDist(W * 1.55, H * 1.22) : fitDist(W * 3.5, H * 1.22)) + W / 2;
+    tween(cam, 'd', d, dur, undefined, easeOut); tween(cam, 'y', 0.08, dur, undefined, easeOut); tween(cam, 'ly', -0.04, dur, undefined, easeOut); tween(cam, 'x', 0, dur, undefined, easeOut);
+    livres.forEach((bk, i) => {
+      const t = cible(i, cov);
+      for (const k of Object.keys(t) as (keyof typeof t)[]) tween(bk.pos, k, t[k], dur, undefined, easeOut);
+      tween(bk, 'vis', 1, 1);
+    });
+    tween(etagereEtat, 'o', 1, 600 * dureeFacteur());
   }
 
   function appliquer(bk: Livre) {
@@ -232,19 +256,31 @@ export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], o
   function presenter(i: number) {
     if (vue === 'ouverture') return;
     focus = i; vue = 'couverture'; mettreEnPlace(); onVue(vue, focus);
+    const bk = livres[i], d = 820 * dureeFacteur();
+    // le livre avance un peu plus que sa place finale puis se pose : mouvement continu, sans saut
+    tween(bk, 'lift', 1, d * 0.45, () => tween(bk, 'lift', 0, d * 0.55, undefined, ease), easeOut);
   }
   function retourEtagere() {
     if (vue !== 'couverture') return;
     vue = 'etagere'; mettreEnPlace(); onVue(vue, focus);
   }
-  function ouvrir(fini: () => void) {
+  function ouvrir(fini: () => void, aspectFinal: number) {
     if (vue !== 'couverture') return;
-    const bk = livres[focus];
+    const bk = livres[focus], f = dureeFacteur();
     vue = 'ouverture'; onVue(vue, focus);
-    livres.forEach((o) => { if (o !== bk) tween(o, 'vis', 0, 700 * dureeFacteur()); });
-    tween(etagereEtat, 'o', 0, 600 * dureeFacteur());
-    tween(bk, 'p', 1, 1500 * dureeFacteur(), () => setTimeout(fini, reduit ? 0 : 150));
-    mettreEnPlace(true, 1450);
+    livres.forEach((o) => { if (o !== bk) tween(o, 'vis', 0, 500 * f); });
+    tween(etagereEtat, 'o', 0, 500 * f);
+    // 1. le livre se centre pendant que la couverture pivote
+    const d1 = fitDist(W * 2.03, H * 1.25) + W / 2;
+    tween(cam, 'd', d1, 800 * f); tween(cam, 'y', 0, 800 * f); tween(cam, 'ly', 0, 800 * f); tween(cam, 'x', 0, 800 * f);
+    tween(bk.pos, 'x', 0, 800 * f, undefined, easeOut); tween(bk.pos, 'y', 0, 800 * f); tween(bk.pos, 'z', 0, 800 * f, undefined, easeOut); tween(bk.pos, 'ry', 0, 800 * f, undefined, easeOut); tween(bk.pos, 'rx', -0.03, 800 * f);
+    tween(bk, 'p', 1, 950 * f, () => {
+      // 2. la caméra s'approche de la page de droite jusqu'à ce qu'elle remplisse l'écran
+      const d2 = fitDist(PW, PH, aspectFinal) + (bk.T - C);
+      tween(bk.pos, 'rx', 0, 700 * f);
+      tween(cam, 'x', PW / 2, 700 * f, undefined, ease); tween(cam, 'ly', 0, 700 * f, undefined, ease);
+      tween(cam, 'd', d2, 700 * f, () => setTimeout(fini, reduit ? 0 : 60), ease);
+    });
   }
 
   // --- rendu ---
@@ -253,23 +289,24 @@ export function creerBibliotheque(canvas: HTMLCanvasElement, defs: LivreDef[], o
     renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); renderer.setSize(w, h, false);
     camera.aspect = w / h; camera.updateProjectionMatrix();
   }
-  const obs = new ResizeObserver(() => { taille(); mettreEnPlace(false); });
+  const obs = new ResizeObserver(() => { taille(); if (vue !== 'ouverture') mettreEnPlace(false); });
   obs.observe(canvas);
   taille();
   livres.forEach((bk, i) => { Object.assign(bk.pos, cible(i, false)); });
   mettreEnPlace(false);
 
   let raf = 0, stop = false;
-  function boucle(now: number) {
+  function boucle() {
+    const now = performance.now();
     for (let i = tweens.length - 1; i >= 0; i--) {
       const t = tweens[i], u = clamp((now - t.t0) / t.dur, 0, 1);
-      t.o[t.k] = t.from + (t.to - t.from) * ease(u);
+      t.o[t.k] = t.from + (t.to - t.from) * t.e(u);
       if (u >= 1) { tweens.splice(i, 1); t.done?.(); }
     }
     const balancement = vue === 'couverture' && !reduit ? Math.sin(now / 1700) * 0.03 : 0;
     livres.forEach((bk, i) => {
       const f = i === focus;
-      bk.root.position.set(bk.pos.x, bk.pos.y, bk.pos.z + bk.hov * 0.08);
+      bk.root.position.set(bk.pos.x, bk.pos.y, bk.pos.z + bk.hov * 0.08 + bk.lift * 0.22);
       bk.root.scale.setScalar(bk.pos.s);
       bk.root.rotation.set(bk.pos.rx, bk.pos.ry + (f ? balancement : 0), 0, 'YXZ');
       appliquer(bk);
