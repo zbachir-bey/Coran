@@ -1,19 +1,9 @@
 <script lang="ts">
   import Icone from './Icone.svelte';
-  import { chargerJson } from '../lib/donnees';
 
-  // Sélecteur de pages en bas du lecteur : le nom de la sourate au-dessus, puis une bande de pages numérotées dont la page
+  // Sélecteur de pages en bas du lecteur : une bande de pages numérotées dont la page
   // courante est encadrée. Le sens de la bande est celui du mushaf : la page 1 est à droite.
   let { page, aller, masquee = false }: { page: number; aller: (n: number) => void; masquee?: boolean } = $props();
-  type Entree = { id: number; nom: string; arabe: string; page: number };
-  let sourates = $state<Entree[] | null>(null);
-  $effect(() => { chargerJson<Entree[]>('sourates.json').then((d) => (sourates = d)); });
-  // Sourate qui occupe la page : la dernière dont le début est à cette page ou avant.
-  const courante = $derived.by(() => {
-    let r: Entree | null = null;
-    for (const s of sourates ?? []) { if (s.page <= page) r = s; else break; }
-    return r;
-  });
   const pages = Array.from({ length: 604 }, (_, i) => i + 1);
   let bande = $state<HTMLElement | null>(null);
   // La page courante reste au centre de la bande (sans animation au premier affichage).
@@ -37,19 +27,14 @@
 </script>
 
 <div class="barre-pages verre" class:masquee role="group" aria-label="Pages">
-  <p class="sourate">
-    {#if courante}<span lang="ar" dir="rtl">{courante.arabe}</span><span class="nom">{courante.nom.split(' · ')[0]}</span>{/if}
-    <span class="num">Page {page} / 604</span>
-    <button class="debut" aria-label="Revenir au début (page 1)" disabled={page <= 1} onclick={() => aller(1)}><span class="miroir"><Icone nom="debut" taille={16} /></span> Début</button>
-  </p>
   <div class="ligne" dir="rtl">
-    <button class="rond" aria-label="Pages précédentes (vers la droite)" onclick={() => defiler(1)}><Icone nom="suivant" taille={22} /></button>
+    <button class="rond" aria-label="Revenir au début (page 1)" disabled={page <= 1} onclick={() => aller(1)}><span class="miroir"><Icone nom="debut" taille={20} /></span></button>
     <div class="bande" dir="rtl" bind:this={bande} use:molette>
       {#each pages as n (n)}
         <button class="vignette" class:courante={n === page} aria-label={`Page ${n}`} aria-current={n === page ? 'page' : undefined} onclick={() => aller(n)}><span>{n}</span></button>
       {/each}
     </div>
-    <button class="rond" aria-label="Pages suivantes (vers la gauche)" onclick={() => defiler(-1)}><Icone nom="precedent" taille={22} /></button>
+    <button class="rond" aria-label="Pages suivantes" onclick={() => defiler(-1)}><Icone nom="precedent" taille={22} /></button>
   </div>
 </div>
 
@@ -58,14 +43,9 @@
                  width: min(calc(100% - 1.2rem), 640px); padding: .35rem .4rem .4rem; border-radius: var(--r-grand);
                  transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s; }
   .barre-pages.masquee { transform: translate(-50%, 200%); opacity: 0; visibility: hidden; transition: transform var(--duree) var(--courbe), opacity var(--duree), visibility 0s var(--duree); }
-  .sourate { display: flex; align-items: baseline; justify-content: center; gap: .6rem; margin: 0 0 .25rem; font-size: .85rem; color: var(--discret); }
-  .sourate [lang='ar'] { font-size: 1.1rem; color: var(--texte); }
-  .sourate .nom { font-weight: 600; color: var(--texte); }
   .ligne { display: flex; align-items: center; gap: .3rem; }
   .rond { flex: none; width: 44px; height: 44px; padding: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: transparent; border: 0; color: var(--texte); }
   .miroir { display: inline-flex; transform: scaleX(-1); }
-  .debut { display: inline-flex; align-items: center; gap: .25rem; min-height: 32px; padding: 0 .6rem; border-radius: 16px; font-size: .8rem; background: transparent; border: 1px solid var(--bord); color: var(--texte); }
-  .debut:disabled { opacity: .35; }
   .rond:disabled { opacity: .35; }
   .bande { flex: 1; min-width: 0; display: flex; gap: .35rem; overflow-x: auto; padding: .25rem .1rem; scrollbar-width: none; overscroll-behavior-x: contain; }
   .bande::-webkit-scrollbar { display: none; }

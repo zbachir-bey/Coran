@@ -3,7 +3,7 @@
   import { untrack } from 'svelte';
   import { route } from '../lib/route.svelte';
   import { barres } from '../lib/barres.svelte';
-  import { chargerIndexVersets, type IndexVersets } from '../lib/donnees';
+  import { chargerIndexVersets, chargerJson, type IndexVersets } from '../lib/donnees';
   import Icone from './Icone.svelte';
   import Interrupteur from './Interrupteur.svelte';
   import Navigation from './Navigation.svelte';
@@ -19,6 +19,10 @@
 
   let { page }: { page: number } = $props();
   let selection = $state<Selection | null>(null);
+  // Nom de la sourate de la page, affiché dans l'en-tête (la dernière dont le début est à cette page ou avant).
+  let listeSourates = $state<{ nom: string; page: number }[]>([]);
+  $effect(() => { chargerJson<{ nom: string; page: number }[]>('sourates.json').then((d) => { if (d) listeSourates = d; }); });
+  const nomSourate = $derived.by(() => { let r = ''; for (const x of listeSourates) { if (x.page <= page) r = x.nom.split(' · ')[0]; else break; } return r; });
   $effect(() => { etat.noterPage(page); selection = null; });
   $effect(() => { etat.mode; etat.affichage; selection = null; });
   // Le détail s'affiche en bas : on remonte le mot touché pour qu'il reste visible au-dessus.
@@ -149,7 +153,7 @@
       </span>
     {/if}
     <button class="titre-page" aria-expanded={panneau === 'aller'} aria-label="Aller à une sourate, un juz ou une page" onclick={() => ouvrir('aller')}>
-      <Icone nom="liste" taille={20} /><span>Page {page}</span>
+      <Icone nom="liste" taille={20} /><span>{nomSourate ? `${nomSourate} · ` : ''}Page {page}</span>
     </button>
     {#if etat.affichage === 'verset'}
       <!-- Ouvert depuis une sourate : « arabe + français » ; un bouton pour ne garder que l'arabe (la page du mushaf) -->
