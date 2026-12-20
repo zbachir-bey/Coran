@@ -32,6 +32,7 @@ const routes = ['/reglages', '/sources', '/regles', '/mots', '/recherche', '/mar
 const nav = await chromium.launch();
 const ctx = await nav.newContext({ viewport: { width: 420, height: 900 } });
 const p = await ctx.newPage();
+  await p.addInitScript(() => localStorage.setItem('coran-bienvenue-vue', '1')); // l'écran de bienvenue (compte) ne doit pas masquer l'application
 const erreurs = [];
 p.on('pageerror', (e) => erreurs.push(e.message));
 await p.goto(url);

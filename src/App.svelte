@@ -19,8 +19,9 @@
   import { ecoute } from './lib/ecoute.svelte';
   import { appliquerPalette } from './lib/palette';
   import { barres } from './lib/barres.svelte';
-  import { demarrerSynchro } from './lib/compte.svelte';
   import Compte from './components/Compte.svelte';
+  import Bienvenue from './components/Bienvenue.svelte';
+  import { compte, demarrerSynchro } from './lib/compte.svelte';
 
   $effect(() => { appliquerPalette(etat.palette, etat.theme === 'sombre'); });
   etat.charger().then(demarrerSynchro);
@@ -49,6 +50,7 @@
 </script>
 
 {#if etat.pret}
+  {#if compte.bienvenue}<Bienvenue />{/if}
   <div class="coque" class:plein={barresMasquees} style:--decalage={ecoute.etat !== 'arret' ? '4.4rem' : '0rem'}>
     <main>
       {#if route.chemin === '/accueil'}<Accueil />

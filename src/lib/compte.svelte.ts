@@ -8,6 +8,7 @@ import { assainir, fusionner, resume, vide, type Progression } from './synchro';
 type Session = { access_token: string; refresh_token: string; expires_at: number; user_id: string; email: string };
 const CLE_SESSION = 'coran-compte-session';
 const CLE_DERNIERE = 'coran-compte-derniere-synchro';
+const CLE_BIENVENUE = 'coran-bienvenue-vue';
 
 async function appel(chemin: string, init: RequestInit & { jeton?: string } = {}): Promise<unknown> {
   const { jeton, ...reste } = init;
@@ -46,6 +47,10 @@ class Compte {
   occupe = $state(false);
   message = $state('');
   erreur = $state('');
+  /** L'écran de bienvenue (créer un compte ou se connecter) n'est montré qu'une fois par appareil. */
+  bienvenueVue = $state(localStorage.getItem(CLE_BIENVENUE) === '1');
+  get bienvenue() { return this.configure && !this.session && !this.bienvenueVue; }
+  passerBienvenue() { this.bienvenueVue = true; localStorage.setItem(CLE_BIENVENUE, '1'); }
   derniere = $state<number | null>(Number(localStorage.getItem(CLE_DERNIERE)) || null);
   private enCours: Promise<void> | null = null;
 
@@ -53,7 +58,7 @@ class Compte {
 
   private garder(s: Session | null) {
     this.session = s;
-    if (s) localStorage.setItem(CLE_SESSION, JSON.stringify(s)); else { localStorage.removeItem(CLE_SESSION); localStorage.removeItem(CLE_DERNIERE); this.derniere = null; }
+    if (s) { localStorage.setItem(CLE_SESSION, JSON.stringify(s)); this.passerBienvenue(); } else { localStorage.removeItem(CLE_SESSION); localStorage.removeItem(CLE_DERNIERE); this.derniere = null; }
   }
   private traduire(e: unknown): string {
     const x = e as Error & { statut?: number; code?: string };

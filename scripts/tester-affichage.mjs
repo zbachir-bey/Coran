@@ -12,6 +12,7 @@ const navigateur = await chromium.launch();
 let erreurs = 0;
 for (const largeur of largeurs) {
   const p = await navigateur.newPage({ viewport: { width: largeur, height: 800 } });
+  await p.addInitScript(() => localStorage.setItem('coran-bienvenue-vue', '1')); // l'écran de bienvenue (compte) ne doit pas masquer l'application
   const bandeaux = new Set();
   await p.goto(url);
   if (tajwid) { await p.goto(url + '#/page/1'); await p.getByRole('button', { name: 'Réglages de lecture' }).click(); await p.getByRole('switch', { name: /^Tajwid/ }).click(); await p.getByRole('button', { name: 'Réglages de lecture' }).click(); }
