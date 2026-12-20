@@ -20,6 +20,8 @@ class Ecoute {
   tourVerset = $state(0);
   tourPassage = $state(0);
   erreur = $state('');
+  /** Raccourci « Boucle » de la barre de lecture : répète sans fin le verset en cours (s'efface à l'arrêt). */
+  boucle = $state(false);
   /** Panneau « Écouter » : ouvert par un bouton, avec un verset de départ éventuel. */
   panneauOuvert = $state(false);
   depart = $state<{ sourate: number; verset: number } | null>(null);
@@ -63,7 +65,7 @@ class Ecoute {
     const [s, a] = cle.split(':').map(Number);
     const el = this.element();
     // Un seul verset répété sans fin : la lecture en boucle du navigateur est la plus fiable écran verrouillé.
-    el.loop = !p.seul && p.liste.length === 1 && p.repetitions === 0;
+    el.loop = this.boucle || (!p.seul && p.liste.length === 1 && p.repetitions === 0);
     el.src = RECITANTS[this.recitant].url(s, a);
     this.erreur = '';
     this.etat = 'lecture';
@@ -109,13 +111,19 @@ class Ecoute {
     if (t >= fin) { a.currentTime = fin; return; }
     a.currentTime = Math.max(0, t);
   }
+  basculerBoucle() {
+    if (this.etat === 'arret') return;
+    this.boucle = !this.boucle;
+    const p = this.plan;
+    if (this.audio) this.audio.loop = this.boucle || (!!p && !p.seul && p.liste.length === 1 && p.repetitions === 0);
+  }
   pause() { this.audio?.pause(); }
   reprendre() { if (this.etat === 'pause') void this.audio?.play(); }
   suivant() { const p = this.plan; if (!p || p.seul) return; this.index = (this.index + 1) % p.liste.length; this.tourVerset = 0; this.jouer(); }
   precedent() { const p = this.plan; if (!p || p.seul) return; this.index = (this.index - 1 + p.liste.length) % p.liste.length; this.tourVerset = 0; this.jouer(); }
   arreter() {
     const fin = this.finSeul; this.finSeul = null;
-    this.etat = 'arret'; this.plan = null; this.courant = null;
+    this.etat = 'arret'; this.plan = null; this.courant = null; this.boucle = false;
     if (this.audio) { this.audio.loop = false; this.audio.pause(); this.audio.removeAttribute('src'); this.audio.load(); }
     if ('mediaSession' in navigator) { navigator.mediaSession.playbackState = 'none'; navigator.mediaSession.metadata = null; }
     fin?.();

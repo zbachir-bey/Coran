@@ -91,7 +91,10 @@
       if (!par.has(m.v)) par.set(m.v, []);
       par.get(m.v)!.push(m);
     }
-    return p.versets.map((v) => ({ cle: v.cle, mots: (par.get(v.cle) ?? []).sort((a, b) => a.i - b.i) }));
+    // Sourate choisie : seuls ses versets sont affichés (si la page n'en contient aucun, on garde la page entière).
+    const so = barres.sourate;
+    const gardes = so !== null && p.versets.some((v) => v.cle.startsWith(`${so}:`)) ? p.versets.filter((v) => v.cle.startsWith(`${so}:`)) : p.versets;
+    return gardes.map((v) => ({ cle: v.cle, mots: (par.get(v.cle) ?? []).sort((a, b) => a.i - b.i) }));
   }
 </script>
 
