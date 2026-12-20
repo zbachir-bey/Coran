@@ -83,6 +83,7 @@
     etat.changerAffichage('verset');
     barres.depuisSourate = true;
     barres.cible = cle;
+    barres.sourate = Number(cle.split(':')[0]);
     route.aller(`/page/${page}`);
   }
 
@@ -96,6 +97,7 @@
   function lire(i: number) {
     etat.changerAffichage(LIVRES[i].affichage);
     barres.depuisSourate = false;
+    barres.sourate = null;
     route.aller(`/page/${etat.reprise?.page ?? 1}`);
   }
 

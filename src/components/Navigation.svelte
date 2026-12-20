@@ -1,5 +1,6 @@
 <script lang="ts">
   import { route } from '../lib/route.svelte';
+  import { barres } from '../lib/barres.svelte';
   import { chargerJson } from '../lib/donnees';
 
   type Entree = { id: number; nom: string; page: number };
@@ -13,15 +14,17 @@
     chargerJson<Entree[]>('sourates.json').then((d) => (sourates = d));
     chargerJson<Entree[]>('juz.json').then((d) => (juz = d));
   });
-  const vers = (p: number | string) => route.aller(`/page/${p}`);
+  const vers = (p: number | string) => { barres.sourate = null; route.aller(`/page/${p}`); };
+  // Choisir une sourate : le lecteur verset par verset n'affiche alors que cette sourate.
+  const verSourate = (s: Entree) => { vers(s.page); barres.sourate = s.id; barres.cible = `${s.id}:1`; };
 </script>
 
 <div class="nav">
   <label>Sourate
     {#if sourates}
-      <select onchange={(e) => vers(e.currentTarget.value)}>
+      <select onchange={(e) => { const s = sourates?.find((x) => x.id === Number(e.currentTarget.value)); if (s) verSourate(s); }}>
         <option value="">Choisir…</option>
-        {#each sourates as s}<option value={s.page}>{s.id}. {s.nom}</option>{/each}
+        {#each sourates as s}<option value={s.id}>{s.id}. {s.nom}</option>{/each}
       </select>
     {:else}<span class="indispo">non disponible</span>{/if}
   </label>

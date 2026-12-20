@@ -2,6 +2,7 @@
   // Panneau « Écouter le Coran » : récitant, passage, répétition d'un verset ou du passage. Voir src/lib/ecoute.svelte.ts.
   import { chargerJson, chargerIndexVersets } from '../lib/donnees';
   import { etat } from '../lib/etat.svelte';
+  import { barres } from '../lib/barres.svelte';
   import { route } from '../lib/route.svelte';
   import { ecoute, RECITANTS, type IdRecitant } from '../lib/ecoute.svelte';
 
@@ -20,10 +21,14 @@
       if (!idx) return;
       const debut = idx.page.indexOf(page);
       if (debut < 0) return;
-      const s = Number(idx.cles[debut].split(':')[0]);
-      let fin = debut;
+      // Sourate affichée dans le lecteur si elle est sur cette page, sinon celle du premier verset de la page.
+      const voulue = barres.sourate;
+      let d0 = debut;
+      if (voulue !== null) { for (let k = debut; idx.page[k] === page; k++) if (Number(idx.cles[k].split(':')[0]) === voulue) { d0 = k; break; } }
+      const s = Number(idx.cles[d0].split(':')[0]);
+      let fin = d0;
       while (idx.page[fin + 1] === page && Number(idx.cles[fin + 1].split(':')[0]) === s) fin++;
-      sourate = s; de = Number(idx.cles[debut].split(':')[1]); a = Number(idx.cles[fin].split(':')[1]);
+      sourate = s; de = Number(idx.cles[d0].split(':')[1]); a = Number(idx.cles[fin].split(':')[1]);
     });
   }
   $effect(() => {

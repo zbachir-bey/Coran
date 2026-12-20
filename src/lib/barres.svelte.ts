@@ -7,6 +7,8 @@ class Barres {
   depuisSourate = $state(false);
   /** Verset à montrer en haut à l'ouverture du lecteur verset par verset (début d'une sourate qui commence en milieu de page, ou verset d'un résultat de recherche). */
   cible = $state<string | null>(null);
+  /** Sourate ouverte depuis la liste des sourates : le lecteur verset par verset n'affiche que ses versets (rien de la sourate voisine sur la même page). */
+  sourate = $state<number | null>(null);
   basculer() { this.visibles = !this.visibles; }
 }
 export const barres = new Barres();

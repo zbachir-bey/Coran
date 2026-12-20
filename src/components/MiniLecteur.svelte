@@ -7,7 +7,8 @@
     const [s, a] = ecoute.courant.split(':');
     const p = ecoute.plan;
     let rep = '';
-    if (p && !p.seul) rep = p.repetitions === 0 ? ' · sans fin' : p.mode === 'verset' ? ` · fois ${ecoute.tourVerset + 1}/${p.repetitions}` : ` · tour ${ecoute.tourPassage + 1}/${p.repetitions}`;
+    if (ecoute.boucle) rep = ' · en boucle';
+    else if (p && !p.seul) rep = p.repetitions === 0 ? ' · sans fin' : p.mode === 'verset' ? ` · fois ${ecoute.tourVerset + 1}/${p.repetitions}` : ` · tour ${ecoute.tourPassage + 1}/${p.repetitions}`;
     return `Sourate ${s}, verset ${a}${rep}`;
   });
   const liste = $derived(!!ecoute.plan && !ecoute.plan.seul && ecoute.plan.liste.length > 1);
@@ -22,6 +23,7 @@
       {#if ecoute.etat === 'lecture'}<button class="principal" onclick={() => ecoute.pause()} aria-label="Pause"><Icone nom="pause" taille={26} /></button>{:else}<button class="principal" onclick={() => ecoute.reprendre()} aria-label="Lecture"><Icone nom="lecture" taille={26} /></button>{/if}
       <button class="saut" onclick={() => ecoute.sauter(5)} aria-label="Avancer de 5 secondes"><Icone nom="avancer" taille={30} /><span aria-hidden="true">5</span></button>
       {#if liste}<button onclick={() => ecoute.suivant()} aria-label="Verset suivant"><Icone nom="versetSuivant" taille={22} /></button>{/if}
+      <button class:actif={ecoute.boucle} aria-pressed={ecoute.boucle} onclick={() => ecoute.basculerBoucle()} aria-label={ecoute.boucle ? 'Arrêter la boucle' : 'Répéter ce verset en boucle'}><Icone nom="boucle" taille={22} /></button>
       <button onclick={() => ecoute.arreter()} aria-label="Arrêter"><Icone nom="arret" taille={20} /></button>
     </div>
   </div>
@@ -40,6 +42,7 @@
   .cmd { display: flex; justify-content: center; align-items: center; gap: .25rem; }
   .cmd button { position: relative; width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; }
   .cmd .principal { width: 52px; height: 52px; background: var(--accent); border-color: var(--accent); color: var(--fond); }
+  .cmd button.actif { background: var(--accent); border-color: var(--accent); color: var(--fond); }
   .saut span { position: absolute; font-size: .62rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
   .erreur { margin: 0; padding: .3rem .8rem; }
 </style>
