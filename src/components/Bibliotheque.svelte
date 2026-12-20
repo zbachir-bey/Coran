@@ -79,9 +79,10 @@
   const repereFin = () => { setTimeout(() => (juzActif = null), 600); };
 
   // Une sourate : lecture verset par verset (arabe + français) à partir de sa page.
-  function ouvrirSourate(page: number) {
+  function ouvrirSourate(page: number, cle: string) {
     etat.changerAffichage('verset');
     barres.depuisSourate = true;
+    barres.cible = cle;
     route.aller(`/page/${page}`);
   }
 
@@ -169,14 +170,14 @@
     <p role="status">Chargement…</p>
   {:else}
     {#if verset}
-      <button class="verset" onclick={() => ouvrirSourate(verset.page)}>Aller au verset {verset.cle} (page {verset.page})</button>
+      <button class="verset" onclick={() => ouvrirSourate(verset.page, verset.cle)}>Aller au verset {verset.cle} (page {verset.page})</button>
     {/if}
     {#each groupes as g}
       <h2 class="juz" id={`juz-${g.juz}`}>Juz {g.juz}</h2>
       <ul class="liste">
         {#each g.items as s}
           <li>
-            <button class="sourate" onclick={() => ouvrirSourate(s.page)}>
+            <button class="sourate" onclick={() => ouvrirSourate(s.page, `${s.id}:1`)}>
               <span class="num">{s.id}</span>
               <span class="txt">
                 <strong>{s.nom}</strong>

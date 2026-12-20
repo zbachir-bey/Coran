@@ -5,6 +5,8 @@ class Barres {
   feuille = $state(false);
   /** Le lecteur a été ouvert depuis une sourate (et non depuis un livre de l'étagère) : on propose alors de passer de « arabe + français » à « arabe seul ». */
   depuisSourate = $state(false);
+  /** Verset à montrer en haut à l'ouverture du lecteur verset par verset (début d'une sourate qui commence en milieu de page, ou verset d'un résultat de recherche). */
+  cible = $state<string | null>(null);
   basculer() { this.visibles = !this.visibles; }
 }
 export const barres = new Barres();

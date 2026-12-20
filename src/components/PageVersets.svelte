@@ -5,6 +5,9 @@
   import { selectionMot } from '../lib/toucher';
   import { motsAppris } from '../lib/motsAppris.svelte';
   import { ecoute } from '../lib/ecoute.svelte';
+  import { barres } from '../lib/barres.svelte';
+  import { tick } from 'svelte';
+  import { chargerJson } from '../lib/donnees';
 
   type Verset = { cle: string; mots: Mot[] };
   let { page, onselection }: { page: number; onselection: (s: Selection) => void } = $props();
@@ -18,6 +21,20 @@
   // Mots appris en couleur (Lecture et Vocabulaire) ; en mode Tajwid, la couleur du tajwid garde la priorité.
   $effect(() => { motsAppris.demander(page); });
   let traduction = $state<Record<string, string> | null | undefined>(undefined);
+
+  // Une page du mushaf peut commencer par la fin de la sourate précédente : un titre marque le début de chaque sourate.
+  let sourates = $state<Record<number, { nom: string; arabe: string }>>({});
+  $effect(() => { chargerJson<{ id: number; nom: string; arabe: string }[]>('sourates.json').then((d) => { if (d) sourates = Object.fromEntries(d.map((x) => [x.id, x])); }); });
+  // Ouvert depuis une sourate (ou un résultat de recherche) : le verset visé est placé en haut, au lieu du haut de la page.
+  $effect(() => {
+    if (!donnees || donnees === null || !policesOk) return;
+    const cle = barres.cible; if (!cle) return;
+    barres.cible = null;
+    tick().then(() => {
+      const aller = () => document.querySelector(`article[data-cle="${cle}"]`)?.scrollIntoView({ block: 'start', behavior: 'instant' });
+      aller(); setTimeout(aller, 320); // une seconde fois, quand le glissement d'entrée de la page est fini
+    });
+  });
 
   let tafsir = $state<Record<string, string> | null | undefined>(undefined);
   let ouvert = $state<Record<string, boolean | undefined>>({});
@@ -62,7 +79,10 @@
 {:else if !policesOk}<p>Chargement de la police de la page…</p>
 {:else}
   {#each versets(donnees) as v (v.cle)}
-    <article>
+    <article data-cle={v.cle}>
+      {#if v.cle.endsWith(':1') && sourates[Number(v.cle.split(':')[0])]}
+        <h3 class="debut-sourate"><span lang="ar" dir="rtl">{sourates[Number(v.cle.split(':')[0])].arabe}</span> {sourates[Number(v.cle.split(':')[0])].nom}</h3>
+      {/if}
       <small>{v.cle}</small>
       <p class="arabe" dir="rtl" lang="ar">
         {#each v.mots as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.themeEffectif}` : null} style:color={motsAppris.couleur(m)}
@@ -95,7 +115,9 @@
 {/if}
 
 <style>
-  article { border-bottom: 1px solid var(--bord); padding: .6rem 0; }
+  article { scroll-margin-top: 4.8rem; border-bottom: 1px solid var(--bord); padding: .6rem 0; }
+  .debut-sourate { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; margin: .2rem 0 .4rem; padding: .5rem .8rem; border: 1px solid var(--accent); border-radius: 12px; font-size: 1rem; }
+  .debut-sourate [lang='ar'] { font-size: 1.3rem; }
   .arabe { font-size: 1.9rem; line-height: 2.4; margin: .2rem 0; }
   small, .mention { color: var(--discret); }
   .mot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
