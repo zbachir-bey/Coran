@@ -22,10 +22,18 @@
   import { barres } from './lib/barres.svelte';
   import Compte from './components/Compte.svelte';
   import Bienvenue from './components/Bienvenue.svelte';
+  import Tutoriel from './components/Tutoriel.svelte';
+  import { tuto } from './lib/tuto.svelte';
   import { compte, demarrerSynchro } from './lib/compte.svelte';
 
   $effect(() => { appliquerPalette(etat.palette); });
   etat.charger().then(demarrerSynchro);
+
+  // Première ouverture : après l'écran de bienvenue (connexion ou « Continuer sans compte »), arrivée sur l'accueil et tutoriel.
+  let tutoLance = false;
+  $effect(() => {
+    if (etat.pret && !compte.bienvenue && !tuto.vu && !tutoLance) { tutoLance = true; route.aller('/accueil'); tuto.demarrer(); }
+  });
 
   let microOuvert = $state(false);
   const pageCourante = $derived(route.page ?? etat.reprise?.page ?? 1);
@@ -56,6 +64,7 @@
 
 {#if etat.pret}
   {#if compte.bienvenue}<Bienvenue />{/if}
+  {#if tuto.actif && !compte.bienvenue}<Tutoriel />{/if}
   <div class="coque" class:plein={barresMasquees} style:--decalage={ecoute.etat !== 'arret' ? '5.5rem' : '0rem'} style:--reserve={ecoute.etat !== 'arret' ? '5.8rem' : '0rem'}
        style:--bande-h={bandeVisible ? '4.7rem' : '0rem'}>
     <main>

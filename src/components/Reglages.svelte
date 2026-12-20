@@ -5,6 +5,7 @@
   import { chargerVerifie, listerFichiers } from '../lib/donnees';
   import { PALETTES } from '../lib/palette';
   import Icone from './Icone.svelte';
+  import { tuto } from '../lib/tuto.svelte';
   const GROUPES = [{ titre: 'Clair', liste: PALETTES.filter((p) => !p.sombre) }, { titre: 'Sombre', liste: PALETTES.filter((p) => p.sombre) }];
 
   let message = $state('');
@@ -120,6 +121,11 @@
       <span><strong>Récitation au micro (essai)</strong><small>Peut se tromper et ne remplace pas un enseignant</small></span>
       <Icone nom="suivant" taille={18} />
     </a>
+    <button type="button" class="entree" onclick={() => tuto.demarrer()}>
+      <Icone nom="info" />
+      <span><strong>Revoir le tutoriel</strong><small>La visite guidée de l'application, étape par étape</small></span>
+      <Icone nom="suivant" taille={18} />
+    </button>
     <a class="entree" href="#/sources">
       <Icone nom="info" />
       <span><strong>Sources et crédits</strong><small>D'où viennent le texte, la traduction, le tajwid, les polices et les icônes</small></span>
@@ -154,6 +160,7 @@
   .ligne button { display: inline-flex; align-items: center; gap: .4rem; }
   .ligne button small { color: var(--discret); }
   .entree { display: flex; align-items: center; gap: .8rem; min-height: 56px; padding: .5rem .2rem; margin-bottom: .5rem; color: var(--texte); text-decoration: none; border-bottom: 1px solid var(--bord); }
+  button.entree { width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--bord); border-radius: 0; text-align: start; }
   .entree span { flex: 1; display: grid; min-width: 0; }
   .entree small { color: var(--discret); }
   .depannage { margin-top: .6rem; }
