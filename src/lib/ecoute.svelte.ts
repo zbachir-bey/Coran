@@ -55,6 +55,7 @@ class Ecoute {
     const h = (n: MediaSessionAction, f: (() => void) | null) => { try { ms.setActionHandler(n, f); } catch { /* action non prise en charge */ } };
     h('play', () => this.reprendre()); h('pause', () => this.pause()); h('stop', () => this.arreter());
     const liste = !this.plan?.seul && (this.plan?.liste.length ?? 0) > 1;
+    h('seekbackward', () => this.sauter(-5)); h('seekforward', () => this.sauter(5));
     h('previoustrack', liste ? () => this.precedent() : null); h('nexttrack', liste ? () => this.suivant() : null);
   }
   private jouer() {
@@ -99,6 +100,14 @@ class Ecoute {
     this.plan = { liste, mode, repetitions, seul: false };
     this.index = 0; this.tourVerset = 0; this.tourPassage = 0;
     this.jouer();
+  }
+  /** Recule ou avance dans le verset en cours (en secondes) ; au-delà de la fin, on passe à la suite. */
+  sauter(secondes: number) {
+    const a = this.audio; if (!a || this.etat === 'arret') return;
+    const fin = Number.isFinite(a.duration) ? a.duration : Infinity;
+    const t = a.currentTime + secondes;
+    if (t >= fin) { a.currentTime = fin; return; }
+    a.currentTime = Math.max(0, t);
   }
   pause() { this.audio?.pause(); }
   reprendre() { if (this.etat === 'pause') void this.audio?.play(); }
