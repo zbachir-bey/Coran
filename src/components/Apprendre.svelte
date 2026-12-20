@@ -46,6 +46,13 @@
       </a>
     </li>
     <li>
+      <a href="#/signes">
+        <Icone nom="info" />
+        <span><strong>Signes du mushaf</strong><small>Les petits signes au-dessus des mots : arrêts, etc.</small></span>
+        <Icone nom="suivant" taille={18} />
+      </a>
+    </li>
+    <li>
       <button onclick={() => ecoute.ouvrirPanneau()}>
         <Icone nom="ecouter" />
         <span><strong>Écouter le Coran</strong><small>Écran verrouillé, répétition d'un verset en boucle</small></span>

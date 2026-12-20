@@ -6,6 +6,7 @@
   import Reglages from './components/Reglages.svelte';
   import Sources from './components/Sources.svelte';
   import Regles from './components/Regles.svelte';
+  import Signes from './components/Signes.svelte';
   import Mots from './components/Mots.svelte';
   import Recherche from './components/Recherche.svelte';
   import Accueil from './components/Accueil.svelte';
@@ -33,12 +34,14 @@
   const ONGLET_DE: Record<string, Onglet> = {
     '/accueil': 'accueil', '/marques': 'accueil', '/bibliotheque': 'lire',
     '/recherche': 'rechercher',
-    '/apprendre': 'apprendre', '/mots': 'apprendre', '/quiz': 'apprendre', '/regles': 'apprendre',
+    '/apprendre': 'apprendre', '/mots': 'apprendre', '/quiz': 'apprendre', '/regles': 'apprendre', '/signes': 'apprendre',
     '/reglages': 'reglages', '/sources': 'reglages', '/compte': 'reglages', '/recitation-test': 'reglages',
   };
   const ongletActif = $derived<Onglet>(route.houdas ? 'rechercher' : ONGLET_DE[route.chemin] ?? 'lire');
   // Dans le lecteur, un toucher dans le vide masque aussi la barre des onglets (et les boutons ronds).
   $effect(() => { barres.feuille = microOuvert || ecoute.panneauOuvert; });
+  // Dans le lecteur, la bande des pages occupe le bas de l'écran : les boutons ronds montent au-dessus d'elle.
+  const bandeVisible = $derived(route.page !== null && barres.visibles && !barres.feuille);
   const barresMasquees = $derived(ongletActif === 'lire' && !barres.visibles);
   const ONGLETS: { id: Onglet; href: string; nom: string }[] = [
     { id: 'accueil', href: '#/accueil', nom: 'Accueil' },
@@ -51,7 +54,7 @@
 
 {#if etat.pret}
   {#if compte.bienvenue}<Bienvenue />{/if}
-  <div class="coque" class:plein={barresMasquees} style:--decalage={ecoute.etat !== 'arret' ? '4.4rem' : '0rem'}>
+  <div class="coque" class:plein={barresMasquees} style:--decalage={ecoute.etat !== 'arret' ? '4.4rem' : '0rem'} style:--bande-h={bandeVisible ? '7.4rem' : '0rem'}>
     <main>
       {#if route.chemin === '/accueil'}<Accueil />
       {:else if route.chemin === '/bibliotheque'}<Bibliotheque />
@@ -61,6 +64,7 @@
       {:else if route.chemin === '/sources'}<Sources />
       {:else if route.chemin === '/compte'}<Compte />
       {:else if route.chemin === '/regles'}<Regles />
+      {:else if route.chemin === '/signes'}<Signes />
       {:else if route.chemin === '/mots'}<Mots />
       {:else if route.chemin === '/quiz'}<Mots onglet="reviser" />
       {:else if route.chemin === '/recherche'}<Recherche />
@@ -92,9 +96,9 @@
   .coque { display: flex; flex-direction: column; height: 100dvh; padding-bottom: var(--barre-h); }
   .coque.plein { padding-bottom: 0; }
   main { flex: 1; overflow-y: auto; }
-  .micro { position: fixed; right: 1rem; bottom: calc(var(--barre-h) + .6rem + var(--decalage, 0rem)); width: 56px; height: 56px; border-radius: 50%;
+  .micro { position: fixed; right: 1rem; bottom: calc(var(--barre-h) + .6rem + var(--decalage, 0rem) + var(--bande-h, 0rem)); width: 56px; height: 56px; border-radius: 50%;
            padding: 0; display: flex; align-items: center; justify-content: center; background: var(--accent); color: var(--fond); border-color: var(--accent); box-shadow: 0 2px 8px #0004; z-index: 5; }
-  .micro.ecouter { bottom: calc(var(--barre-h) + .6rem + 64px + var(--decalage, 0rem)); }
+  .micro.ecouter { bottom: calc(var(--barre-h) + .6rem + 64px + var(--decalage, 0rem) + var(--bande-h, 0rem)); }
   /* Barre flottante : pilule en verre dépoli, au-dessus du bas de l'écran (marge de sécurité de l'iPhone comprise). */
   nav { position: fixed; left: 50%; transform: translateX(-50%); z-index: 10;
         bottom: calc(.6rem + env(safe-area-inset-bottom)); width: min(calc(100% - 1.2rem), 460px);

@@ -110,3 +110,4 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Phase 10 (bilan) : [refonte/phase-10.md](refonte/phase-10.md). Phases 0 à 9 fusionnées ; reste les réglages Supabase à faire par Patrick et le test avec un vrai e-mail.
 - Écran de bienvenue (compte) : proposé une fois par appareil, avec « Continuer sans compte » ; la connexion reste facultative. Voir [refonte/phase-9.md](refonte/phase-9.md).
 - Lire et Accueil (partie A) : [refonte/lire-accueil.md](refonte/lire-accueil.md). Étagère compacte + liste des sourates par juz, Mecquoise/Médinoise de Quran Foundation, accueil allégé.
+- Lire et lecteur (partie B) : [refonte/lire-accueil-b.md](refonte/lire-accueil-b.md). Réglages par livre, bande de pages, balayage, repères des juz, page « Signes du mushaf » (Tanzil, en anglais, à valider par Patrick).

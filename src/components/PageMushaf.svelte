@@ -107,6 +107,8 @@
   .ligne { display: flex; justify-content: space-between; align-items: center; height: 1.9em; white-space: nowrap;
            font-size: 5.3cqw; line-height: 1; }
   .ligne.centre { justify-content: center; gap: .3em; }
+  /* Fatiha et début d'Al-Baqarah : très peu de mots par ligne. Plutôt que d'étirer les espaces, on agrandit un peu le texte et on centre les lignes. */
+  .page[data-page='1'] .ligne:not(.basmala), .page[data-page='2'] .ligne:not(.basmala) { font-size: 6.3cqw; justify-content: center; gap: .18em; }
   .titre { display: flex; justify-content: center; align-items: center; height: 1.9em; font-size: 5.3cqw; margin: .1em 0; padding: 0; width: 100%;
            border: 2px double var(--accent); border-radius: 6px; background: var(--fond-titre, transparent); color: inherit; }
   .nom { font-family: 'noms-sourates'; font-size: 1.1em; line-height: 1; }

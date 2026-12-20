@@ -3,8 +3,7 @@
   import { imageLivre, diagnostic } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
 
-  let { page, onselection }: { page: number; onselection: (s: Selection | null) => void } = $props();
-  let cote = $state<'arabe' | 'francais'>('francais'); // sur téléphone : un côté à la fois
+  let { page, onselection, cote = $bindable('arabe') }: { page: number; onselection: (s: Selection | null) => void; cote?: 'arabe' | 'francais' } = $props(); // sur téléphone : un côté à la fois (l'arabe d'abord, comme dans le livre)
   let url = $state<string | null | undefined>(undefined);
   let zoom = $state(false); // toucher l'image : agrandir (puis faire défiler) ou revenir
 
@@ -18,8 +17,8 @@
 
 <div class="livre" data-cote={cote}>
   <div class="onglets" role="group" aria-label="Côté du livre">
-    <button class:actif={cote === 'francais'} onclick={() => (cote = 'francais')}>Français</button>
     <button class:actif={cote === 'arabe'} onclick={() => (cote = 'arabe')}>Arabe</button>
+    <button class:actif={cote === 'francais'} onclick={() => (cote = 'francais')}>Français</button>
   </div>
   <div class="double">
     <div class="arabe-cote"><PageMushaf {page} {onselection} /></div>
