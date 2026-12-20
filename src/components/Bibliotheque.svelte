@@ -81,8 +81,7 @@
 
   // Une sourate : lecture verset par verset (arabe + français) à partir de sa page.
   function ouvrirSourate(page: number, cle: string) {
-    // On garde l'endroit de la liste : au retour, la liste se rouvre à la même sourate et non tout en haut sur l'étagère.
-    barres.positionListe = window.scrollY;
+    // On garde la recherche en cours : au retour, la liste se rouvre à la sourate lue (voir plus bas) avec le même filtre.
     barres.rechercheListe = recherche;
     etat.changerAffichage('verset');
     barres.depuisSourate = true;
@@ -91,20 +90,30 @@
     route.aller(`/page/${page}`);
   }
 
-  // Retour depuis une sourate : on remet la liste à la position où elle était. La page est remise plusieurs fois pendant un court instant,
-  // car la hauteur du contenu (étagère, liste) peut encore changer juste après l'affichage.
+  // Retour depuis la lecture d'une sourate : la liste se rouvre à cette sourate (celle de la page lue), pas tout en haut sur l'étagère.
+  // Le défilement est celui de la zone principale de l'application ; on recommence pendant un court instant, car la hauteur du contenu
+  // (étagère, liste) peut encore changer juste après l'affichage, sauf si la personne touche l'écran.
   let restaure = false;
   $effect(() => {
     if (restaure || !lignes.length) return;
     restaure = true;
-    const y = barres.positionListe;
-    if (y === null) return;
-    barres.positionListe = null;
+    if (!barres.depuisSourate) return;
+    const page = etat.reprise?.page;
+    let cible = barres.sourate ?? null;
+    if (page) {
+      const derniere = [...lignes].reverse().find((x) => x.page <= page);
+      if (derniere && !(cible !== null && lignes.find((x) => x.id === cible)?.page === derniere.page)) cible = derniere.id;
+    }
+    if (cible === null) return;
     let fini = false;
     const stop = () => { fini = true; };
     for (const ev of ['touchstart', 'wheel', 'keydown', 'mousedown'] as const) addEventListener(ev, stop, { once: true, passive: true });
     const t0 = performance.now();
-    const boucle = () => { if (fini || performance.now() - t0 > 1200) return; if (Math.abs(window.scrollY - y) > 1) window.scrollTo({ top: y, behavior: 'instant' }); requestAnimationFrame(boucle); };
+    const boucle = () => {
+      if (fini || performance.now() - t0 > 1200) return;
+      document.getElementById(`sourate-${cible}`)?.scrollIntoView({ block: 'center', behavior: 'instant' });
+      requestAnimationFrame(boucle);
+    };
     tick().then(boucle);
   });
 
@@ -199,7 +208,7 @@
       <h2 class="juz" id={`juz-${g.juz}`}>Juz {g.juz}</h2>
       <ul class="liste">
         {#each g.items as s}
-          <li>
+          <li id={`sourate-${s.id}`}>
             <button class="sourate" onclick={() => ouvrirSourate(s.page, `${s.id}:1`)}>
               <span class="num">{s.id}</span>
               <span class="txt">

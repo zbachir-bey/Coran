@@ -9,8 +9,7 @@ class Barres {
   cible = $state<string | null>(null);
   /** Sourate ouverte depuis la liste des sourates : le lecteur verset par verset n'affiche que ses versets (rien de la sourate voisine sur la même page). */
   sourate = $state<number | null>(null);
-  /** Liste des sourates (onglet Lire) : position de défilement et texte cherché au moment d'ouvrir une sourate, pour y revenir au retour. */
-  positionListe = $state<number | null>(null);
+  /** Liste des sourates (onglet Lire) : texte cherché au moment d'ouvrir une sourate, pour le retrouver au retour. */
   rechercheListe = $state('');
   basculer() { this.visibles = !this.visibles; }
 }
