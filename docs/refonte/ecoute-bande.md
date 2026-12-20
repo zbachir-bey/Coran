@@ -10,4 +10,4 @@
 - Pile fixe, du bas vers le haut : barre des onglets, barre d'écoute (si une écoute est en cours), bande de pages. Chaque élément a sa hauteur ; la bande monte de la hauteur de la barre d'écoute (`--decalage`).
 - Quand les barres se masquent (toucher dans le vide), il ne reste que la barre d'écoute, descendue à la place des onglets ; un toucher fait tout réapparaître.
 - Le nom de la sourate n'est plus dans la bande : il est dans l'en-tête (« Al-Fatihah · Page 1 »). La bande ne garde que la ligne de pages : bouton Début à droite, flèche vers les pages suivantes à gauche, molette de la souris.
-
+- Boutons Écouter et Micro : ils montent au-dessus de la bande de pages dès qu'on est dans le lecteur, quelle que soit l'adresse (avant, seule l'adresse `#/page/N` les faisait monter : à l'ouverture sur la reprise de lecture, le micro restait caché derrière la bande).
