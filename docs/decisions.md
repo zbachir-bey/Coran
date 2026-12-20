@@ -113,3 +113,4 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Lire et lecteur (partie B) : [refonte/lire-accueil-b.md](refonte/lire-accueil-b.md). Réglages par livre, bande de pages, balayage, repères des juz, page « Signes du mushaf » (Tanzil, en anglais, à valider par Patrick).
 - Couleurs, réglages et passage de page : [refonte/couleurs-reglages.md](refonte/couleurs-reglages.md). Bleu roi par défaut, menu unique clair / sombre, balayage vers la gauche = page suivante, glissement simple.
 - 20/12 : écoute une seule fois par défaut ; barre d'écoute avec reculer/avancer de 5 s ; le casque propose la sourate de la page lue ; flèches de la bande de pages des deux côtés (docs/refonte/ecoute-bande.md).
+- 20/12 : en « arabe + français », une sourate qui commence en milieu de page s'ouvre sur son verset 1 (et non sur la fin de la sourate précédente), avec un titre au début de chaque sourate (docs/refonte/lire-sourate-debut.md).

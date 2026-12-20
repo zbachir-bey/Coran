@@ -152,8 +152,8 @@
         <button class:actif={etat.affichage === 'defilement'} aria-pressed={etat.affichage === 'defilement'} aria-label="Défilement" onclick={() => etat.changerAffichage('defilement')}><Icone nom="defilement" taille={20} /></button>
       </span>
     {/if}
-    <button class="titre-page" aria-expanded={panneau === 'aller'} aria-label="Aller à une sourate, un juz ou une page" onclick={() => ouvrir('aller')}>
-      <Icone nom="liste" taille={20} /><span>{nomSourate ? `${nomSourate} · ` : ''}Page {page}</span>
+    <button class="titre-page" class:avec-bascule={etat.affichage === 'verset' || (etat.affichage === 'mushaf' && barres.depuisSourate)} aria-expanded={panneau === 'aller'} aria-label="Aller à une sourate, un juz ou une page" onclick={() => ouvrir('aller')}>
+      <Icone nom="liste" taille={20} /><span class="nom-s">{nomSourate}</span>{#if nomSourate}<span class="point" aria-hidden="true">·</span>{/if}<span class="num-p">Page {page}</span>
     </button>
     {#if etat.affichage === 'verset'}
       <!-- Ouvert depuis une sourate : « arabe + français » ; un bouton pour ne garder que l'arabe (la page du mushaf) -->
@@ -227,6 +227,11 @@
   .capsule button { width: 40px; height: 40px; min-height: 40px; padding: 0; border-radius: 50%; border: 0; background: transparent; display: inline-flex; align-items: center; justify-content: center; }
   .capsule button.actif { background: var(--accent); color: var(--fond); }
   .titre-page span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* Sur un petit écran, c'est le nom de la sourate qui se raccourcit : le numéro de page reste toujours entier. */
+  .titre-page .nom-s { flex: 0 1 auto; min-width: 0; }
+  .titre-page .num-p, .titre-page .point { flex: none; overflow: visible; }
+  /* Avec le bouton « Arabe seul / Arabe + français » à côté, il n'y a pas la place pour le nom sur téléphone (il est dans le titre de la sourate, plus bas). */
+  @media (max-width: 520px) { .titre-page.avec-bascule .nom-s, .titre-page.avec-bascule .point { display: none; } }
   .titre-page { flex: 1; min-width: 0; display: flex; align-items: center; gap: .5rem; justify-content: flex-start; border: 0; background: transparent;
                 border-radius: var(--r-pilule); padding: 0 .9rem; min-height: 44px; font-weight: 600; }
   .rond { width: 44px; height: 44px; padding: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
