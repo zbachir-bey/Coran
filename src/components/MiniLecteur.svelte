@@ -14,7 +14,7 @@
 </script>
 
 {#if ecoute.etat !== 'arret'}
-  <div class="lecteur" role="region" aria-label="Lecture audio">
+  <div class="lecteur verre" role="region" aria-label="Lecture audio">
     <p class="titre"><strong>{libelle}</strong><small>{RECITANTS[ecoute.recitant].nom}</small></p>
     <div class="cmd">
       {#if liste}<button onclick={() => ecoute.precedent()} aria-label="Verset précédent"><Icone nom="versetPrecedent" taille={22} /></button>{/if}
@@ -29,7 +29,12 @@
 {#if ecoute.erreur}<p class="indispo erreur" role="alert">{ecoute.erreur}</p>{/if}
 
 <style>
-  .lecteur { display: flex; flex-direction: column; gap: .1rem; padding: .35rem .8rem .3rem; border-top: 2px solid var(--accent); background: var(--carte); }
+  /* Barre fixe, au-dessus de la barre des onglets ; quand les barres se masquent (lecteur), elle descend à leur place et reste seule.
+     Au-dessus d'elle, la bande des pages monte de sa hauteur (variable --decalage de App.svelte) : rien ne se superpose. */
+  .lecteur { position: fixed; z-index: 10; left: 50%; transform: translateX(-50%); bottom: calc(var(--barre-h) + .1rem);
+             width: min(calc(100% - 1.2rem), 640px); height: 5.2rem; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: .05rem;
+             padding: .2rem .8rem; border-radius: var(--r-grand); transition: bottom var(--duree) var(--courbe); }
+  :global(.coque.plein) .lecteur { bottom: calc(.6rem + env(safe-area-inset-bottom)); }
   .titre { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; column-gap: .6rem; margin: 0; font-size: .9rem; min-width: 0; text-align: center; }
   .titre small { color: var(--discret); }
   .cmd { display: flex; justify-content: center; align-items: center; gap: .25rem; }

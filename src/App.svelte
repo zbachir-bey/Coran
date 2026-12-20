@@ -56,7 +56,8 @@
 
 {#if etat.pret}
   {#if compte.bienvenue}<Bienvenue />{/if}
-  <div class="coque" class:plein={barresMasquees} style:--decalage={ecoute.etat !== 'arret' ? '4.4rem' : '0rem'} style:--bande-h={bandeVisible ? '7.4rem' : '0rem'}>
+  <div class="coque" class:plein={barresMasquees} style:--decalage={ecoute.etat !== 'arret' ? '5.5rem' : '0rem'} style:--reserve={ecoute.etat !== 'arret' ? '5.8rem' : '0rem'}
+       style:--bande-h={bandeVisible ? '4.7rem' : '0rem'}>
     <main>
       {#if route.chemin === '/accueil'}<Accueil />
       {:else if route.chemin === '/bibliotheque'}<Bibliotheque />
@@ -95,8 +96,9 @@
 {/if}
 
 <style>
-  .coque { display: flex; flex-direction: column; height: 100dvh; padding-bottom: var(--barre-h); }
-  .coque.plein { padding-bottom: 0; }
+  /* --reserve : place gardée au bas de l'écran pour la barre d'écoute (qui est fixe) quand elle est affichée. */
+  .coque { display: flex; flex-direction: column; height: 100dvh; padding-bottom: calc(var(--barre-h) + var(--reserve, 0rem)); }
+  .coque.plein { padding-bottom: calc(var(--reserve, 0rem) + env(safe-area-inset-bottom)); }
   main { flex: 1; overflow-y: auto; }
   /* Boutons ronds « Écouter » et « Micro » : verre flou teinté de l'accent, avec un halo de la même couleur (aucun reflet blanc :
      sur un thème bleu il s'ajoutait au halo). Le flou floute le texte qui passe derrière le bouton. */
