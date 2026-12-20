@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tick } from 'svelte';
   import { etat } from '../lib/etat.svelte';
   import { route } from '../lib/route.svelte';
   import { barres } from '../lib/barres.svelte';
@@ -37,7 +38,7 @@
   });
 
   // Recherche par nom ou numéro de sourate ; « 2:255 » (ou « 2 255 ») propose d'aller au verset.
-  let recherche = $state('');
+  let recherche = $state(barres.rechercheListe);
   const norm = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const verset = $derived.by(() => {
     const m = /^\s*(\d{1,3})\s*[:\s.]\s*(\d{1,3})\s*$/.exec(recherche);
@@ -80,12 +81,32 @@
 
   // Une sourate : lecture verset par verset (arabe + français) à partir de sa page.
   function ouvrirSourate(page: number, cle: string) {
+    // On garde l'endroit de la liste : au retour, la liste se rouvre à la même sourate et non tout en haut sur l'étagère.
+    barres.positionListe = window.scrollY;
+    barres.rechercheListe = recherche;
     etat.changerAffichage('verset');
     barres.depuisSourate = true;
     barres.cible = cle;
     barres.sourate = Number(cle.split(':')[0]);
     route.aller(`/page/${page}`);
   }
+
+  // Retour depuis une sourate : on remet la liste à la position où elle était. La page est remise plusieurs fois pendant un court instant,
+  // car la hauteur du contenu (étagère, liste) peut encore changer juste après l'affichage.
+  let restaure = false;
+  $effect(() => {
+    if (restaure || !lignes.length) return;
+    restaure = true;
+    const y = barres.positionListe;
+    if (y === null) return;
+    barres.positionListe = null;
+    let fini = false;
+    const stop = () => { fini = true; };
+    for (const ev of ['touchstart', 'wheel', 'keydown', 'mousedown'] as const) addEventListener(ev, stop, { once: true, passive: true });
+    const t0 = performance.now();
+    const boucle = () => { if (fini || performance.now() - t0 > 1200) return; if (Math.abs(window.scrollY - y) > 1) window.scrollTo({ top: y, behavior: 'instant' }); requestAnimationFrame(boucle); };
+    tick().then(boucle);
+  });
 
   let canvas = $state<HTMLCanvasElement | null>(null);
   let ctl: Bibliotheque | null = null;
