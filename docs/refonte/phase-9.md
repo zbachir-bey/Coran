@@ -10,6 +10,10 @@ Compte facultatif : sans compte, l'application marche exactement comme avant (to
 - Adresse du projet et clé publique : `src/lib/supabase-config.ts`. Ces deux valeurs sont publiques par conception ; la protection vient des règles ci-dessus.
 - Aucune bibliothèque ajoutée : `src/lib/compte.svelte.ts` appelle directement l'API publique de Supabase. La session reste dans le `localStorage` de l'appareil et n'est jamais dans le fichier d'export.
 
+## Écran de bienvenue
+
+Au premier lancement sur un appareil, un écran propose de créer un compte ou de se connecter (la même démarche fait les deux : adresse e-mail puis code à 6 chiffres). **« Continuer sans compte »** le ferme, et il ne revient pas (mémorisé dans le `localStorage` de l'appareil) ; on peut se connecter plus tard dans Réglages. Les scripts de test ouvrent l'application avec cet écran déjà passé.
+
 ## Synchronisation
 
 - Automatique : à l'ouverture, en quittant l'application, au retour du réseau (au plus une fois toutes les 30 s) ; bouton « Synchroniser maintenant ».

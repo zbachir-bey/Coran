@@ -6,6 +6,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const url = process.argv.slice(2).find((a) => !a.startsWith('--')) ?? 'http://localhost:4173/';
 const navigateur = await chromium.launch();
 const p = await navigateur.newPage({ viewport: { width: 420, height: 900 } });
+  await p.addInitScript(() => localStorage.setItem('coran-bienvenue-vue', '1')); // l'écran de bienvenue (compte) ne doit pas masquer l'application
 let erreurs = 0;
 const verifier = (ok, msg) => { console.log(`${ok ? 'OK    ' : 'ÉCHEC '}${msg}`); if (!ok) erreurs++; };
 p.on('pageerror', (e) => { console.error('erreur de page :', e.message); erreurs++; });
