@@ -7,7 +7,7 @@
   <div class="carte verre">
     <h1 id="titre-bienvenue">Bienvenue</h1>
     <p>Crée un compte ou connecte-toi pour retrouver ta progression (mots appris, versets connus, marque-pages) sur tous tes appareils.</p>
-    <p class="discret">Pas de mot de passe : entre ton adresse e-mail, tu reçois un code à 6 chiffres. La même démarche crée ton compte la première fois et te reconnecte ensuite.</p>
+    <p class="discret">Pas de mot de passe : entre ton adresse e-mail, tu reçois un code. La même démarche crée ton compte la première fois et te reconnecte ensuite.</p>
     <FormulaireCompte />
     <div class="ligne"><button type="button" class="passer" onclick={() => compte.passerBienvenue()}>Continuer sans compte</button></div>
     <p class="discret">Tout marche aussi sans compte, sur cet appareil seulement. Tu pourras te connecter plus tard dans Réglages.</p>

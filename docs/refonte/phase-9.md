@@ -4,7 +4,7 @@ Compte facultatif : sans compte, l'application marche exactement comme avant (to
 
 ## Principe
 
-- Connexion **sans mot de passe** : adresse e-mail, puis code à 6 chiffres reçu par e-mail (écran `#/compte`, lien dans Réglages).
+- Connexion **sans mot de passe** : adresse e-mail, puis code (6 à 8 chiffres) reçu par e-mail (écran `#/compte`, lien dans Réglages).
 - Le serveur (Supabase, projet « coran », région Paris) ne garde que : l'adresse e-mail et **une ligne de progression** par personne : mots appris (avec dates de révision), versets connus, marque-pages, page de reprise, traductions personnelles. Jamais de texte du Coran, jamais d'audio.
 - Règles d'accès (RLS) : chaque personne ne peut lire, écrire ou supprimer que sa propre ligne ; le public (sans connexion) n'a aucun accès.
 - Adresse du projet et clé publique : `src/lib/supabase-config.ts`. Ces deux valeurs sont publiques par conception ; la protection vient des règles ci-dessus.
@@ -12,7 +12,7 @@ Compte facultatif : sans compte, l'application marche exactement comme avant (to
 
 ## Écran de bienvenue
 
-Au premier lancement sur un appareil, un écran propose de créer un compte ou de se connecter (la même démarche fait les deux : adresse e-mail puis code à 6 chiffres). **« Continuer sans compte »** le ferme, et il ne revient pas (mémorisé dans le `localStorage` de l'appareil) ; on peut se connecter plus tard dans Réglages. Les scripts de test ouvrent l'application avec cet écran déjà passé.
+Au premier lancement sur un appareil, un écran propose de créer un compte ou de se connecter (la même démarche fait les deux : adresse e-mail puis code (6 à 8 chiffres)). **« Continuer sans compte »** le ferme, et il ne revient pas (mémorisé dans le `localStorage` de l'appareil) ; on peut se connecter plus tard dans Réglages. Les scripts de test ouvrent l'application avec cet écran déjà passé.
 
 ## Synchronisation
 

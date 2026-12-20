@@ -74,21 +74,21 @@ class Compte {
     try { return await f(); } catch (e) { this.erreur = this.traduire(e); return undefined; } finally { this.occupe = false; }
   }
 
-  /** Étape 1 : envoie un code à 6 chiffres à l'adresse (crée le compte si besoin). */
+  /** Étape 1 : envoie un code (6 à 8 chiffres selon le réglage du projet) à l'adresse (crée le compte si besoin). */
   demanderCode(adresse: string) {
     return this.action(async () => {
       const a = adresse.trim().toLowerCase();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(a)) throw Object.assign(new Error('Adresse e-mail non valide.'), { code: 'email_address_invalid' });
       await appel('/auth/v1/otp', { method: 'POST', body: JSON.stringify({ email: a, create_user: true }) });
       this.adresse = a; this.etape = 'code';
-      this.message = `Un code à 6 chiffres vient d'être envoyé à ${a}. Regarde aussi dans les courriers indésirables.`;
+      this.message = `Un code vient d'être envoyé à ${a}. Regarde aussi dans les courriers indésirables.`;
     });
   }
   /** Étape 2 : vérifie le code, ouvre la session, puis fusionne la progression. */
   verifierCode(code: string) {
     return this.action(async () => {
       const c = code.replace(/\D/g, '');
-      if (c.length !== 6) throw new Error('Le code a 6 chiffres.');
+      if (c.length < 6 || c.length > 10) throw new Error('Recopie le code reçu par e-mail (uniquement des chiffres).');
       const s = depuisReponse(await appel('/auth/v1/verify', { method: 'POST', body: JSON.stringify({ type: 'email', email: this.adresse, token: c }) }));
       this.garder(s); this.etape = 'adresse';
     }).then(() => { if (this.connecte) return this.synchroniser(); });

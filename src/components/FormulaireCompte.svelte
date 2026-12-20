@@ -11,11 +11,11 @@
   </form>
 {:else}
   <form onsubmit={(e) => { e.preventDefault(); void compte.verifierCode(code); }}>
-    <label>Code à 6 chiffres reçu à {compte.adresse}
-      <input class="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" bind:value={code} required placeholder="123456" />
+    <label>Code reçu par e-mail à {compte.adresse}
+      <input class="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="12" bind:value={code} required placeholder="Code reçu" />
     </label>
     <div class="ligne">
-      <button class="actif" type="submit" disabled={compte.occupe || code.replace(/\D/g, '').length !== 6}>Valider</button>
+      <button class="actif" type="submit" disabled={compte.occupe || code.replace(/\D/g, '').length < 6}>Valider</button>
       <button type="button" onclick={() => { code = ''; compte.retour(); }}>Changer d'adresse</button>
     </div>
   </form>

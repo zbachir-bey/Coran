@@ -1,6 +1,6 @@
 # Comptes : réglages à faire dans Supabase
 
-Projet : « coran » (tableau de bord : https://supabase.com/dashboard/project/lrullwtpzzzyubugutzm). Deux réglages sont à faire dans l'interface, car ils ne passent pas par le code : le **modèle d'e-mail** (pour que le code à 6 chiffres soit dans le message) et l'**envoi d'e-mails** (pour que d'autres personnes que toi puissent recevoir un code).
+Projet : « coran » (tableau de bord : https://supabase.com/dashboard/project/lrullwtpzzzyubugutzm). Deux réglages sont à faire dans l'interface, car ils ne passent pas par le code : le **modèle d'e-mail** (pour que le code (6 à 8 chiffres) soit dans le message) et l'**envoi d'e-mails** (pour que d'autres personnes que toi puissent recevoir un code).
 
 ## 1. Modèles d'e-mail : afficher le code
 
@@ -17,7 +17,7 @@ Par défaut, Supabase envoie un *lien*, pas un code. Il faut changer deux modèl
 3. Même chose pour le modèle **Magic Link** (connexions suivantes).
 4. Enregistre chaque modèle (**Save**).
 
-`{{ .Token }}` est le code à 6 chiffres ; ne le remplace pas par `{{ .ConfirmationURL }}`.
+`{{ .Token }}` est le code (6 à 8 chiffres) ; ne le remplace pas par `{{ .ConfirmationURL }}`.
 
 ## 2. Envoi d'e-mails : indispensable pour la famille
 
@@ -41,5 +41,5 @@ Limite : Gmail permet environ 500 e-mails par jour, largement assez pour la fami
 ## 3. Vérifier
 
 1. Ouvre l'application → Réglages → **Se connecter**.
-2. Entre ton adresse, touche « Recevoir un code », saisis les 6 chiffres.
+2. Entre ton adresse, touche « Recevoir un code », saisis le code.
 3. Apprends un mot, puis connecte-toi sur un autre appareil : la progression apparaît après « Synchroniser maintenant ».
