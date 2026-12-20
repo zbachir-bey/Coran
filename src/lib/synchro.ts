@@ -15,6 +15,8 @@ export type Progression = {
 export const vide = (): Progression => ({ version: 1, vocabulaire: {}, versets: {}, marques: [], reprise: null, perso: {} });
 
 const nombre = (x: unknown): x is number => typeof x === 'number' && Number.isFinite(x);
+/** Une clé « __proto__ » venue d'un JSON changerait le prototype de l'objet au lieu d'ajouter une entrée : on l'écarte. */
+const cleSure = (k: string) => k !== '__proto__';
 const objet = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
 
 /** Remet en forme des données venues du serveur : tout ce qui n'a pas la bonne forme est ignoré (rien n'est deviné). */
@@ -23,7 +25,7 @@ export function assainir(brut: unknown): Progression {
   if (!objet(brut)) return p;
   if (objet(brut.vocabulaire)) {
     for (const [k, a] of Object.entries(brut.vocabulaire)) {
-      if (objet(a) && nombre(a.date) && nombre(a.boite) && nombre(a.prochaine) && nombre(a.bon) && nombre(a.faux)) {
+      if (cleSure(k) && objet(a) && nombre(a.date) && nombre(a.boite) && nombre(a.prochaine) && nombre(a.bon) && nombre(a.faux)) {
         p.vocabulaire[k] = { date: a.date, boite: a.boite, prochaine: a.prochaine, bon: a.bon, faux: a.faux };
       }
     }
@@ -40,7 +42,7 @@ export function assainir(brut: unknown): Progression {
     p.reprise = { page: brut.reprise.page, date: nombre(brut.reprise.date) ? brut.reprise.date : undefined };
   }
   if (objet(brut.perso)) {
-    for (const [k, v] of Object.entries(brut.perso)) if (objet(v) && typeof v.texte === 'string' && nombre(v.date)) p.perso[k] = { texte: v.texte.slice(0, 200), date: v.date };
+    for (const [k, v] of Object.entries(brut.perso)) if (cleSure(k) && objet(v) && typeof v.texte === 'string' && nombre(v.date)) p.perso[k] = { texte: v.texte.slice(0, 200), date: v.date };
   }
   return p;
 }
@@ -51,6 +53,7 @@ const cleMarque = (m: Marque) => `${m.page}:${m.verset ?? ''}`;
 export function fusionner(a: Progression, b: Progression): Progression {
   const r = vide();
   for (const k of new Set([...Object.keys(a.vocabulaire), ...Object.keys(b.vocabulaire)])) {
+    if (!cleSure(k)) continue;
     const x = a.vocabulaire[k], y = b.vocabulaire[k];
     if (!x || !y) { r.vocabulaire[k] = (x ?? y)!; continue; }
     const sx = x.bon + x.faux, sy = y.bon + y.faux;
@@ -63,6 +66,7 @@ export function fusionner(a: Progression, b: Progression): Progression {
   const ra = a.reprise, rb = b.reprise;
   r.reprise = !ra ? rb : !rb ? ra : (ra.date ?? 0) >= (rb.date ?? 0) ? ra : rb;
   for (const k of new Set([...Object.keys(a.perso), ...Object.keys(b.perso)])) {
+    if (!cleSure(k)) continue;
     const x = a.perso[k], y = b.perso[k];
     r.perso[k] = !x ? y : !y ? x : x.date >= y.date ? x : y;
   }

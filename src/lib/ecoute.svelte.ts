@@ -28,7 +28,7 @@ class Ecoute {
   private index = 0;
   private finSeul: (() => void) | null = null;
 
-  constructor() { lire<IdRecitant>('ecoute-recitant', 'alafasy').then((r) => { if (r in RECITANTS) this.recitant = r; }); }
+  constructor() { lire<IdRecitant>('ecoute-recitant', 'alafasy').then((r) => { if (typeof r === 'string' && Object.hasOwn(RECITANTS, r)) this.recitant = r; }); }
 
   choisirRecitant(r: IdRecitant) { this.recitant = r; ecrire('ecoute-recitant', r); }
   ouvrirPanneau(sourate?: number, verset?: number) { this.depart = sourate && verset ? { sourate, verset } : null; this.panneauOuvert = true; }
