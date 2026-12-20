@@ -17,8 +17,8 @@ export const PALETTES = [
   { id: 'beige', nom: 'Beige', sombre: false, pastille: '#c9ae7e',
     couleurs: { fond: '#f4ead6', carte: '#fbf5e8', bord: '#dfd0b0', texte: '#241f16', discret: '#6c614e', accent: '#7a5a1e', alerte: '#8a3b12' } },
   // --- Sombre ---
-  { id: 'roi', nom: 'Bleu roi', sombre: true, pastille: '#000093',
-    couleurs: { fond: '#000088', carte: '#0a0aa6', bord: '#3232c6', texte: '#f1f3ff', discret: '#bcc1f2', accent: '#a8c8ff', alerte: '#ffc48a' } },
+  { id: 'roi', nom: 'Bleu roi', sombre: true, pastille: '#4a63ff',
+    couleurs: { fond: '#050b2e', carte: '#0c1648', bord: '#1f2f78', texte: '#eef1ff', discret: '#aab4e2', accent: '#5870ff', alerte: '#ffc48a' } },
   { id: 'nuit', nom: 'Nuit', sombre: true, pastille: '#2b2540',
     couleurs: { fond: '#16131e', carte: '#201c2b', bord: '#332d44', texte: '#ece9f5', discret: '#a39eb5', accent: '#a99bff', alerte: '#e0a070' } },
   { id: 'noir', nom: 'Noir', sombre: true, pastille: '#121212',
@@ -26,5 +26,5 @@ export const PALETTES = [
   { id: 'classique-sombre', nom: 'Classique', sombre: true, pastille: '#14171a',
     couleurs: { fond: '#14171a', carte: '#1d2125', bord: '#2c3238', texte: '#ecebe6', discret: '#9c9a92', accent: '#6fbf9a', alerte: '#e0a070' } },
 ];
-// Palette de départ : le bleu roi voulu par patrick.
+// Palette de départ : fond bleu nuit foncé, avec le bleu roi voulu par patrick pour les boutons et les accents.
 export const PALETTE_DEFAUT = 'roi';
