@@ -14,6 +14,7 @@ const nomsSite = {
   bibliotheque: 'library', plus: 'plus', moins: 'minus', corbeille: 'trash-2', telecharger: 'download', envoyer: 'upload',
   son: 'volume-2', liste: 'list', main: 'hand', nuage: 'cloud', horsLigne: 'cloud-off', lune: 'moon', soleil: 'sun', menu: 'ellipsis',
   actualiser: 'rotate-cw', arret: 'square', alerte: 'triangle-alert',
+  reculer: 'rotate-ccw', avancer: 'rotate-cw', versetPrecedent: 'skip-back', versetSuivant: 'skip-forward',
 };
 const pkg = JSON.parse(await readFile(join(racine, 'node_modules', 'lucide-static', 'package.json'), 'utf8'));
 const sortie = {};

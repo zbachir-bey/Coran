@@ -1,6 +1,8 @@
 <script lang="ts">
   // Panneau « Écouter le Coran » : récitant, passage, répétition d'un verset ou du passage. Voir src/lib/ecoute.svelte.ts.
-  import { chargerJson } from '../lib/donnees';
+  import { chargerJson, chargerIndexVersets } from '../lib/donnees';
+  import { etat } from '../lib/etat.svelte';
+  import { route } from '../lib/route.svelte';
   import { ecoute, RECITANTS, type IdRecitant } from '../lib/ecoute.svelte';
 
   let { fermer }: { fermer: () => void } = $props();
@@ -10,7 +12,20 @@
   let de = $state(ecoute.depart?.verset ?? 1);
   let a = $state(ecoute.depart?.verset ?? 7);
   let mode = $state<'verset' | 'passage'>('verset');
-  let repetitions = $state(0); // 0 = sans fin
+  let repetitions = $state(1); // 1 = une seule fois (par défaut) ; 0 = sans fin
+  // Sans verset de départ imposé (bouton casque), on propose la sourate de la page lue : du premier au dernier verset de cette sourate sur la page.
+  if (!ecoute.depart) {
+    const page = route.page ?? etat.reprise?.page ?? 1;
+    chargerIndexVersets().then((idx) => {
+      if (!idx) return;
+      const debut = idx.page.indexOf(page);
+      if (debut < 0) return;
+      const s = Number(idx.cles[debut].split(':')[0]);
+      let fin = debut;
+      while (idx.page[fin + 1] === page && Number(idx.cles[fin + 1].split(':')[0]) === s) fin++;
+      sourate = s; de = Number(idx.cles[debut].split(':')[1]); a = Number(idx.cles[fin].split(':')[1]);
+    });
+  }
   $effect(() => {
     chargerJson<{ c: string[] }>('recherche/coran.json').then((d) => { if (d) cles = d.c; });
     chargerJson<{ id: number; nom: string; arabe: string }[]>('sourates.json').then((d) => { if (d) sourates = d; });
