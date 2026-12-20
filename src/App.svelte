@@ -40,10 +40,10 @@
   const ongletActif = $derived<Onglet>(route.houdas ? 'rechercher' : ONGLET_DE[route.chemin] ?? 'lire');
   // Dans le lecteur, un toucher dans le vide masque aussi la barre des onglets (et les boutons ronds).
   $effect(() => { barres.feuille = microOuvert || ecoute.panneauOuvert; });
-  // Dans le lecteur, la bande des pages occupe le bas de l'écran : les boutons ronds montent au-dessus d'elle.
-  const bandeVisible = $derived(route.page !== null && barres.visibles && !barres.feuille);
   // Les boutons ronds Écouter et Micro n'existent que dans le lecteur (Coran ouvert, quel que soit l'affichage).
   const enLecteur = $derived(ongletActif === 'lire' && route.chemin !== '/bibliotheque');
+  // Dans le lecteur (quelle que soit l'adresse : page, sourate, reprise), la bande des pages occupe le bas de l'écran : les boutons ronds montent au-dessus d'elle.
+  const bandeVisible = $derived(enLecteur && barres.visibles && !barres.feuille);
   const barresMasquees = $derived(ongletActif === 'lire' && !barres.visibles);
   const ONGLETS: { id: Onglet; href: string; nom: string }[] = [
     { id: 'accueil', href: '#/accueil', nom: 'Accueil' },
