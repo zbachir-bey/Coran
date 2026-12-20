@@ -3,10 +3,11 @@
   import { route } from '../lib/route.svelte';
   import { chargerTajwid, chargerReglesTajwid, chargerClassesRegles, type Tajwid, type ReglesTajwid, type ClassesRegles } from '../lib/donnees';
   import Exemple from './Exemple.svelte';
+  import SignesArret from './SignesArret.svelte';
   let tajwid = $state<Tajwid | null>(null);
   let donnees = $state<ReglesTajwid | null | undefined>(undefined);
   let classes = $state<ClassesRegles | null>(null);
-  let onglet = $state<'tout' | 'regles' | 'arret'>('tout');
+  let onglet = $state<'tout' | 'regles' | 'arret' | 'signes'>('tout');
   $effect(() => { chargerTajwid().then((d) => (tajwid = d)); chargerReglesTajwid().then((d) => (donnees = d)); chargerClassesRegles().then((d) => (classes = d)); });
   const pal = $derived(tajwid ? tajwid.variantes[0].palettes[etat.themeEffectif === 'sombre' ? 1 : 0] : null);
   const couleur = (f: string) => (f === 'noir' ? null : pal && donnees ? pal[donnees.familles[f][0]] : null);
@@ -21,8 +22,14 @@
     <button role="tab" aria-selected={onglet === 'tout'} class:actif={onglet === 'tout'} onclick={() => (onglet = 'tout')}>Tout</button>
     <button role="tab" aria-selected={onglet === 'regles'} class:actif={onglet === 'regles'} onclick={() => (onglet = 'regles')}>Règles</button>
     <button role="tab" aria-selected={onglet === 'arret'} class:actif={onglet === 'arret'} onclick={() => (onglet = 'arret')}>Règles d'arrêt</button>
+    <button role="tab" aria-selected={onglet === 'signes'} class:actif={onglet === 'signes'} onclick={() => (onglet = 'signes')}>Signes d'arrêt</button>
   </div>
-  {#if donnees === undefined}<p>Chargement…</p>
+  {#if onglet === 'signes'}
+    <h2>Signes d'arrêt du mushaf</h2>
+    <p><small>Les six petits signes placés au-dessus des mots pour indiquer s'il faut s'arrêter ou continuer. Fiabilité non vérifiée : cela ne remplace pas un enseignant.</small></p>
+    <SignesArret />
+    <p><a href="#/signes">Tous les signes du mushaf</a></p>
+  {:else if donnees === undefined}<p>Chargement…</p>
   {:else if !donnees}<p class="indispo">Règles : non disponible.</p>
   {:else}
     <p><small>Fiabilité non vérifiée. Cela ne remplace pas un enseignant. Les sources sont dans la page Sources.</small></p>
@@ -45,7 +52,7 @@
   h1 { font-size: 1.2rem; }
   h2 { font-size: 1.05rem; margin: 0 0 .2rem; }
   .onglets { display: flex; gap: .4rem; margin: .4rem 0; }
-  .onglets button { flex: 1; min-height: 44px; }
+  .onglets button { flex: 1; min-height: 44px; padding: 0 .3rem; }
   article { padding: .6rem .8rem; margin: .5rem 0; border: 1px solid var(--bord); border-radius: 10px; background: var(--carte); }
   p { margin: .2rem 0; }
   .ex { min-height: 36px; padding: .1rem .5rem; margin: .15rem .3rem .15rem 0; color: var(--accent); text-decoration: underline; background: none; border: 0; font: inherit; }

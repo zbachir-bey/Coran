@@ -3,6 +3,7 @@
   import { untrack } from 'svelte';
   import { route } from '../lib/route.svelte';
   import { barres } from '../lib/barres.svelte';
+  import { tuto } from '../lib/tuto.svelte';
   import { chargerIndexVersets, chargerJson, type IndexVersets } from '../lib/donnees';
   import Icone from './Icone.svelte';
   import Interrupteur from './Interrupteur.svelte';
@@ -129,6 +130,8 @@
   let panneau = $state<'aller' | 'reglages' | null>(null);
   const ouvrir = (p: 'aller' | 'reglages') => { panneau = panneau === p ? null : p; };
   $effect(() => { page; panneau = null; });
+  // Pendant le tutoriel, une étape peut demander l'ouverture du panneau des réglages.
+  $effect(() => { if (tuto.actif) panneau = tuto.courante.panneau ?? null; });
   // Le lecteur est toujours ouvert avec les barres visibles.
   $effect(() => { barres.visibles = true; return () => { barres.visibles = true; }; });
   function toucherVide(e: MouseEvent) {
