@@ -38,7 +38,7 @@
     </div>
     <p class="discret">Se déconnecter garde ta progression sur l'appareil. Supprimer le compte efface l'adresse e-mail et la progression stockées sur le serveur, pas celles de l'appareil.</p>
   {:else}
-    <p>Connecte-toi pour retrouver ta progression sur tous tes appareils. Pas de mot de passe : tu reçois un code à 6 chiffres par e-mail.</p>
+    <p>Connecte-toi pour retrouver ta progression sur tous tes appareils. Pas de mot de passe : tu reçois un code par e-mail.</p>
     <FormulaireCompte />
   {/if}
 
