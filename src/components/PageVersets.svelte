@@ -1,6 +1,6 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
-  import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, policePage, policePageV4, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
+  import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, policePage, policePageV4, policeNomsSourates, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
   import { selectionMot } from '../lib/toucher';
   import { motsAppris } from '../lib/motsAppris.svelte';
@@ -23,17 +23,26 @@
   let traduction = $state<Record<string, string> | null | undefined>(undefined);
 
   // Une page du mushaf peut commencer par la fin de la sourate précédente : un titre marque le début de chaque sourate.
-  let sourates = $state<Record<number, { nom: string; arabe: string }>>({});
-  $effect(() => { chargerJson<{ id: number; nom: string; arabe: string }[]>('sourates.json').then((d) => { if (d) sourates = Object.fromEntries(d.map((x) => [x.id, x])); }); });
+  type Sourate = { id: number; nom: string; arabe: string; basmala: boolean };
+  let sourates = $state<Record<number, Sourate>>({});
+  $effect(() => { chargerJson<Sourate[]>('sourates.json').then((d) => { if (d) sourates = Object.fromEntries(d.map((x) => [x.id, x])); }); });
+  // La basmala du début de chaque sourate (sauf Al-Fatiha, où c'est le verset 1, et At-Tawbah) : celle du verset 1:1, avec les glyphes de la page 1 du mushaf,
+  // comme dans la page du mushaf. Elle n'est pas comptée comme verset et n'a pas de traduction.
+  let basmala = $state<Mot[] | null>(null);
   // Ouvert depuis une sourate (ou un résultat de recherche) : le verset visé est placé en haut, au lieu du haut de la page.
+  // Sur iPhone, le contenu au-dessus peut encore changer de hauteur juste après l'affichage (polices, traductions) : on remet le verset en haut
+  // pendant 1,5 s, sauf si la personne a commencé à faire défiler elle-même.
   $effect(() => {
-    if (!donnees || donnees === null || !policesOk) return;
+    if (!donnees || !policesOk || traduction === undefined) return;
     const cle = barres.cible; if (!cle) return;
     barres.cible = null;
-    tick().then(() => {
-      const aller = () => document.querySelector(`article[data-cle="${cle}"]`)?.scrollIntoView({ block: 'start', behavior: 'instant' });
-      aller(); setTimeout(aller, 320); // une seconde fois, quand le glissement d'entrée de la page est fini
-    });
+    let fini = false;
+    const stop = () => { fini = true; };
+    const aller = () => document.querySelector(`article[data-cle="${cle}"]`)?.scrollIntoView({ block: 'start', behavior: 'instant' });
+    for (const ev of ['touchstart', 'wheel', 'keydown', 'mousedown'] as const) addEventListener(ev, stop, { once: true, passive: true });
+    const t0 = performance.now();
+    const boucle = () => { if (fini || performance.now() - t0 > 1500) return; aller(); requestAnimationFrame(boucle); };
+    tick().then(boucle);
   });
 
   let tafsir = $state<Record<string, string> | null | undefined>(undefined);
@@ -57,7 +66,19 @@
         balisesPage = b;
       }
       donnees = d;
-      const res = await Promise.all([...new Set(d.lignes.flatMap((l) => l.mots.map((m) => m.f)))].map(tj ? policePageV4 : policePage));
+      // Début de sourate sur cette page : titre (police des noms de sourates) et basmala.
+      const liste = await chargerJson<Sourate[]>('sourates.json');
+      const debuts = d.versets.map((v) => v.cle).filter((k) => k.endsWith(':1')).map((k) => Number(k.split(':')[0]));
+      basmala = null;
+      let police = [policeNomsSourates()];
+      if (debuts.length) {
+        police.push(tj ? policePageV4(1) : policePage(1));
+        if (debuts.some((id) => liste?.find((x) => x.id === id)?.basmala)) {
+          const p1 = await (tj ? chargerPageV4 : chargerPage)(1);
+          basmala = p1 ? p1.lignes.flatMap((l) => l.mots).filter((m) => m.v === '1:1' && m.t === 'm') : null;
+        }
+      }
+      const res = await Promise.all([...[...new Set(d.lignes.flatMap((l) => l.mots.map((m) => m.f)))].map(tj ? policePageV4 : policePage), ...police]);
       if (courante === page && tj === modeTajwid) policesOk = res.every(Boolean) && (!tj || !!tajwid);
     })();
   });
@@ -76,12 +97,17 @@
 
 {#if donnees === undefined}<p>Chargement…</p>
 {:else if donnees === null}<p class="indispo">Page non disponible : fichier absent ou altéré (contrôle d'intégrité). <small>{diagnostic()}</small></p>
-{:else if !policesOk}<p>Chargement de la police de la page…</p>
+{:else if !policesOk || traduction === undefined}<p>Chargement de la page…</p>
 {:else}
   {#each versets(donnees) as v (v.cle)}
     <article data-cle={v.cle}>
       {#if v.cle.endsWith(':1') && sourates[Number(v.cle.split(':')[0])]}
-        <h3 class="debut-sourate"><span lang="ar" dir="rtl">{sourates[Number(v.cle.split(':')[0])].arabe}</span> {sourates[Number(v.cle.split(':')[0])].nom}</h3>
+        {@const so = sourates[Number(v.cle.split(':')[0])]}
+        <div class="titre" role="heading" aria-level="3" aria-label={`Sourate ${so.id}, ${so.nom}`}><span class="nom">{`surah${String(so.id).padStart(3, '0')}`}</span></div>
+        <p class="nom-fr">{so.nom}</p>
+        {#if so.basmala && basmala}
+          <p class="basmala" dir="rtl" lang="ar">{#each basmala as m}<span style:font-family={`${prefixe}1`} style:font-palette={modeTajwid ? `--t1-${etat.themeEffectif}` : null}>{m.c}</span>{' '}{/each}</p>
+        {/if}
       {/if}
       <small>{v.cle}</small>
       <p class="arabe" dir="rtl" lang="ar">
@@ -116,8 +142,11 @@
 
 <style>
   article { scroll-margin-top: 4.8rem; border-bottom: 1px solid var(--bord); padding: .6rem 0; }
-  .debut-sourate { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; margin: .2rem 0 .4rem; padding: .5rem .8rem; border: 1px solid var(--accent); border-radius: 12px; font-size: 1rem; }
-  .debut-sourate [lang='ar'] { font-size: 1.3rem; }
+  .titre { display: flex; justify-content: center; align-items: center; height: 3.4rem; margin: .3rem 0 .2rem; border: 2px double var(--accent); border-radius: 8px; }
+  .nom { font-family: 'noms-sourates'; font-size: 2.3rem; line-height: 1; }
+  .nom-fr { margin: 0 0 .3rem; text-align: center; color: var(--discret); font-size: .85rem; }
+  /* Basmala : centrée, sans traduction, non numérotée. */
+  .basmala { text-align: center; font-size: 1.9rem; line-height: 2.2; margin: .2rem 0 .6rem; }
   .arabe { font-size: 1.9rem; line-height: 2.4; margin: .2rem 0; }
   small, .mention { color: var(--discret); }
   .mot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
