@@ -111,3 +111,4 @@ Au début de l'étape 2 : ouverture des comptes QUL et Quran Foundation.
 - Écran de bienvenue (compte) : proposé une fois par appareil, avec « Continuer sans compte » ; la connexion reste facultative. Voir [refonte/phase-9.md](refonte/phase-9.md).
 - Lire et Accueil (partie A) : [refonte/lire-accueil.md](refonte/lire-accueil.md). Étagère compacte + liste des sourates par juz, Mecquoise/Médinoise de Quran Foundation, accueil allégé.
 - Lire et lecteur (partie B) : [refonte/lire-accueil-b.md](refonte/lire-accueil-b.md). Réglages par livre, bande de pages, balayage, repères des juz, page « Signes du mushaf » (Tanzil, en anglais, à valider par Patrick).
+- Couleurs, réglages et passage de page : [refonte/couleurs-reglages.md](refonte/couleurs-reglages.md). Bleu roi par défaut, menu unique clair / sombre, balayage vers la gauche = page suivante, glissement simple.

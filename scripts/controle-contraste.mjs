@@ -11,13 +11,9 @@ import { PALETTES } from '../src/lib/palettes.js';
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..');
 const lum = (h) => { const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
 const rapport = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
-const defauts = {
-  clair: { fond: '#fbf8f1', carte: '#ffffff', bord: '#e3ddcd', texte: '#1d1d1b', discret: '#6b675e', accent: '#1f4d3a', alerte: '#8a3b12' },
-  sombre: { fond: '#14171a', carte: '#1d2125', bord: '#2c3238', texte: '#ecebe6', discret: '#9c9a92', accent: '#6fbf9a', alerte: '#e0a070' },
-};
 let sortie = '# Contraste des palettes\n\nRapport de contraste WCAG 2 (4,5 : texte normal ; 3 : grand texte et éléments graphiques). Fichier généré par `node scripts/controle-contraste.mjs --ecrire`.\n\n';
 let echecs = 0;
-const jeux = [{ id: 'defaut-clair', nom: 'Classique (clair)', c: defauts.clair }, { id: 'defaut-sombre', nom: 'Classique (sombre)', c: defauts.sombre }, ...PALETTES.filter((p) => p.couleurs).map((p) => ({ id: p.id, nom: p.nom, c: p.couleurs, sombre: p.sombre }))];
+const jeux = PALETTES.map((p) => ({ id: p.id, nom: p.sombre ? `${p.nom} (sombre)` : p.nom, c: p.couleurs, sombre: p.sombre }));
 sortie += '## Interface\n\n| Palette | Texte sur fond | Texte discret sur fond | Texte discret sur carte | Fond sur accent (bouton actif) | Accent sur fond (lien) |\n|---|---|---|---|---|---|\n';
 const paires = (c) => [rapport(c.texte, c.fond), rapport(c.discret, c.fond), rapport(c.discret, c.carte), rapport(c.fond, c.accent), rapport(c.accent, c.fond)];
 for (const j of jeux) {
@@ -33,7 +29,7 @@ sortie += `| Famille | ${jeux.map((j) => j.nom).join(' | ')} |\n|---|${jeux.map(
 const faibles = [];
 for (const [fam, idx] of Object.entries(regles.familles)) {
   const cells = jeux.map((j) => {
-    const sombre = j.id === 'defaut-sombre' || j.sombre; const col = pal[sombre ? 1 : 0][idx[0]];
+    const sombre = j.sombre; const col = pal[sombre ? 1 : 0][idx[0]];
     const r = rapport(col, j.c.fond); if (r < 3) faibles.push(`${fam} sur ${j.nom} (${r.toFixed(1)})`);
     return `${r.toFixed(1)}${r < 3 ? ' ⚠' : ''}`;
   });

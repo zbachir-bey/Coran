@@ -40,6 +40,9 @@
   .mention { color: var(--discret); font-size: .8rem; padding: .3rem .5rem; }
   /* Téléphone : un seul côté visible */
   .livre[data-cote='arabe'] .fr-cote, .livre[data-cote='francais'] .arabe-cote { display: none; }
+  .livre .arabe-cote, .livre .fr-cote { animation: apparait .28s cubic-bezier(.22, .8, .24, 1); }
+  @keyframes apparait { from { opacity: 0; transform: translateX(24px); } }
+  @media (prefers-reduced-motion: reduce) { .livre .arabe-cote, .livre .fr-cote { animation: none; } }
   /* Large écran : les deux pages côte à côte, arabe à droite comme dans un livre */
   @media (min-width: 900px) {
     .onglets { display: none; }
