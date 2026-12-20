@@ -3,6 +3,8 @@
   import { route } from '../lib/route.svelte';
   import { chargerJson, chargerIndexVersets, type IndexVersets } from '../lib/donnees';
   import { chargerLemmes, type Lemme } from '../lib/vocabulaire';
+  import { INTERVALLES_JOURS } from '../lib/vocabulaire';
+  import { statistiques } from '../lib/quiz';
   import Marques from './Marques.svelte';
   import Icone from './Icone.svelte';
 
@@ -11,7 +13,6 @@
   let sourates = $state<Entree[] | null>(null);
   let juz = $state<Entree[] | null>(null);
   let lemmes = $state<Lemme[] | null>(null);
-  let vue = $state<'juz' | 'sourate'>('juz');
   $effect(() => {
     chargerIndexVersets().then((d) => (index = d));
     chargerJson<Entree[]>('sourates.json').then((d) => (sourates = d));
@@ -34,6 +35,18 @@
     return { j, s, total: index.cles.length, connus };
   });
   const pct = (a: number, b: number) => (b ? Math.round((100 * a) / b) : 0);
+
+  // En cours d'apprentissage : les juz et les sourates dont une partie seulement des versets est connue (les plus avancés d'abord).
+  const enCours = $derived.by(() => {
+    if (!stats || !juz || !sourates) return null;
+    const j = juz.map((x) => ({ ...x, ...stats.j[x.id] })).filter((x) => x.connus > 0).sort((a, b) => b.connus / b.total - a.connus / a.total).slice(0, 3);
+    const so = sourates.map((x) => ({ ...x, ...stats.s[x.id] })).filter((x) => x.connus > 0 && x.connus < x.total).sort((a, b) => b.connus / b.total - a.connus / a.total).slice(0, 3);
+    return { j, so };
+  });
+  // Les mots les plus fréquents du Coran (début de la liste des lemmes, déjà classée par fréquence) connus par la personne.
+  const TOP = 100;
+  const motsCourants = $derived(lemmes ? lemmes.slice(0, TOP).filter((l) => etat.connait(l.k)).length : null);
+  const dus = $derived(statistiques(etat.appris, INTERVALLES_JOURS.length).dus);
 
   // Mots : nombre de lemmes appris et part des mots du Coran qu'ils couvrent.
   const motsAppris = $derived(Object.keys(etat.appris).length);
@@ -85,36 +98,37 @@
   </div>
 </section>
 
-<section class="liste">
-  <div class="choix" role="group" aria-label="Progression par">
-    <button class:actif={vue === 'juz'} aria-pressed={vue === 'juz'} onclick={() => (vue = 'juz')}>Par juz</button>
-    <button class:actif={vue === 'sourate'} aria-pressed={vue === 'sourate'} onclick={() => (vue = 'sourate')}>Par sourate</button>
-  </div>
+<section class="encours">
+  <h2>En cours d'apprentissage</h2>
   {#if index === undefined}<p><small>Chargement…</small></p>
-  {:else if !stats || !juz || !sourates}<p class="indispo">Progression : non disponible (fichier absent ou altéré).</p>
-  {:else if vue === 'juz'}
-    <ul>
-      {#each juz as j (j.id)}
-        {@const st = stats.j[j.id]}
-        <li><button class="ligne" onclick={() => aller(j.page)} aria-label={`Juz ${j.id}, ${st.connus} versets connus sur ${st.total}`}>
-          <span class="num">{j.id}</span>
-          <span class="corps"><span class="nom">{j.nom}</span><span class="barre"><span style:width={`${pct(st.connus, st.total)}%`}></span></span></span>
-          <span class="val">{st.connus} / {st.total}</span>
-        </button></li>
-      {/each}
-    </ul>
+  {:else if !enCours}<p class="indispo">Progression : non disponible (fichier absent ou altéré).</p>
+  {:else if !enCours.j.length}
+    <p class="aide"><small>Rien pour l'instant : marque des versets comme connus (ou fais une récitation en mode « Mémoriser ») pour suivre ici les juz et les sourates que tu apprends. La liste complète est dans l'onglet Lire.</small></p>
   {:else}
     <ul>
-      {#each sourates as s (s.id)}
-        {@const st = stats.s[s.id]}
-        <li><button class="ligne" onclick={() => aller(s.page)} aria-label={`Sourate ${s.id}, ${st.connus} versets connus sur ${st.total}`}>
-          <span class="num">{s.id}</span>
-          <span class="corps"><span class="nom">{s.nom}</span><span class="barre"><span style:width={`${pct(st.connus, st.total)}%`}></span></span></span>
-          <span class="val">{st.connus} / {st.total}</span>
+      {#each enCours.j as x (x.id)}
+        <li><button class="ligne" onclick={() => aller(x.page)} aria-label={`Juz ${x.id}, ${pct(x.connus, x.total)} % connu`}>
+          <span class="corps"><span class="nom">Juz {x.id}</span><span class="barre"><span style:width={`${pct(x.connus, x.total)}%`}></span></span></span>
+          <span class="val">{pct(x.connus, x.total)} %</span>
+        </button></li>
+      {/each}
+      {#each enCours.so as x (x.id)}
+        <li><button class="ligne" onclick={() => aller(x.page)} aria-label={`Sourate ${x.nom}, ${pct(x.connus, x.total)} % connue`}>
+          <span class="corps"><span class="nom">{x.nom}</span><span class="barre"><span style:width={`${pct(x.connus, x.total)}%`}></span></span></span>
+          <span class="val">{pct(x.connus, x.total)} %</span>
         </button></li>
       {/each}
     </ul>
   {/if}
+</section>
+
+<section class="mots">
+  <h2>Mots</h2>
+  <p><strong>{motsAppris}</strong> <small>mot{motsAppris > 1 ? 's' : ''} appris{partMots !== null ? ` · ${partMots.toFixed(1).replace('.', ',')} % des mots du Coran` : ''}</small></p>
+  {#if motsCourants !== null}
+    <div class="ligne statique"><span class="corps"><span class="nom">Les {TOP} mots les plus fréquents</span><span class="barre"><span style:width={`${pct(motsCourants, TOP)}%`}></span></span></span><span class="val">{motsCourants} / {TOP}</span></div>
+  {/if}
+  <a class="quiz" href="#/quiz"><Icone nom="actualiser" taille={20} /><span>{dus ? `${dus} mot${dus > 1 ? 's' : ''} à réviser : faire un quiz` : 'Faire un quiz'}</span><Icone nom="suivant" taille={18} /></a>
 </section>
 
 <Marques sousTitre />
@@ -122,6 +136,7 @@
 <style>
   .titre { margin: 0; padding: 1rem 1rem 0; }
   section { padding: .8rem 1rem; }
+  section:last-of-type { padding-bottom: 7rem; }
   .reprendre { display: flex; align-items: center; gap: .8rem; width: 100%; text-align: left; padding: .7rem .9rem; min-height: 60px;
                border-radius: var(--r-moyen); background: var(--carte); }
   .ico { display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 50%;
@@ -134,10 +149,13 @@
   .chiffres p { margin: .15rem 0; }
   .chiffres strong { font-size: 1.2rem; font-family: var(--police-ui); }
   .aide { margin-top: .5rem; }
-  .choix { display: flex; gap: .4rem; margin-bottom: .6rem; }
+  h2 { margin: 0 0 .5rem; font-size: 1.05rem; }
+  .statique { cursor: default; }
+  .quiz { display: flex; align-items: center; gap: .7rem; margin-top: .8rem; min-height: 52px; padding: .5rem .9rem; border: 1px solid var(--accent); border-radius: var(--r-moyen); background: var(--carte); color: var(--texte); text-decoration: none; }
+  .quiz span { flex: 1; }
   ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
   .ligne { display: flex; align-items: center; gap: .7rem; width: 100%; text-align: left; padding: .4rem .7rem; border-radius: var(--r-moyen); }
-  .num { flex: none; width: 2rem; text-align: center; color: var(--discret); font-variant-numeric: tabular-nums; }
+  div.ligne { padding: .4rem 0; }
   .corps { flex: 1; display: grid; gap: .25rem; min-width: 0; }
   .nom { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .barre { display: block; height: 6px; border-radius: 3px; background: var(--bord); overflow: hidden; }

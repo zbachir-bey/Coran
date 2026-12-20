@@ -65,6 +65,8 @@ await copyFile(join(brut, 'polices', 'sura_names.woff2'), join(sortie, 'polices'
 
 await ecrireJson('sourates.json', chapters.map((c) => ({
   id: c.id, nom: `${c.name_simple} · ${c.translated_name.name}`, arabe: c.name_arabic, page: c.pages[0], basmala: c.bismillah_pre,
+  // lieu de révélation tel que publié par Quran Foundation (« makkah » ou « madinah »), recopié sans modification
+  lieu: c.revelation_place,
 })));
 await ecrireJson('versets.json', indexVersets);
 await ecrireJson('juz.json', [...premierePageJuz.entries()].sort((a, b) => a[0] - b[0]).map(([id, page]) => ({ id, nom: `Juz ${id}`, page })));
