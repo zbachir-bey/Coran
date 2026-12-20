@@ -47,7 +47,7 @@ const reglages = (affichage, mode) => p.evaluate(([a, m]) => new Promise((ok, ko
 async function texteStable(selecteur) {
   let dernier = null, fois = 0;
   for (let i = 0; i < 120; i++) {
-    const t = await p.evaluate((s) => { const e = document.querySelector(s); return e ? e.innerText.replace(/\s+/g, ' ').trim() + ' ' + [...e.querySelectorAll('img')].map((i) => i.alt + ':' + i.naturalWidth + 'x' + i.naturalHeight).join(' ') : ''; }, selecteur);
+    const t = await p.evaluate((s) => { if (document.querySelectorAll('.feuillet').length > 1) return ''; /* glissement entre deux pages en cours */ const e = document.querySelector(s); return e ? e.innerText.replace(/\s+/g, ' ').trim() + ' ' + [...e.querySelectorAll('img')].map((i) => i.alt + ':' + i.naturalWidth + 'x' + i.naturalHeight).join(' ') : ''; }, selecteur);
     if (t && t === dernier) { if (++fois >= 2) return t; } else { fois = 0; dernier = t; }
     await p.waitForTimeout(120);
   }

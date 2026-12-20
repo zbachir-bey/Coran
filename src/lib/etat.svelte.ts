@@ -12,7 +12,6 @@ export type Perso = { texte: string; date: number };
 export type Marque = { page: number; verset?: string; date: number };
 
 class Etat {
-  theme = $state<Theme>('clair');
   affichage = $state<Affichage>('mushaf');
   mode = $state<Mode>('lecture');
   palette = $state(PALETTE_DEFAUT); // palette de couleurs de l'application (src/lib/palettes.js)
@@ -24,17 +23,18 @@ class Etat {
   /** Versets que la personne connaît ou a mémorisés (clé « sourate:verset » → date). Donnée à part des mots appris ; incluse dans l'export. */
   versets = $state<Record<string, number>>({});
   pret = $state(false);
-  /** Thème réellement affiché : une palette sombre (Nuit) est sombre quel que soit le réglage Clair / Sombre. Sert au choix des couleurs du tajwid. */
-  get themeEffectif(): Theme { return this.palette === PALETTE_DEFAUT ? this.theme : PALETTES.find((x) => x.id === this.palette)?.sombre ? 'sombre' : 'clair'; }
+  /** Thème de la palette choisie (clair ou sombre) : sert au choix des couleurs du tajwid. */
+  get themeEffectif(): Theme { return PALETTES.find((x) => x.id === this.palette)?.sombre ? 'sombre' : 'clair'; }
 
   async charger() {
-    const reglages = await lire<{ theme?: Theme; affichage?: Affichage; mode?: Mode; couleurInconnu?: string; couleurAppris?: string; palette?: string }>('reglages', {});
-    if (reglages.theme) this.theme = reglages.theme;
-    else if (matchMedia('(prefers-color-scheme: dark)').matches) this.theme = 'sombre';
+    const reglages = await lire<{ version?: number; theme?: Theme; affichage?: Affichage; mode?: Mode; couleurInconnu?: string; couleurAppris?: string; palette?: string }>('reglages', {});
     if (reglages.affichage === 'mushaf' || reglages.affichage === 'verset' || reglages.affichage === 'livre' || reglages.affichage === 'defilement') this.affichage = reglages.affichage;
     if (reglages.mode === 'tajwid' || reglages.mode === 'vocabulaire') this.mode = reglages.mode;
     if (reglages.couleurAppris) this.couleurAppris = reglages.couleurAppris;
-    if (paletteValide(reglages.palette)) this.palette = reglages.palette;
+    // Réglages d'avant la version 2 : « Classique » n'est plus la palette de départ (c'est le bleu roi). Un ancien thème Sombre devient « Classique » sombre.
+    if (reglages.version !== 2) {
+      if (reglages.palette && reglages.palette !== 'defaut' && paletteValide(reglages.palette)) this.palette = reglages.palette;
+    } else if (paletteValide(reglages.palette)) this.palette = reglages.palette;
     this.appris = await lire<Record<string, Appris>>('vocabulaire', {});
     this.perso = await lire<Record<string, Perso>>('traductions-perso', {});
     this.marques = await lire<Marque[]>('marques', []);
@@ -43,9 +43,8 @@ class Etat {
     this.pret = true;
   }
   sauverReglages() {
-    ecrire('reglages', { theme: this.theme, affichage: this.affichage, mode: this.mode, couleurAppris: this.couleurAppris, palette: this.palette });
+    ecrire('reglages', { version: 2, affichage: this.affichage, mode: this.mode, couleurAppris: this.couleurAppris, palette: this.palette });
   }
-  changerTheme(t: Theme) { this.theme = t; this.sauverReglages(); }
   changerAffichage(a: Affichage) { this.affichage = a; this.sauverReglages(); }
   changerMode(m: Mode) { this.mode = m; this.sauverReglages(); }
   changerPalette(p: string) { if (paletteValide(p)) { this.palette = p; this.sauverReglages(); } }

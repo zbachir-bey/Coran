@@ -24,7 +24,7 @@
   import Bienvenue from './components/Bienvenue.svelte';
   import { compte, demarrerSynchro } from './lib/compte.svelte';
 
-  $effect(() => { appliquerPalette(etat.palette, etat.theme === 'sombre'); });
+  $effect(() => { appliquerPalette(etat.palette); });
   etat.charger().then(demarrerSynchro);
 
   let microOuvert = $state(false);
@@ -96,8 +96,14 @@
   .coque { display: flex; flex-direction: column; height: 100dvh; padding-bottom: var(--barre-h); }
   .coque.plein { padding-bottom: 0; }
   main { flex: 1; overflow-y: auto; }
+  /* Boutons ronds « Écouter » et « Micro » : verre flou teinté de l'accent, avec un léger halo (comme le bouton de Tarteel). */
   .micro { position: fixed; right: 1rem; bottom: calc(var(--barre-h) + .6rem + var(--decalage, 0rem) + var(--bande-h, 0rem)); width: 56px; height: 56px; border-radius: 50%;
-           padding: 0; display: flex; align-items: center; justify-content: center; background: var(--accent); color: var(--fond); border-color: var(--accent); box-shadow: 0 2px 8px #0004; z-index: 5; }
+           padding: 0; display: flex; align-items: center; justify-content: center; z-index: 5; color: #fff;
+           background: color-mix(in srgb, var(--accent) 88%, transparent); border: 1px solid rgba(255, 255, 255, .35);
+           box-shadow: 0 6px 20px rgba(0, 0, 0, .25), 0 0 22px color-mix(in srgb, var(--accent) 45%, transparent), inset 0 1px 0 rgba(255, 255, 255, .35); }
+  @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+    .micro { background: color-mix(in srgb, var(--accent) 52%, transparent); -webkit-backdrop-filter: blur(14px) saturate(1.6); backdrop-filter: blur(14px) saturate(1.6); }
+  }
   .micro.ecouter { bottom: calc(var(--barre-h) + .6rem + 64px + var(--decalage, 0rem) + var(--bande-h, 0rem)); }
   /* Barre flottante : pilule en verre dépoli, au-dessus du bas de l'écran (marge de sécurité de l'iPhone comprise). */
   nav { position: fixed; left: 50%; transform: translateX(-50%); z-index: 10;

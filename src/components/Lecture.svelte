@@ -52,19 +52,22 @@
   const clesPage = $derived(index ? index.cles.filter((_, k) => index!.page[k] === page) : []);
   const pageConnue = $derived(clesPage.length > 0 && clesPage.every((c) => etat.connaitVerset(c)));
 
-  // --- Grand écran avec souris : le livre se feuillette ---
-  // Un clic dans le vide à droite = page suivante, à gauche = page précédente (le livre se lit comme une double page) ;
+  // --- Grand écran avec souris ---
+  // Un clic dans le vide à droite = page suivante, à gauche = page précédente ;
   // les flèches du clavier font de même ; les barres se masquent d'elles-mêmes quand la souris ne bouge plus.
   const pc = matchMedia('(min-width: 900px) and (hover: hover)');
   const feuilletable = $derived(pc.matches && (etat.affichage === 'mushaf' || etat.affichage === 'livre'));
   let sens = $state(1); // sens du dernier changement de page : sert à l'animation du feuillet
   let precedente = untrack(() => page);
   $effect(() => { sens = page >= precedente ? 1 : -1; precedente = page; });
-  function tourner(noeud: Element, { sens: dir }: { sens: number }) {
-    const duree = pc.matches && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 480 : 0;
+  // Passage d'une page à l'autre : un glissement court et fluide (la page qui part et celle qui arrive se croisent). Pas d'imitation de livre.
+  function glisser(noeud: Element, { sens: dir, entree }: { sens: number; entree: boolean }) {
+    const duree = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 280;
+    const decalage = 36 * dir * (entree ? 1 : -1);
     return {
       duration: duree,
-      css: (t: number, u: number) => `transform-origin: ${dir > 0 ? 'right' : 'left'} center; transform: perspective(2200px) rotateY(${(dir > 0 ? 1 : -1) * u * 100}deg); filter: brightness(${1 - u * 0.35}); opacity: ${t < 0.2 ? t / 0.2 : 1}; z-index: 2; backface-visibility: hidden;`,
+      easing: (t: number) => 1 - (1 - t) ** 3,
+      css: (t: number, u: number) => `transform: translateX(${u * decalage}px); opacity: ${t};`,
     };
   }
   function clavier(e: KeyboardEvent) {
@@ -86,7 +89,7 @@
     return () => { removeEventListener('mousemove', bouger); clearTimeout(t); };
   });
 
-  // --- Balayage (téléphone) : vers la droite = page suivante, comme on tourne un livre arabe ; vers la gauche = page précédente ---
+  // --- Balayage (téléphone) : vers la gauche = page suivante, vers la droite = page précédente ---
   // Livre Tawbah sur téléphone : une feuille à la fois, l'arabe puis le français de la même page, puis la page suivante.
   let coteLivre = $state<'arabe' | 'francais'>('arabe');
   const deuxCotes = matchMedia('(min-width: 900px)');
@@ -115,7 +118,7 @@
     if (getSelection()?.toString()) return; // appui long : sélection de texte en cours
     const dx = e.changedTouches[0].clientX - d.x, dy = e.changedTouches[0].clientY - d.y;
     if (Math.abs(dx) < 60 || Math.abs(dy) > Math.abs(dx) * 0.6) return; // geste court ou plutôt vertical : c'est un défilement
-    feuilleSuivante(dx > 0 ? 1 : -1);
+    feuilleSuivante(dx < 0 ? 1 : -1);
   }
 
   // Panneaux ouverts depuis l'en-tête (un seul à la fois) ; ils se ferment au changement de page.
@@ -189,7 +192,7 @@
   <section class="corps" class:avec-feuille={selection}>
     <div class="feuillets">
       {#key page}
-        <div class="feuillet" class:mushaf={etat.affichage === 'mushaf'} out:tourner={{ sens }}>
+        <div class="feuillet" class:mushaf={etat.affichage === 'mushaf'} in:glisser={{ sens, entree: true }} out:glisser={{ sens, entree: false }}>
           {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} bind:cote={coteLivre} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
         </div>
       {/key}
