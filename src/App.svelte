@@ -42,6 +42,8 @@
   $effect(() => { barres.feuille = microOuvert || ecoute.panneauOuvert; });
   // Dans le lecteur, la bande des pages occupe le bas de l'écran : les boutons ronds montent au-dessus d'elle.
   const bandeVisible = $derived(route.page !== null && barres.visibles && !barres.feuille);
+  // Les boutons ronds Écouter et Micro n'existent que dans le lecteur (Coran ouvert, quel que soit l'affichage).
+  const enLecteur = $derived(ongletActif === 'lire' && route.chemin !== '/bibliotheque');
   const barresMasquees = $derived(ongletActif === 'lire' && !barres.visibles);
   const ONGLETS: { id: Onglet; href: string; nom: string }[] = [
     { id: 'accueil', href: '#/accueil', nom: 'Accueil' },
@@ -76,7 +78,7 @@
       <Recitation panneau fermer={() => (microOuvert = false)} />
     {:else if ecoute.panneauOuvert}
       <Ecoute fermer={() => (ecoute.panneauOuvert = false)} />
-    {:else if route.chemin !== '/recitation-test' && route.chemin !== '/bibliotheque'}
+    {:else if enLecteur}
       <button class="micro ecouter" class:masquee={barresMasquees} onclick={() => ecoute.ouvrirPanneau()} aria-label="Écouter le Coran"><Icone nom="ecouter" taille={26} /></button>
       <button class="micro" class:masquee={barresMasquees} onclick={() => { ecoute.panneauOuvert = false; microOuvert = true; }} aria-label="Récitation au micro"><Icone nom="micro" taille={26} /></button>
     {/if}
@@ -96,16 +98,14 @@
   .coque { display: flex; flex-direction: column; height: 100dvh; padding-bottom: var(--barre-h); }
   .coque.plein { padding-bottom: 0; }
   main { flex: 1; overflow-y: auto; }
-  /* Boutons ronds « Écouter » et « Micro » : verre flou brillant (reflet en haut à gauche, liseré clair, halo de la couleur d'accent).
-     Le flou floute le texte qui passe derrière le bouton. */
+  /* Boutons ronds « Écouter » et « Micro » : verre flou teinté de l'accent, avec un halo de la même couleur (aucun reflet blanc :
+     sur un thème bleu il s'ajoutait au halo). Le flou floute le texte qui passe derrière le bouton. */
   .micro { position: fixed; right: 1rem; bottom: calc(var(--barre-h) + .6rem + var(--decalage, 0rem) + var(--bande-h, 0rem)); width: 56px; height: 56px; border-radius: 50%;
-           padding: 0; display: flex; align-items: center; justify-content: center; z-index: 5; color: #fff; overflow: hidden; isolation: isolate;
-           background: linear-gradient(150deg, rgba(255, 255, 255, .45) 0%, rgba(255, 255, 255, .10) 42%, rgba(255, 255, 255, 0) 60%), color-mix(in srgb, var(--accent) 92%, transparent);
-           border: 1px solid rgba(255, 255, 255, .5);
-           box-shadow: 0 6px 20px rgba(0, 0, 0, .3), 0 0 24px color-mix(in srgb, var(--accent) 60%, transparent), inset 0 1.5px 0 rgba(255, 255, 255, .6), inset 0 -6px 12px rgba(0, 0, 0, .12); }
+           padding: 0; display: flex; align-items: center; justify-content: center; z-index: 5; color: #fff; isolation: isolate;
+           background: color-mix(in srgb, var(--accent) 92%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 70%, transparent);
+           box-shadow: 0 6px 20px rgba(0, 0, 0, .3), 0 0 24px color-mix(in srgb, var(--accent) 60%, transparent); }
   @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
-    .micro { background: linear-gradient(150deg, rgba(255, 255, 255, .45) 0%, rgba(255, 255, 255, .10) 42%, rgba(255, 255, 255, 0) 60%), color-mix(in srgb, var(--accent) 42%, transparent);
-             -webkit-backdrop-filter: blur(16px) saturate(1.8); backdrop-filter: blur(16px) saturate(1.8); }
+    .micro { background: color-mix(in srgb, var(--accent) 50%, transparent); -webkit-backdrop-filter: blur(16px) saturate(1.8); backdrop-filter: blur(16px) saturate(1.8); }
   }
   .micro.ecouter { bottom: calc(var(--barre-h) + .6rem + 64px + var(--decalage, 0rem) + var(--bande-h, 0rem)); }
   /* Barre flottante : pilule en verre dépoli, au-dessus du bas de l'écran (marge de sécurité de l'iPhone comprise). */

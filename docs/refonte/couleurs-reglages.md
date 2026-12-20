@@ -20,3 +20,8 @@ Verre flou teinté de l'accent, avec un léger halo.
 ## Retouches (suite)
 - Bleu roi : le fond est un bleu nuit très foncé, le bleu vif sert aux boutons, aux accents et aux liens (contraste du tajwid vérifié, au moins 3,6).
 - Boutons Écouter et Micro : reflet brillant en haut à gauche, liseré clair, halo, et flou plus marqué (16 px) qui floute le texte passant derrière.
+
+## Retouches (3)
+- Les boutons Écouter et Micro n'existent que dans le lecteur (Coran ouvert, y compris en défilement Tawbah) : plus à l'accueil, dans les réglages, Apprendre, Rechercher ni Lire.
+- Halo des boutons : uniquement de la couleur d'accent de la palette ; les reflets blancs (qui s'ajoutaient au halo en thème bleu) sont retirés.
+- Livre Tawbah, double page (PC) : le bouton « Agrandir » est posé sur la page (en haut, au centre) au lieu de pousser la page en dessous ; la première ligne arabe commence à la hauteur du haut de la page blanche.
