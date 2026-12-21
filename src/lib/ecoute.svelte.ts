@@ -9,7 +9,7 @@ export const RECITANTS = {
 } as const;
 export type IdRecitant = keyof typeof RECITANTS;
 
-type Plan = { liste: string[]; mode: 'verset' | 'passage'; repetitions: number; seul: boolean };
+type Plan = { liste: string[]; mode: 'verset' | 'passage'; repetitions: number; seul: boolean; /** Toutes les clés « s:a » du Coran : si présent, à la fin de la sourate (sans boucle) on enchaîne sur la suivante. */ suite?: string[] };
 
 class Ecoute {
   recitant = $state<IdRecitant>('alafasy');
@@ -82,7 +82,14 @@ class Ecoute {
     } else {
       if (this.index + 1 < p.liste.length) { this.index++; this.jouer(); return; }
       this.tourPassage++;
-      if (p.repetitions === 0 || this.tourPassage < p.repetitions) { this.index = 0; this.jouer(); } else this.arreter();
+      if (p.repetitions === 0 || this.tourPassage < p.repetitions) { this.index = 0; this.jouer(); return; }
+      // Fin de la sourate sans boucle : on passe à la suivante (la 114e est la dernière).
+      if (p.suite) {
+        const s = Number(p.liste[0].split(':')[0]) + 1;
+        const prochaine = p.suite.filter((k) => Number(k.split(':')[0]) === s);
+        if (prochaine.length) { this.plan = { ...p, liste: prochaine }; this.index = 0; this.tourPassage = 0; this.jouer(); return; }
+      }
+      this.arreter();
     }
   }
 
@@ -96,10 +103,10 @@ class Ecoute {
     this.jouer();
   }
   /** Passage (liste de versets « s:a »), avec répétitions : 0 = sans fin. */
-  demarrer(liste: string[], mode: 'verset' | 'passage', repetitions: number) {
+  demarrer(liste: string[], mode: 'verset' | 'passage', repetitions: number, suite?: string[]) {
     this.arreter();
     if (!liste.length) return;
-    this.plan = { liste, mode, repetitions, seul: false };
+    this.plan = { liste, mode, repetitions, seul: false, suite };
     this.index = 0; this.tourVerset = 0; this.tourPassage = 0;
     this.jouer();
   }
