@@ -6,6 +6,7 @@ const p3 = (n: number) => String(n).padStart(3, '0');
 export const RECITANTS = {
   alafasy: { nom: 'Mishari Alafasy', source: 'Quran Foundation', url: (s: number, a: number) => `https://verses.quran.foundation/Alafasy/mp3/${p3(s)}${p3(a)}.mp3` },
   jaber: { nom: 'Ali Jaber', source: 'EveryAyah.com', url: (s: number, a: number) => `https://everyayah.com/data/Ali_Jaber_64kbps/${p3(s)}${p3(a)}.mp3` },
+  basit: { nom: 'Abdul Basit Abdus Samad (murattal)', source: 'EveryAyah.com', url: (s: number, a: number) => `https://everyayah.com/data/Abdul_Basit_Murattal_64kbps/${p3(s)}${p3(a)}.mp3` },
 } as const;
 export type IdRecitant = keyof typeof RECITANTS;
 
