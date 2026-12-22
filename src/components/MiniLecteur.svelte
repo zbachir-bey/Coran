@@ -35,10 +35,17 @@
      Au-dessus d'elle, la bande des pages monte de sa hauteur (variable --decalage de App.svelte) : rien ne se superpose. */
   .lecteur { position: fixed; z-index: 10; left: 50%; transform: translateX(-50%); bottom: calc(var(--barre-h) + .1rem);
              width: min(calc(100% - 1.2rem), 640px); height: 5.2rem; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: .05rem;
-             padding: .2rem .8rem; border-radius: var(--r-grand); transition: bottom var(--duree) var(--courbe); }
+             padding: .3rem .8rem; border-radius: var(--r-grand); transition: bottom var(--duree) var(--courbe); }
   :global(.coque.plein) .lecteur { bottom: calc(.6rem + env(safe-area-inset-bottom)); }
-  .titre { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; column-gap: .6rem; margin: 0; font-size: .9rem; min-width: 0; text-align: center; }
+  /* Grand écran : le titre en gras est centré pile au-dessus des boutons, le nom du récitant se place à sa droite.
+     Petit écran : tout sur une ligne centrée (retour à la ligne si besoin). */
+  .titre { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; column-gap: .6rem; margin: 0; font-size: .9rem; line-height: 1.2; min-width: 0; text-align: center; }
   .titre small { color: var(--discret); }
+  @media (min-width: 640px) {
+    .titre { display: grid; grid-template-columns: 1fr auto 1fr; }
+    .titre strong { grid-column: 2; }
+    .titre small { grid-column: 3; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  }
   .cmd { display: flex; justify-content: center; align-items: center; gap: .25rem; }
   .cmd button { position: relative; width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; }
   .cmd .principal { width: 52px; height: 52px; background: var(--accent); border-color: var(--accent); color: var(--fond); }
