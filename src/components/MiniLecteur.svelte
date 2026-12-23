@@ -23,7 +23,7 @@
       {#if ecoute.etat === 'lecture'}<button class="principal" onclick={() => ecoute.pause()} aria-label="Pause"><Icone nom="pause" taille={26} /></button>{:else}<button class="principal" onclick={() => ecoute.reprendre()} aria-label="Lecture"><Icone nom="lecture" taille={26} /></button>{/if}
       <button class="saut" onclick={() => ecoute.sauter(5)} aria-label="Avancer de 5 secondes"><Icone nom="avancer" taille={30} /><span aria-hidden="true">5</span></button>
       {#if liste}<button onclick={() => ecoute.suivant()} aria-label="Verset suivant"><Icone nom="versetSuivant" taille={22} /></button>{/if}
-      <button class:actif={ecoute.boucle} aria-pressed={ecoute.boucle} onclick={() => ecoute.basculerBoucle()} aria-label={ecoute.boucle ? 'Arrêter la boucle' : 'Répéter ce verset en boucle'}><Icone nom="boucle" taille={22} /></button>
+      <button class:actif={ecoute.boucle} aria-pressed={ecoute.boucle} onclick={() => ecoute.basculerBoucle()} aria-label={ecoute.boucle ? 'Arrêter la boucle' : liste ? 'Répéter le passage en boucle' : 'Répéter ce verset en boucle'}><Icone nom="boucle" taille={22} /></button>
       <button onclick={() => ecoute.arreter()} aria-label="Arrêter"><Icone nom="arret" taille={20} /></button>
     </div>
   </div>
