@@ -67,15 +67,34 @@ class Ecoute {
     const el = this.element();
     // Un seul verset répété sans fin : la lecture en boucle du navigateur est la plus fiable écran verrouillé.
     el.loop = this.boucle || (!p.seul && p.liste.length === 1 && p.repetitions === 0);
-    el.src = RECITANTS[this.recitant].url(s, a);
+    const url = RECITANTS[this.recitant].url(s, a);
     this.erreur = '';
     this.etat = 'lecture';
-    el.play().catch(() => { this.erreur = 'Écoute impossible (hors connexion ?).'; this.arreter(); });
+    // Même fichier (répétition) : on revient au début sans recharger, ce qui marche aussi écran verrouillé.
+    if (el.src === url && el.readyState >= 2) el.currentTime = 0; else el.src = url;
+    this.lancer(el, true);
     this.declarerEcranVerrouille(); this.maj();
+    this.precharger();
+  }
+  /** Lance la lecture ; un refus (écran verrouillé, chargement lent) est retenté une fois dès que l'audio est prêt. */
+  private lancer(el: HTMLAudioElement, reessayer: boolean) {
+    el.play().catch(() => {
+      if (this.etat === 'arret') return;
+      if (reessayer) { el.addEventListener('canplay', () => { if (this.etat !== 'arret') this.lancer(el, false); }, { once: true }); return; }
+      this.erreur = 'Écoute impossible (hors connexion ?).'; this.arreter();
+    });
+  }
+  /** Télécharge d'avance le verset suivant pour que l'enchaînement soit immédiat, même écran verrouillé. */
+  private precharger() {
+    const p = this.plan; if (!p || p.seul || p.liste.length < 2) return;
+    const [s, a] = p.liste[(this.index + 1) % p.liste.length].split(':').map(Number);
+    try { void fetch(RECITANTS[this.recitant].url(s, a), { mode: 'no-cors' }).catch(() => {}); } catch { /* préchargement facultatif */ }
   }
   private fini() {
     const p = this.plan; if (!p || this.etat === 'arret') return;
     if (p.seul) { this.arreter(); return; }
+    // Bouton « Boucle » : si le navigateur a quand même signalé la fin, on rejoue le même verset.
+    if (this.boucle) { this.jouer(); return; }
     if (p.mode === 'verset') {
       if (p.repetitions === 0 || this.tourVerset + 1 < p.repetitions) { this.tourVerset++; this.jouer(); return; }
       this.tourVerset = 0;
