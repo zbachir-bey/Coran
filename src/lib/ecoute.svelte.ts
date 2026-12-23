@@ -49,6 +49,8 @@ class Ecoute {
     this.audio = a;
     return a;
   }
+  /** Verset unique répété sans fin : le navigateur boucle lui-même (plus fiable écran verrouillé). */
+  private boucleVerset(p: Plan) { return p.liste.length === 1 && (this.boucle || (!p.seul && p.repetitions === 0)); }
   private maj() { if ('mediaSession' in navigator) navigator.mediaSession.playbackState = this.etat === 'lecture' ? 'playing' : this.etat === 'pause' ? 'paused' : 'none'; }
   private declarerEcranVerrouille() {
     if (!('mediaSession' in navigator)) return;
@@ -66,7 +68,7 @@ class Ecoute {
     const [s, a] = cle.split(':').map(Number);
     const el = this.element();
     // Un seul verset répété sans fin : la lecture en boucle du navigateur est la plus fiable écran verrouillé.
-    el.loop = this.boucle || (!p.seul && p.liste.length === 1 && p.repetitions === 0);
+    el.loop = this.boucleVerset(p);
     const url = RECITANTS[this.recitant].url(s, a);
     this.erreur = '';
     this.etat = 'lecture';
@@ -93,16 +95,16 @@ class Ecoute {
   private fini() {
     const p = this.plan; if (!p || this.etat === 'arret') return;
     if (p.seul) { this.arreter(); return; }
-    // Bouton « Boucle » : si le navigateur a quand même signalé la fin, on rejoue le même verset.
-    if (this.boucle) { this.jouer(); return; }
+    // Bouton « Boucle » : un seul verset, on le rejoue ; sinon on recommence tout le passage (ou la sourate) à la fin.
+    if (this.boucle && p.liste.length === 1) { this.jouer(); return; }
     if (p.mode === 'verset') {
       if (p.repetitions === 0 || this.tourVerset + 1 < p.repetitions) { this.tourVerset++; this.jouer(); return; }
       this.tourVerset = 0;
-      if (this.index + 1 < p.liste.length) { this.index++; this.jouer(); } else this.arreter();
+      if (this.index + 1 < p.liste.length) { this.index++; this.jouer(); } else if (this.boucle) { this.index = 0; this.jouer(); } else this.arreter();
     } else {
       if (this.index + 1 < p.liste.length) { this.index++; this.jouer(); return; }
       this.tourPassage++;
-      if (p.repetitions === 0 || this.tourPassage < p.repetitions) { this.index = 0; this.jouer(); return; }
+      if (this.boucle || p.repetitions === 0 || this.tourPassage < p.repetitions) { this.index = 0; this.jouer(); return; }
       // Fin de la sourate sans boucle : on passe à la suivante (la 114e est la dernière).
       if (p.suite) {
         const s = Number(p.liste[0].split(':')[0]) + 1;
@@ -142,7 +144,7 @@ class Ecoute {
     if (this.etat === 'arret') return;
     this.boucle = !this.boucle;
     const p = this.plan;
-    if (this.audio) this.audio.loop = this.boucle || (!!p && !p.seul && p.liste.length === 1 && p.repetitions === 0);
+    if (this.audio) this.audio.loop = !!p && this.boucleVerset(p);
   }
   pause() { this.audio?.pause(); }
   reprendre() { if (this.etat === 'pause') void this.audio?.play(); }
