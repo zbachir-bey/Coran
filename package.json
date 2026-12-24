@@ -13,7 +13,8 @@
     "sources:telecharger": "node scripts/fetch-sources.mjs",
     "donnees": "node scripts/preparer-donnees.mjs",
     "test:affichage": "node scripts/tester-affichage.mjs",
-    "icones": "node scripts/preparer-icones.mjs"
+    "icones": "node scripts/preparer-icones.mjs",
+    "controle:versets": "node scripts/controle-versets.mjs"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^5.0.0",

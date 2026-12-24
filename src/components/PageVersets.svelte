@@ -1,17 +1,20 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
-  import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, policePage, policePageV4, policeNomsSourates, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
+  import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, chargerIndexVersets, policePage, policePageV4, policeNomsSourates, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
   import { selectionMot } from '../lib/toucher';
   import { motsAppris } from '../lib/motsAppris.svelte';
   import { ecoute } from '../lib/ecoute.svelte';
   import { barres } from '../lib/barres.svelte';
   import { tick } from 'svelte';
+  import { route } from '../lib/route.svelte';
   import { chargerJson } from '../lib/donnees';
 
   type Verset = { cle: string; mots: Mot[] };
   let { page, onselection }: { page: number; onselection: (s: Selection) => void } = $props();
   let donnees = $state<Page | PageV4 | null | undefined>(undefined);
+  /** Pages suivantes de la sourate ouverte (une sourate qui déborde de la page : ses versets restants s'affichent à la suite). */
+  let suite = $state<(Page | PageV4)[]>([]);
   let tajwid = $state<Tajwid | null>(null);
   let balisesPage = $state<TajwidMots | null>(null);
   const modeTajwid = $derived(etat.mode === 'tajwid');
@@ -45,6 +48,25 @@
     tick().then(boucle);
   });
 
+  // Fin de la sourate ouverte depuis la liste : un bouton mène à la suivante (début de la sourate suivante, d'après l'index du Coran).
+  let indexVersets = $state<{ cles: string[]; page: number[] } | null>(null);
+  $effect(() => { chargerIndexVersets().then((d) => (indexVersets = d)); });
+  const suivante = $derived.by(() => {
+    const so = barres.sourate;
+    if (so === null || !indexVersets || !donnees || so >= 114) return null;
+    const n = indexVersets.cles.indexOf(`${so + 1}:1`);
+    const dernier = n > 0 ? indexVersets.cles[n - 1] : null;
+    const affiches = versets(donnees, suite);
+    if (!dernier || affiches[affiches.length - 1]?.cle !== dernier) return null;
+    return { id: so + 1, cle: `${so + 1}:1`, page: indexVersets.page[n] };
+  });
+  const allerSuivante = () => {
+    if (!suivante) return;
+    barres.cible = suivante.cle;
+    barres.sourate = suivante.id;
+    route.aller(`/page/${suivante.page}`);
+  };
+
   let tafsir = $state<Record<string, string> | null | undefined>(undefined);
   let ouvert = $state<Record<string, boolean | undefined>>({});
   const basculer = (cle: string) => {
@@ -65,6 +87,16 @@
         if (courante !== page || tj !== modeTajwid) return;
         balisesPage = b;
       }
+      // Sourate ouverte depuis la liste, sur sa première page : on charge aussi les pages suivantes qui en contiennent des versets.
+      const so = barres.sourate;
+      const sup: (Page | PageV4)[] = [];
+      if (so !== null && d.versets.some((v) => v.cle === `${so}:1`)) {
+        const idx = await chargerIndexVersets();
+        const pages = idx ? [...new Set(idx.cles.map((k, n) => (k.startsWith(`${so}:`) ? idx.page[n] : 0)).filter((x) => x > courante))].sort((a, b) => a - b) : [];
+        for (const q of pages) { const e = await (tj ? chargerPageV4 : chargerPage)(q); if (e) sup.push(e); }
+      }
+      if (courante !== page || tj !== modeTajwid) return;
+      suite = sup;
       donnees = d;
       // Début de sourate sur cette page : titre (police des noms de sourates) et basmala.
       const liste = await chargerJson<Sourate[]>('sourates.json');
@@ -78,15 +110,16 @@
           basmala = p1 ? p1.lignes.flatMap((l) => l.mots).filter((m) => m.v === '1:1' && m.t === 'm') : null;
         }
       }
-      const res = await Promise.all([...[...new Set(d.lignes.flatMap((l) => l.mots.map((m) => m.f)))].map(tj ? policePageV4 : policePage), ...police]);
+      const res = await Promise.all([...[...new Set([d, ...sup].flatMap((x) => x.lignes).flatMap((l) => l.mots.map((m) => m.f)))].map(tj ? policePageV4 : policePage), ...police]);
       if (courante === page && tj === modeTajwid) policesOk = res.every(Boolean) && (!tj || !!tajwid);
     })();
   });
   const toucher = (e: MouseEvent | KeyboardEvent, m: Mot) => onselection(selectionMot(e, m, { modeTajwid, donnees, tajwid, balisesPage }));
 
   // Versets dans l'ordre du mushaf, mots dans l'ordre de lecture
-  function versets(p: Page): Verset[] {
+  function versets(p0: Page | PageV4, sup: (Page | PageV4)[]): Verset[] {
     const par = new Map<string, Mot[]>();
+    const p = { lignes: [p0, ...sup].flatMap((x) => x.lignes), versets: [p0, ...sup].flatMap((x) => x.versets) };
     for (const l of p.lignes) for (const m of l.mots) {
       if (!par.has(m.v)) par.set(m.v, []);
       par.get(m.v)!.push(m);
@@ -102,7 +135,7 @@
 {:else if donnees === null}<p class="indispo">Page non disponible : fichier absent ou altéré (contrôle d'intégrité). <small>{diagnostic()}</small></p>
 {:else if !policesOk || traduction === undefined}<p>Chargement de la page…</p>
 {:else}
-  {#each versets(donnees) as v (v.cle)}
+  {#each versets(donnees, suite) as v (v.cle)}
     <article data-cle={v.cle}>
       {#if v.cle.endsWith(':1') && sourates[Number(v.cle.split(':')[0])]}
         {@const so = sourates[Number(v.cle.split(':')[0])]}
@@ -137,6 +170,9 @@
       {/if}
     </article>
   {/each}
+  {#if suivante}
+    <button class="suivante" onclick={allerSuivante}>Sourate suivante : {sourates[suivante.id]?.nom ?? suivante.id} →</button>
+  {/if}
   <p class="mention">
     {#if traduction}Traduction du sens des versets : Muhammad Hamidullah, révision du Complexe du Roi Fahd.
     {:else}Traduction du sens des versets : non disponible (source non encore importée).{/if}
@@ -154,6 +190,7 @@
   small, .mention { color: var(--discret); }
   .mot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .mot:focus-visible { outline: 2px solid var(--accent); }
+  .suivante { display: block; width: 100%; margin: .8rem 0; padding: .8rem; border: 1px solid var(--accent); border-radius: 10px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
   .boutons { display: flex; gap: .4rem; margin: .3rem 0; }
   .panneau { background: var(--carte); border: 1px solid var(--bord); border-radius: 8px; padding: .5rem .7rem; margin: .3rem 0; }
   .tafsir { white-space: pre-line; }

@@ -28,6 +28,10 @@ class Ecoute {
   depart = $state<{ sourate: number; verset: number } | null>(null);
 
   private audio: HTMLAudioElement | null = null;
+  /** Versets déjà téléchargés sur l'appareil (adresse du fichier → adresse locale blob:), pour enchaîner sans réseau écran verrouillé. */
+  private stock = new Map<string, string>();
+  private encours = new Set<string>();
+  private essais = 0;
   private index = 0;
   private finSeul: (() => void) | null = null;
 
@@ -43,7 +47,13 @@ class Ecoute {
     const a = new Audio();
     a.preload = 'auto';
     a.addEventListener('ended', () => this.fini());
-    a.addEventListener('error', () => { if (this.etat !== 'arret') { this.erreur = 'Écoute impossible (hors connexion ?).'; this.arreter(); } });
+    // Une erreur passagère (réseau coupé un instant, écran verrouillé) ne doit pas arrêter toute l'écoute : on réessaie ce verset trois fois.
+    a.addEventListener('error', () => {
+      if (this.etat === 'arret' || !this.plan) return;
+      for (const [u, b] of this.stock) if (b === a.src) { URL.revokeObjectURL(b); this.stock.delete(u); }
+      if (this.essais < 3) { this.essais++; const n = this.essais; setTimeout(() => { if (this.etat !== 'arret' && this.essais === n) this.jouer(true); }, 1000 * n); return; }
+      this.erreur = 'Écoute impossible (hors connexion ?).'; this.arreter();
+    });
     a.addEventListener('play', () => { if (this.etat !== 'arret') { this.etat = 'lecture'; this.maj(); } });
     a.addEventListener('pause', () => { if (this.etat === 'lecture' && !a.ended) { this.etat = 'pause'; this.maj(); } });
     this.audio = a;
@@ -63,17 +73,20 @@ class Ecoute {
     h('seekbackward', () => this.sauter(-5)); h('seekforward', () => this.sauter(5));
     h('previoustrack', liste ? () => this.precedent() : null); h('nexttrack', liste ? () => this.suivant() : null);
   }
-  private jouer() {
+  private jouer(reessai = false) {
+    if (!reessai) this.essais = 0;
     const p = this.plan!; const cle = p.liste[this.index]; this.courant = cle;
     const [s, a] = cle.split(':').map(Number);
     const el = this.element();
     // Un seul verset répété sans fin : la lecture en boucle du navigateur est la plus fiable écran verrouillé.
     el.loop = this.boucleVerset(p);
     const url = RECITANTS[this.recitant].url(s, a);
+    // Si le verset est déjà sur l'appareil, on lit la copie locale (aucun réseau nécessaire au moment de l'enchaînement).
+    const source = this.stock.get(url) ?? url;
     this.erreur = '';
     this.etat = 'lecture';
     // Même fichier (répétition) : on revient au début sans recharger, ce qui marche aussi écran verrouillé.
-    if (el.src === url && el.readyState >= 2) el.currentTime = 0; else el.src = url;
+    if (el.src === source && el.readyState >= 2 && !reessai) el.currentTime = 0; else el.src = source;
     this.lancer(el, true);
     this.declarerEcranVerrouille(); this.maj();
     this.precharger();
@@ -86,11 +99,23 @@ class Ecoute {
       this.erreur = 'Écoute impossible (hors connexion ?).'; this.arreter();
     });
   }
-  /** Télécharge d'avance le verset suivant pour que l'enchaînement soit immédiat, même écran verrouillé. */
+  /** Télécharge d'avance les trois versets suivants (copie gardée en mémoire) pour que l'enchaînement soit immédiat, même écran verrouillé et réseau lent. */
   private precharger() {
-    const p = this.plan; if (!p || p.seul || p.liste.length < 2) return;
-    const [s, a] = p.liste[(this.index + 1) % p.liste.length].split(':').map(Number);
-    try { void fetch(RECITANTS[this.recitant].url(s, a), { mode: 'no-cors' }).catch(() => {}); } catch { /* préchargement facultatif */ }
+    const p = this.plan; if (!p || p.seul) return;
+    const urls: string[] = [];
+    for (let k = 0; k < Math.min(4, p.liste.length); k++) {
+      const [s, a] = p.liste[(this.index + k) % p.liste.length].split(':').map(Number);
+      urls.push(RECITANTS[this.recitant].url(s, a));
+    }
+    // On libère ce qui n'est plus utile (le verset en cours et les suivants restent).
+    for (const [u, b] of this.stock) if (!urls.includes(u)) { URL.revokeObjectURL(b); this.stock.delete(u); }
+    for (const u of urls) {
+      if (this.stock.has(u) || this.encours.has(u)) continue;
+      this.encours.add(u);
+      fetch(u).then((r) => (r.ok ? r.blob() : Promise.reject())).then((b) => { if (this.plan && !this.stock.has(u)) this.stock.set(u, URL.createObjectURL(b)); })
+        .catch(() => { /* préchargement facultatif : on lira alors depuis le réseau */ })
+        .finally(() => this.encours.delete(u));
+    }
   }
   private fini() {
     const p = this.plan; if (!p || this.etat === 'arret') return;
@@ -153,6 +178,8 @@ class Ecoute {
   arreter() {
     const fin = this.finSeul; this.finSeul = null;
     this.etat = 'arret'; this.plan = null; this.courant = null; this.boucle = false;
+    for (const b of this.stock.values()) URL.revokeObjectURL(b);
+    this.stock.clear();
     if (this.audio) { this.audio.loop = false; this.audio.pause(); this.audio.removeAttribute('src'); this.audio.load(); }
     if ('mediaSession' in navigator) { navigator.mediaSession.playbackState = 'none'; navigator.mediaSession.metadata = null; }
     fin?.();
