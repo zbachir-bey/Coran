@@ -7,6 +7,7 @@
   import { ecoute } from '../lib/ecoute.svelte';
   import { barres } from '../lib/barres.svelte';
   import { tick } from 'svelte';
+  import { route } from '../lib/route.svelte';
   import { chargerJson } from '../lib/donnees';
 
   type Verset = { cle: string; mots: Mot[] };
@@ -46,6 +47,25 @@
     const boucle = () => { if (fini || performance.now() - t0 > 1500) return; aller(); requestAnimationFrame(boucle); };
     tick().then(boucle);
   });
+
+  // Fin de la sourate ouverte depuis la liste : un bouton mène à la suivante (début de la sourate suivante, d'après l'index du Coran).
+  let indexVersets = $state<{ cles: string[]; page: number[] } | null>(null);
+  $effect(() => { chargerIndexVersets().then((d) => (indexVersets = d)); });
+  const suivante = $derived.by(() => {
+    const so = barres.sourate;
+    if (so === null || !indexVersets || !donnees || so >= 114) return null;
+    const n = indexVersets.cles.indexOf(`${so + 1}:1`);
+    const dernier = n > 0 ? indexVersets.cles[n - 1] : null;
+    const affiches = versets(donnees, suite);
+    if (!dernier || affiches[affiches.length - 1]?.cle !== dernier) return null;
+    return { id: so + 1, cle: `${so + 1}:1`, page: indexVersets.page[n] };
+  });
+  const allerSuivante = () => {
+    if (!suivante) return;
+    barres.cible = suivante.cle;
+    barres.sourate = suivante.id;
+    route.aller(`/page/${suivante.page}`);
+  };
 
   let tafsir = $state<Record<string, string> | null | undefined>(undefined);
   let ouvert = $state<Record<string, boolean | undefined>>({});
@@ -150,6 +170,9 @@
       {/if}
     </article>
   {/each}
+  {#if suivante}
+    <button class="suivante" onclick={allerSuivante}>Sourate suivante : {sourates[suivante.id]?.nom ?? suivante.id} →</button>
+  {/if}
   <p class="mention">
     {#if traduction}Traduction du sens des versets : Muhammad Hamidullah, révision du Complexe du Roi Fahd.
     {:else}Traduction du sens des versets : non disponible (source non encore importée).{/if}
@@ -167,6 +190,7 @@
   small, .mention { color: var(--discret); }
   .mot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .mot:focus-visible { outline: 2px solid var(--accent); }
+  .suivante { display: block; width: 100%; margin: .8rem 0; padding: .8rem; border: 1px solid var(--accent); border-radius: 10px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
   .boutons { display: flex; gap: .4rem; margin: .3rem 0; }
   .panneau { background: var(--carte); border: 1px solid var(--bord); border-radius: 8px; padding: .5rem .7rem; margin: .3rem 0; }
   .tafsir { white-space: pre-line; }
