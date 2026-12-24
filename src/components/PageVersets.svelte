@@ -2,7 +2,7 @@
   import { etat } from '../lib/etat.svelte';
   import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, chargerIndexVersets, policePage, policePageV4, policeNomsSourates, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
-  import { selectionMot } from '../lib/toucher';
+  import { selectionMot, doubleToucherVerset } from '../lib/toucher';
   import { motsAppris } from '../lib/motsAppris.svelte';
   import { ecoute } from '../lib/ecoute.svelte';
   import { barres } from '../lib/barres.svelte';
@@ -114,7 +114,7 @@
       if (courante === page && tj === modeTajwid) policesOk = res.every(Boolean) && (!tj || !!tajwid);
     })();
   });
-  const toucher = (e: MouseEvent | KeyboardEvent, m: Mot) => onselection(selectionMot(e, m, { modeTajwid, donnees, tajwid, balisesPage }));
+  const toucher = (e: MouseEvent | KeyboardEvent, m: Mot) => { if (doubleToucherVerset(e, m)) return; onselection(selectionMot(e, m, { modeTajwid, donnees, tajwid, balisesPage })); };
 
   // Versets dans l'ordre du mushaf, mots dans l'ordre de lecture
   function versets(p0: Page | PageV4, sup: (Page | PageV4)[]): Verset[] {
@@ -147,7 +147,7 @@
       {/if}
       <small>{v.cle}</small>
       <p class="arabe" dir="rtl" lang="ar">
-        {#each v.mots as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.themeEffectif}` : null} style:color={motsAppris.couleur(m)}
+        {#each v.mots as m (m.i)}<span class="mot" class:verset-connu={m.t === 'e' && etat.connaitVerset(m.v)} role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.themeEffectif}` : null} style:color={motsAppris.couleur(m)}
           data-verset={m.v} data-pos={m.i} title={m.u}
           onclick={(e) => toucher(e, m)} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>{' '}{/each}
       </p>
@@ -189,6 +189,7 @@
   .arabe { font-size: 1.9rem; line-height: 2.4; margin: .2rem 0; }
   small, .mention { color: var(--discret); }
   .mot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .mot.verset-connu { background: color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 50%; touch-action: manipulation; }
   .mot:focus-visible { outline: 2px solid var(--accent); }
   .suivante { display: block; width: 100%; margin: .8rem 0; padding: .8rem; border: 1px solid var(--accent); border-radius: 10px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
   .boutons { display: flex; gap: .4rem; margin: .3rem 0; }

@@ -3,7 +3,7 @@
   import { chargerPage, chargerPageV4, policePage, policePageV4, policeNomsSourates, chargerTajwid, chargerTajwidMots, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
   import { motsAppris } from '../lib/motsAppris.svelte';
   import type { Selection } from '../lib/selection';
-  import { selectionMot } from '../lib/toucher';
+  import { selectionMot, doubleToucherVerset } from '../lib/toucher';
   import { memo } from '../lib/memorisation.svelte';
 
   type Rang =
@@ -67,7 +67,7 @@
 
   // Clic sur un mot : voir lib/toucher.ts (partagé avec la vue « arabe + français »)
   function toucher(e: MouseEvent | KeyboardEvent, m: Mot) {
-    onselection(selectionMot(e, m, { modeTajwid, donnees, tajwid, balisesPage }));
+    if (doubleToucherVerset(e, m)) return; onselection(selectionMot(e, m, { modeTajwid, donnees, tajwid, balisesPage }));
   }
 </script>
 
@@ -81,7 +81,7 @@
         <div class="ligne">
           {#each r.mots as m (m.v + ':' + m.i)}
             {@const etatMemo = m.t === 'm' ? memo.etat(m.v, m.i) : 'montre'}
-            <span class="mot" class:masque={etatMemo === 'masque'} class:faute={etatMemo === 'faute'} data-indice={etatMemo === 'masque' ? memo.lettre(m.v, m.i) : null}
+            <span class="mot" class:verset-connu={m.t === 'e' && etat.connaitVerset(m.v)} class:masque={etatMemo === 'masque'} class:faute={etatMemo === 'faute'} data-indice={etatMemo === 'masque' ? memo.lettre(m.v, m.i) : null}
                   title={etatMemo === 'faute' ? memo.fautes[`${m.v}:${m.i}`] : null}
                   role="button" tabindex={etatMemo === 'masque' ? -1 : 0} style:font-family={`${prefixe}${m.f}`}
                   style:font-palette={modeTajwid ? `--t${m.f}-${etat.themeEffectif}` : null} style:color={couleurMot(m)}
@@ -113,6 +113,7 @@
            border: 2px double var(--accent); border-radius: 6px; background: var(--fond-titre, transparent); color: inherit; }
   .nom { font-family: 'noms-sourates'; font-size: 1.1em; line-height: 1; }
   .mot { display: inline-block; cursor: pointer; scroll-margin-top: 1rem; -webkit-tap-highlight-color: transparent; }
+  .mot.verset-connu { background: color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 50%; touch-action: manipulation; }
   .mot:focus-visible { outline: 2px solid var(--accent); }
   /* Mode mémorisation : le mot est recouvert (valable aussi pour les polices à couleurs du tajwid) ; l'indice est la première lettre du texte du mushaf. */
   .mot.masque { position: relative; color: transparent; pointer-events: none; }
