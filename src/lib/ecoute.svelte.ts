@@ -7,6 +7,8 @@ export const RECITANTS = {
   alafasy: { nom: 'Mishari Alafasy', source: 'Quran Foundation', chapitre: { id: 7, url: (s: number) => `https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/${s}.mp3` }, url: (s: number, a: number) => `https://verses.quran.foundation/Alafasy/mp3/${p3(s)}${p3(a)}.mp3` },
   jaber: { nom: 'Ali Jaber', source: 'EveryAyah.com', chapitre: null, url: (s: number, a: number) => `https://everyayah.com/data/Ali_Jaber_64kbps/${p3(s)}${p3(a)}.mp3` },
   basit: { nom: 'Abdul Basit Abdus Samad (murattal)', source: 'EveryAyah.com', chapitre: { id: 2, url: (s: number) => `https://download.quranicaudio.com/qdc/abdul_baset/murattal/${s}.mp3` }, url: (s: number, a: number) => `https://everyayah.com/data/Abdul_Basit_Murattal_64kbps/${p3(s)}${p3(a)}.mp3` },
+  husary: { nom: 'Mahmoud Khalil Al-Hussari (murattal)', source: 'EveryAyah.com', chapitre: { id: 6, url: (s: number) => `https://download.quranicaudio.com/qdc/khalil_al_husary/murattal/${s}.mp3` }, url: (s: number, a: number) => `https://everyayah.com/data/Husary_64kbps/${p3(s)}${p3(a)}.mp3` },
+  suwaid: { nom: 'Ayman Suwaid', source: 'EveryAyah.com', chapitre: null, url: (s: number, a: number) => `https://everyayah.com/data/Ayman_Sowaid_64kbps/${p3(s)}${p3(a)}.mp3` },
 } as const;
 export type IdRecitant = keyof typeof RECITANTS;
 
