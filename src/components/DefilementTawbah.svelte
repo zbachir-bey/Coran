@@ -5,7 +5,7 @@
   import { etat } from '../lib/etat.svelte';
   import { route } from '../lib/route.svelte';
   import type { Selection } from '../lib/selection';
-  import { selectionMot } from '../lib/toucher';
+  import { selectionMot, doubleToucherVerset } from '../lib/toucher';
   import { motsAppris } from '../lib/motsAppris.svelte';
   import VoirPageLivre from './VoirPageLivre.svelte';
 
@@ -63,7 +63,7 @@
   });
   const toucher = (e: MouseEvent | KeyboardEvent, m: Mot) => {
     const pq = paquets[m.f];
-    onselection(selectionMot(e, m, { modeTajwid, donnees: pq?.d, tajwid, balisesPage: pq?.b ?? null }));
+    if (doubleToucherVerset(e, m)) return; onselection(selectionMot(e, m, { modeTajwid, donnees: pq?.d, tajwid, balisesPage: pq?.b ?? null }));
   };
 
   $effect(() => { chargerJson<Entree[]>('sourates.json').then((d) => (noms = d)); });
@@ -145,7 +145,7 @@
       <small class="num">{cle} · p. {v.pages.join('–')}</small>
       {#if motsParVerset[cle]}
         <p class="arabe" dir="rtl" lang="ar">
-          {#each motsParVerset[cle] as m (m.i)}<span class="mot" role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.themeEffectif}` : null} style:color={motsAppris.couleur(m)}
+          {#each motsParVerset[cle] as m (m.i)}<span class="mot" class:verset-connu={m.t === 'e' && etat.connaitVerset(m.v)} role="button" tabindex="0" style:font-family={`${prefixe}${m.f}`} style:font-palette={modeTajwid ? `--t${m.f}-${etat.themeEffectif}` : null} style:color={motsAppris.couleur(m)}
             data-verset={m.v} data-pos={m.i} title={m.u}
             onclick={(e) => toucher(e, m)} onkeydown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toucher(e, m); } }}>{m.c}</span>{' '}{/each}
         </p>
@@ -205,6 +205,7 @@
   .mention { font-size: .8rem; }
   .arabe { font-size: 1.9rem; line-height: 2.4; margin: .2rem 0; }
   .mot { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .mot.verset-connu { background: color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 50%; touch-action: manipulation; }
   .mot:focus-visible { outline: 2px solid var(--accent); }
   .texte, .note { line-height: 1.7; margin: .3rem 0; }
   /* Renvoi de note : un simple numéro en exposant, de la couleur d'accent (zone tactile d'au moins 44 px, sans agrandir le numéro) */

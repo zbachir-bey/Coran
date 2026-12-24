@@ -1,5 +1,22 @@
 import { lireBalises, type Mot, type Page, type PageV4, type Tajwid, type TajwidMots } from './donnees';
 import type { Selection } from './selection';
+import { etat } from './etat.svelte';
+
+let dernier: { v: string; t: number } | null = null;
+/**
+ * Double toucher sur le numéro de fin de verset : coche ou décoche « Je connais ce verset » sans ouvrir la bulle.
+ * Renvoie true si le geste a été pris en charge (le premier toucher ouvre la bulle comme avant).
+ */
+export function doubleToucherVerset(e: MouseEvent | KeyboardEvent, m: Mot): boolean {
+  if (m.t !== 'e' || !(e instanceof MouseEvent) || e.detail === 0) return false;
+  const maintenant = Date.now();
+  const double = dernier && dernier.v === m.v && maintenant - dernier.t < 450;
+  dernier = double ? null : { v: m.v, t: maintenant };
+  if (!double) return false;
+  etat.definirVersets([m.v], !etat.connaitVerset(m.v));
+  return true;
+}
+
 
 export type ContexteTajwid = {
   modeTajwid: boolean;

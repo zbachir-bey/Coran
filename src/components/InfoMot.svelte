@@ -295,7 +295,7 @@
               <button onclick={() => { const [s, v] = m.v.split(':').map(Number); ecoute.ouvrirPanneau(s, v); onfermer(); }}><Icone nom="boucle" taille={18} /> Boucle…</button>
             </div>
             {#if m.t === 'e'}
-              <p>Le chiffre marque la fin du verset {m.v}.</p>
+              <p>Le chiffre marque la fin du verset {m.v}. Astuce : touche-le deux fois de suite pour cocher ou décocher « Je connais ce verset » ; il prend alors un rond coloré.</p>
               {#if sajda && sajda[m.v]}<p>Quran Foundation signale ce verset comme verset de prosternation (n° {sajda[m.v]}). Explication : <span class="indispo">{NON_DISPO}</span>.</p>{/if}
             {/if}
           </div>
