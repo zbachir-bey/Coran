@@ -1,6 +1,6 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
-  import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, policePage, policePageV4, policeNomsSourates, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
+  import { chargerPage, chargerPageV4, chargerHamidullah, chargerTafsirMokhtasar, chargerTajwid, chargerTajwidMots, chargerIndexVersets, policePage, policePageV4, policeNomsSourates, type Page, type PageV4, type Mot, type Tajwid, type TajwidMots, diagnostic } from '../lib/donnees';
   import type { Selection } from '../lib/selection';
   import { selectionMot } from '../lib/toucher';
   import { motsAppris } from '../lib/motsAppris.svelte';
@@ -12,6 +12,8 @@
   type Verset = { cle: string; mots: Mot[] };
   let { page, onselection }: { page: number; onselection: (s: Selection) => void } = $props();
   let donnees = $state<Page | PageV4 | null | undefined>(undefined);
+  /** Pages suivantes de la sourate ouverte (une sourate qui déborde de la page : ses versets restants s'affichent à la suite). */
+  let suite = $state<(Page | PageV4)[]>([]);
   let tajwid = $state<Tajwid | null>(null);
   let balisesPage = $state<TajwidMots | null>(null);
   const modeTajwid = $derived(etat.mode === 'tajwid');
@@ -65,6 +67,16 @@
         if (courante !== page || tj !== modeTajwid) return;
         balisesPage = b;
       }
+      // Sourate ouverte depuis la liste, sur sa première page : on charge aussi les pages suivantes qui en contiennent des versets.
+      const so = barres.sourate;
+      const sup: (Page | PageV4)[] = [];
+      if (so !== null && d.versets.some((v) => v.cle === `${so}:1`)) {
+        const idx = await chargerIndexVersets();
+        const pages = idx ? [...new Set(idx.cles.map((k, n) => (k.startsWith(`${so}:`) ? idx.page[n] : 0)).filter((x) => x > courante))].sort((a, b) => a - b) : [];
+        for (const q of pages) { const e = await (tj ? chargerPageV4 : chargerPage)(q); if (e) sup.push(e); }
+      }
+      if (courante !== page || tj !== modeTajwid) return;
+      suite = sup;
       donnees = d;
       // Début de sourate sur cette page : titre (police des noms de sourates) et basmala.
       const liste = await chargerJson<Sourate[]>('sourates.json');
@@ -78,15 +90,16 @@
           basmala = p1 ? p1.lignes.flatMap((l) => l.mots).filter((m) => m.v === '1:1' && m.t === 'm') : null;
         }
       }
-      const res = await Promise.all([...[...new Set(d.lignes.flatMap((l) => l.mots.map((m) => m.f)))].map(tj ? policePageV4 : policePage), ...police]);
+      const res = await Promise.all([...[...new Set([d, ...sup].flatMap((x) => x.lignes).flatMap((l) => l.mots.map((m) => m.f)))].map(tj ? policePageV4 : policePage), ...police]);
       if (courante === page && tj === modeTajwid) policesOk = res.every(Boolean) && (!tj || !!tajwid);
     })();
   });
   const toucher = (e: MouseEvent | KeyboardEvent, m: Mot) => onselection(selectionMot(e, m, { modeTajwid, donnees, tajwid, balisesPage }));
 
   // Versets dans l'ordre du mushaf, mots dans l'ordre de lecture
-  function versets(p: Page): Verset[] {
+  function versets(p0: Page | PageV4, sup: (Page | PageV4)[]): Verset[] {
     const par = new Map<string, Mot[]>();
+    const p = { lignes: [p0, ...sup].flatMap((x) => x.lignes), versets: [p0, ...sup].flatMap((x) => x.versets) };
     for (const l of p.lignes) for (const m of l.mots) {
       if (!par.has(m.v)) par.set(m.v, []);
       par.get(m.v)!.push(m);
@@ -102,7 +115,7 @@
 {:else if donnees === null}<p class="indispo">Page non disponible : fichier absent ou altéré (contrôle d'intégrité). <small>{diagnostic()}</small></p>
 {:else if !policesOk || traduction === undefined}<p>Chargement de la page…</p>
 {:else}
-  {#each versets(donnees) as v (v.cle)}
+  {#each versets(donnees, suite) as v (v.cle)}
     <article data-cle={v.cle}>
       {#if v.cle.endsWith(':1') && sourates[Number(v.cle.split(':')[0])]}
         {@const so = sourates[Number(v.cle.split(':')[0])]}
