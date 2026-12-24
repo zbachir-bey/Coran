@@ -4,11 +4,11 @@ import { lire, ecrire } from './db';
 
 const p3 = (n: number) => String(n).padStart(3, '0');
 export const RECITANTS = {
-  alafasy: { nom: 'Mishari Alafasy', source: 'Quran Foundation', url: (s: number, a: number) => `https://verses.quran.foundation/Alafasy/mp3/${p3(s)}${p3(a)}.mp3` },
-  jaber: { nom: 'Ali Jaber', source: 'EveryAyah.com', url: (s: number, a: number) => `https://everyayah.com/data/Ali_Jaber_64kbps/${p3(s)}${p3(a)}.mp3` },
-  basit: { nom: 'Abdul Basit Abdus Samad (murattal)', source: 'EveryAyah.com', url: (s: number, a: number) => `https://everyayah.com/data/Abdul_Basit_Murattal_64kbps/${p3(s)}${p3(a)}.mp3` },
-  husary: { nom: 'Mahmoud Khalil Al-Hussari (murattal)', source: 'EveryAyah.com', url: (s: number, a: number) => `https://everyayah.com/data/Husary_64kbps/${p3(s)}${p3(a)}.mp3` },
-  suwaid: { nom: 'Ayman Suwaid', source: 'EveryAyah.com', url: (s: number, a: number) => `https://everyayah.com/data/Ayman_Sowaid_64kbps/${p3(s)}${p3(a)}.mp3` },
+  alafasy: { nom: 'Mishari Alafasy', source: 'Quran Foundation', chapitre: { id: 7, url: (s: number) => `https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/${s}.mp3` }, url: (s: number, a: number) => `https://verses.quran.foundation/Alafasy/mp3/${p3(s)}${p3(a)}.mp3` },
+  jaber: { nom: 'Ali Jaber', source: 'EveryAyah.com', chapitre: null, url: (s: number, a: number) => `https://everyayah.com/data/Ali_Jaber_64kbps/${p3(s)}${p3(a)}.mp3` },
+  basit: { nom: 'Abdul Basit Abdus Samad (murattal)', source: 'EveryAyah.com', chapitre: { id: 2, url: (s: number) => `https://download.quranicaudio.com/qdc/abdul_baset/murattal/${s}.mp3` }, url: (s: number, a: number) => `https://everyayah.com/data/Abdul_Basit_Murattal_64kbps/${p3(s)}${p3(a)}.mp3` },
+  husary: { nom: 'Mahmoud Khalil Al-Hussari (murattal)', source: 'EveryAyah.com', chapitre: { id: 6, url: (s: number) => `https://download.quranicaudio.com/qdc/khalil_al_husary/murattal/${s}.mp3` }, url: (s: number, a: number) => `https://everyayah.com/data/Husary_64kbps/${p3(s)}${p3(a)}.mp3` },
+  suwaid: { nom: 'Ayman Suwaid', source: 'EveryAyah.com', chapitre: null, url: (s: number, a: number) => `https://everyayah.com/data/Ayman_Sowaid_64kbps/${p3(s)}${p3(a)}.mp3` },
 } as const;
 export type IdRecitant = keyof typeof RECITANTS;
 
@@ -34,6 +34,9 @@ class Ecoute {
   private stock = new Map<string, string>();
   private encours = new Set<string>();
   private essais = 0;
+  /** Sourate entière lue d'un seul fichier (récitants qui en publient un) : le téléphone n'a rien à enchaîner écran verrouillé, et la boucle est faite par le navigateur lui-même. */
+  private chap: { s: number; debuts: number[] } | null = null;
+  private jeton = 0;
   private index = 0;
   private finSeul: (() => void) | null = null;
 
@@ -49,9 +52,11 @@ class Ecoute {
     const a = new Audio();
     a.preload = 'auto';
     a.addEventListener('ended', () => this.fini());
+    a.addEventListener('timeupdate', () => this.suivreChapitre());
     // Une erreur passagère (réseau coupé un instant, écran verrouillé) ne doit pas arrêter toute l'écoute : on réessaie ce verset trois fois.
     a.addEventListener('error', () => {
       if (this.etat === 'arret' || !this.plan) return;
+      if (this.chap) { this.chap = null; a.loop = false; this.jouer(); return; } // fichier de sourate indisponible : on enchaîne les versets
       for (const [u, b] of this.stock) if (b === a.src) { URL.revokeObjectURL(b); this.stock.delete(u); }
       if (this.essais < 3) { this.essais++; const n = this.essais; setTimeout(() => { if (this.etat !== 'arret' && this.essais === n) this.jouer(true); }, 1000 * n); return; }
       this.erreur = 'Écoute impossible (hors connexion ?).'; this.arreter();
@@ -119,9 +124,42 @@ class Ecoute {
         .finally(() => this.encours.delete(u));
     }
   }
+  /** Sourate entière : indique le verset en cours d'après les repères de temps publiés par Quran Foundation. */
+  private suivreChapitre() {
+    const c = this.chap, p = this.plan, el = this.audio; if (!c || !p || !el || !c.debuts.length) return;
+    const t = el.currentTime; let k = 0;
+    while (k + 1 < c.debuts.length && c.debuts[k + 1] <= t) k++;
+    if (k !== this.index && k < p.liste.length) { this.index = k; this.courant = p.liste[k]; if (this.etat === 'lecture') this.declarerEcranVerrouille(); }
+  }
+  /** Lance la lecture de la sourate d'un seul fichier ; les repères de temps arrivent ensuite (sans eux, seul le verset affiché n'est pas suivi). */
+  private lancerChapitre(s: number) {
+    const p = this.plan!, el = this.element(), def = RECITANTS[this.recitant].chapitre!;
+    const jeton = ++this.jeton;
+    this.chap = { s, debuts: [] }; this.index = 0; this.courant = p.liste[0]; this.erreur = ''; this.etat = 'lecture';
+    el.loop = this.boucle || p.repetitions === 0;
+    el.src = def.url(s);
+    this.lancer(el, true);
+    this.declarerEcranVerrouille(); this.maj();
+    fetch(`https://api.qurancdn.com/api/qdc/audio/reciters/${def.id}/audio_files?chapter=${s}&segments=true`).then((r) => r.json()).then((d) => {
+      const t: { verse_key: string; timestamp_from: number }[] = d.audio_files?.[0]?.verse_timings ?? [];
+      // Contrôle : les repères doivent couvrir exactement les versets de la sourate, dans l'ordre.
+      if (jeton !== this.jeton || !this.chap || t.length !== p.liste.length || t.some((v, i) => v.verse_key !== p.liste[i])) return;
+      this.chap.debuts = t.map((v) => v.timestamp_from / 1000);
+    }).catch(() => { /* repères facultatifs */ });
+  }
+  private finChapitre(p: Plan) {
+    const el = this.audio!;
+    this.tourPassage++;
+    if (this.boucle || p.repetitions === 0 || this.tourPassage < p.repetitions) { el.currentTime = 0; this.lancer(el, true); return; }
+    const s = this.chap!.s + 1;
+    const prochaine = p.suite?.filter((k) => Number(k.split(':')[0]) === s) ?? [];
+    if (prochaine.length) { this.plan = { ...p, liste: prochaine }; this.tourPassage = 0; this.lancerChapitre(s); return; }
+    this.arreter();
+  }
   private fini() {
     const p = this.plan; if (!p || this.etat === 'arret') return;
     if (p.seul) { this.arreter(); return; }
+    if (this.chap) { this.finChapitre(p); return; }
     // Bouton « Boucle » : un seul verset, on le rejoue ; sinon on recommence tout le passage (ou la sourate) à la fin.
     if (this.boucle && p.liste.length === 1) { this.jouer(); return; }
     if (p.mode === 'verset') {
@@ -157,7 +195,8 @@ class Ecoute {
     if (!liste.length) return;
     this.plan = { liste, mode, repetitions, seul: false, suite };
     this.index = 0; this.tourVerset = 0; this.tourPassage = 0;
-    this.jouer();
+    // Toute la sourate : un seul fichier continu si le récitant en publie un.
+    if (suite && mode === 'passage' && RECITANTS[this.recitant].chapitre) this.lancerChapitre(Number(liste[0].split(':')[0])); else this.jouer();
   }
   /** Recule ou avance dans le verset en cours (en secondes) ; au-delà de la fin, on passe à la suite. */
   sauter(secondes: number) {
@@ -171,14 +210,16 @@ class Ecoute {
     if (this.etat === 'arret') return;
     this.boucle = !this.boucle;
     const p = this.plan;
-    if (this.audio) this.audio.loop = !!p && this.boucleVerset(p);
+    if (this.audio) this.audio.loop = this.chap ? this.boucle || p?.repetitions === 0 : !!p && this.boucleVerset(p);
   }
   pause() { this.audio?.pause(); }
   reprendre() { if (this.etat === 'pause') void this.audio?.play(); }
-  suivant() { const p = this.plan; if (!p || p.seul) return; this.index = (this.index + 1) % p.liste.length; this.tourVerset = 0; this.jouer(); }
-  precedent() { const p = this.plan; if (!p || p.seul) return; this.index = (this.index - 1 + p.liste.length) % p.liste.length; this.tourVerset = 0; this.jouer(); }
+  private aller(k: number) { const c = this.chap, a = this.audio; if (!c || !a || !this.plan) return false; const n = this.plan.liste.length; const i = (k + n) % n; if (c.debuts[i] === undefined) return false; a.currentTime = c.debuts[i]; this.index = i; this.courant = this.plan.liste[i]; this.declarerEcranVerrouille(); return true; }
+  suivant() { const p = this.plan; if (!p || p.seul) return; if (this.chap) { this.aller(this.index + 1); return; } this.index = (this.index + 1) % p.liste.length; this.tourVerset = 0; this.jouer(); }
+  precedent() { const p = this.plan; if (!p || p.seul) return; if (this.chap) { this.aller(this.index - 1); return; } this.index = (this.index - 1 + p.liste.length) % p.liste.length; this.tourVerset = 0; this.jouer(); }
   arreter() {
     const fin = this.finSeul; this.finSeul = null;
+    this.chap = null; this.jeton++;
     this.etat = 'arret'; this.plan = null; this.courant = null; this.boucle = false;
     for (const b of this.stock.values()) URL.revokeObjectURL(b);
     this.stock.clear();
