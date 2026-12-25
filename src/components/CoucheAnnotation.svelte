@@ -2,7 +2,8 @@
   // Couche transparente posée sur la page du mushaf : montre les traits de la personne et, en mode Annotation, les dessine.
   // Le texte du Coran n'est jamais touché : les traits sont une couche à part, effaçable à part.
   import { annot } from '../lib/annotations.svelte';
-  import { chemin, fabriquerTrait, touche, type Trait } from '../lib/annotations';
+  import { route } from '../lib/route.svelte';
+  import { chemin, fabriquerTrait, touche, reconnaitreForme, droit, type Trait } from '../lib/annotations';
 
   let { page, hote }: { page: number; hote: HTMLElement | undefined } = $props();
   let svg = $state<SVGSVGElement>();
@@ -35,14 +36,59 @@
   let enCours = $state<Pt[] | null>(null);
   let pointeur = -1;
   let aEffacer = $state<Set<string>>(new Set());
+  // Forme nette : en maintenant le doigt (≈ 0,7 s) à la fin d'un tracé, il devient un cercle/ovale (boucle) ou une droite.
+  let figee = $state<{ type: 'ellipse' | 'ligne'; points: number[] } | null>(null);
+  let attente: ReturnType<typeof setTimeout> | undefined;
+  let ancre: Pt | null = null;
+  const DELAI_FORME = 700;
+  function armerForme() {
+    clearTimeout(attente);
+    if (!enCours || annot.outil === 'surligneur' || annot.outil === 'gomme') return;
+    attente = setTimeout(() => {
+      if (!enCours || pointeur === -1) return;
+      const f = reconnaitreForme(enCours.flatMap((p) => [p.x, p.y]));
+      if (f) figee = f;
+    }, DELAI_FORME);
+  }
+  // Toucher bref à deux doigts = annuler (comme sur les applications de dessin sur tablette).
+  const doigts = new Map<number, { x: number; y: number }>();
+  let duo: { t: number; ok: boolean } | null = null;
   const rayonGomme = 0.022;
 
+  function suivreDoigts(e: PointerEvent) {
+    if (e.pointerType !== 'touch') return false;
+    doigts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (doigts.size === 2 && !duo) {
+      duo = { t: performance.now(), ok: true };
+      // Le premier doigt n'était pas un tracé : on l'oublie.
+      clearTimeout(attente); enCours = null; figee = null; aEffacer = new Set();
+      if (pointeur !== -1) { try { svg!.releasePointerCapture(pointeur); } catch { /* déjà relâché */ } pointeur = -1; }
+    }
+    return doigts.size >= 2;
+  }
+  const depart = new Map<number, { x: number; y: number }>();
+  function finDoigt(e: PointerEvent, annule: boolean) {
+    if (e.pointerType !== 'touch' || !doigts.has(e.pointerId)) return;
+    doigts.delete(e.pointerId); depart.delete(e.pointerId);
+    if (annule) duo = null; // pincement (zoom du navigateur) : pas un toucher
+    if (doigts.size === 0 && duo) {
+      const d = duo; duo = null;
+      if (d.ok && performance.now() - d.t < 450) {
+        const pg = annot.pageDerniere;
+        if (pg !== null && pg !== page) route.aller(`/page/${pg}`); // l'action à annuler est sur une autre page : on y va d'abord
+        else annot.annuler();
+      }
+    }
+  }
+
   function debut(e: PointerEvent) {
+    if (dessinable && e.pointerType === 'touch' && !depart.has(e.pointerId)) depart.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (dessinable && suivreDoigts(e)) return;
     if (!dessinable || pointeur !== -1 || (e.pointerType === 'mouse' && e.button !== 0)) return;
     pointeur = e.pointerId;
     svg!.setPointerCapture(e.pointerId);
     const p = point(e);
-    if (annot.outil === 'gomme') { aEffacer = new Set(); passerGomme(p); } else enCours = [p];
+    if (annot.outil === 'gomme') { aEffacer = new Set(); passerGomme(p); } else { enCours = [p]; figee = null; ancre = p; armerForme(); }
     e.preventDefault();
   }
   function passerGomme(p: Pt) {
@@ -51,6 +97,8 @@
     if (neuf) aEffacer = neuf;
   }
   function bouge(e: PointerEvent) {
+    const d0 = depart.get(e.pointerId);
+    if (duo && d0 && Math.hypot(e.clientX - d0.x, e.clientY - d0.y) > 14) duo.ok = false; // les doigts bougent : zoom ou geste, pas un toucher
     if (e.pointerId !== pointeur) return;
     const evts = typeof e.getCoalescedEvents === 'function' ? e.getCoalescedEvents() : [];
     for (const ev of evts.length ? evts : [e]) {
@@ -59,7 +107,13 @@
       else if (enCours) {
         const d = enCours[enCours.length - 1];
         if (annot.outil === 'surligneur') { enCours = [enCours[0], p]; }
-        else if (Math.hypot(p.x - d.x, p.y - d.y) > 0.0015) enCours = [...enCours, p];
+        else if (figee) {
+          // Forme déjà nette : une droite suit encore le doigt (pour choisir où elle s'arrête), une ellipse reste telle quelle.
+          if (figee.type === 'ligne') figee = { type: 'ligne', points: droit([enCours[0].x, enCours[0].y, p.x, p.y]) };
+        } else if (Math.hypot(p.x - d.x, p.y - d.y) > 0.0015) {
+          enCours = [...enCours, p];
+          if (!ancre || Math.hypot(p.x - ancre.x, p.y - ancre.y) > 0.008) { ancre = p; armerForme(); }
+        }
       }
     }
   }
@@ -75,7 +129,9 @@
     return [...vs];
   }
   function fin(e: PointerEvent) {
+    finDoigt(e, e.type === 'pointercancel');
     if (e.pointerId !== pointeur) return;
+    clearTimeout(attente);
     pointeur = -1;
     if (annot.outil === 'gomme') {
       if (aEffacer.size) annot.effacer(page, [...aEffacer]);
@@ -83,7 +139,7 @@
     } else if (enCours && (e.type === 'pointerup')) {
       const pts = enCours;
       const outil = annot.outil as 'stylo' | 'feutre' | 'surligneur';
-      const t = fabriquerTrait({ outil, couleur: annot.couleur, niveau: annot.niveau, points: pts.flatMap((p) => [p.x, p.y]) });
+      const t = fabriquerTrait({ outil, couleur: annot.couleur, niveau: annot.niveau, points: figee?.points ?? pts.flatMap((p) => [p.x, p.y]), net: !!figee });
       if (outil === 'surligneur') {
         if (Math.hypot(t.p[2] - t.p[0], t.p[3] - t.p[1]) < 0.01) { enCours = null; return; } // simple appui : pas de trait
         const a = pts[0], b = pts[pts.length - 1];
@@ -93,21 +149,21 @@
       }
       annot.ajouter(page, t);
     }
-    enCours = null;
+    enCours = null; figee = null;
   }
-  function annule(e: PointerEvent) { if (e.pointerId === pointeur) { pointeur = -1; enCours = null; aEffacer = new Set(); } }
+  function annule(e: PointerEvent) { finDoigt(e, true); if (e.pointerId === pointeur) { clearTimeout(attente); pointeur = -1; enCours = null; figee = null; aEffacer = new Set(); } }
 
   const apercu = $derived.by((): Trait | null => {
     if (!enCours || annot.outil === 'gomme') return null;
-    try { return fabriquerTrait({ outil: annot.outil as 'stylo' | 'feutre' | 'surligneur', couleur: annot.couleur, niveau: annot.niveau, points: enCours.flatMap((p) => [p.x, p.y]) }); } catch { return null; }
+    try { return fabriquerTrait({ outil: annot.outil as 'stylo' | 'feutre' | 'surligneur', couleur: annot.couleur, niveau: annot.niveau, points: figee?.points ?? enCours.flatMap((p) => [p.x, p.y]), net: !!figee }); } catch { return null; }
   });
   const ordre = $derived([...traits.filter((t) => t.o === 'surligneur'), ...traits.filter((t) => t.o !== 'surligneur')]);
 </script>
 
 <!-- svelte-ignore a11y_no_static_element_interactions -->
-<svg bind:this={svg} class="couche" class:actif={dessinable} class:gomme={annot.actif && annot.outil === 'gomme'} class:masquee={!annot.visibles && !annot.actif}
+<svg bind:this={svg} class="couche" class:actif={dessinable} class:gomme={annot.actif && annot.outil === 'gomme'} class:masquee={!annot.actif}
      viewBox={`${cadre.x} ${cadre.y} ${cadre.l} ${cadre.h}`} preserveAspectRatio="none" aria-hidden="true"
-     onpointerdown={debut} onpointermove={bouge} onpointerup={fin} onpointercancel={annule} onlostpointercapture={annule}>
+     onpointerdown={debut} onpointermove={bouge} onpointerup={fin} onpointercancel={annule} onlostpointercapture={(e) => { if (e.pointerId === pointeur) annule(e); }}>
   {#each ordre as t (t.id)}
     <path d={chemin(t)} fill="none" stroke={t.c} stroke-width={t.e} stroke-linecap={t.o === 'surligneur' ? 'butt' : 'round'} stroke-linejoin="round"
           class={t.o} class:efface={aEffacer.has(t.id)} />

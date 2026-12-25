@@ -61,11 +61,11 @@
   const pageConnue = $derived(clesPage.length > 0 && clesPage.every((c) => etat.connaitVerset(c)));
 
   // --- Mode Annotation : on dessine par-dessus la page (jamais sur le texte lui-même) ---
-  // La page s'affiche avec des marges pour écrire autour ; elles restent tant que des traits sortent de la page.
+  // Mode désactivé : aucun trait affiché. Activé : la page s'affiche avec des marges pour écrire autour.
   let hote = $state<HTMLElement>();
   const annotable = $derived(etat.affichage === 'mushaf');
   $effect(() => { if (!annotable) annot.actif = false; });
-  const avecMarges = $derived(annotable && (annot.actif || (annot.visibles && annot.enMarge(page))));
+  const avecMarges = $derived(annotable && annot.actif);
   const basculerAnnotation = () => { annot.actif = !annot.actif; selection = null; panneau = null; };
 
   // --- Grand écran avec souris ---
@@ -200,12 +200,15 @@
         <Interrupteur actif={etat.mode === 'vocabulaire'} libelle="Vocabulaire" detail="Mots appris en couleur ; touche un mot pour le sens"
                       onchange={(v) => etat.changerMode(v ? 'vocabulaire' : 'lecture')} />
         <p class="note">Un seul des deux à la fois : les couleurs du tajwid et celles du vocabulaire se mélangeraient.</p>
+        {#if annotable}
+          <Interrupteur actif={annot.actif} libelle="Annotation" detail="Stylo, feutre, surligneur, gomme ; se combine avec Tajwid ou Vocabulaire"
+                        onchange={(v) => { annot.actif = v; selection = null; if (v) panneau = null; }} />
+        {/if}
         {#if etat.mode === 'tajwid'}<Legende />{/if}
         {#if etat.mode === 'vocabulaire'}<Progression {page} />{/if}
         <p class="note"><a href="#/signes">Que veulent dire les petits signes au-dessus des mots ?</a></p>
         {#if annotable}
           <h2>Affichage</h2>
-          <Interrupteur actif={annot.visibles} libelle="Afficher mes annotations" detail="Masquer ne supprime rien" onchange={(v) => annot.basculerVisibles(v)} />
           <label class="taille"><span><strong>Taille du texte</strong><small>{Math.round(etat.echelleTexte * 100)} % (utile sur tablette et ordinateur)</small></span>
             <input type="range" min="1" max="1.5" step="0.05" value={etat.echelleTexte} oninput={(e) => etat.changerEchelle(Number(e.currentTarget.value))} /></label>
         {/if}
