@@ -3,6 +3,7 @@
 // et n'est jamais mise dans le fichier d'export. Sans réseau ou sans compte, l'application marche exactement comme avant.
 import { SUPABASE_URL, SUPABASE_CLE_PUBLIQUE } from './supabase-config';
 import { etat } from './etat.svelte';
+import { annot } from './annotations.svelte';
 import { assainir, fusionner, resume, vide, type Progression } from './synchro';
 
 type Session = { access_token: string; refresh_token: string; expires_at: number; user_id: string; email: string };
@@ -114,6 +115,8 @@ class Compte {
     return lignes.length ? assainir(lignes[0].donnees) : null;
   }
   private async ecrireDistant(p: Progression) {
+    // Le serveur limite la progression à 2 Mo : si les annotations la feraient dépasser, elles restent sur l'appareil (le reste est envoyé normalement).
+    if (JSON.stringify(p).length > 1_800_000) { p = { ...p, annotations: undefined }; annot.tropGros = true; } else annot.tropGros = false;
     await appel('/rest/v1/progression?on_conflict=user_id', {
       method: 'POST', jeton: await this.jeton(), headers: { Prefer: 'resolution=merge-duplicates,return=minimal' },
       body: JSON.stringify({ user_id: this.session!.user_id, donnees: p, mis_a_jour: new Date().toISOString() }),
@@ -134,7 +137,7 @@ class Compte {
         await this.ecrireDistant(fusion);
         this.fini();
         const n = resume(fusion);
-        if (!silencieux) this.message = `Synchronisé : ${n.mots} mot(s) appris, ${n.versets} verset(s) connu(s), ${n.marques} marque-page(s).`;
+        if (!silencieux) this.message = `Synchronisé : ${n.mots} mot(s) appris, ${n.versets} verset(s) connu(s), ${n.marques} marque-page(s), ${n.traits} trait(s) d'annotation.`;
       } catch (e) { if (!silencieux) this.erreur = this.traduire(e); }
       finally { if (!silencieux) this.occupe = false; this.enCours = null; }
     })();

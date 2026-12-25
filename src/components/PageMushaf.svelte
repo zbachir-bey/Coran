@@ -101,7 +101,7 @@
 {/if}
 
 <style>
-  .page { container-type: inline-size; max-width: 40rem; margin: 0 auto; padding: 1.5cqw 1.2cqw;
+  .page { container-type: inline-size; max-width: calc(40rem * var(--echelle, 1)); margin: 0 auto; padding: 1.5cqw 1.2cqw;
           display: flex; flex-direction: column; justify-content: center;
           background: transparent; }
   .ligne { display: flex; justify-content: space-between; align-items: center; height: 1.9em; white-space: nowrap;

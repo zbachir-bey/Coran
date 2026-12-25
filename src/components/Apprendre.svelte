@@ -46,6 +46,13 @@
       </a>
     </li>
     <li>
+      <a href="#/surlignes">
+        <Icone nom="surligneur" />
+        <span><strong>Passages surlignés</strong><small>Ce que tu as surligné dans le Coran, à réviser</small></span>
+        <Icone nom="suivant" taille={18} />
+      </a>
+    </li>
+    <li>
       <a href="#/signes">
         <Icone nom="info" />
         <span><strong>Signes du mushaf</strong><small>Les petits signes au-dessus des mots : arrêts, etc.</small></span>

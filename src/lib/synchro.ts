@@ -1,6 +1,7 @@
 // Fusion de la progression entre l'appareil et le compte. Fonctions pures (sans réseau), testables seules.
 // Seule la progression de la personne circule : jamais de texte du Coran, de traduction publiée ni d'audio.
 import type { Appris, Marque, Perso } from './etat.svelte';
+import { assainirAnnotations, fusionnerAnnotations, compterTraits, type Annotations } from './annotations';
 
 export type Reprise = { page: number; date?: number } | null;
 export type Progression = {
@@ -10,6 +11,8 @@ export type Progression = {
   marques: Marque[];
   reprise: Reprise;
   perso: Record<string, Perso>;
+  /** Traits dessinés sur les pages (mode Annotation). Absent d'une progression plus ancienne. */
+  annotations?: Annotations;
 };
 
 export const vide = (): Progression => ({ version: 1, vocabulaire: {}, versets: {}, marques: [], reprise: null, perso: {} });
@@ -42,6 +45,7 @@ export function assainir(brut: unknown): Progression {
   if (objet(brut.perso)) {
     for (const [k, v] of Object.entries(brut.perso)) if (objet(v) && typeof v.texte === 'string' && nombre(v.date)) p.perso[k] = { texte: v.texte.slice(0, 200), date: v.date };
   }
+  if (brut.annotations !== undefined) p.annotations = assainirAnnotations(brut.annotations);
   return p;
 }
 
@@ -66,10 +70,12 @@ export function fusionner(a: Progression, b: Progression): Progression {
     const x = a.perso[k], y = b.perso[k];
     r.perso[k] = !x ? y : !y ? x : x.date >= y.date ? x : y;
   }
+  if (a.annotations || b.annotations) r.annotations = fusionnerAnnotations(a.annotations, b.annotations);
   return r;
 }
 
 /** Nombre d'éléments, pour dire à la personne ce qui a été envoyé ou reçu. */
 export const resume = (p: Progression) => ({
   mots: Object.keys(p.vocabulaire).length, versets: Object.keys(p.versets).length, marques: p.marques.length, perso: Object.keys(p.perso).length,
+  traits: p.annotations ? compterTraits(p.annotations) : 0,
 });

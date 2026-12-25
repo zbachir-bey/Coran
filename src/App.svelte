@@ -7,6 +7,7 @@
   import Sources from './components/Sources.svelte';
   import Regles from './components/Regles.svelte';
   import Signes from './components/Signes.svelte';
+  import Surlignes from './components/Surlignes.svelte';
   import Mots from './components/Mots.svelte';
   import Recherche from './components/Recherche.svelte';
   import Accueil from './components/Accueil.svelte';
@@ -20,6 +21,7 @@
   import { ecoute } from './lib/ecoute.svelte';
   import { appliquerPalette } from './lib/palette';
   import { barres } from './lib/barres.svelte';
+  import { annot } from './lib/annotations.svelte';
   import Compte from './components/Compte.svelte';
   import Bienvenue from './components/Bienvenue.svelte';
   import Tutoriel from './components/Tutoriel.svelte';
@@ -42,7 +44,7 @@
   const ONGLET_DE: Record<string, Onglet> = {
     '/accueil': 'accueil', '/marques': 'accueil', '/bibliotheque': 'lire',
     '/recherche': 'rechercher',
-    '/apprendre': 'apprendre', '/mots': 'apprendre', '/quiz': 'apprendre', '/regles': 'apprendre', '/signes': 'apprendre',
+    '/apprendre': 'apprendre', '/mots': 'apprendre', '/quiz': 'apprendre', '/regles': 'apprendre', '/signes': 'apprendre', '/surlignes': 'apprendre',
     '/reglages': 'reglages', '/sources': 'reglages', '/compte': 'reglages', '/recitation-test': 'reglages',
   };
   const ongletActif = $derived<Onglet>(route.houdas ? 'rechercher' : ONGLET_DE[route.chemin] ?? 'lire');
@@ -77,6 +79,7 @@
       {:else if route.chemin === '/compte'}<Compte />
       {:else if route.chemin === '/regles'}<Regles />
       {:else if route.chemin === '/signes'}<Signes />
+      {:else if route.chemin === '/surlignes'}<Surlignes />
       {:else if route.chemin === '/mots'}<Mots />
       {:else if route.chemin === '/quiz'}<Mots onglet="reviser" />
       {:else if route.chemin === '/recherche'}<Recherche />
@@ -88,7 +91,7 @@
       <Recitation panneau fermer={() => (microOuvert = false)} />
     {:else if ecoute.panneauOuvert}
       <Ecoute fermer={() => (ecoute.panneauOuvert = false)} />
-    {:else if enLecteur}
+    {:else if enLecteur && !annot.actif}
       <button class="micro ecouter" class:masquee={barresMasquees} onclick={() => ecoute.ouvrirPanneau()} aria-label="Écouter le Coran"><Icone nom="ecouter" taille={26} /></button>
       <button class="micro" class:masquee={barresMasquees} onclick={() => { ecoute.panneauOuvert = false; microOuvert = true; }} aria-label="Récitation au micro"><Icone nom="micro" taille={26} /></button>
     {/if}
