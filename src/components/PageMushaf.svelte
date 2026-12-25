@@ -17,7 +17,7 @@
   let balisesPage = $state<TajwidMots | null>(null);
   let basmala = $state<Mot[] | null>(null);
   let policesOk = $state(false);
-  // Mots appris en couleur en modes Lecture et Vocabulaire ; en mode Tajwid, la couleur du tajwid garde la priorité.
+  // Mots appris en couleur uniquement en mode Vocabulaire.
   $effect(() => { motsAppris.demander(page); });
   const couleurMot = (m: Mot) => motsAppris.couleur(m);
   const modeTajwid = $derived(etat.mode === 'tajwid');

@@ -21,7 +21,7 @@
   // En mode Tajwid : mêmes polices couleur (V4) et mêmes données que le mushaf ; sinon polices V2 sans couleur.
   const prefixe = $derived(modeTajwid ? 't' : 'p');
   let policesOk = $state(false);
-  // Mots appris en couleur (Lecture et Vocabulaire) ; en mode Tajwid, la couleur du tajwid garde la priorité.
+  // Mots appris en couleur uniquement en mode Vocabulaire.
   $effect(() => { motsAppris.demander(page); });
   let traduction = $state<Record<string, string> | null | undefined>(undefined);
 

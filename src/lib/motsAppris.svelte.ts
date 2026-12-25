@@ -5,7 +5,7 @@ import type { Mot } from './donnees';
 
 // Couleur des mots appris pendant la lecture (mushaf, « arabe + français », défilement Tawbah).
 // Tous les mots du même lemme que le mot appris prennent la couleur choisie dans les réglages.
-// Priorité au tajwid : en mode Tajwid, aucune couleur d'apprentissage n'est ajoutée (les mots gardent la couleur du tajwid).
+// Les couleurs d'apprentissage n'apparaissent qu'en mode Vocabulaire (ni en Lecture, ni en Tajwid).
 class MotsAppris {
   private lemmes = $state<Lemme[] | null>(null);
   private parMot = new SvelteMap<string, number>(); // « sourate:verset:position » → numéro de lemme
@@ -23,9 +23,9 @@ class MotsAppris {
       });
     }
   }
-  /** Couleur d'un mot, ou null : mot inconnu, donnée absente, ou mode Tajwid. */
+  /** Couleur d'un mot, ou null : mot inconnu, donnée absente, ou mode autre que Vocabulaire. */
   couleur(m: Mot): string | null {
-    if (etat.mode === 'tajwid' || !this.lemmes) return null;
+    if (etat.mode !== 'vocabulaire' || !this.lemmes) return null;
     const i = this.parMot.get(`${m.v}:${m.i}`);
     return i !== undefined && this.lemmes[i] && etat.connait(this.lemmes[i].k) ? etat.couleurAppris : null;
   }
