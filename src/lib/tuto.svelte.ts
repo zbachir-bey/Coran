@@ -33,7 +33,7 @@ export const ETAPES: EtapeTuto[] = [
   { titre: 'Pas les deux à la fois', chemin: '/page/1', panneau: 'reglages', cible: '.panneau .note',
     texte: 'On ne peut pas activer Tajwid et Vocabulaire en même temps : leurs couleurs se mélangeraient. Activer l\'un désactive l\'autre. Désactivés tous les deux, le texte reste simple (mode Lecture).' },
   { titre: 'Annoter la page', chemin: '/page/1', cible: 'button[aria-label^="Annotation"]',
-    texte: 'Ce crayon ouvre le mode Annotation : stylo, feutre, surligneur (trait droit) et gomme, en 6 couleurs. Écris dans les marges ou entoure ce que tu veux : le texte du Coran n\'est jamais touché et la gomme n\'efface que tes traits. Un doigt dessine, deux doigts zooment, l\'outil « Main » fait défiler. Tes traits restent enregistrés et suivent ton compte sur tous tes appareils.' },
+    texte: 'On peut annoter uniquement dans le Mushaf (les pages en arabe), qui est aussi le plus confortable pour ça : le crayon n\'apparaît pas dans les autres affichages. Il ouvre le mode Annotation : stylo, feutre, surligneur (trait droit) et gomme, en 6 couleurs. Écris dans les marges ou entoure ce que tu veux : le texte du Coran n\'est jamais touché et la gomme n\'efface que tes traits. Un doigt dessine, deux doigts zooment, l\'outil « Main » fait défiler. Tes traits restent enregistrés et suivent ton compte sur tous tes appareils.' },
   { titre: 'Écouter et réciter', chemin: '/page/1', cible: 'button[aria-label="Écouter le Coran"]',
     texte: 'Ce bouton lance l\'écoute (répétition d\'un verset possible). Juste en dessous, le bouton micro sert à réciter : l\'essai peut se tromper et ne remplace pas un enseignant.' },
   { titre: 'Rechercher', chemin: '/recherche', cible: 'nav a[href="#/recherche"]',

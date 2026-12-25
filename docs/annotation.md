@@ -23,5 +23,5 @@ Un crayon dans la barre du lecteur (affichage « mushaf ») ouvre le mode Annota
 ## Limites connues
 
 - Pas de texte tapé dans les marges (dessin à main levée seulement).
-- Seul l'affichage « mushaf » est annotable (pas encore le livre Tawbah ni arabe + français).
+- Seul l'affichage « mushaf » est annotable, par choix de patrick (le tutoriel le précise ; pas le livre Tawbah ni arabe + français).
 - Non testé sur iPhone / iPad réels : le pincement avec `touch-action: pinch-zoom` et le dessin au stylet sont à essayer.
