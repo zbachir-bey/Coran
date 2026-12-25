@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Tests des annotations (src/lib/annotations.js) : surligneur droit, simplification, gomme, fusion sans perte, données mal formées.
 import assert from 'node:assert/strict';
-import { droit, simplifier, fabriquerTrait, touche, chemin, assainirAnnotations, fusionnerAnnotations, passagesSurlignes, aDesTraitsEnMarge, annotationsVides, cloner, compterTraits } from '../src/lib/annotations.js';
+import { droit, simplifier, fabriquerTrait, touche, chemin, assainirAnnotations, fusionnerAnnotations, passagesSurlignes, aDesTraitsEnMarge, reconnaitreForme, annotationsVides, cloner, compterTraits } from '../src/lib/annotations.js';
 
 // Surligneur : toujours un segment droit ; presque horizontal => horizontal.
 assert.deepEqual(droit([0.1, 0.5, 0.3, 0.52, 0.6, 0.53]), [0.1, 0.5, 0.6, 0.5]);
@@ -51,4 +51,13 @@ assert.deepEqual(L.map((x) => [x.page, x.versets]), [[3, ['1:2']], [9, ['2:9', '
 
 assert.ok(aDesTraitsEnMarge([fabriquerTrait({ outil: 'stylo', couleur: '#ff3b30', niveau: 1, points: [-0.1, 0.1, -0.05, 0.2] })]));
 assert.ok(!aDesTraitsEnMarge([t]));
+// Forme nette : cercle approximatif => ellipse ; trait approximatif => droite ; point ou tracé trop court => rien.
+const rond = []; for (let i = 0; i <= 40; i++) { const a = (i / 40) * 2 * Math.PI * 0.97; rond.push(0.5 + 0.1 * Math.cos(a) + (i % 3) * 0.002, 0.5 + 0.1 * Math.sin(a)); }
+const f1 = reconnaitreForme(rond); assert.equal(f1.type, 'ellipse'); assert.equal(f1.points.length, 98);
+assert.ok(Math.abs(f1.points[0] - f1.points[96]) < 1e-9 && Math.abs(f1.points[1] - f1.points[97]) < 1e-9);
+const ovale = []; for (let i = 0; i <= 40; i++) { const a = (i / 40) * 2 * Math.PI; ovale.push(0.5 + 0.2 * Math.cos(a), 0.5 + 0.05 * Math.sin(a)); }
+assert.equal(reconnaitreForme(ovale).type, 'ellipse');
+const trait = []; for (let i = 0; i <= 20; i++) trait.push(0.1 + i * 0.02, 0.3 + (i % 2) * 0.004);
+const f2 = reconnaitreForme(trait); assert.equal(f2.type, 'ligne'); assert.equal(f2.points.length, 4); assert.equal(f2.points[1], f2.points[3]);
+assert.equal(reconnaitreForme([0.1, 0.1, 0.1, 0.1, 0.1, 0.1]), null); assert.equal(reconnaitreForme([0.1, 0.1, 0.2, 0.2]), null);
 console.log('annotations : tous les tests passent');

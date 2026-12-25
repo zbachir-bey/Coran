@@ -4,12 +4,14 @@ Un crayon dans la barre du lecteur (affichage « mushaf ») ouvre le mode Annota
 
 ## Fonctionnement
 
-- **Outils** : main (défiler sans dessiner), stylo fin, feutre, surligneur, gomme ; 6 couleurs ; 3 épaisseurs ; annuler / rétablir ; effacer les traits de la page (deux touchers) ; page précédente / suivante.
+- **Activation** : interrupteur « Annotation » des réglages de lecture (à côté de Tajwid et Vocabulaire, combinable avec l'un ou l'autre) ou crayon de la barre du haut. Désactivé, les traits sont cachés ; activé, ils sont visibles et modifiables.
+- **Outils** : main (défiler sans dessiner), stylo fin, feutre, surligneur, gomme ; 6 couleurs ; 3 épaisseurs ; boutons Annuler / Rétablir (grands, avec leur nom) ; effacer les traits de la page (deux touchers) ; page précédente / suivante.
+- **Formes nettes** : à la fin d'un tracé au stylo ou au feutre, garder le doigt immobile environ 0,7 s : une boucle devient une ellipse (cercle ou ovale), un trait devient une droite (qui suit encore le doigt avant de le lever).
+- **Annuler à deux doigts** : toucher bref à deux doigts = annuler (écrans tactiles).
 - **Surligneur** : toujours un trait droit (du début à la fin du geste) ; presque horizontal = parfaitement horizontal.
 - **Gomme** : efface un trait entier quand on le touche. Elle n'agit que sur la couche d'annotation (un `<svg>` posé sur la page) : le texte du Coran n'est pas modifiable.
-- **Marges** : en mode Annotation, la page se rétrécit un peu pour laisser une marge de chaque côté (de 2,2 rem à 9 rem selon l'écran). On peut écrire dedans. Tant que des traits sortent de la page, les marges restent affichées.
+- **Marges** : en mode Annotation, la page se rétrécit un peu pour laisser une marge de chaque côté (de 2,2 rem à 9 rem selon l'écran). On peut écrire dedans. Les marges n'existent que mode activé.
 - **Gestes** : un doigt, un stylet ou la souris dessinent ; deux doigts zooment (pincer). Le défilement se fait avec l'outil Main. Le balayage pour tourner la page est coupé pendant l'annotation.
-- **Afficher mes annotations** (réglages de lecture) : masque ou montre les traits sans rien supprimer.
 - **Taille du texte** (réglages de lecture) : de 100 à 150 % de la largeur du mushaf. Agit seulement là où l'écran est plus large que la page (tablette, ordinateur) ; sur téléphone la page occupe déjà toute la largeur.
 - **Passages surlignés** (Apprendre) : liste par page des versets touchés par un surlignage (références seulement, aucun texte copié).
 

@@ -63,10 +63,10 @@ export function simplifier(p, eps = 0.0012) {
 }
 
 /** Fabrique un trait prêt à être enregistré à partir des points relevés. */
-export function fabriquerTrait({ outil, couleur, niveau, points, versets }) {
+export function fabriquerTrait({ outil, couleur, niveau, points, versets, net }) {
   if (!OUTILS.includes(outil)) throw new Error('outil inconnu');
   const brut = outil === 'surligneur' ? droit(points) : points;
-  const p = outil === 'surligneur' ? brut.map(arrondi) : simplifier(brut).slice(0, MAX_POINTS * 2);
+  const p = outil === 'surligneur' || net ? brut.map(arrondi) : simplifier(brut).slice(0, MAX_POINTS * 2);
   const e = Math.round(EPAISSEURS[outil] * (MULTIPLICATEURS[niveau] ?? 1) * 10000) / 10000;
   const t = { id: nouvelId(), o: outil, c: couleur, e, p, d: Date.now() };
   if (versets?.length) t.vs = versets;
@@ -154,4 +154,23 @@ export function passagesSurlignes(a) {
 /** Y a-t-il des traits en dehors de la page (dans les marges) ? Alors la page s'affiche avec ses marges. */
 export function aDesTraitsEnMarge(traits) {
   return traits.some((t) => t.p.some((v, i) => (i % 2 === 0 ? v < -0.03 || v > 1.03 : false)));
+}
+
+/** Forme nette d'un tracé maintenu en fin de geste : boucle fermée = ellipse (cercle ou ovale) ; sinon segment droit (horizontal ou vertical si presque). Rien n'est deviné d'autre. */
+export function reconnaitreForme(p) {
+  const n = p.length / 2;
+  if (n < 3) return null;
+  let l = 0, x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  for (let i = 0; i < n; i++) {
+    if (i) l += Math.hypot(p[2 * i] - p[2 * i - 2], p[2 * i + 1] - p[2 * i - 1]);
+    x0 = Math.min(x0, p[2 * i]); x1 = Math.max(x1, p[2 * i]); y0 = Math.min(y0, p[2 * i + 1]); y1 = Math.max(y1, p[2 * i + 1]);
+  }
+  if (l < 0.02) return null;
+  const fin = Math.hypot(p[p.length - 2] - p[0], p[p.length - 1] - p[1]);
+  if (fin < 0.3 * l && Math.min(x1 - x0, y1 - y0) > 0.02) {
+    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, rx = (x1 - x0) / 2, ry = (y1 - y0) / 2, r = [];
+    for (let k = 0; k <= 48; k++) { const a = (k / 48) * 2 * Math.PI; r.push(arrondi(cx + rx * Math.cos(a)), arrondi(cy + ry * Math.sin(a))); }
+    return { type: 'ellipse', points: r };
+  }
+  return { type: 'ligne', points: droit([p[0], p[1], p[p.length - 2], p[p.length - 1]]) };
 }

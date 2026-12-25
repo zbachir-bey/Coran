@@ -1,7 +1,7 @@
 // État des annotations : traits de la personne par page, outils, annuler/rétablir. Enregistré sur l'appareil (IndexedDB, clé « annotations »)
 // et envoyé avec la progression du compte (voir synchro.ts), donc retrouvé sur tous ses appareils.
 import { lire, ecrire } from './db';
-import { annotationsVides, assainirAnnotations, cloner, aDesTraitsEnMarge, COULEURS, type Annotations, type Trait } from './annotations';
+import { annotationsVides, assainirAnnotations, cloner, COULEURS, type Annotations, type Trait } from './annotations';
 
 export type OutilAnnot = 'main' | 'stylo' | 'feutre' | 'surligneur' | 'gomme';
 const CLE_REGLAGES = 'coran-annotation-reglages';
@@ -13,8 +13,6 @@ class Annot {
   outil = $state<OutilAnnot>('stylo');
   couleur = $state(COULEURS[0]);
   niveau = $state(1); // 0, 1 ou 2 : fin, moyen, large
-  /** Afficher ou masquer les traits sur les pages (le masquage ne supprime rien). */
-  visibles = $state(true);
   donnees = $state<Annotations>(annotationsVides());
   /** Trop d'annotations pour le compte (limite du serveur) : elles restent sur l'appareil et dans l'export. */
   tropGros = $state(false);
@@ -31,21 +29,19 @@ class Annot {
       if (['stylo', 'feutre', 'surligneur'].includes(r.outil)) this.outil = r.outil;
       if (COULEURS.includes(r.couleur)) this.couleur = r.couleur;
       if ([0, 1, 2].includes(r.niveau)) this.niveau = r.niveau;
-      if (r.visibles === false) this.visibles = false;
     } catch { /* réglages illisibles : valeurs par défaut */ }
   }
   async charger() { this.donnees = assainirAnnotations(await lire('annotations', null)); }
   reglages() {
-    localStorage.setItem(CLE_REGLAGES, JSON.stringify({ outil: this.outil === 'main' || this.outil === 'gomme' ? 'stylo' : this.outil, couleur: this.couleur, niveau: this.niveau, visibles: this.visibles }));
+    localStorage.setItem(CLE_REGLAGES, JSON.stringify({ outil: this.outil === 'main' || this.outil === 'gomme' ? 'stylo' : this.outil, couleur: this.couleur, niveau: this.niveau }));
   }
   choisirOutil(o: OutilAnnot) { this.outil = o; this.reglages(); }
   choisirCouleur(c: string) { this.couleur = c; if (this.outil === 'main' || this.outil === 'gomme') this.outil = 'stylo'; this.reglages(); }
   choisirNiveau(n: number) { this.niveau = n; this.reglages(); }
-  basculerVisibles(v: boolean) { this.visibles = v; this.reglages(); }
 
+  /** Page de la dernière action annulable (pour y revenir avant d'annuler). */
+  get pageDerniere(): number | null { return this.pile.length ? this.pile[this.pile.length - 1].page : null; }
   traits(page: number): Trait[] { return this.donnees.pages[String(page)] ?? []; }
-  /** Des traits sortent de la page (marges) : la page doit s'afficher avec ses marges pour qu'ils restent visibles. */
-  enMarge(page: number) { return aDesTraitsEnMarge(this.traits(page)); }
 
   private sauver() {
     clearTimeout(this.minuteur);
