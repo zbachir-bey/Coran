@@ -2,7 +2,7 @@
   "name": "Coran",
   "short_name": "Coran",
   "lang": "fr",
-  "start_url": "./",
+  "start_url": "./#/accueil",
   "scope": "./",
   "display": "standalone",
   "background_color": "#fbf8f1",

@@ -239,14 +239,14 @@
   /* Quand on remonte un mot touché, il ne doit pas passer sous l'en-tête. */
   :global(.mot) { scroll-margin-top: 4.6rem; }
   .lecteur { min-height: 100%; padding-top: calc(4.2rem + env(safe-area-inset-top)); }
-  .corps { padding: .5rem .5rem 10rem; }
+  .corps { padding: .5rem .3rem 10rem; }
   /* Les pages sont superposées pendant le tour de page : l'ancienne tourne par-dessus la nouvelle. */
   .feuillets { display: grid; } /* la perspective est dans la transformation du feuillet qui tourne : un parent en perspective emprisonnerait les feuilles du bas (notes, page du livre) */
   .feuillet { grid-area: 1 / 1; min-width: 0; justify-self: center; width: 100%; background: var(--fond); }
-  .feuillet.mushaf { max-width: calc(34rem * var(--echelle, 1)); }
+  .feuillet.mushaf { max-width: calc(40rem * var(--echelle, 1)); }
   .hote { position: relative; }
   /* Mode Annotation : marges blanches de chaque côté pour écrire autour de la page. */
-  .feuillet.mushaf.marges { --marge-annot: clamp(2.2rem, 12vw, 9rem); max-width: calc(34rem * var(--echelle, 1) + 2 * var(--marge-annot)); padding-inline: var(--marge-annot); box-sizing: border-box; }
+  .feuillet.mushaf.marges { --marge-annot: clamp(2.2rem, 12vw, 9rem); max-width: calc(40rem * var(--echelle, 1) + 2 * var(--marge-annot)); padding-inline: var(--marge-annot); box-sizing: border-box; }
   .taille { display: grid; gap: .3rem; padding: .4rem .2rem; }
   .taille small { color: var(--discret); display: block; font-weight: 400; }
   .taille input { width: 100%; accent-color: var(--accent); }

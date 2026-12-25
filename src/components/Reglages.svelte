@@ -78,7 +78,7 @@
       </div>
     {/each}
     <h3>Couleur des mots appris</h3>
-    <p>Pendant la lecture (modes Lecture et Vocabulaire), les mots normaux restent de la couleur du texte : seuls les mots que tu connais prennent cette couleur. En mode Tajwid, la couleur du tajwid garde toujours la priorité.</p>
+    <p>Cette couleur n'apparaît qu'en mode Vocabulaire : les mots normaux restent de la couleur du texte, seuls les mots que tu connais prennent cette couleur. En modes Lecture et Tajwid, aucun mot n'est coloré par l'apprentissage.</p>
     <div class="ligne">
       {#each ['#1b7f3b', '#2f6fb0', '#b5541c', '#8a3fa0', '#c0392b'] as c}
         <button class="rond" class:actif={etat.couleurAppris === c} style:background={c} style:border-color={etat.couleurAppris === c ? 'var(--texte)' : c} onclick={() => etat.changerCouleurAppris(c)} aria-label={`Couleur ${c}`} aria-pressed={etat.couleurAppris === c}></button>
