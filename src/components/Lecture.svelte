@@ -216,11 +216,11 @@
   /* Quand on remonte un mot touché, il ne doit pas passer sous l'en-tête. */
   :global(.mot) { scroll-margin-top: 4.6rem; }
   .lecteur { min-height: 100%; padding-top: calc(4.2rem + env(safe-area-inset-top)); }
-  .corps { padding: .5rem .5rem 10rem; }
+  .corps { padding: .5rem .3rem 10rem; }
   /* Les pages sont superposées pendant le tour de page : l'ancienne tourne par-dessus la nouvelle. */
   .feuillets { display: grid; } /* la perspective est dans la transformation du feuillet qui tourne : un parent en perspective emprisonnerait les feuilles du bas (notes, page du livre) */
   .feuillet { grid-area: 1 / 1; min-width: 0; justify-self: center; width: 100%; background: var(--fond); }
-  .feuillet.mushaf { max-width: 34rem; }
+  .feuillet.mushaf { max-width: 40rem; }
   .corps.avec-feuille { padding-bottom: 62vh; }
   .barre-haut { position: fixed; z-index: 8; top: calc(.5rem + env(safe-area-inset-top)); left: 50%; width: min(calc(100% - 1.2rem), 640px);
                 display: flex; align-items: center; gap: var(--e2); padding: .3rem; border-radius: var(--r-pilule);

@@ -1,4 +1,7 @@
 // Navigation par hash : #/page/50, #/marques, #/reglages, #/sources
+// Au lancement, sans adresse précise, on arrive sur l'accueil (la reprise de lecture y est proposée).
+if (location.hash.slice(1) === '' || location.hash === '#/') history.replaceState(null, '', location.pathname + location.search + '#/accueil');
+
 class Route {
   chemin = $state(location.hash.slice(1) || '/');
   constructor() { addEventListener('hashchange', () => (this.chemin = location.hash.slice(1) || '/')); }
