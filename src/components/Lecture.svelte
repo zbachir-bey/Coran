@@ -4,11 +4,14 @@
   import { route } from '../lib/route.svelte';
   import { barres } from '../lib/barres.svelte';
   import { tuto } from '../lib/tuto.svelte';
+  import { annot } from '../lib/annotations.svelte';
   import { chargerIndexVersets, chargerJson, type IndexVersets } from '../lib/donnees';
   import Icone from './Icone.svelte';
   import Interrupteur from './Interrupteur.svelte';
   import Navigation from './Navigation.svelte';
   import PageMushaf from './PageMushaf.svelte';
+  import CoucheAnnotation from './CoucheAnnotation.svelte';
+  import BarreAnnotation from './BarreAnnotation.svelte';
   import PageVersets from './PageVersets.svelte';
   import PageLivre from './PageLivre.svelte';
   import DefilementTawbah from './DefilementTawbah.svelte';
@@ -56,6 +59,14 @@
   $effect(() => { chargerIndexVersets().then((d) => (index = d)); });
   const clesPage = $derived(index ? index.cles.filter((_, k) => index!.page[k] === page) : []);
   const pageConnue = $derived(clesPage.length > 0 && clesPage.every((c) => etat.connaitVerset(c)));
+
+  // --- Mode Annotation : on dessine par-dessus la page (jamais sur le texte lui-même) ---
+  // La page s'affiche avec des marges pour écrire autour ; elles restent tant que des traits sortent de la page.
+  let hote = $state<HTMLElement>();
+  const annotable = $derived(etat.affichage === 'mushaf');
+  $effect(() => { if (!annotable) annot.actif = false; });
+  const avecMarges = $derived(annotable && (annot.actif || (annot.visibles && annot.enMarge(page))));
+  const basculerAnnotation = () => { annot.actif = !annot.actif; selection = null; panneau = null; };
 
   // --- Grand écran avec souris ---
   // Un clic dans le vide à droite = page suivante, à gauche = page précédente ;
@@ -111,7 +122,7 @@
   function toucheDebut(e: TouchEvent) {
     const cible = e.target as Element;
     depart = null;
-    if (e.touches.length !== 1 || selection || panneau || barres.feuille) return;
+    if (e.touches.length !== 1 || selection || panneau || barres.feuille || annot.actif) return;
     if (cible.closest('.panneau, .barre-haut, .barre-pages, .feuille, input, select, textarea')) return;
     const defile = cible.closest<HTMLElement>('.defile');
     if (defile && defile.scrollWidth > defile.clientWidth) return; // image agrandie : le geste fait défiler l'image
@@ -136,10 +147,10 @@
   $effect(() => { barres.visibles = true; return () => { barres.visibles = true; }; });
   function toucherVide(e: MouseEvent) {
     const cible = e.target as Element;
-    if (cible.closest('.mot, button, a, input, select, label, [role="button"], [role="switch"], .panneau, .barre-haut, .barre-pages, .feuille')) return;
+    if (cible.closest('.couche, .barre-annot, .mot, button, a, input, select, label, [role="button"], [role="switch"], .panneau, .barre-haut, .barre-pages, .feuille')) return;
     if (getSelection()?.toString()) return; // appui long : sélection de texte en cours
     if (panneau) { panneau = null; return; }
-    if (feuilletable && !selection) { aller(e.clientX > innerWidth / 2 ? page + 1 : page - 1); return; }
+    if (feuilletable && !selection && !annot.actif) { aller(e.clientX > innerWidth / 2 ? page + 1 : page - 1); return; }
     barres.basculer();
   }
 </script>
@@ -168,6 +179,11 @@
             aria-label={etat.estMarquee(page) ? 'Retirer le marque-page' : 'Marquer la page'} onclick={() => etat.basculerMarque(page)}>
       <Icone nom="etoile" taille={21} />
     </button>
+    {#if annotable}
+      <button class="rond" class:on={annot.actif} aria-pressed={annot.actif} aria-label="Annotation : entourer, surligner, écrire autour" onclick={basculerAnnotation}>
+        <Icone nom="annoter" taille={21} />
+      </button>
+    {/if}
     <button class="rond" aria-expanded={panneau === 'reglages'} aria-label="Réglages de lecture" onclick={() => ouvrir('reglages')}>
       <Icone nom="reglages" taille={21} />
     </button>
@@ -187,6 +203,12 @@
         {#if etat.mode === 'tajwid'}<Legende />{/if}
         {#if etat.mode === 'vocabulaire'}<Progression {page} />{/if}
         <p class="note"><a href="#/signes">Que veulent dire les petits signes au-dessus des mots ?</a></p>
+        {#if annotable}
+          <h2>Affichage</h2>
+          <Interrupteur actif={annot.visibles} libelle="Afficher mes annotations" detail="Masquer ne supprime rien" onchange={(v) => annot.basculerVisibles(v)} />
+          <label class="taille"><span><strong>Taille du texte</strong><small>{Math.round(etat.echelleTexte * 100)} % (utile sur tablette et ordinateur)</small></span>
+            <input type="range" min="1" max="1.5" step="0.05" value={etat.echelleTexte} oninput={(e) => etat.changerEchelle(Number(e.currentTarget.value))} /></label>
+        {/if}
         {#if clesPage.length}
           <h2>Progression</h2>
           <Interrupteur actif={pageConnue} libelle="Versets de cette page connus" detail={`Marque les ${clesPage.length} versets qui commencent sur cette page`}
@@ -199,8 +221,8 @@
   <section class="corps" class:avec-feuille={selection}>
     <div class="feuillets">
       {#key page}
-        <div class="feuillet" class:mushaf={etat.affichage === 'mushaf'} in:glisser={{ sens, entree: true }} out:glisser={{ sens, entree: false }}>
-          {#if etat.affichage === 'mushaf'}<PageMushaf {page} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'livre'}<PageLivre {page} bind:cote={coteLivre} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
+        <div class="feuillet" class:mushaf={etat.affichage === 'mushaf'} class:marges={avecMarges} style:--echelle={etat.echelleTexte} in:glisser={{ sens, entree: true }} out:glisser={{ sens, entree: false }}>
+          {#if etat.affichage === 'mushaf'}<div class="hote" bind:this={hote}><PageMushaf {page} onselection={(s) => (selection = s)} /><CoucheAnnotation {page} {hote} /></div>{:else if etat.affichage === 'livre'}<PageLivre {page} bind:cote={coteLivre} onselection={(s) => (selection = s)} />{:else if etat.affichage === 'defilement'}<DefilementTawbah {page} onselection={(s) => (selection = s)} />{:else}<PageVersets {page} onselection={(s) => (selection = s)} />{/if}
         </div>
       {/key}
     </div>
@@ -208,7 +230,8 @@
 
   {#if selection}<InfoMot {selection} {page} onfermer={() => (selection = null)} />{/if}
 
-  <BandePages {page} {aller} masquee={!barres.visibles || barres.feuille} />
+  {#if annot.actif}<BarreAnnotation {page} {aller} onfermer={() => (annot.actif = false)} />{/if}
+  <BandePages {page} {aller} masquee={!barres.visibles || barres.feuille || annot.actif} />
 </div>
 
 <style>
@@ -220,7 +243,13 @@
   /* Les pages sont superposées pendant le tour de page : l'ancienne tourne par-dessus la nouvelle. */
   .feuillets { display: grid; } /* la perspective est dans la transformation du feuillet qui tourne : un parent en perspective emprisonnerait les feuilles du bas (notes, page du livre) */
   .feuillet { grid-area: 1 / 1; min-width: 0; justify-self: center; width: 100%; background: var(--fond); }
-  .feuillet.mushaf { max-width: 34rem; }
+  .feuillet.mushaf { max-width: calc(34rem * var(--echelle, 1)); }
+  .hote { position: relative; }
+  /* Mode Annotation : marges blanches de chaque côté pour écrire autour de la page. */
+  .feuillet.mushaf.marges { --marge-annot: clamp(2.2rem, 12vw, 9rem); max-width: calc(34rem * var(--echelle, 1) + 2 * var(--marge-annot)); padding-inline: var(--marge-annot); box-sizing: border-box; }
+  .taille { display: grid; gap: .3rem; padding: .4rem .2rem; }
+  .taille small { color: var(--discret); display: block; font-weight: 400; }
+  .taille input { width: 100%; accent-color: var(--accent); }
   .corps.avec-feuille { padding-bottom: 62vh; }
   .barre-haut { position: fixed; z-index: 8; top: calc(.5rem + env(safe-area-inset-top)); left: 50%; width: min(calc(100% - 1.2rem), 640px);
                 display: flex; align-items: center; gap: var(--e2); padding: .3rem; border-radius: var(--r-pilule);
@@ -241,6 +270,7 @@
           background: transparent; border: 0; color: var(--texte); }
   .rond:disabled { opacity: .35; }
   .etoile.on { color: var(--accent); }
+  .rond.on { background: var(--accent); color: var(--fond); }
   .etoile.on :global(svg) { fill: currentColor; }
   .panneau { position: fixed; z-index: 9; top: calc(4rem + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%);
              width: min(calc(100% - 1.2rem), 640px); max-height: calc(100dvh - 9rem); overflow: auto; padding: .8rem 1rem; border-radius: var(--r-grand); }
