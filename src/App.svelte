@@ -11,6 +11,7 @@
   import Mots from './components/Mots.svelte';
   import Recherche from './components/Recherche.svelte';
   import Accueil from './components/Accueil.svelte';
+  import HadithDuJour from './components/HadithDuJour.svelte';
   import Apprendre from './components/Apprendre.svelte';
   import Bibliotheque from './components/Bibliotheque.svelte';
   import Icone from './components/Icone.svelte';
@@ -42,7 +43,7 @@
   // Onglet de la barre du bas pour chaque écran : les écrans existants sont rangés sous les 5 onglets, aucun n'est retiré.
   type Onglet = 'accueil' | 'lire' | 'rechercher' | 'apprendre' | 'reglages';
   const ONGLET_DE: Record<string, Onglet> = {
-    '/accueil': 'accueil', '/marques': 'accueil', '/bibliotheque': 'lire',
+    '/accueil': 'accueil', '/marques': 'accueil', '/hadith-du-jour': 'accueil', '/bibliotheque': 'lire',
     '/recherche': 'rechercher',
     '/apprendre': 'apprendre', '/mots': 'apprendre', '/quiz': 'apprendre', '/regles': 'apprendre', '/signes': 'apprendre', '/surlignes': 'apprendre',
     '/reglages': 'reglages', '/sources': 'reglages', '/compte': 'reglages', '/recitation-test': 'reglages',
@@ -71,6 +72,7 @@
        style:--bande-h={bandeVisible ? '4.7rem' : '0rem'}>
     <main>
       {#if route.chemin === '/accueil'}<Accueil />
+      {:else if route.chemin === '/hadith-du-jour'}<HadithDuJour />
       {:else if route.chemin === '/bibliotheque'}<Bibliotheque />
       {:else if route.chemin === '/apprendre'}<Apprendre />
       {:else if route.chemin === '/marques'}<Marques />

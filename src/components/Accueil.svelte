@@ -131,6 +131,10 @@
   <a class="quiz" href="#/quiz"><Icone nom="actualiser" taille={20} /><span>{dus ? `${dus} mot${dus > 1 ? 's' : ''} à réviser : faire un quiz` : 'Faire un quiz'}</span><Icone nom="suivant" taille={18} /></a>
 </section>
 
+<section class="hadith-jour">
+  <a class="quiz" href="#/hadith-du-jour"><Icone nom="lire" taille={20} /><span>Hadith du jour</span><Icone nom="suivant" taille={18} /></a>
+</section>
+
 <Marques sousTitre />
 
 <style>
