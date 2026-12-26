@@ -12,6 +12,7 @@ import { preparerTafsir } from './preparer-tafsir.mjs';
 import { preparerTajwid } from './preparer-tajwid.mjs';
 import { preparerVocabulaire } from './preparer-vocabulaire.mjs';
 import { preparerRecherche } from './preparer-recherche.mjs';
+import { preparerHadithDuJour } from './preparer-hadith-du-jour.mjs';
 import { fileURLToPath } from 'node:url';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -75,6 +76,7 @@ await preparerRegles({ racine, sortie, ecrireJson, echec });
 await preparerClasses({ racine, brut, sortie, ecrireJson, echec });
 await preparerVocabulaire({ racine, brut, sortie, lireJson, ecrireJson, echec, rapport: process.argv.includes('--rapport') });
 const recherche = await preparerRecherche({ racine, brut, sortie, lireJson, ecrireJson, echec });
+const hadithDuJour = await preparerHadithDuJour({ racine, ecrireJson, echec });
 // Pages françaises du livre Tawbah : images déjà rendues par importer-tawbah.mjs, copiées sans modification.
 {
   const dossier = join(racine, 'sources', 'locales', 'tawbah');
@@ -119,7 +121,7 @@ const signesPause = JSON.parse(await readFile(join(racine, 'sources', 'locales',
 if (signesPause.signes.length !== 6) echec('signes-pause-tanzil.json : 6 signes attendus');
 await copyFile(join(racine, 'sources', 'locales', 'signes-pause-tanzil.json'), join(sortie, 'signes-pause.json'));
 await ecrireJson('sources.json', {
-  sources: [...manifeste.sources, ...recherche.sources, {
+  sources: [...manifeste.sources, ...recherche.sources, ...hadithDuJour.sources, {
     id: 'legende-tajwid-qf', nom: 'Légende des couleurs du tajwid (Quran Foundation, « Color Key » de la police QCF V4 Tajweed)',
     usage: 'Nom de la règle affiché au clic sur une partie colorée (mode Tajwid), en anglais comme dans la source',
     licence: 'Documentation de Quran Foundation', version: 'relevé du 15/12/2026 (sources/locales/legende-tajwid-qf.json)',

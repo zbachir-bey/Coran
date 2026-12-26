@@ -1,0 +1,11 @@
+{
+ "nom": "HadeethEnc.com : encyclopédie des paroles prophétiques traduites",
+ "api": "https://hadeethenc.com/api/v1 (https://hadeethenc.com/fr/api-docs)",
+ "conditions": "Texte non modifié ; HadeethEnc.com cité comme source ; pas de publicité parasite ; stockage hors ligne permis",
+ "numeroDeVersion": "non publié par l'API (à demander à HadeethEnc)",
+ "langue": "fr",
+ "date": "2026-12-26",
+ "fichier": "hadiths.json",
+ "sha256": "3c977ab8df8fba3f800d6d1e77ec192ad13e003307407225d7ebd2c01787f17c",
+ "hadiths": 714
+}

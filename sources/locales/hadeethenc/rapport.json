@@ -1,0 +1,5130 @@
+{
+ "date": "2026-12-26",
+ "seuil": 0.9,
+ "encyclopedie": 1790,
+ "bukhariMuslimSeulement": 1247,
+ "retenus": 714,
+ "ecartes": 533,
+ "detailEcartes": [
+  {
+   "id": "2750",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 14,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2752",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.842,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2753",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2934",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 48,
+   "part": 0.896,
+   "raison": "90 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2937",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 20,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2939",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 38,
+   "part": 0.632,
+   "raison": "63 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2941",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2943",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 40,
+   "part": 0.575,
+   "raison": "57 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2946",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.769,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2947",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.692,
+   "raison": "69 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2948",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 86,
+   "part": 0.814,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2950",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 26,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2951",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 51,
+   "part": 0.882,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2954",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 59,
+   "part": 0.847,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2955",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 85,
+   "part": 0.882,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2956",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 77,
+   "part": 0.792,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2957",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 68,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2958",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.783,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2959",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 30,
+   "part": 0.767,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2966",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 44,
+   "part": 0.795,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2968",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.842,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2970",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 35,
+   "part": 0.714,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2972",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.696,
+   "raison": "70 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2975",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 34,
+   "part": 0.824,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2982",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2983",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 47,
+   "part": 0.745,
+   "raison": "74 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2988",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 42,
+   "part": 0.714,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2989",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.438,
+   "raison": "44 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2993",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.696,
+   "raison": "70 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2995",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 41,
+   "part": 0.878,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2996",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 37,
+   "part": 0.838,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "2998",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 25,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3000",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 11,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3001",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 21,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3002",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3003",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 102,
+   "part": 0.814,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3005",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.87,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3007",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3009",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3020",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 41,
+   "part": 0.829,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3022",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3023",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 29,
+   "part": 0.586,
+   "raison": "59 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3035",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 93,
+   "part": 0.742,
+   "raison": "74 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3036",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 26,
+   "part": 0.462,
+   "raison": "46 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3042",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 35,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3043",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 47,
+   "part": 0.851,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3046",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3047",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.741,
+   "raison": "74 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3049",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 57,
+   "part": 0.789,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3052",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 3,
+   "part": 0.333,
+   "raison": "33 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3055",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.556,
+   "raison": "56 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3059",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 28,
+   "part": 0.821,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3067",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 63,
+   "part": 0.794,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3070",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 25,
+   "part": 0.72,
+   "raison": "72 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3072",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 48,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3073",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.692,
+   "raison": "69 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3074",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 10,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3075",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "3080",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3082",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 53,
+   "part": 0.868,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3084",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 60,
+   "part": 0.883,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3085",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 49,
+   "part": 0.816,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3098",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3099",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 103,
+   "part": 0.874,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3101",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 26,
+   "part": 0.885,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3102",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 69,
+   "part": 0.71,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3112",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "3114",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 26,
+   "part": 0.885,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3115",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 39,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3117",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.222,
+   "raison": "22 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3119",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 74,
+   "part": 0.784,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3120",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 68,
+   "part": 0.779,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3121",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 12,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3125",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 25,
+   "part": 0.84,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3128",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 31,
+   "part": 0.774,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3130",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 31,
+   "part": 0.839,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3131",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.895,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3132",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 26,
+   "part": 0.885,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3136",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 53,
+   "part": 0.849,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3139",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.786,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3140",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 61,
+   "part": 0.754,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3152",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 28,
+   "part": 0.821,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3154",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3155",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 122,
+   "part": 0.811,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3161",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 53,
+   "part": 0.717,
+   "raison": "72 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3165",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 50,
+   "part": 0.82,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3194",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "3232",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 26,
+   "part": 0.808,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3260",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3261",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.344,
+   "raison": "34 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3262",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 6,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3288",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 124,
+   "part": 0.79,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3290",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.813,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3295",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 10,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3300",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 19,
+   "part": 0.842,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3309",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 208,
+   "part": 0.894,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3324",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 67,
+   "part": 0.866,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3327",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 63,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3328",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.813,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3344",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 16,
+   "part": 0.438,
+   "raison": "44 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3348",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 4,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3365",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3368",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 95,
+   "part": 0.863,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3372",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 2,
+   "part": 0,
+   "raison": "0 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3377",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 123,
+   "part": 0.797,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3380",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 24,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3386",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 99,
+   "part": 0.828,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3387",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 39,
+   "part": 0.718,
+   "raison": "72 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3388",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 39,
+   "part": 0.872,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3393",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3396",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 205,
+   "part": 0.795,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3410",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3415",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 54,
+   "part": 0.556,
+   "raison": "56 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3420",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "3421",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 56,
+   "part": 0.518,
+   "raison": "52 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3422",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 6,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3439",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 29,
+   "part": 0.862,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3443",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 39,
+   "part": 0.744,
+   "raison": "74 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3446",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 24,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3448",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 146,
+   "part": 0.836,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3455",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 68,
+   "part": 0.662,
+   "raison": "66 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3456",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 30,
+   "part": 0.7,
+   "raison": "70 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3462",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 84,
+   "part": 0.81,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3464",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.87,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3473",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 21,
+   "part": 0.81,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3478",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3479",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.786,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3483",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 18,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3493",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.842,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3496",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.591,
+   "raison": "59 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3502",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 68,
+   "part": 0.838,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3506",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 93,
+   "part": 0.871,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3516",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.844,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3517",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 10,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3530",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 69,
+   "part": 0.754,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3533",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 26,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3535",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.682,
+   "raison": "68 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3537",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3538",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 56,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3558",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 18,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3563",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3564",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.632,
+   "raison": "63 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3569",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "3570",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 5,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3589",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.643,
+   "raison": "64 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3598",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 26,
+   "part": 0.808,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3600",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.625,
+   "raison": "63 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3625",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 20,
+   "part": 0.85,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3628",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.583,
+   "raison": "58 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3645",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 39,
+   "part": 0.897,
+   "raison": "90 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3653",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 13,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3658",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 5,
+   "part": 0.2,
+   "raison": "20 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3667",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 31,
+   "part": 0.677,
+   "raison": "68 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3697",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 32,
+   "part": 0.813,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3698",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 75,
+   "part": 0.84,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3700",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 21,
+   "part": 0.619,
+   "raison": "62 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3704",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 69,
+   "part": 0.884,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3707",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 33,
+   "part": 0.879,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3713",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.684,
+   "raison": "68 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3727",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 11,
+   "part": 0.636,
+   "raison": "64 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3729",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 39,
+   "part": 0.897,
+   "raison": "90 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3741",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 2,
+   "part": 0,
+   "raison": "0 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3743",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3752",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 33,
+   "part": 0.758,
+   "raison": "76 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3754",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 3,
+   "part": 0,
+   "raison": "0 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3757",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 36,
+   "part": 0.611,
+   "raison": "61 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3758",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 25,
+   "part": 0.76,
+   "raison": "76 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3768",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 34,
+   "part": 0.824,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3776",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 11,
+   "part": 0.636,
+   "raison": "64 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3795",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 6,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3855",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 135,
+   "part": 0.867,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3861",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 100,
+   "part": 0.88,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3876",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3880",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 13,
+   "part": 0.692,
+   "raison": "69 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3885",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 81,
+   "part": 0.79,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3915",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 24,
+   "part": 0.625,
+   "raison": "63 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3916",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 74,
+   "part": 0.743,
+   "raison": "74 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "3917",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 44,
+   "part": 0.773,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4178",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.529,
+   "raison": "53 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4179",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 5,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4182",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.417,
+   "raison": "42 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4192",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.786,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4217",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.815,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4221",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "4222",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 58,
+   "part": 0.793,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4224",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 4,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4226",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 28,
+   "part": 0.821,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4227",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 28,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4231",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 15,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4232",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4235",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 7,
+   "part": 0.714,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4237",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 11,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4238",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 48,
+   "part": 0.771,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4240",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.538,
+   "raison": "54 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4245",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 50,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4246",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 59,
+   "part": 0.763,
+   "raison": "76 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4247",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.813,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4249",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.824,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4251",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.25,
+   "raison": "25 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4291",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 115,
+   "part": 0.704,
+   "raison": "70 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4294",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4296",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 15,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4298",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.842,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4300",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 68,
+   "part": 0.706,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4304",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4309",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 6,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4310",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 174,
+   "part": 0.816,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4450",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 71,
+   "part": 0.887,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4458",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 111,
+   "part": 0.865,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4459",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 84,
+   "part": 0.881,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4491",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 54,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4507",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4519",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 11,
+   "part": 0.545,
+   "raison": "55 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4523",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 24,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4524",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 24,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4531",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 74,
+   "part": 0.865,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4537",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 21,
+   "part": 0.81,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4539",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.826,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4542",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 103,
+   "part": 0.825,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4543",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4544",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 53,
+   "part": 0.83,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4546",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.333,
+   "raison": "33 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4548",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "4550",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 119,
+   "part": 0.874,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4556",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.826,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4557",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 30,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4563",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 75,
+   "part": 0.813,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4709",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 2,
+   "part": 0,
+   "raison": "0 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4714",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.714,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4725",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.895,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4792",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4816",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 64,
+   "part": 0.766,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4820",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 52,
+   "part": 0.596,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4828",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 13,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4929",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.727,
+   "raison": "73 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4931",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 21,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4932",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4947",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 13,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4953",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 11,
+   "part": 0.545,
+   "raison": "55 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4955",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4956",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "4960",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 45,
+   "part": 0.822,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4961",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.588,
+   "raison": "59 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "4971",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 46,
+   "part": 0.804,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5001",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 361,
+   "part": 0.873,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5026",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.737,
+   "raison": "74 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5142",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.769,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5205",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.696,
+   "raison": "70 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5206",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 58,
+   "part": 0.897,
+   "raison": "90 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5209",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5213",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 20,
+   "part": 0.85,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5218",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.882,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5219",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 193,
+   "part": 0.819,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5274",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.895,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5319",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 15,
+   "part": 0.733,
+   "raison": "73 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5320",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.824,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5322",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 11,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5323",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 21,
+   "part": 0.81,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5326",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5328",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.688,
+   "raison": "69 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5352",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 20,
+   "part": 0.55,
+   "raison": "55 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5354",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5357",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.769,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5359",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 15,
+   "part": 0.733,
+   "raison": "73 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5373",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5374",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 11,
+   "part": 0.364,
+   "raison": "36 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5381",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.786,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5383",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 6,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5384",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 17,
+   "part": 0.765,
+   "raison": "76 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5391",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 43,
+   "part": 0.837,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5392",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 39,
+   "part": 0.897,
+   "raison": "90 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5396",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5398",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 31,
+   "part": 0.839,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5400",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 25,
+   "part": 0.88,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5401",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 89,
+   "part": 0.854,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5404",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.813,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5412",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 33,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5442",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 21,
+   "part": 0.762,
+   "raison": "76 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5443",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 21,
+   "part": 0.714,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5445",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.895,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5446",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 82,
+   "part": 0.866,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5451",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.826,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5454",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 15,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5457",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.783,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5458",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 4,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5461",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.773,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5501",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 43,
+   "part": 0.791,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5517",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.704,
+   "raison": "70 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5647",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.813,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5648",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 89,
+   "part": 0.865,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5649",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 4,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5652",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 56,
+   "part": 0.786,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5653",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5654",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 36,
+   "part": 0.639,
+   "raison": "64 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5655",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 21,
+   "part": 0.81,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5656",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 59,
+   "part": 0.729,
+   "raison": "73 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5731",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 40,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5735",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 24,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5737",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5738",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 20,
+   "part": 0.85,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5772",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 5,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5773",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 24,
+   "part": 0.792,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5774",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 46,
+   "part": 0.783,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5790",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 17,
+   "part": 0.765,
+   "raison": "76 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5801",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "5806",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 15,
+   "part": 0.867,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5807",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 7,
+   "part": 0.714,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5811",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 20,
+   "part": 0.85,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5818",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 53,
+   "part": 0.66,
+   "raison": "66 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5823",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.647,
+   "raison": "65 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5827",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 70,
+   "part": 0.886,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5828",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.625,
+   "raison": "63 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5829",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 68,
+   "part": 0.897,
+   "raison": "90 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5832",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.864,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5835",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 4,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5845",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 10,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5846",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.727,
+   "raison": "73 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5850",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 31,
+   "part": 0.871,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5851",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 28,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5852",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5854",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 50,
+   "part": 0.66,
+   "raison": "66 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5855",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5861",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 33,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5862",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 25,
+   "part": 0.76,
+   "raison": "76 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5864",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 527,
+   "part": 0.687,
+   "raison": "69 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5865",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 149,
+   "part": 0.792,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5879",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 10,
+   "part": 0.4,
+   "raison": "40 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5880",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5905",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 28,
+   "part": 0.679,
+   "raison": "68 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5910",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5911",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 129,
+   "part": 0.822,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5916",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 1,
+   "part": 0,
+   "raison": "0 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5918",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 34,
+   "part": 0.853,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5920",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.815,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5926",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 327,
+   "part": 0.878,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5930",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 33,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5931",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.882,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5933",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 206,
+   "part": 0.835,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5937",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.844,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5940",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 9,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5942",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5949",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 72,
+   "part": 0.847,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "5961",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6007",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 7,
+   "part": 0.714,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6020",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 120,
+   "part": 0.883,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6024",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 42,
+   "part": 0.714,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6027",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6032",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 20,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6033",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6038",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 57,
+   "part": 0.772,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6039",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 55,
+   "part": 0.855,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6043",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 15,
+   "part": 0.867,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6045",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 101,
+   "part": 0.663,
+   "raison": "66 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6046",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 122,
+   "part": 0.803,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6050",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 156,
+   "part": 0.859,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6057",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 47,
+   "part": 0.872,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6074",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 26,
+   "part": 0.654,
+   "raison": "65 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6075",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 55,
+   "part": 0.891,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6077",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 127,
+   "part": 0.843,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6079",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 11,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6080",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 69,
+   "part": 0.841,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6081",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 29,
+   "part": 0.862,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6083",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 24,
+   "part": 0.708,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6088",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.882,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6089",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 76,
+   "part": 0.882,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6107",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 7,
+   "part": 0,
+   "raison": "0 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6113",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6145",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6162",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.769,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6186",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 5,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6187",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 67,
+   "part": 0.896,
+   "raison": "90 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6204",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 43,
+   "part": 0.837,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6209",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.895,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6212",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 11,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6213",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 29,
+   "part": 0.793,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6216",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 12,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6219",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 29,
+   "part": 0.897,
+   "raison": "90 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6221",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 59,
+   "part": 0.644,
+   "raison": "64 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6255",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 25,
+   "part": 0.28,
+   "raison": "28 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6334",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.333,
+   "raison": "33 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6366",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.826,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6367",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 53,
+   "part": 0.755,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6369",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "6375",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 41,
+   "part": 0.732,
+   "raison": "73 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6380",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 452,
+   "part": 0.863,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6391",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 38,
+   "part": 0.895,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6396",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6401",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6404",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 11,
+   "part": 0.636,
+   "raison": "64 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6405",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6406",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 102,
+   "part": 0.873,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6462",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.741,
+   "raison": "74 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6604",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 739,
+   "part": 0.792,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6610",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 191,
+   "part": 0.827,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6612",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.111,
+   "raison": "11 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6613",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.385,
+   "raison": "38 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6636",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 166,
+   "part": 0.735,
+   "raison": "73 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6637",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 123,
+   "part": 0.74,
+   "raison": "74 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6821",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 27,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6828",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.412,
+   "raison": "41 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6967",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 33,
+   "part": 0.697,
+   "raison": "70 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6979",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 7,
+   "part": 0.429,
+   "raison": "43 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "6980",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 39,
+   "part": 0.564,
+   "raison": "56 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "7187",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 20,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "7200",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 41,
+   "part": 0.854,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8267",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 10,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8272",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 287,
+   "part": 0.784,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8291",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8298",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "8300",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 11,
+   "part": 0.455,
+   "raison": "45 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8308",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 10,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8346",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 27,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8351",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 29,
+   "part": 0.897,
+   "raison": "90 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8365",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 7,
+   "part": 0.429,
+   "raison": "43 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8367",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 35,
+   "part": 0.686,
+   "raison": "69 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8369",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "8382",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.824,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8399",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8407",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 23,
+   "part": 0.783,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8409",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 222,
+   "part": 0.842,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8410",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 75,
+   "part": 0.853,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8411",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 50,
+   "part": 0.86,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8413",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 46,
+   "part": 0.826,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8869",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.882,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8870",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 9,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8871",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.688,
+   "raison": "69 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8875",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 14,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8876",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 19,
+   "part": 0.895,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8878",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 7,
+   "part": 0.286,
+   "raison": "29 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8891",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 6,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8894",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 1,
+   "part": 0,
+   "raison": "0 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8896",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 15,
+   "part": 0.867,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8898",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8901",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 32,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8907",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8909",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 2,
+   "part": 0,
+   "raison": "0 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8918",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8925",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 38,
+   "part": 0.842,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8927",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 35,
+   "part": 0.829,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8952",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 51,
+   "part": 0.745,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8953",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 48,
+   "part": 0.771,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "8963",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10010",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 24,
+   "part": 0.792,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10040",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 4,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10051",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10098",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10100",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 86,
+   "part": 0.872,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10102",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10103",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 61,
+   "part": 0.852,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10104",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 98,
+   "part": 0.827,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10105",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 59,
+   "part": 0.831,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10111",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 36,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10114",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.824,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10118",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 27,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10407",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 78,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10413",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10552",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 20,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10555",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 35,
+   "part": 0.829,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10557",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 23,
+   "part": 0.783,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10563",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 35,
+   "part": 0.886,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10567",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 30,
+   "part": 0.867,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10599",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.87,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10600",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 17,
+   "part": 0.765,
+   "raison": "76 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10620",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10621",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 98,
+   "part": 0.653,
+   "raison": "65 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10622",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 222,
+   "part": 0.892,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10632",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 24,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10638",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 29,
+   "part": 0.793,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10650",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 34,
+   "part": 0.647,
+   "raison": "65 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10834",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.727,
+   "raison": "73 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10838",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 10,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10846",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 48,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10848",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 5,
+   "part": 0.4,
+   "raison": "40 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10852",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 7,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10874",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 8,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10875",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 15,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10877",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 13,
+   "part": 0.385,
+   "raison": "38 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10882",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 23,
+   "part": 0.87,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10888",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10894",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 9,
+   "part": 0.778,
+   "raison": "78 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10895",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 14,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10919",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 47,
+   "part": 0.894,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10932",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 29,
+   "part": 0.862,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10954",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 5,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10986",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.769,
+   "raison": "77 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "10988",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 15,
+   "part": 0.733,
+   "raison": "73 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11171",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11175",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 7,
+   "part": 0.714,
+   "raison": "71 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11180",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 26,
+   "part": 0.885,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11192",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11208",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 47,
+   "part": 0.787,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11213",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 10,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11232",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 33,
+   "part": 0.848,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11253",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 8,
+   "part": 0,
+   "raison": "0 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11287",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 3,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11291",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11294",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 21,
+   "part": 0.429,
+   "raison": "43 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "11296",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 18,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58074",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58081",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.692,
+   "raison": "69 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58103",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 22,
+   "part": 0.818,
+   "raison": "82 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58130",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.5,
+   "raison": "50 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58133",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 5,
+   "part": 0.6,
+   "raison": "60 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58151",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 15,
+   "part": 0.867,
+   "raison": "87 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58165",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "58197",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 25,
+   "part": 0.88,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58201",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.846,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58230",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 5,
+   "part": 0.8,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58242",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 41,
+   "part": 0.805,
+   "raison": "80 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58254",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "58257",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 4,
+   "part": 0.75,
+   "raison": "75 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "64598",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "64605",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 13,
+   "part": 0.462,
+   "raison": "46 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "64672",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 20,
+   "part": 0.85,
+   "raison": "85 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "65003",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "65011",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 3,
+   "part": 0.333,
+   "raison": "33 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "65018",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 3,
+   "part": 0.333,
+   "raison": "33 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "65036",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.857,
+   "raison": "86 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "65038",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 14,
+   "part": 0.786,
+   "raison": "79 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "65044",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 12,
+   "part": 0.167,
+   "raison": "17 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "65046",
+   "recueils": [
+    "bukhari"
+   ],
+   "groupes": 12,
+   "part": 0.833,
+   "raison": "83 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "65059",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 25,
+   "part": 0.84,
+   "raison": "84 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "65096",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.889,
+   "raison": "89 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "65101",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.813,
+   "raison": "81 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "66514",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 16,
+   "part": 0.875,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "66516",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 6,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "66518",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 60,
+   "part": 0.883,
+   "raison": "88 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "66521",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 18,
+   "part": 0.722,
+   "raison": "72 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "66524",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 3,
+   "part": 0.333,
+   "raison": "33 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "66525",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 0,
+   "part": null,
+   "raison": "citation arabe trop courte pour être comparée"
+  },
+  {
+   "id": "66536",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 30,
+   "part": 0.667,
+   "raison": "67 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "66537",
+   "recueils": [
+    "bukhari",
+    "muslim"
+   ],
+   "groupes": 29,
+   "part": 0.621,
+   "raison": "62 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  },
+  {
+   "id": "66540",
+   "recueils": [
+    "muslim"
+   ],
+   "groupes": 38,
+   "part": 0.395,
+   "raison": "39 % des groupes de 3 mots retrouvés dans le recueil (seuil 90 %)"
+  }
+ ]
+}
