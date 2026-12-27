@@ -19,3 +19,10 @@ Rang = nombre de jours depuis le 2027-01-01 (date de Paris), modulo 714 : même 
 
 ## Suite prévue
 Notification quotidienne à 14 h (heure de Paris) via Supabase : service worker, bouton d'activation dans Réglages, fonction d'envoi planifiée.
+
+## Étape 2 : activation des notifications (sans serveur)
+- Réglages → carte « Hadith du jour » : bouton « Activer les notifications » (demande habituelle d'autorisation du téléphone, après un appui), « Envoyer un essai » (notification locale du hadith du jour, en français, texte de HadeethEnc non modifié), « Désactiver ».
+- Sur iPhone : seulement pour l'application installée sur l'écran d'accueil (iOS 16.4 ou plus) ; sinon un message explique comment l'installer. Si l'autorisation est refusée, un message indique où la rouvrir.
+- `public/sw.js` (cache coran-v10) : écoute `push` (contenu attendu `{titre, corps, url}`, texte neutre sinon, car iOS exige une notification à chaque message) et `notificationclick` (ouvre `#/hadith-du-jour`).
+- `src/lib/notifications.ts` : `VAPID_PUBLIQUE` est vide : aucun abonnement n'est créé tant que l'étape 3 (Supabase, envoi à 14 h) n'est pas faite.
+- Testé sous Chromium : autorisation, essai, notification poussée simulée (CDP), désactivation. Pas encore testé sur iPhone.

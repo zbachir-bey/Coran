@@ -6,6 +6,7 @@
   import { PALETTES } from '../lib/palette';
   import Icone from './Icone.svelte';
   import { tuto } from '../lib/tuto.svelte';
+  import { etatNotif, activerNotif, desactiverNotif, notificationDeTest } from '../lib/notifications';
   const GROUPES = [{ titre: 'Clair', liste: PALETTES.filter((p) => !p.sombre) }, { titre: 'Sombre', liste: PALETTES.filter((p) => p.sombre) }];
 
   let message = $state('');
@@ -43,6 +44,17 @@
     a.click();
     URL.revokeObjectURL(a.href);
   }
+  // Notification du hadith du jour.
+  let notif = $state(etatNotif());
+  let messageNotif = $state('');
+  async function basculerNotif() {
+    messageNotif = '';
+    if (notif.active) { await desactiverNotif(); }
+    else if (!(await activerNotif())) { messageNotif = 'Autorisation non accordée.'; }
+    notif = etatNotif();
+  }
+  async function testerNotif() { messageNotif = (await notificationDeTest().catch(() => false)) ? 'Notification envoyée : regarde en haut de l\'écran.' : 'Notification impossible (données non disponibles ?).'; }
+
   // Dépannage : efface les copies gardées par l'appareil (fichiers de l'application et des données) puis recharge.
   // Les mots appris, marque-pages et réglages sont ailleurs (IndexedDB) : ils ne sont pas touchés.
   async function viderCache() {
@@ -100,6 +112,20 @@
     </div>
     <p class="aide">Tout reste sur cet appareil. Exporte un fichier pour sauvegarder ou changer d'appareil.</p>
     {#if message}<p role="status">{message}</p>{/if}
+  </div>
+
+  <div class="carte">
+    <h2>Hadith du jour</h2>
+    <p>Reçois chaque jour à 14 h (heure de Paris) un hadith en français, d'après HadeethEnc.com. <a href="#/hadith-du-jour">Voir le hadith du jour</a></p>
+    {#if !notif.possible}<p class="aide">{notif.raison}</p>
+    {:else}
+      <div class="ligne">
+        <button onclick={basculerNotif}><Icone nom="info" taille={18} /> {notif.active ? 'Désactiver les notifications' : 'Activer les notifications'}</button>
+        {#if notif.active}<button onclick={testerNotif}>Envoyer un essai</button>{/if}
+      </div>
+      <p class="aide">L'envoi automatique chaque jour n'est pas encore en service : pour l'instant, l'essai affiche la notification du jour sur cet appareil.</p>
+    {/if}
+    {#if messageNotif}<p role="status">{messageNotif}</p>{/if}
   </div>
 
   <div class="carte">
