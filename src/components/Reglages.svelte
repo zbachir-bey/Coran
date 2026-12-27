@@ -6,7 +6,7 @@
   import { PALETTES } from '../lib/palette';
   import Icone from './Icone.svelte';
   import { tuto } from '../lib/tuto.svelte';
-  import { etatNotif, activerNotif, desactiverNotif, notificationDeTest } from '../lib/notifications';
+  import { etatNotif, activerNotif, desactiverNotif, notificationDeTest, essaiServeur } from '../lib/notifications';
   const GROUPES = [{ titre: 'Clair', liste: PALETTES.filter((p) => !p.sombre) }, { titre: 'Sombre', liste: PALETTES.filter((p) => p.sombre) }];
 
   let message = $state('');
@@ -50,10 +50,14 @@
   async function basculerNotif() {
     messageNotif = '';
     if (notif.active) { await desactiverNotif(); }
-    else if (!(await activerNotif())) { messageNotif = 'Autorisation non accordée.'; }
+    else if (!(await activerNotif())) { messageNotif = 'Activation impossible (autorisation refusée ou serveur injoignable).'; }
     notif = etatNotif();
   }
-  async function testerNotif() { messageNotif = (await notificationDeTest().catch(() => false)) ? 'Notification envoyée : regarde en haut de l\'écran.' : 'Notification impossible (données non disponibles ?).'; }
+  async function testerNotif() {
+    messageNotif = 'Envoi…';
+    if (await essaiServeur().catch(() => false)) { messageNotif = 'Notification envoyée par le serveur : regarde en haut de l\'écran (quelques secondes).'; return; }
+    messageNotif = (await notificationDeTest().catch(() => false)) ? 'Le serveur n\'a pas répondu : notification d\'essai affichée localement.' : 'Notification impossible (données non disponibles ?).';
+  }
 
   // Dépannage : efface les copies gardées par l'appareil (fichiers de l'application et des données) puis recharge.
   // Les mots appris, marque-pages et réglages sont ailleurs (IndexedDB) : ils ne sont pas touchés.
@@ -123,7 +127,7 @@
         <button onclick={basculerNotif}><Icone nom="info" taille={18} /> {notif.active ? 'Désactiver les notifications' : 'Activer les notifications'}</button>
         {#if notif.active}<button onclick={testerNotif}>Envoyer un essai</button>{/if}
       </div>
-      <p class="aide">L'envoi automatique chaque jour n'est pas encore en service : pour l'instant, l'essai affiche la notification du jour sur cet appareil.</p>
+      <p class="aide">Seule l'adresse de notification de cet appareil est enregistrée (ni nom, ni e-mail). « Désactiver » la supprime.</p>
     {/if}
     {#if messageNotif}<p role="status">{messageNotif}</p>{/if}
   </div>

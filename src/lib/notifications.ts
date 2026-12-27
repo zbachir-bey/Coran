@@ -1,14 +1,16 @@
 import { chargerHadithsDuJour, dateParis, rangDuJour } from './hadith-du-jour';
+import { SUPABASE_URL } from './supabase-config';
 
-// Notification « Hadith du jour ». Cette étape : autorisation, bouton d'activation et notification de test locale.
-// L'envoi quotidien par le serveur (abonnement push) viendra ensuite : tant que VAPID_PUBLIQUE est vide, aucun abonnement n'est créé.
-export const VAPID_PUBLIQUE = '';
+// Notification « Hadith du jour » : autorisation du téléphone, abonnement push (adresse de notification + 2 clés, envoyées à la fonction
+// « abonner » du projet de comptes, sans nom ni e-mail) et essai. L'envoi quotidien à 14 h (Paris) est fait par la fonction « hadith-du-jour ».
+const FONCTIONS = `${SUPABASE_URL}/functions/v1`;
 const CLE = 'coran-hadith-notif';
+export const CLE_INVITATION = 'coran-notif-invitation-vue';
 
 export type EtatNotif = { possible: boolean; raison?: string; permission: NotificationPermission | 'indisponible'; active: boolean };
 
 const estIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-const installee = () => matchMedia('(display-mode: standalone)').matches || (navigator as unknown as { standalone?: boolean }).standalone === true;
+export const installee = () => matchMedia('(display-mode: standalone)').matches || (navigator as unknown as { standalone?: boolean }).standalone === true;
 
 export function etatNotif(): EtatNotif {
   const api = 'serviceWorker' in navigator && 'Notification' in window && 'PushManager' in window;
@@ -28,13 +30,46 @@ export async function activerNotif(): Promise<boolean> {
   if (!etatNotif().possible) return false;
   const p = await Notification.requestPermission();
   if (p !== 'granted') return false;
+  try { await abonner(); } catch (e) { console.error('abonnement', e); return false; }
   localStorage.setItem(CLE, '1');
   return true;
 }
 
+const versBuffer = (b64: string) => { const t = atob(b64.replace(/-/g, '+').replace(/_/g, '/').padEnd(Math.ceil(b64.length / 4) * 4, '=')); return Uint8Array.from(t, (c) => c.charCodeAt(0)); };
+
+/** Crée (ou renouvelle) l'abonnement de cet appareil et l'enregistre côté serveur. */
+async function abonner(): Promise<void> {
+  const reg = await navigator.serviceWorker.ready;
+  const { cle } = await (await fetch(`${FONCTIONS}/abonner`)).json();
+  if (!cle) throw new Error('clé publique absente');
+  const sub = (await reg.pushManager.getSubscription()) ?? await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: versBuffer(cle) });
+  const r = await fetch(`${FONCTIONS}/abonner`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'abonner', subscription: sub.toJSON() }) });
+  if (!r.ok) throw new Error(`abonnement refusé (${r.status})`);
+}
+
+/** À chaque ouverture : si les notifications sont actives, on réenregistre l'abonnement (il peut avoir changé ou été supprimé côté serveur). */
+export async function rafraichirAbonnement(): Promise<void> {
+  if (etatNotif().active) await abonner().catch(() => {});
+}
+
 export async function desactiverNotif(): Promise<void> {
   localStorage.removeItem(CLE);
-  try { await (await (await navigator.serviceWorker.ready).pushManager.getSubscription())?.unsubscribe(); } catch { /* rien à supprimer */ }
+  try {
+    const sub = await (await navigator.serviceWorker.ready).pushManager.getSubscription();
+    if (sub) {
+      await fetch(`${FONCTIONS}/abonner`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'desabonner', endpoint: sub.endpoint }) }).catch(() => {});
+      await sub.unsubscribe();
+    }
+  } catch { /* rien à supprimer */ }
+}
+
+/** Essai complet : le serveur envoie à cet appareil la notification du jour (même chemin que l'envoi de 14 h). */
+export async function essaiServeur(): Promise<boolean> {
+  const sub = await (await navigator.serviceWorker.ready).pushManager.getSubscription();
+  if (!sub) return false;
+  const r = await fetch(`${FONCTIONS}/hadith-du-jour`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ essai: sub.endpoint }) });
+  const d = await r.json().catch(() => ({}));
+  return r.ok && d.envoyes === 1;
 }
 
 /** Affiche tout de suite la notification du jour (texte français de HadeethEnc, sans modification), sans passer par le serveur. */

@@ -26,6 +26,7 @@
   import Compte from './components/Compte.svelte';
   import Bienvenue from './components/Bienvenue.svelte';
   import Tutoriel from './components/Tutoriel.svelte';
+  import InvitationNotif from './components/InvitationNotif.svelte';
   import { tuto } from './lib/tuto.svelte';
   import { compte, demarrerSynchro } from './lib/compte.svelte';
 
@@ -68,6 +69,7 @@
 {#if etat.pret}
   {#if compte.bienvenue}<Bienvenue />{/if}
   {#if tuto.actif && !compte.bienvenue}<Tutoriel />{/if}
+  {#if !tuto.actif && !compte.bienvenue && tuto.vu}<InvitationNotif />{/if}
   <div class="coque" class:plein={barresMasquees} style:--decalage={ecoute.etat !== 'arret' ? '5.5rem' : '0rem'} style:--reserve={ecoute.etat !== 'arret' ? '5.8rem' : '0rem'}
        style:--bande-h={bandeVisible ? '4.7rem' : '0rem'}>
     <main>
