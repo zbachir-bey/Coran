@@ -1,5 +1,5 @@
 // Service worker minimal : met en cache l'application et les données déjà consultées.
-const CACHE = 'coran-v9';
+const CACHE = 'coran-v10';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())
@@ -34,4 +34,24 @@ self.addEventListener('fetch', (e) => {
       return (await c.match(e.request)) || reseau;
     }).catch(() => fetch(e.request))
   );
+});
+
+// Notification « Hadith du jour » envoyée par le serveur : { titre, corps, url } en français. Sur iPhone, chaque message reçu doit
+// afficher une notification : sans contenu lisible, on montre un texte neutre qui renvoie vers l'application.
+self.addEventListener('push', (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (_) { /* contenu illisible : texte neutre ci-dessous */ }
+  e.waitUntil(self.registration.showNotification(d.titre || 'Hadith du jour', {
+    body: d.corps || 'Ouvre l\u2019application pour lire le hadith du jour.',
+    icon: './icone-192.png', badge: './icone-192.png', lang: 'fr', tag: 'hadith-du-jour', data: { url: d.url || '#/hadith-du-jour' },
+  }));
+});
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || '#/hadith-du-jour', self.registration.scope).href;
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((l) => {
+    const f = l[0];
+    if (f) return f.focus().then(() => { if ('navigate' in f) return f.navigate(url); });
+    return self.clients.openWindow(url);
+  }));
 });
