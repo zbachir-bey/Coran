@@ -52,8 +52,16 @@
   // Une fois le modèle installé sur l'appareil, il se charge tout seul à l'ouverture (aucun bouton de téléchargement).
   let installee = $state<'auto' | 'lite' | 'full' | null | undefined>(moteurPartage ? 'auto' : undefined);
   lire<'auto' | 'lite' | 'full' | null>('recitation-installee', null).then((v) => { if (installee === undefined) installee = v; });
+  // Garde-fou : si la page a été fermée de force (manque de mémoire sur iPad) pendant le chargement précédent, on ne relance pas
+  // le chargement tout seul (boucle de plantages) : on propose de réessayer en mode allégé (sans le contrôle des voyelles).
+  let plantage = $state<boolean | undefined>(moteurPartage ? false : undefined);
+  let allege = $state(false);
+  if (!moteurPartage) {
+    lire<string | null>('recitation-chargement', null).then((v) => { plantage = !!v; });
+    lire<boolean>('recitation-allege', false).then((v) => (allege = v));
+  }
   $effect(() => {
-    if (installee && reglesVues && etatChargement === 'attente') { version = installee; void charger(true); }
+    if (installee && reglesVues && plantage === false && etatChargement === 'attente') { version = installee; void charger(true); }
   });
   if (panneau) lire<boolean>('recitation-regles-vues', false).then((v) => (reglesVues = v));
   lire<boolean>('memo-indice', false).then((v) => (memo.indice = v));
@@ -80,14 +88,16 @@
   const lien = (k: string, w: number) => { const p = page(k); return p ? `#/page/${p}?mot=${k}:${motMushaf(k, w)}` : null; };
   function noter(type: string, texte: string) { journal = [{ type, texte }, ...journal].slice(0, 80); }
 
-  async function charger(auto = false) {
-    erreur = ''; infos = []; vitesse = null; etatChargement = 'charge';
+  async function charger(auto = false, modeAllege = allege) {
+    erreur = ''; infos = []; vitesse = null; etatChargement = 'charge'; plantage = false;
+    allege = modeAllege; ecrire('recitation-allege', modeAllege);
+    await ecrire('recitation-chargement', modeAllege ? 'allege' : 'normal'); // effacé à la fin du chargement ; resté écrit = la page a été tuée
     const t0 = performance.now();
     try {
       indice = await chargerJson<Indice>('recherche/coran.json');
       if (!indice) throw new Error('Texte du mushaf non disponible (contrôle d\'empreinte).');
       const m = new Moteur();
-      const i = await m.charger(version, (f, cache) => { progression = `Téléchargement et préparation : ${(f * 100).toFixed(0)} %${cache ? ' (déjà sur l\'appareil)' : ''}`; });
+      const i = await m.charger(version, !modeAllege, (f, cache) => { progression = `Téléchargement et préparation : ${(f * 100).toFixed(0)} %${cache ? ' (déjà sur l\'appareil)' : ''}`; });
       const mem = (navigator as unknown as { deviceMemory?: number }).deviceMemory;
       infos = [
         `Version : ${i.tier === 'lite' ? 'légère' : 'complète'} (${i.id})`,
@@ -101,9 +111,11 @@
       moteur = moteurPartage = m; indicePartage = indice; infosPartagees = infos;
       progression = '';
       etatChargement = 'pret';
+      ecrire('recitation-chargement', null);
       installee = version; ecrire('recitation-installee', version); // plus de bouton de téléchargement aux ouvertures suivantes
     } catch (e) {
       progression = '';
+      ecrire('recitation-chargement', null);
       erreur = `${(e as Error).name ?? 'Erreur'} : ${(e as Error).message ?? e}`;
       etatChargement = 'erreur';
       if (auto) { installee = null; ecrire('recitation-installee', null); }
@@ -308,6 +320,14 @@
         <button class="actif" onclick={() => charger()} disabled={etatChargement === 'charge'}>Télécharger et préparer</button>
       </div>
       <p class="discret">Le téléchargement n'a lieu qu'une fois ; ensuite tout marche sans réseau. Préfère le wifi.</p>
+    {/if}
+    {#if plantage && etatChargement === 'attente'}
+      <p class="indispo" role="alert">Le chargement précédent ne s'est pas terminé : l'appareil a sans doute manqué de mémoire. Pour éviter de recommencer en boucle, rien n'est relancé tout seul.</p>
+      <div class="ligne">
+        <button class="actif" onclick={() => { version = 'lite'; void charger(true, true); }}>Réessayer en mode allégé</button>
+        <button onclick={() => { version = installee ?? 'auto'; void charger(true, false); }}>Réessayer normalement</button>
+      </div>
+      <p class="discret">Le mode allégé charge la version légère sans le contrôle des voyelles (le suivi des mots et des versets reste actif).</p>
     {/if}
     {#if installee && etatChargement === 'charge' && !progression}<p role="status">Préparation sur l'appareil…</p>{/if}
     {#if progression}<p role="status">{progression}</p>{/if}
