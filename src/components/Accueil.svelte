@@ -156,7 +156,7 @@
     {:else}<p class="aide"><small>Marque des versets comme connus (fenêtre d'un mot, section Verset) : la sourate que tu apprends apparaît ici, verset par verset.</small></p>{/if}
   {:else}
     <div class="entete">
-      <div><span class="etiq">Sourate en cours</span><strong>{courante.nom.split(' · ')[0]}</strong><small>sourate {courante.id} · {courante.total} versets · {courante.connus} connus</small></div>
+      <div><span class="etiq">Sourate en cours</span><strong>{courante.nom.split(' · ')[0]}</strong><small>sourate {courante.id} · {courante.total} versets</small></div>
       <span class="ar" lang="ar" dir="rtl">{courante.arabe ?? ''}</span>
     </div>
     <div class="traits">
@@ -183,13 +183,13 @@
     {#if partMots !== null}<small>{partMots.toFixed(1).replace('.', ',')} % des mots du Coran</small>{/if}
     {#if motsCourants !== null}
       <span class="mini"><i style:width={`${pct(motsCourants, TOP)}%`}></i></span>
-      <small>{TOP} mots courants : {motsCourants}/{TOP}</small>
+      <small>{motsCourants}/{TOP} mots courants</small>
     {/if}
   </a>
   <a class="carre" href="#/hadith-du-jour">
     <span class="t">Hadith du jour <Icone nom="texte" taille={18} /></span>
     <span class="barres"><i></i><i></i><i></i><i></i></span>
-    <small>Sahih al-Bukhari et Sahih Muslim</small>
+    <small>Bukhari et Muslim</small>
   </a>
   <a class="bouton" href="#/quiz"><span><Icone nom="actualiser" taille={18} /> Quiz</span>{#if dus}<em>{dus} à réviser</em>{/if}</a>
   <a class="bouton" href="#/marques"><span><Icone nom="marque" taille={18} /> Marque-pages</span>{#if etat.marques.length}<em>{etat.marques.length}</em>{/if}</a>
@@ -197,58 +197,58 @@
 
 <style>
   .cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  section { padding: .7rem 1rem; }
+  section { padding: .4rem 1rem; }
   section:last-of-type { padding-bottom: 7rem; }
   small { color: var(--discret); }
-  .haut { padding-top: 1rem; }
-  .reprendre { display: flex; align-items: center; gap: .8rem; width: 100%; text-align: left; padding: .7rem .9rem; min-height: 60px;
-               border-radius: var(--r-moyen); background: var(--carte); }
-  .ico { display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 50%;
+  .haut { padding-top: .7rem; }
+  .reprendre { display: flex; align-items: center; gap: .8rem; width: 100%; text-align: left; padding: .7rem .9rem; min-height: 54px;
+               border-radius: var(--r-moyen); background: var(--carte); font-size: .95rem; }
+  .ico { display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border-radius: 50%;
          background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); flex: none; }
   .txt { flex: 1; display: grid; }
   /* Livre : contour gris, couleur qui avance le long du tracé, halo doux sur la partie colorée */
-  .livre { display: grid; justify-items: center; gap: .4rem; }
-  .pct { margin: 0; font-family: var(--police-ui); font-weight: 700; font-size: 2.6rem; line-height: 1; color: var(--accent); letter-spacing: -.02em; }
-  .livre svg { width: min(15rem, 70%); height: auto; overflow: visible; }
+  .livre { display: grid; justify-items: center; gap: .2rem; }
+  .pct { margin: 0; font-family: var(--police-ui); font-weight: 700; font-size: 1.9rem; line-height: 1; color: var(--accent); letter-spacing: -.02em; }
+  .livre svg { width: min(10.5rem, 46%, 26dvh); height: auto; overflow: visible; }
   .livre path { fill: none; stroke-width: 3.6; stroke-linejoin: round; stroke-linecap: round; }
   .gris { stroke: color-mix(in srgb, var(--discret) 42%, var(--fond)); }
   .gris.plein { stroke: var(--accent); }
   .livre path.lignes { stroke: color-mix(in srgb, var(--discret) 30%, var(--fond)); stroke-width: 1.3; }
   .couleur { stroke: var(--accent); filter: drop-shadow(0 0 3px var(--accent)) drop-shadow(0 0 7px color-mix(in srgb, var(--accent) 70%, transparent)); }
-  .comptes { margin: 0; display: flex; gap: 1.1rem; flex-wrap: wrap; justify-content: center; font-size: .85rem; color: var(--discret); }
-  .comptes strong { color: var(--texte); font-family: var(--police-ui); font-size: .98rem; }
+  .comptes { margin: 0; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; font-size: .78rem; color: var(--discret); }
+  .comptes strong { color: var(--texte); font-family: var(--police-ui); font-size: .9rem; }
   /* Frise */
-  .entete { display: flex; justify-content: space-between; align-items: flex-end; gap: .6rem; margin-bottom: .7rem; }
+  .entete { display: flex; justify-content: space-between; align-items: flex-end; gap: .6rem; margin-bottom: .5rem; }
   .entete > div { display: grid; gap: .1rem; }
-  .entete strong { font-size: 1.15rem; font-family: var(--police-ui); }
+  .entete strong { font-size: 1rem; font-family: var(--police-ui); }
   .etiq { font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--discret); font-weight: 600; }
-  .ar { font-size: 1.7rem; line-height: 1.2; }
-  .traits { display: flex; align-items: flex-end; gap: 3px; height: 4rem; }
+  .ar { font-size: 1.4rem; line-height: 1.2; }
+  .traits { display: flex; align-items: flex-end; gap: 2px; height: 3rem; }
   .trait { flex: 1; min-width: 2px; padding: 0; border: 0; border-radius: 2px; min-height: 0; background: color-mix(in srgb, var(--discret) 38%, var(--fond)); }
   .trait.connu { background: var(--accent); }
-  .axe { display: flex; justify-content: space-between; margin-top: .35rem; font-size: .7rem; color: var(--discret); font-variant-numeric: tabular-nums; }
-  .legende { display: flex; gap: .9rem; margin-top: .3rem; font-size: .76rem; color: var(--discret); }
+  .axe { display: flex; justify-content: space-between; margin-top: .25rem; font-size: .66rem; color: var(--discret); font-variant-numeric: tabular-nums; }
+  .legende { display: flex; gap: .9rem; margin-top: .2rem; font-size: .7rem; color: var(--discret); }
   .legende span::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; background: var(--c); }
   .c1 { --c: var(--accent); } .c0 { --c: color-mix(in srgb, var(--discret) 38%, var(--fond)); }
-  .chg { display: flex; align-items: center; justify-content: center; gap: .8rem; margin-top: .5rem; }
-  .chg button { min-width: 44px; min-height: 36px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--r-pilule); }
+  .chg { display: flex; align-items: center; justify-content: center; gap: .6rem; margin-top: .1rem; }
+  .chg button { min-width: 44px; min-height: 32px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--r-pilule); }
   .points { display: inline-flex; gap: 6px; }
   .points i { width: 6px; height: 6px; border-radius: 50%; background: var(--bord); }
   .points i.on { background: var(--accent); }
   /* Carrés et boutons (même taille des deux carrés : ils sont dans la même ligne de la grille) */
   .carres { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
-  .carre { display: flex; flex-direction: column; gap: .35rem; padding: 1rem; min-height: 11rem; border-radius: var(--r-grand); background: var(--carte);
+  .carre { display: flex; flex-direction: column; gap: .35rem; padding: .8rem; min-height: 8.8rem; border-radius: var(--r-grand); background: var(--carte);
            border: 1px solid var(--bord); color: var(--texte); text-decoration: none; }
-  .carre .t { display: flex; justify-content: space-between; align-items: center; font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: var(--discret); }
-  .carre .grand { font-family: var(--police-ui); font-weight: 700; font-size: 2.5rem; line-height: 1; letter-spacing: -.02em; }
-  .carre small { font-size: .8rem; line-height: 1.3; }
+  .carre .t { display: flex; justify-content: space-between; align-items: center; font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: var(--discret); }
+  .carre .grand { font-family: var(--police-ui); font-weight: 700; font-size: 1.9rem; line-height: 1; letter-spacing: -.02em; }
+  .carre small { font-size: .72rem; line-height: 1.3; }
   .mini { display: block; height: 5px; border-radius: 3px; background: var(--bord); overflow: hidden; }
   .mini i { display: block; height: 100%; background: var(--accent); }
   .barres { display: grid; gap: .45rem; margin: auto 0 .3rem; }
   .barres i { height: 6px; border-radius: 3px; background: var(--bord); }
   .barres i:nth-child(2) { width: 90%; } .barres i:nth-child(3) { width: 70%; } .barres i:nth-child(4) { width: 40%; }
-  .bouton { display: flex; align-items: center; justify-content: space-between; gap: .4rem; min-height: 48px; padding: 0 .9rem; border-radius: var(--r-moyen);
-            background: var(--carte); border: 1px solid var(--bord); color: var(--texte); text-decoration: none; font-weight: 700; font-size: .9rem; white-space: nowrap; }
+  .bouton { display: flex; align-items: center; justify-content: space-between; gap: .4rem; min-height: 42px; padding: 0 .8rem; border-radius: var(--r-moyen);
+            background: var(--carte); border: 1px solid var(--bord); color: var(--texte); text-decoration: none; font-weight: 700; font-size: .85rem; white-space: nowrap; }
   .bouton span { display: inline-flex; align-items: center; gap: .5rem; }
   .bouton em { font-style: normal; font-weight: 600; font-size: .78rem; color: var(--discret); }
   .indispo { color: var(--alerte); }
