@@ -6,6 +6,7 @@
   import { INTERVALLES_JOURS } from '../lib/vocabulaire';
   import { statistiques } from '../lib/quiz';
   import Icone from './Icone.svelte';
+  import { chargerHadithsDuJour, dateParis, rangDuJour, type HadithsJour } from '../lib/hadith-du-jour';
 
   type Entree = { id: number; nom: string; arabe?: string; page: number };
   let index = $state<IndexVersets | null | undefined>(undefined);
@@ -51,6 +52,11 @@
   const sourateReprise = $derived(etat.reprise && sourates ? [...sourates].reverse().find((s) => s.page <= etat.reprise!.page) ?? null : null);
 
   const aller = (p: number) => route.aller(`/page/${p}`);
+
+  // Hadith du jour : texte de la source (HadeethEnc), jamais modifié ; l'aperçu est seulement coupé par la mise en page.
+  let hadiths = $state<HadithsJour | null | undefined>(undefined);
+  $effect(() => { chargerHadithsDuJour().then((d) => (hadiths = d)); });
+  const hadithJour = $derived(hadiths ? hadiths.hadiths[rangDuJour(hadiths.jour0, dateParis(), hadiths.hadiths.length)] : null);
 
   // ---- Livre : pourcentage global (versets connus / 6 236) et sourates entièrement connues ----
   const pctExact = $derived(stats && stats.total ? (100 * stats.connus) / stats.total : 0);
@@ -169,7 +175,7 @@
     {#if commencees.length > 1}
       <div class="chg">
         <button aria-label="Sourate précédente" onclick={() => allerSourate(-1)}><Icone nom="precedent" taille={18} /></button>
-        <span class="points">{#each commencees as c, i (c.id)}<i class:on={i === Math.min(rang, commencees.length - 1)}></i>{/each}</span>
+        <span class="rang">{Math.min(rang, commencees.length - 1) + 1} / {commencees.length}</span>
         <button aria-label="Sourate suivante" onclick={() => allerSourate(1)}><Icone nom="suivant" taille={18} /></button>
       </div>
     {/if}
@@ -188,8 +194,14 @@
   </a>
   <a class="carre" href="#/hadith-du-jour">
     <span class="t">Hadith du jour <Icone nom="texte" taille={18} /></span>
-    <span class="barres"><i></i><i></i><i></i><i></i></span>
-    <small>Bukhari et Muslim</small>
+    {#if hadithJour}
+      <span class="extrait">{hadithJour.francais}</span>
+      <small>{hadithJour.reference}</small>
+    {:else if hadiths === undefined}
+      <span class="barres"><i></i><i></i><i></i><i></i></span>
+    {:else}
+      <span class="extrait">Non disponible</span>
+    {/if}
   </a>
   <a class="bouton" href="#/quiz"><span><Icone nom="actualiser" taille={18} /> Quiz</span>{#if dus}<em>{dus} à réviser</em>{/if}</a>
   <a class="bouton" href="#/marques"><span><Icone nom="marque" taille={18} /> Marque-pages</span>{#if etat.marques.length}<em>{etat.marques.length}</em>{/if}</a>
@@ -197,7 +209,7 @@
 
 <style>
   .cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  section { padding: .4rem 1rem; }
+  section { padding: .4rem 1rem; min-width: 0; max-width: 100%; overflow-x: clip; }
   section:last-of-type { padding-bottom: 7rem; }
   small { color: var(--discret); }
   .haut { padding-top: .7rem; }
@@ -232,9 +244,7 @@
   .c1 { --c: var(--accent); } .c0 { --c: color-mix(in srgb, var(--discret) 38%, var(--fond)); }
   .chg { display: flex; align-items: center; justify-content: center; gap: .6rem; margin-top: .1rem; }
   .chg button { min-width: 44px; min-height: 32px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--r-pilule); }
-  .points { display: inline-flex; gap: 6px; }
-  .points i { width: 6px; height: 6px; border-radius: 50%; background: var(--bord); }
-  .points i.on { background: var(--accent); }
+  .rang { font-size: .8rem; color: var(--discret); font-variant-numeric: tabular-nums; min-width: 4.5rem; text-align: center; }
   /* Carrés et boutons (même taille des deux carrés : ils sont dans la même ligne de la grille) */
   .carres { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
   .carre { display: flex; flex-direction: column; gap: .35rem; padding: .8rem; min-height: 8.8rem; border-radius: var(--r-grand); background: var(--carte);
@@ -244,6 +254,7 @@
   .carre small { font-size: .72rem; line-height: 1.3; }
   .mini { display: block; height: 5px; border-radius: 3px; background: var(--bord); overflow: hidden; }
   .mini i { display: block; height: 100%; background: var(--accent); }
+  .extrait { display: -webkit-box; -webkit-line-clamp: 5; line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; flex: 1; font-size: .8rem; line-height: 1.35; margin-top: .3rem; }
   .barres { display: grid; gap: .45rem; margin: auto 0 .3rem; }
   .barres i { height: 6px; border-radius: 3px; background: var(--bord); }
   .barres i:nth-child(2) { width: 90%; } .barres i:nth-child(3) { width: 70%; } .barres i:nth-child(4) { width: 40%; }
