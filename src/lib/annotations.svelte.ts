@@ -14,6 +14,9 @@ class Annot {
   couleur = $state(COULEURS[0]);
   niveau = $state(1); // 0, 1 ou 2 : fin, moyen, large
   donnees = $state<Annotations>(annotationsVides());
+  /** Barre d'outils : réduite en bulle, et position choisie (centre, en part de l'écran) ; null = en bas, position d'origine. */
+  barreReduite = $state(false);
+  barrePos = $state<{ x: number; y: number } | null>(null);
   /** Trop d'annotations pour le compte (limite du serveur) : elles restent sur l'appareil et dans l'export. */
   tropGros = $state(false);
   private pile: Action[] = [];
@@ -29,14 +32,18 @@ class Annot {
       if (['stylo', 'feutre', 'surligneur'].includes(r.outil)) this.outil = r.outil;
       if (COULEURS.includes(r.couleur)) this.couleur = r.couleur;
       if ([0, 1, 2].includes(r.niveau)) this.niveau = r.niveau;
+      if (r.barreReduite === true) this.barreReduite = true;
+      if (r.barrePos && typeof r.barrePos.x === 'number' && typeof r.barrePos.y === 'number' && r.barrePos.x >= 0 && r.barrePos.x <= 1 && r.barrePos.y >= 0 && r.barrePos.y <= 1) this.barrePos = { x: r.barrePos.x, y: r.barrePos.y };
     } catch { /* réglages illisibles : valeurs par défaut */ }
   }
   async charger() { this.donnees = assainirAnnotations(await lire('annotations', null)); }
   reglages() {
-    localStorage.setItem(CLE_REGLAGES, JSON.stringify({ outil: this.outil === 'main' || this.outil === 'gomme' ? 'stylo' : this.outil, couleur: this.couleur, niveau: this.niveau }));
+    localStorage.setItem(CLE_REGLAGES, JSON.stringify({ outil: this.outil === 'main' || this.outil === 'gomme' ? 'stylo' : this.outil, couleur: this.couleur, niveau: this.niveau, barreReduite: this.barreReduite, barrePos: this.barrePos }));
   }
   choisirOutil(o: OutilAnnot) { this.outil = o; this.reglages(); }
   choisirCouleur(c: string) { this.couleur = c; if (this.outil === 'main' || this.outil === 'gomme') this.outil = 'stylo'; this.reglages(); }
+  reduireBarre(v: boolean) { this.barreReduite = v; this.reglages(); }
+  placerBarre(p: { x: number; y: number } | null) { this.barrePos = p; this.reglages(); }
   choisirNiveau(n: number) { this.niveau = n; this.reglages(); }
 
   /** Page de la dernière action annulable (pour y revenir avant d'annuler). */
