@@ -1,22 +1,19 @@
 <script lang="ts">
   import { etat } from '../lib/etat.svelte';
   import { route } from '../lib/route.svelte';
-  import { chargerJson, chargerIndexVersets, type IndexVersets } from '../lib/donnees';
+  import { chargerJson, chargerIndexVersets, chargerPage, type IndexVersets } from '../lib/donnees';
   import { chargerLemmes, type Lemme } from '../lib/vocabulaire';
   import { INTERVALLES_JOURS } from '../lib/vocabulaire';
   import { statistiques } from '../lib/quiz';
-  import Marques from './Marques.svelte';
   import Icone from './Icone.svelte';
 
   type Entree = { id: number; nom: string; arabe?: string; page: number };
   let index = $state<IndexVersets | null | undefined>(undefined);
   let sourates = $state<Entree[] | null>(null);
-  let juz = $state<Entree[] | null>(null);
   let lemmes = $state<Lemme[] | null>(null);
   $effect(() => {
     chargerIndexVersets().then((d) => (index = d));
     chargerJson<Entree[]>('sourates.json').then((d) => (sourates = d));
-    chargerJson<Entree[]>('juz.json').then((d) => (juz = d));
     chargerLemmes().then((d) => (lemmes = d));
   });
 
@@ -36,13 +33,6 @@
   });
   const pct = (a: number, b: number) => (b ? Math.round((100 * a) / b) : 0);
 
-  // En cours d'apprentissage : les juz et les sourates dont une partie seulement des versets est connue (les plus avancés d'abord).
-  const enCours = $derived.by(() => {
-    if (!stats || !juz || !sourates) return null;
-    const j = juz.map((x) => ({ ...x, ...stats.j[x.id] })).filter((x) => x.connus > 0).sort((a, b) => b.connus / b.total - a.connus / a.total).slice(0, 3);
-    const so = sourates.map((x) => ({ ...x, ...stats.s[x.id] })).filter((x) => x.connus > 0 && x.connus < x.total).sort((a, b) => b.connus / b.total - a.connus / a.total).slice(0, 3);
-    return { j, so };
-  });
   // Les mots les plus fréquents du Coran (début de la liste des lemmes, déjà classée par fréquence) connus par la personne.
   const TOP = 100;
   const motsCourants = $derived(lemmes ? lemmes.slice(0, TOP).filter((l) => etat.connait(l.k)).length : null);
@@ -60,109 +50,206 @@
   // Sourate de la page de reprise : la dernière dont la première page est ≤ à la page.
   const sourateReprise = $derived(etat.reprise && sourates ? [...sourates].reverse().find((s) => s.page <= etat.reprise!.page) ?? null : null);
 
-  const R = 42, C = 2 * Math.PI * R;
   const aller = (p: number) => route.aller(`/page/${p}`);
+
+  // ---- Livre : pourcentage global (versets connus / 6 236) et sourates entièrement connues ----
+  const pctExact = $derived(stats && stats.total ? (100 * stats.connus) / stats.total : 0);
+  const pctEntier = $derived(Math.round(pctExact));
+  const souratesConnues = $derived(stats ? stats.s.filter((x, i) => i > 0 && x.total > 0 && x.connus === x.total).length : null);
+  const NB_SOURATES = 114;
+  // Contour du livre (une seule ligne fermée : gauche, haut, droite, retour par le bas) ; la couleur avance le long de ce tracé.
+  const CONTOUR = 'M16 47 L8 18 L53 42 L67 42 L112 12 L102 72 L67 86 L53 86 L24 76 Z';
+  const LIGNES = (() => {
+    const l = (a: number, b: number, u: number) => a + (b - a) * u;
+    let d = '';
+    for (const t of [0.2, 0.34, 0.48, 0.62, 0.76]) {
+      const y = l(42, 86, t);
+      for (const [x0, y0, x1] of [[l(8, 24, t), l(18, 76, t), 53], [l(112, 102, t), l(12, 72, t), 67]] as const) {
+        const p = (u: number) => `${(l(x0, x1, u)).toFixed(1)} ${(l(y0, y, u)).toFixed(1)}`;
+        d += `M${p(0.14)} L${p(0.84)} `;
+      }
+    }
+    return d;
+  })();
+
+  // ---- Frise de la sourate en cours : un trait par verset, hauteur = nombre de mots du verset ----
+  const commencees = $derived.by(() => {
+    if (!stats || !sourates) return [] as (Entree & { total: number; connus: number })[];
+    const liste = sourates.map((x) => ({ ...x, ...stats.s[x.id] })).filter((x) => x.connus > 0);
+    // d'abord celles qui ne sont pas finies (les plus avancées en premier), puis les terminées
+    liste.sort((a, b) => Number(a.connus === a.total) - Number(b.connus === b.total) || b.connus / b.total - a.connus / a.total);
+    if (sourateReprise && !liste.some((x) => x.id === sourateReprise.id)) liste.push({ ...sourateReprise, ...stats.s[sourateReprise.id] });
+    return liste;
+  });
+  let rang = $state(0);
+  const courante = $derived(commencees.length ? commencees[Math.min(rang, commencees.length - 1)] : null);
+  const motsParVerset = new Map<number, Promise<number[]>>();
+  function longueurs(id: number, debut: number, fin: number, nb: number): Promise<number[]> {
+    let p = motsParVerset.get(id);
+    if (!p) {
+      p = (async () => {
+        const n = new Array<number>(nb).fill(0);
+        for (let pg = debut; pg <= fin; pg++) {
+          const page = await chargerPage(pg);
+          for (const ligne of page?.lignes ?? []) for (const m of ligne.mots) {
+            if (m.t !== 'm') continue;
+            const [s, v] = m.v.split(':').map(Number);
+            if (s === id && v >= 1 && v <= nb) n[v - 1]++;
+          }
+        }
+        return n;
+      })();
+      motsParVerset.set(id, p);
+    }
+    return p;
+  }
+  let longueursCourante = $state<number[] | null>(null);
+  $effect(() => {
+    const c = courante;
+    longueursCourante = null;
+    if (!c || !sourates) return;
+    const suivante = sourates.find((x) => x.id === c.id + 1);
+    longueurs(c.id, c.page, suivante ? suivante.page : 604, c.total).then((r) => { if (courante === c) longueursCourante = r; });
+  });
+  const traits = $derived.by(() => {
+    if (!courante || !index) return [];
+    const nb = courante.total;
+    const max = longueursCourante ? Math.max(1, ...longueursCourante) : 1;
+    return Array.from({ length: nb }, (_, i) => {
+      const cle = `${courante!.id}:${i + 1}`;
+      const k = index!.cles.indexOf(cle);
+      return { n: i + 1, haut: longueursCourante ? 18 + 82 * (longueursCourante[i] / max) : 40, connu: cle in etat.versets, page: k >= 0 ? index!.page[k] : courante!.page };
+    });
+  });
+  const graduations = $derived(courante ? [1, 10, 20, 30, 40].filter((x) => x < courante.total).concat(courante.total) : []);
+  const allerSourate = (d: number) => { if (commencees.length) rang = (rang + d + commencees.length) % commencees.length; };
 </script>
 
-<h1 class="titre">Accueil</h1>
+<h1 class="cache">Accueil</h1>
 
 <section class="haut">
-  {#if etat.reprise}
-    <button class="reprendre" onclick={() => aller(etat.reprise!.page)}>
-      <span class="ico"><Icone nom="lire" taille={22} /></span>
-      <span class="txt"><strong>Reprendre la lecture</strong><small>Page {etat.reprise.page}{sourateReprise ? ` · ${sourateReprise.nom}` : ''}</small></span>
-      <Icone nom="suivant" taille={18} />
-    </button>
-  {:else}
-    <button class="reprendre" onclick={() => aller(1)}>
-      <span class="ico"><Icone nom="lire" taille={22} /></span>
-      <span class="txt"><strong>Commencer la lecture</strong><small>Page 1</small></span>
-      <Icone nom="suivant" taille={18} />
-    </button>
-  {/if}
-
-  <div class="resume">
-    <div class="anneau" role="img" aria-label={stats ? `${stats.connus} versets connus sur ${stats.total}` : 'Progression indisponible'}>
-      <svg viewBox="0 0 100 100" width="110" height="110">
-        <circle cx="50" cy="50" r={R} fill="none" stroke="var(--bord)" stroke-width="9" />
-        {#if stats}<circle cx="50" cy="50" r={R} fill="none" stroke="var(--accent)" stroke-width="9" stroke-linecap="round"
-                stroke-dasharray={C} stroke-dashoffset={C * (1 - stats.connus / stats.total)} transform="rotate(-90 50 50)" />{/if}
-      </svg>
-      <span class="centre">{stats ? `${pct(stats.connus, stats.total)} %` : '—'}</span>
-    </div>
-    <div class="chiffres">
-      <p><strong>{stats ? stats.connus : '—'}</strong> <small>versets connus sur {stats ? stats.total : '6 236'}</small></p>
-      <p><strong>{motsAppris}</strong> <small>mots appris{partMots !== null ? ` (${partMots.toFixed(1).replace('.', ',')} % des mots du Coran)` : ''}</small></p>
-      <p class="aide"><small>Marque un verset « connu » depuis sa fenêtre (touche un mot, section Verset) ou une page entière depuis les réglages de lecture.</small></p>
-    </div>
-  </div>
+  <button class="reprendre" onclick={() => aller(etat.reprise ? etat.reprise.page : 1)}>
+    <span class="ico"><Icone nom="lire" taille={22} /></span>
+    <span class="txt"><strong>{etat.reprise ? 'Reprendre la lecture' : 'Commencer la lecture'}</strong><small>{#if etat.reprise}Page {etat.reprise.page}{sourateReprise ? ` · ${sourateReprise.nom}` : ''}{:else}Page 1{/if}</small></span>
+    <Icone nom="suivant" taille={18} />
+  </button>
 </section>
 
-<section class="encours">
-  <h2>En cours d'apprentissage</h2>
+<section class="livre" aria-label={stats ? `${stats.connus} versets connus sur ${stats.total}, soit ${pctEntier} %` : 'Progression indisponible'}>
+  <p class="pct">{stats ? `${pctEntier} %` : '—'}</p>
+  <svg viewBox="0 0 120 100" role="img" aria-hidden="true">
+    <path class="lignes" d={LIGNES} />
+    <path class="gris" d={CONTOUR} />
+    <path class="gris" d="M53 42 V86 M67 42 V86" class:plein={pctExact >= 99.95} />
+    {#if pctExact > 0}<path class="couleur" d={CONTOUR} pathLength="100" stroke-dasharray={`${Math.max(pctExact, .6)} ${101 - Math.max(pctExact, .6)}`} />{/if}
+  </svg>
+  <p class="comptes">
+    <span><strong>{stats ? stats.connus.toLocaleString('fr-FR') : '—'}</strong> / {stats ? stats.total.toLocaleString('fr-FR') : '6 236'} versets</span>
+    <span><strong>{souratesConnues ?? '—'}</strong> / {NB_SOURATES} sourates</span>
+  </p>
+</section>
+
+<section class="frise">
   {#if index === undefined}<p><small>Chargement…</small></p>
-  {:else if !enCours}<p class="indispo">Progression : non disponible (fichier absent ou altéré).</p>
-  {:else if !enCours.j.length}
-    <p class="aide"><small>Rien pour l'instant : marque des versets comme connus (ou fais une récitation en mode « Mémoriser ») pour suivre ici les juz et les sourates que tu apprends. La liste complète est dans l'onglet Lire.</small></p>
+  {:else if !stats || !courante}
+    {#if !stats}<p class="indispo">Progression : non disponible (fichier absent ou altéré).</p>
+    {:else}<p class="aide"><small>Marque des versets comme connus (fenêtre d'un mot, section Verset) : la sourate que tu apprends apparaît ici, verset par verset.</small></p>{/if}
   {:else}
-    <ul>
-      {#each enCours.j as x (x.id)}
-        <li><button class="ligne" onclick={() => aller(x.page)} aria-label={`Juz ${x.id}, ${pct(x.connus, x.total)} % connu`}>
-          <span class="corps"><span class="nom">Juz {x.id}</span><span class="barre"><span style:width={`${pct(x.connus, x.total)}%`}></span></span></span>
-          <span class="val">{pct(x.connus, x.total)} %</span>
-        </button></li>
+    <div class="entete">
+      <div><span class="etiq">Sourate en cours</span><strong>{courante.nom.split(' · ')[0]}</strong><small>sourate {courante.id} · {courante.total} versets · {courante.connus} connus</small></div>
+      <span class="ar" lang="ar" dir="rtl">{courante.arabe ?? ''}</span>
+    </div>
+    <div class="traits">
+      {#each traits as t (t.n)}
+        <button class="trait" class:connu={t.connu} style:height={`${t.haut}%`} aria-label={`Verset ${t.n}${t.connu ? ', connu' : ''}`} onclick={() => aller(t.page)}></button>
       {/each}
-      {#each enCours.so as x (x.id)}
-        <li><button class="ligne" onclick={() => aller(x.page)} aria-label={`Sourate ${x.nom}, ${pct(x.connus, x.total)} % connue`}>
-          <span class="corps"><span class="nom">{x.nom}</span><span class="barre"><span style:width={`${pct(x.connus, x.total)}%`}></span></span></span>
-          <span class="val">{pct(x.connus, x.total)} %</span>
-        </button></li>
-      {/each}
-    </ul>
+    </div>
+    <div class="axe">{#each graduations as g}<span>{g}</span>{/each}</div>
+    <div class="legende"><span class="c1">connu</span><span class="c0">pas encore</span></div>
+    {#if commencees.length > 1}
+      <div class="chg">
+        <button aria-label="Sourate précédente" onclick={() => allerSourate(-1)}><Icone nom="precedent" taille={18} /></button>
+        <span class="points">{#each commencees as c, i (c.id)}<i class:on={i === Math.min(rang, commencees.length - 1)}></i>{/each}</span>
+        <button aria-label="Sourate suivante" onclick={() => allerSourate(1)}><Icone nom="suivant" taille={18} /></button>
+      </div>
+    {/if}
   {/if}
 </section>
 
-<section class="mots">
-  <h2>Mots</h2>
-  <p><strong>{motsAppris}</strong> <small>mot{motsAppris > 1 ? 's' : ''} appris{partMots !== null ? ` · ${partMots.toFixed(1).replace('.', ',')} % des mots du Coran` : ''}</small></p>
-  {#if motsCourants !== null}
-    <div class="ligne statique"><span class="corps"><span class="nom">Les {TOP} mots les plus fréquents</span><span class="barre"><span style:width={`${pct(motsCourants, TOP)}%`}></span></span></span><span class="val">{motsCourants} / {TOP}</span></div>
-  {/if}
-  <a class="quiz" href="#/quiz"><Icone nom="actualiser" taille={20} /><span>{dus ? `${dus} mot${dus > 1 ? 's' : ''} à réviser : faire un quiz` : 'Faire un quiz'}</span><Icone nom="suivant" taille={18} /></a>
+<section class="carres">
+  <a class="carre" href="#/mots">
+    <span class="t">Mots appris <Icone nom="livre" taille={18} /></span>
+    <span class="grand">{motsAppris}</span>
+    {#if partMots !== null}<small>{partMots.toFixed(1).replace('.', ',')} % des mots du Coran</small>{/if}
+    {#if motsCourants !== null}
+      <span class="mini"><i style:width={`${pct(motsCourants, TOP)}%`}></i></span>
+      <small>{TOP} mots courants : {motsCourants}/{TOP}</small>
+    {/if}
+  </a>
+  <a class="carre" href="#/hadith-du-jour">
+    <span class="t">Hadith du jour <Icone nom="texte" taille={18} /></span>
+    <span class="barres"><i></i><i></i><i></i><i></i></span>
+    <small>Sahih al-Bukhari et Sahih Muslim</small>
+  </a>
+  <a class="bouton" href="#/quiz"><span><Icone nom="actualiser" taille={18} /> Quiz</span>{#if dus}<em>{dus} à réviser</em>{/if}</a>
+  <a class="bouton" href="#/marques"><span><Icone nom="marque" taille={18} /> Marque-pages</span>{#if etat.marques.length}<em>{etat.marques.length}</em>{/if}</a>
 </section>
-
-<section class="hadith-jour">
-  <a class="quiz" href="#/hadith-du-jour"><Icone nom="lire" taille={20} /><span>Hadith du jour</span><Icone nom="suivant" taille={18} /></a>
-</section>
-
-<Marques sousTitre />
 
 <style>
-  .titre { margin: 0; padding: 1rem 1rem 0; }
-  section { padding: .8rem 1rem; }
+  .cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  section { padding: .7rem 1rem; }
   section:last-of-type { padding-bottom: 7rem; }
+  small { color: var(--discret); }
+  .haut { padding-top: 1rem; }
   .reprendre { display: flex; align-items: center; gap: .8rem; width: 100%; text-align: left; padding: .7rem .9rem; min-height: 60px;
                border-radius: var(--r-moyen); background: var(--carte); }
   .ico { display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 50%;
          background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); flex: none; }
   .txt { flex: 1; display: grid; }
-  small { color: var(--discret); }
-  .resume { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
-  .anneau { position: relative; width: 110px; height: 110px; flex: none; }
-  .centre { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 700; font-size: 1.3rem; font-family: var(--police-ui); }
-  .chiffres p { margin: .15rem 0; }
-  .chiffres strong { font-size: 1.2rem; font-family: var(--police-ui); }
-  .aide { margin-top: .5rem; }
-  h2 { margin: 0 0 .5rem; font-size: 1.05rem; }
-  .statique { cursor: default; }
-  .quiz { display: flex; align-items: center; gap: .7rem; margin-top: .8rem; min-height: 52px; padding: .5rem .9rem; border: 1px solid var(--accent); border-radius: var(--r-moyen); background: var(--carte); color: var(--texte); text-decoration: none; }
-  .quiz span { flex: 1; }
-  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
-  .ligne { display: flex; align-items: center; gap: .7rem; width: 100%; text-align: left; padding: .4rem .7rem; border-radius: var(--r-moyen); }
-  div.ligne { padding: .4rem 0; }
-  .corps { flex: 1; display: grid; gap: .25rem; min-width: 0; }
-  .nom { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .barre { display: block; height: 6px; border-radius: 3px; background: var(--bord); overflow: hidden; }
-  .barre > span { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
-  .val { flex: none; font-size: .8rem; color: var(--discret); font-variant-numeric: tabular-nums; }
+  /* Livre : contour gris, couleur qui avance le long du tracé, halo doux sur la partie colorée */
+  .livre { display: grid; justify-items: center; gap: .4rem; }
+  .pct { margin: 0; font-family: var(--police-ui); font-weight: 700; font-size: 2.6rem; line-height: 1; color: var(--accent); letter-spacing: -.02em; }
+  .livre svg { width: min(15rem, 70%); height: auto; overflow: visible; }
+  .livre path { fill: none; stroke-width: 3.6; stroke-linejoin: round; stroke-linecap: round; }
+  .gris { stroke: color-mix(in srgb, var(--discret) 42%, var(--fond)); }
+  .gris.plein { stroke: var(--accent); }
+  .livre path.lignes { stroke: color-mix(in srgb, var(--discret) 30%, var(--fond)); stroke-width: 1.3; }
+  .couleur { stroke: var(--accent); filter: drop-shadow(0 0 3px var(--accent)) drop-shadow(0 0 7px color-mix(in srgb, var(--accent) 70%, transparent)); }
+  .comptes { margin: 0; display: flex; gap: 1.1rem; flex-wrap: wrap; justify-content: center; font-size: .85rem; color: var(--discret); }
+  .comptes strong { color: var(--texte); font-family: var(--police-ui); font-size: .98rem; }
+  /* Frise */
+  .entete { display: flex; justify-content: space-between; align-items: flex-end; gap: .6rem; margin-bottom: .7rem; }
+  .entete > div { display: grid; gap: .1rem; }
+  .entete strong { font-size: 1.15rem; font-family: var(--police-ui); }
+  .etiq { font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--discret); font-weight: 600; }
+  .ar { font-size: 1.7rem; line-height: 1.2; }
+  .traits { display: flex; align-items: flex-end; gap: 3px; height: 4rem; }
+  .trait { flex: 1; min-width: 2px; padding: 0; border: 0; border-radius: 2px; min-height: 0; background: color-mix(in srgb, var(--discret) 38%, var(--fond)); }
+  .trait.connu { background: var(--accent); }
+  .axe { display: flex; justify-content: space-between; margin-top: .35rem; font-size: .7rem; color: var(--discret); font-variant-numeric: tabular-nums; }
+  .legende { display: flex; gap: .9rem; margin-top: .3rem; font-size: .76rem; color: var(--discret); }
+  .legende span::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; background: var(--c); }
+  .c1 { --c: var(--accent); } .c0 { --c: color-mix(in srgb, var(--discret) 38%, var(--fond)); }
+  .chg { display: flex; align-items: center; justify-content: center; gap: .8rem; margin-top: .5rem; }
+  .chg button { min-width: 44px; min-height: 36px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--r-pilule); }
+  .points { display: inline-flex; gap: 6px; }
+  .points i { width: 6px; height: 6px; border-radius: 50%; background: var(--bord); }
+  .points i.on { background: var(--accent); }
+  /* Carrés et boutons (même taille des deux carrés : ils sont dans la même ligne de la grille) */
+  .carres { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .carre { display: flex; flex-direction: column; gap: .35rem; padding: 1rem; min-height: 11rem; border-radius: var(--r-grand); background: var(--carte);
+           border: 1px solid var(--bord); color: var(--texte); text-decoration: none; }
+  .carre .t { display: flex; justify-content: space-between; align-items: center; font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: var(--discret); }
+  .carre .grand { font-family: var(--police-ui); font-weight: 700; font-size: 2.5rem; line-height: 1; letter-spacing: -.02em; }
+  .carre small { font-size: .8rem; line-height: 1.3; }
+  .mini { display: block; height: 5px; border-radius: 3px; background: var(--bord); overflow: hidden; }
+  .mini i { display: block; height: 100%; background: var(--accent); }
+  .barres { display: grid; gap: .45rem; margin: auto 0 .3rem; }
+  .barres i { height: 6px; border-radius: 3px; background: var(--bord); }
+  .barres i:nth-child(2) { width: 90%; } .barres i:nth-child(3) { width: 70%; } .barres i:nth-child(4) { width: 40%; }
+  .bouton { display: flex; align-items: center; justify-content: space-between; gap: .4rem; min-height: 48px; padding: 0 .9rem; border-radius: var(--r-moyen);
+            background: var(--carte); border: 1px solid var(--bord); color: var(--texte); text-decoration: none; font-weight: 700; font-size: .9rem; white-space: nowrap; }
+  .bouton span { display: inline-flex; align-items: center; gap: .5rem; }
+  .bouton em { font-style: normal; font-weight: 600; font-size: .78rem; color: var(--discret); }
+  .indispo { color: var(--alerte); }
 </style>
