@@ -23,6 +23,10 @@ Un crayon dans la barre du lecteur (affichage « mushaf ») ouvre le mode Annota
 - **Compte** : les annotations sont dans la progression synchronisée (`annotations`), sans changement du serveur. Fusion sans perte (`src/lib/annotations.js`) ; un trait effacé est noté dans `supprimes` pour ne pas réapparaître depuis un autre appareil. La progression est limitée à 2 Mo côté serveur : au-delà de 1,8 Mo, les annotations restent sur l'appareil (message dans « Passages surlignés »).
 - Tests : `node scripts/tester-annotations.mjs`.
 
+## Position des traits et rotation de l'écran
+
+Les traits sont dessinés dans un `<svg>` qui couvre exactement la page (repère unique : la page elle-même ; les traits des marges sortent de l'image grâce à `overflow: visible`). Une zone transparente, plus large, reçoit le doigt. Seule la hauteur de la page est mesurée ; elle est remesurée à chaque redimensionnement, rotation (`resize`, `orientationchange`, `visualViewport`) et chargement des polices. Les traits déjà enregistrés ne changent pas de format. Sous Chromium, un trait reste au même endroit du texte (écart < 0,001 largeur de page) en passant de portrait à paysage ; le défaut vu sur iPad n'a pas pu être reproduit hors de l'appareil.
+
 ## Limites connues
 
 - Pas de texte tapé dans les marges (dessin à main levée seulement).

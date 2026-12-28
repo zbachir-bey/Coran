@@ -6,31 +6,35 @@
   import { chemin, fabriquerTrait, touche, reconnaitreForme, droit, type Trait } from '../lib/annotations';
 
   let { page, hote }: { page: number; hote: HTMLElement | undefined } = $props();
-  let svg = $state<SVGSVGElement>();
-  // Cadre visible, en unités de page (1 = largeur de la page du mushaf).
-  let cadre = $state({ x: 0, y: 0, l: 1, h: 1.5 });
+  let zone = $state<HTMLElement>();
+  // Tout est mesuré sur un seul repère : la page elle-même (« hote »). 1 unité = sa largeur, y vers le bas. Les traits des marges sortent simplement de l'image (overflow visible).
+  let hauteur = $state(1.5); // hauteur de la page en largeurs de page
   const traits = $derived(annot.traits(page));
   const dessinable = $derived(annot.actif && annot.outil !== 'main');
 
   function mesurer() {
-    if (!svg || !hote) return;
-    const a = svg.getBoundingClientRect(), p = hote.getBoundingClientRect();
-    if (!p.width) return;
-    cadre = { x: (a.left - p.left) / p.width, y: (a.top - p.top) / p.width, l: a.width / p.width, h: a.height / p.width };
+    if (!hote) return;
+    const r = hote.getBoundingClientRect();
+    if (r.width > 0) hauteur = r.height / r.width;
   }
+  // Rotation de l'écran : la mise en page se fait en plusieurs temps, on remesure après chaque étape.
   $effect(() => {
-    if (!svg || !hote) return;
+    if (!hote) return;
     mesurer();
     const o = new ResizeObserver(mesurer);
-    o.observe(svg); o.observe(hote);
-    return () => o.disconnect();
+    o.observe(hote);
+    let t1: ReturnType<typeof setTimeout>, t2: ReturnType<typeof setTimeout>;
+    const apres = () => { mesurer(); requestAnimationFrame(mesurer); clearTimeout(t1); clearTimeout(t2); t1 = setTimeout(mesurer, 250); t2 = setTimeout(mesurer, 800); };
+    addEventListener('resize', apres); addEventListener('orientationchange', apres); visualViewport?.addEventListener('resize', apres);
+    document.fonts?.ready.then(mesurer);
+    return () => { o.disconnect(); clearTimeout(t1); clearTimeout(t2); removeEventListener('resize', apres); removeEventListener('orientationchange', apres); visualViewport?.removeEventListener('resize', apres); };
   });
   $effect(() => { annot.actif; hote; queueMicrotask(mesurer); });
 
   type Pt = { x: number; y: number; cx: number; cy: number };
   const point = (e: PointerEvent): Pt => {
-    const r = svg!.getBoundingClientRect();
-    return { x: cadre.x + ((e.clientX - r.left) / r.width) * cadre.l, y: cadre.y + ((e.clientY - r.top) / r.height) * cadre.h, cx: e.clientX, cy: e.clientY };
+    const r = hote!.getBoundingClientRect();
+    return { x: (e.clientX - r.left) / r.width, y: (e.clientY - r.top) / r.width, cx: e.clientX, cy: e.clientY };
   };
 
   let enCours = $state<Pt[] | null>(null);
@@ -62,7 +66,7 @@
       duo = { t: performance.now(), ok: true };
       // Le premier doigt n'était pas un tracé : on l'oublie.
       clearTimeout(attente); enCours = null; figee = null; aEffacer = new Set();
-      if (pointeur !== -1) { try { svg!.releasePointerCapture(pointeur); } catch { /* déjà relâché */ } pointeur = -1; }
+      if (pointeur !== -1) { try { zone!.releasePointerCapture(pointeur); } catch { /* déjà relâché */ } pointeur = -1; }
     }
     return doigts.size >= 2;
   }
@@ -86,7 +90,7 @@
     if (dessinable && suivreDoigts(e)) return;
     if (!dessinable || pointeur !== -1 || (e.pointerType === 'mouse' && e.button !== 0)) return;
     pointeur = e.pointerId;
-    svg!.setPointerCapture(e.pointerId);
+    zone!.setPointerCapture(e.pointerId);
     const p = point(e);
     if (annot.outil === 'gomme') { aEffacer = new Set(); passerGomme(p); } else { enCours = [p]; figee = null; ancre = p; armerForme(); }
     e.preventDefault();
@@ -144,7 +148,7 @@
         if (Math.hypot(t.p[2] - t.p[0], t.p[3] - t.p[1]) < 0.01) { enCours = null; return; } // simple appui : pas de trait
         const a = pts[0], b = pts[pts.length - 1];
         const fixe: Pt = { ...b, cx: t.p[2] === t.p[0] ? a.cx : b.cx, cy: t.p[3] === t.p[1] ? a.cy : b.cy };
-        const vs = versetsTouches(a, fixe, (t.e / cadre.l) * svg!.getBoundingClientRect().width / 2);
+        const vs = versetsTouches(a, fixe, t.e * hote!.getBoundingClientRect().width / 2);
         if (vs.length) t.vs = vs;
       }
       annot.ajouter(page, t);
@@ -160,25 +164,25 @@
   const ordre = $derived([...traits.filter((t) => t.o === 'surligneur'), ...traits.filter((t) => t.o !== 'surligneur')]);
 </script>
 
-<!-- svelte-ignore a11y_no_static_element_interactions -->
-<svg bind:this={svg} class="couche" class:actif={dessinable} class:gomme={annot.actif && annot.outil === 'gomme'} class:masquee={!annot.actif}
-     viewBox={`${cadre.x} ${cadre.y} ${cadre.l} ${cadre.h}`} preserveAspectRatio="none" aria-hidden="true"
-     onpointerdown={debut} onpointermove={bouge} onpointerup={fin} onpointercancel={annule} onlostpointercapture={(e) => { if (e.pointerId === pointeur) annule(e); }}>
+<svg class="traits" class:masquee={!annot.actif} viewBox={`0 0 1 ${hauteur}`} preserveAspectRatio="none" aria-hidden="true">
   {#each ordre as t (t.id)}
     <path d={chemin(t)} fill="none" stroke={t.c} stroke-width={t.e} stroke-linecap={t.o === 'surligneur' ? 'butt' : 'round'} stroke-linejoin="round"
           class={t.o} class:efface={aEffacer.has(t.id)} />
   {/each}
   {#if apercu}<path d={chemin(apercu)} fill="none" stroke={apercu.c} stroke-width={apercu.e} stroke-linecap={apercu.o === 'surligneur' ? 'butt' : 'round'} stroke-linejoin="round" class={apercu.o} />{/if}
 </svg>
+<!-- Zone qui reçoit le doigt : elle déborde de la page dans les marges. -->
+<!-- svelte-ignore a11y_no_static_element_interactions -->
+<div bind:this={zone} class="zone" class:actif={dessinable} class:gomme={annot.actif && annot.outil === 'gomme'} aria-hidden="true"
+     onpointerdown={debut} onpointermove={bouge} onpointerup={fin} onpointercancel={annule} onlostpointercapture={(e) => { if (e.pointerId === pointeur) annule(e); }}></div>
 
 <style>
-  /* La couche déborde de la page dans les marges (valeur posée par le lecteur) ; elle ne gêne rien tant que le mode Annotation est fermé. */
-  .couche { position: absolute; top: calc(-1 * var(--marge-annot, 0px)); bottom: calc(-1 * var(--marge-annot, 0px)); left: calc(-1 * var(--marge-annot, 0px)); right: calc(-1 * var(--marge-annot, 0px));
-            width: calc(100% + 2 * var(--marge-annot, 0px)); height: calc(100% + 2 * var(--marge-annot, 0px)); overflow: visible; pointer-events: none; z-index: 2; }
-  .couche.masquee { display: none; }
+  .traits { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 2; }
+  .traits.masquee { display: none; }
+  .zone { position: absolute; z-index: 3; top: calc(-1 * var(--marge-annot, 0px)); bottom: calc(-1 * var(--marge-annot, 0px)); left: calc(-1 * var(--marge-annot, 0px)); right: calc(-1 * var(--marge-annot, 0px)); pointer-events: none; }
   /* Un doigt dessine ; deux doigts zooment (pincer). Le défilement se fait avec l'outil « Main ». */
-  .couche.actif { pointer-events: auto; touch-action: pinch-zoom; cursor: crosshair; -webkit-user-select: none; user-select: none; }
-  .couche.gomme { cursor: cell; }
+  .zone.actif { pointer-events: auto; touch-action: pinch-zoom; cursor: crosshair; -webkit-user-select: none; user-select: none; }
+  .zone.gomme { cursor: cell; }
   .surligneur { opacity: .4; }
   .efface { opacity: .2; }
 </style>
