@@ -10,7 +10,7 @@
     <title>Coran</title>
     <style>
       #ouverture { position: fixed; inset: 0; z-index: 2147483647; display: flex; align-items: center; justify-content: center; background: #241b40; color: #f3e9c9; transition: opacity .4s ease; }
-      #ouverture .calli { width: min(56vw, 18rem); aspect-ratio: 541.6 / 118.4; background-color: #f3e9c9; -webkit-mask: url('./bismillah.svg') center / contain no-repeat; mask: url('./bismillah.svg') center / contain no-repeat; animation: ouverture-entree .6s ease both; }
+      #ouverture .calli { width: min(38vw, 13.5rem); aspect-ratio: 541.6 / 118.4; background-color: #f3e9c9; -webkit-mask: url('./bismillah.svg') center / contain no-repeat; mask: url('./bismillah.svg') center / contain no-repeat; animation: ouverture-entree .6s ease both; }
       #ouverture.fini { opacity: 0; pointer-events: none; }
       @keyframes ouverture-entree { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
       @media (prefers-reduced-motion: reduce) { #ouverture, #ouverture .calli { animation: none; transition: none; } }
