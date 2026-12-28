@@ -6,6 +6,7 @@ Un crayon dans la barre du lecteur (affichage « mushaf ») ouvre le mode Annota
 
 - **Activation** : interrupteur « Annotation » des réglages de lecture (à côté de Tajwid et Vocabulaire, combinable avec l'un ou l'autre) ou crayon de la barre du haut. Désactivé, les traits sont cachés ; activé, ils sont visibles et modifiables.
 - **Outils** : main (défiler sans dessiner), stylo fin, feutre, surligneur, gomme ; 6 couleurs ; 3 épaisseurs ; boutons Annuler / Rétablir (grands, avec leur nom) ; effacer les traits de la page (deux touchers) ; page précédente / suivante.
+- **Barre déplaçable** : on la tire par la poignée (trait en haut de la barre) ; le bouton « − » la réduit en bulle (outil et couleur visibles), qu'on tire aussi et qu'on touche pour rouvrir. Position et état gardés sur l'appareil (localStorage `coran-annotation-reglages`) ; ramenée dans l'écran si l'écran change de taille.
 - **Formes nettes** : à la fin d'un tracé au stylo ou au feutre, garder le doigt immobile environ 0,7 s : une boucle devient une ellipse (cercle ou ovale), un trait devient une droite (qui suit encore le doigt avant de le lever).
 - **Annuler à deux doigts** : toucher bref à deux doigts = annuler (écrans tactiles).
 - **Surligneur** : toujours un trait droit (du début à la fin du geste) ; presque horizontal = parfaitement horizontal.
